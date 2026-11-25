@@ -4,7 +4,7 @@
 
 Ariy'aṭṭhaṅgika-magga
 
-[DN 22.18](https://s.dhamma.gift/dn/dn22/index.html#dn22.4.5.4)
+[DN 22.18](https://s.dhamma.gift/dn/dn22/index.html#22.4.5.4)
 ayam-eva ariyo aṭṭh'aṅgiko maggo seyyathīdaṃ sammā-diṭṭhi sammā-saṅkappo sammā-vācā sammā-kammanto sammā-ājīvo sammā-vāyāmo sammā-sati sammā-samādhi.
 
 | Pāli | POS | Grammar | English |
@@ -44,7 +44,7 @@ yaṃ kho bhikkhave dukkhe ñāṇaṃ, dukkha-samudaye ñāṇaṃ, dukkha-niro
 | ñāṇaṃ | noun | nt.nom.sg | knowledge, understanding, insight |
 | dukkhanirodhe | noun | masc.loc.sg | in cessation of suffering, disappearance of suffering |
 | ñāṇaṃ | noun | nt.nom.sg | knowledge, understanding, insight |
-| dukkhanirodha- | noun | cessation of suffering, disappearance of | suffering |
+| dukkhanirodha- | noun | | cessation of suffering, disappearance of suffering |
 | gāminiyā | adj | fem.loc.sg | leading to |
 | paṭipadāya | noun | fem.loc.sg | way, path of progress, path of practice |
 | ñāṇaṃ | noun | nt.nom.sg | knowledge, understanding, insight |
@@ -64,7 +64,7 @@ nekkhamma-saṅkappo, abyāpāda-saṅkappo, avihiṃsā-saṅkappo, ayaṃ vucc
 | --- | --- | --- | --- |
 | nekkhamma- | noun | | renunciation, giving up (worldly things) |
 | saṅkappo | noun | masc.nom.sg | intention, volition, thought |
-| abyāpāda- | noun | goodwill, kindness, friendliness, benevolence | lit. not ill-will |
+| abyāpāda- | noun | | goodwill, kindness, friendliness, benevolence, lit. not ill-will |
 | saṅkappo | noun | masc.nom.sg | intention, volition, thought, |
 | avihiṃsā- | noun | | non-violence, non-cruelty, non-harm |
 | saṅkappo | noun | masc.nom.sg | intention, volition, thought |
@@ -356,12 +356,12 @@ sukhassa ca pahānā dukkhassa ca pahānā, pubbeva somanassa-domanassānaṃ at
 | dukkhassa | noun | nt.gen.sg | of suffering; pain; misery |
 | ca | ind | | and |
 | pahānā | noun | nt.abl.sg | from giving up, letting go, removal abandoning |
-| pubb'eva | ind | just in front of, just before, previous | as before, as earlier |
+| pubb'eva | sandhi | | just in front of, just before, previous, as before, as earlier |
 | somanassadomanassānaṃ | noun | nt.gen.pl | of (mental) pleasure and displeasure satisfaction and dissatisfaction |
 | atthaṅgamā | noun | masc.abl.sg | from disappearance, vanishing, settling down, subsiding, lit. going home |
 | adukkhamasukhaṃ | adj | masc.acc.sg | neutral, neither unpleasant nor pleasant neither comfortable nor uncomfortable |
-| upekkhā- | noun | mental poise, mental balance, equanimity | composure |
-| sati- | noun | mindfulness, presence, recollection | awareness |
+| upekkhā- | noun | | mental poise, mental balance, equanimity, composure |
+| sati- | noun | | mindfulness, presence, recollection, awareness |
 | pārisuddhiṃ | noun | fem.acc.sg | purity, purification |
 | catutthaṃ | adj | nt.acc.sg | the fourth |
 | jhānaṃ | noun | nt.acc.sg | state of meditation |

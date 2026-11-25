@@ -63,8 +63,8 @@ bhummā c'āyantu devā jala-thala-visame yakkha-gandhabba-nāgā tiṭṭhantā
 | muni- | noun | | monk, sage, seer, hermit, silent sage |
 | vara- | adj | | excellent, best, lit. select |
 | vacanaṃ | noun | nt.acc.sg | word, utterance, talk, statement |
-| sādhavo | ind | accomplishing, fulfilling, effecting, completing | with approval |
-| me | pron | 1.imp.sg | ny be |
+| sādhavo | ind | | accomplishing, fulfilling, effecting, completing, with approval |
+| me | pron | 1.dat.sg | ny be |
 | suṇantu | verb | imp.3.pl | may they listen |
 
 **May they come: the earth-devas, spirits, demigods and Nāgas in water, on land, in badlands, and nearby. May they listen with approval the utterance of the Excellent Sage (proclaiming) by me.**

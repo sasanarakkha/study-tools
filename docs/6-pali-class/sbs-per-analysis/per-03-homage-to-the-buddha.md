@@ -10,7 +10,7 @@ handa mayaṃ buddhābhitthutiṃ karomase
 | mayaṃ | pron | 1.nom.pl | we |
 | buddha- | noun | | the Buddha |
 | abhitthutiṃ | noun | fem.acc.sg | high praise |
-| karomase | verb | ref.pr.1.pl | we do, make, act, perform |
+| karomase | verb | imp.refl.1.pl | we do, make, act, perform |
 
 **now we make high praise to the Buddha**
 

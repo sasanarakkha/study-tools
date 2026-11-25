@@ -31,7 +31,7 @@ paccuppannañ'ca yaṃ dhammaṃ, tattha tattha vipassati.
 | ca | ind | | and |
 | yaṃ | pron | masc.acc.sg | whatever, whichever, that which |
 | dhammaṃ | noun | masc.acc.sg | (mental) state |
-| tattha tattha | ind | in each and every case, lit. there and there ind | right there, here and now, lit. there and there |
+| tattha tattha | ind | adv | right there, here and now, in each and every case, lit. there and there |
 | vipassati | verb | pr.3.sg | sees deeply (into), sees in detail, understands with insight |
 
 **And he understands with insight right there any state which is presently arisen. (or) 
@@ -44,7 +44,7 @@ asaṃhiraṃ asaṅkuppaṃ, taṃ vidvā m-anubrūhaye.
 | asaṃhiraṃ | adj (or as noun) | masc.acc.sg | (what is) immovable, unconquerable, irrefutable |
 | asaṅkuppaṃ | adj (or as noun) | masc.acc.sg | (what is) not to be shaken; immovable; steady |
 | taṃ | pron | masc.acc.sg | that |
-| vidvā | masc | masc.nom.sg | wise |
+| vidvā | noun | masc.nom.sg | wise |
 | m-anubrūhaye | verb | opt.3.sg | should foster, nurture, develop, lit. cause to increase |
 
 **One who is wise should cultivate that immovable and steady [state].**
@@ -65,7 +65,7 @@ ajj'eva kiccam'ātappaṃ, ko jaññā maraṇaṃ suve. na hi no saṅgaran'ten
 | na | ind | | not |
 | hi | ind | emph | indeed, certainly, truly, definitely |
 | no | ind | | then, now, indeed |
-| saṅgaran- | noun | nt.nom.sg. | promise, agreement |
+| saṅgaran- | noun | nt.nom.sg | promise, agreement |
 | tena | pron | masc.ins.sg | with him, with that, by that |
 | mahā- | adj | | great, large, powerful, grand, vast, extensive |
 | senena | noun | masc.ins.sg | with army |
@@ -80,7 +80,7 @@ evaṃ vihārim'ātāpiṃ, ahorattam'atanditaṃ. taṃ ve bhadd'eka-ratto'ti, 
 | evaṃ | ind | | thus, this, like this, just as, such |
 | vihārim- | adj (as noun) | masc.acc.sg | one who lives (in a state of), (one) living |
 | ātāpiṃ | adj | masc.acc.sg | ardent, zealous, with continuous effort, lit. burning |
-| ahorattam- | ind | nt.acc.sg. | day and night; continuously; continually |
+| ahorattam- | ind | adv (nt.acc.sg) | day and night; continuously; continually |
 | atanditaṃ | adj | masc.acc.sg | energetic, effortful, active, alert, lit. not lazy |
 | taṃ | pron | masc.acc.sg | that, him |
 | ve | ind | | indeed, truly, really |

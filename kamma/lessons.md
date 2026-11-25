@@ -28,3 +28,10 @@
 - 2026-11-25 [WORKFLOW] The owner asked me to run the Stop-2 verification commands myself; for script-only changes, run the full command set and report the evidence instead of asking for manual testing.
 - 2026-11-25 [CONFUSION] My first baseline estimate (~40 findings) was far below the real 357 because I counted distinct tokens instead of findings; quote counts from the final checker only.
 - 2026-11-25 [POSITIVE] The independent review caught a TSV physical-line bug and a handoff fix that would have invented data, and found three English rows the old stray check missed.
+- 2026-11-25 [REPEATED] At Stop 2 I again asked the owner to test a data change (site build, rendered tables, anchors) that I could verify myself; the owner replied "test all yourself".
+- 2026-11-25 [WORKFLOW] Renumbering pubbakicca line refs by regex missed comma lists and a bare `(79)`; CodeRabbit caught it. A content check that only covered the refs the regex matched gave false confidence.
+- 2026-11-25 [WORKFLOW] An audit-line → row-ID rewrite applied to whole rows also rewrote source line numbers and prose numbers in fresh-look rows; it had to be scoped to the Re-check cell and rerun from a backup.
+- 2026-11-25 [WORKFLOW] Re-joining split table cells added a double space before the closing pipe on 951 audit rows; an unexpectedly large diff stat exposed it.
+- 2026-11-25 [CONFUSION] The handoff's prescribed fixes (`kho` row, `x.nom.pl` for compound members, `fut.1.sg.caus`) conflicted with the chant text or the verifier; checking the source first avoided invented data.
+- 2026-11-25 [POSITIVE] The independent review caught four Grammar cells where `adv` replaced a derivation (`from ger`, `from loc.sg`); restored in brackets.
+- 2026-11-25 [BEHAVIOR] I marked implemented audit rows `done` and kept them; the owner wants audits to list only rows still to apply, so done and dropped rows are removed.

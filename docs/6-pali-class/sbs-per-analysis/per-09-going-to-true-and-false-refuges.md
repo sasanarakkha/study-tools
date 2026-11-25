@@ -77,7 +77,7 @@ ariyañ-c'aṭṭh'aṅgikaṃ maggaṃ – dukkhūpasama-gāminaṃ
 | dukkhassa | noun | nt.gen.sg | of suffering, pain, unease, unsatisfactory, problem |
 | ca | ind | | and |
 | atikkamaṃ | noun | masc.acc.sg | surpassing, transcending, going beyond, overcoming |
-| ariyaṃ- | adj | nom.acc.sg | noble, distinguished |
+| ariyaṃ- | adj | masc.acc.sg | noble, distinguished |
 | ca- | ind | | and |
 | aṭṭh'aṅgikaṃ | adj | masc.acc.sg | with eight parts; eight-limbed |
 | maggaṃ | noun | masc.acc.sg | road, path, way |

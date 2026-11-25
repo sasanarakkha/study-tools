@@ -2,7 +2,7 @@
 
 **Vipassanā-Bhūmi-Pāṭho**
 
-[DN 33.8](https://s.dhamma.gift/dn/dn33/index.html#dn33.8)
+[DN 33.8](https://s.dhamma.gift/dn/dn33/index.html#33.8)
 pañcakkhandhā: rūpakkhandho, vedanākkhandho, saññākkhandho, saṅkhārakkhandho,
 
 | Pāli | POS | Grammar | English |
@@ -164,7 +164,7 @@ saḷ-āyatana-nirodhā, phassa-nirodho, phassa-nirodhā, vedanā-nirodho, vedan
 | --- | --- | --- | --- |
 | avijjāya | noun | fem.gen.sg | of ignorance |
 | tv'eva | ind | | however, but, rather, rather than |
-| asesa-virāga-nirodhā | m.abl.s | | from complete fading away and ending from remainderless dispassion and cessation |
+| asesa-virāga-nirodhā | noun | masc.abl.sg | from complete fading away and ending from remainderless dispassion and cessation |
 | nirodho | noun | masc.nom.sg | ending, termination, cessation, finishing |
 | nirujjhanti | verb | pr.3.pl | they finish, stop, cease, vanish, dissolve |
 

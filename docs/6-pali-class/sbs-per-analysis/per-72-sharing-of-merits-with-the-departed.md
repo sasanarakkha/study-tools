@@ -15,7 +15,7 @@ idaṃ vo ñātinaṃ hotu sukhitā hontu ñātayo
 | --- | --- | --- | --- |
 | idaṃ | noun | nt.nom.sg | this, this thing |
 | me | pron | 1.gen.sg | my |
-| ñātinaṃ | noun | nom.dat.pl | for family, relatives, kinsmen |
+| ñātinaṃ | noun | masc.dat.pl | for family, relatives, kinsmen |
 | hotu | verb | imp.3.sg | may it be! |
 | sukhitā | pp | masc.nom.pl | pleased, delighted, blessed, comforted, happy |
 | hontu | verb | imp.3.pl | may they be! they must be! |

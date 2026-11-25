@@ -49,14 +49,14 @@ evaṃ me sutaṃ — ekaṃ samayaṃ bhagavā sāvatthiyaṃ viharati jetavane
 | 'rūpaṃ | noun | nt.nom.sg | matter, material thing, materiality, experience of material world |
 | anattā | noun | masc.nom.sg | that which is impersonal, without an essence, non-self |
 | rūpañ'ca | noun | nt.nom.sg | and matter, material form, materiality, experience of material world |
-| h'idaṃ | idioṃ | | that indeed |
+| h'idaṃ | idiom | | that indeed |
 | attā | noun | masc.nom.sg | self, oneself |
 | abhavissa, | verb | cond.3.sg | if would be, if could have been |
 | nayidaṃ | idiom | | not that |
 | rūpaṃ | noun | nt.nom.sg | matter, material form, materiality, experience of material world |
 | ābādhāya | noun | masc.dat.sg | to disease, sickness, illness, affliction |
 | saṃvatteyya, | verb | opt.3.sg | could lead (to), would lead |
-| labbhetha | v.pass | opt.refl.3.sg | it could be gained by onself, reached, got, obtained is be permitted, is be possible or proper |
+| labbhetha | verb | opt.pass.refl.3.sg | it could be gained by onself, reached, got, obtained is be permitted, is be possible or proper |
 | ca | ind | | and |
 | rūpe | noun | nt.loc.sg | with regard to matter, material form, materiality experience of material world |
 | evaṃ | ind | | thus; in this way |
@@ -80,7 +80,7 @@ yasmā ca kho, bhikkhave, rūpaṃ anattā, tasmā rūpaṃ ābādhāya saṃvat
 | kho | ind | | indeed |
 | saṃvattati | verb | pr.3.sg | leads (to) |
 | tasmā | ind | | therefore, that is why, lit. from that |
-| no labbhati | v.pass | pr.3.sg | is obtained, is acquired, is received, is possible, is proper |
+| no labbhati | verb | pr.pass.3.sg | is obtained, is acquired, is received, is possible, is proper |
 
 **But because form is non-self, therefore form leads to affliction, and it is not possible with regard to form: 'May my form be like this. May my form not be like this'**
 
@@ -185,7 +185,7 @@ aniccaṃ bhante.
 | kallaṃ | ind | | it is suitable (to), it is proper (to), it is fit (for) |
 | nu | ind | | ? (integration) |
 | taṃ | pron | nt.nom.sg | that |
-| samanupassituṃ | verbinf | | to see, to regard, to consider |
+| samanupassituṃ | verb | inf | to see, to regard, to consider |
 | etaṃ | pron | nt.nom.sg | this |
 | mama, | pron | 1.gen.sg | my, mine |
 | eso- | pron | masc.nom.sg | this |
@@ -282,7 +282,7 @@ no h'etaṃ bhante.
 | --- | --- | --- | --- |
 | tasmā-(t) | ind | | therefore |
 | iha | ind | | here |
-| bhikkhave | noun | masc.v.sg | o monks! |
+| bhikkhave | noun | masc.voc.pl | o monks! |
 | yaṃ | pron | nt.nom.sg | whatever |
 | kiñci | pron | nt.nom.sg | something , anything |
 | rūpaṃ | noun | nt.nom.sg | form, matter |
@@ -359,7 +359,7 @@ yaṃ kiñci viññāṇaṃ atīt'ānāgata-paccuppannaṃ ajjhattaṃ vā bahi
 | nibbindaṃ | prp | masc.nom.sg | being disenchanted (by), being disinterested (in) being disillusioned (by), losing interest (in) |
 | virajjati | verb | pr.3.sg | becomes detached, loses interest, becomes dispassionate, gets bored |
 | virāgā | noun | abl.sg | form absence of rāga, dispassionateness |
-| vimuccati | v.pass | pr.3.sg | is released (from), becomes free (from) |
+| vimuccati | verb | pr.pass.3.sg | is released (from), becomes free (from) |
 | vimuttasmiṃ | pp | masc.loc.sg | when freed, liberated, emancipated |
 | vimuttaṃ- | pp | nt.nom.sg | freed, liberated, emancipated |
 | iti | ind | | this is |
@@ -379,7 +379,7 @@ yaṃ kiñci viññāṇaṃ atīt'ānāgata-paccuppannaṃ ajjhattaṃ vā bahi
 | kataṃ | pp | nt.nom.sg | done, worked, made |
 | karaṇīyaṃ | noun | nt.nom.sg | duty, obligation, something to be done |
 | n'āparaṃ | adj | nt.nom.sg | not another, after, further, next |
-| itthattāyā'ti | n. abstr | nt.dat.sg | the present state; this life, this world, such a state |
+| itthattāyā'ti | noun | nt.dat.sg | the present state; this life, this world, such a state |
 | pajānātī'ti | verb | pr.3.sg | knows clearly |
 
 **When liberated, there is understanding 'This is liberated'. He knows clearly: 'Birth is exhausted. The holy life fulfilled. What has to be done – is done. There is nothing further of this life.' 

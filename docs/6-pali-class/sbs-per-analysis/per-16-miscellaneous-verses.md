@@ -69,14 +69,14 @@ majjhe ce no gahessasi, upasanto carissasi.
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
 | yaṃ | pron | masc.acc.sg | whatever, that which |
-| pubbe | ind | before, previously, formerly, in the past, in a | previous life |
+| pubbe | ind | adv | before, previously, formerly, in the past, in a previous life |
 | taṃ | pron | masc.acc.sg | that |
 | visosehi | verb | imp.2.sg | you should dry up, desiccate, make wither evaporate |
 | pacchā | ind | | afterwards, later, in the future |
 | te | pron | 2.dat.sg | for you, to you |
-| m'āhu | v+ind | aor.3.sg | may there not be, don't let there be |
+| m'āhu | ind+verb | aor.3.sg | may there not be, don't let there be |
 | kiñcanaṃ | noun | nt.acc.sg | something, anything, a tiny bit |
-| majjhe | ind | from loc. sg. | in the present, lit. in the middle |
+| majjhe | ind | adv (from loc.sg) | in the present, lit. in the middle |
 | ce | ind | | if |
 | no | ind | | not |
 | gahessasi | verb | fut.2.sg | you will grasp |
@@ -147,7 +147,7 @@ khaṇ'ātītā hi socanti, nirayamhi samappitā.
 | vo | pron | 2.dat.pl | to you all, for you all |
 | mā | ind | | do not, may one not, don't let |
 | upaccagā | verb | imp.3.sg | it passed by, it escaped |
-| khaṇ'ātītā | adj | who has missed the chance, who lost the | opportunity, lit. moment passed by |
+| khaṇ'ātītā | adj | masc.nom.pl | who has missed the chance, who lost the opportunity, lit. moment passed by |
 | hi | ind | | indeed |
 | socanti | verb | pr.3.pl | they sorrow, grief, mourn |
 | nirayamhi | noun | masc.loc.sg | in hell, lit. gone down |
@@ -202,7 +202,7 @@ tiṭṭhat'eva nibbānaṃ, tiṭṭhati nibbānagāmī maggo, maggakkhāyī'ha
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
 | tiṭṭhati- | verb | pr.3.sg | lasts, remains, persists, exists, lit. stand |
-| eva | ind | emph. | only, just, so, even |
+| eva | ind | emph | only, just, so, even |
 | nibbānaṃ | noun | nt.nom.sg | going out (of a lamp), extinguishing (of a fire) quenching |
 | tiṭṭhati | verb | pr.3.sg | lasts, remains, persists, exists, lit. stand |
 | nibbānagāmī | adj | masc.nom.sg | leading to putting out the fire, conducive to Nibbāna |
@@ -236,7 +236,7 @@ yaṃ, bhikkhave, satthārā karaṇīyaṃ sāvakānaṃ hit'esinā anukampaken
 | hit'esinā | adj | masc.ins.sg | by benevolent; who wishes one well; who wants the best for; lit. seeking benefit |
 | anukampakena | adj | masc.ins.sg | by compassionate, kind |
 | anukampaṃ | noun | fem.acc.sg | compassion, pity |
-| upādāya | ind | from ger | referring (to), on account (of), because (of), out of |
+| upādāya | ind | adv (from ger) | referring (to), on account (of), because (of), out of |
 | kataṃ | pp | masc.acc.sg | done |
 | vo | pron | 2.dat.pl | to you all, for you all |
 | taṃ | pron | masc.acc.sg | that |
@@ -253,7 +253,7 @@ etāni, bhikkhave, rukkhamūlāni, etāni suññāgārāni. jhāyatha, bhikkhave
 | etāni | pron | nt.nom.pl | (there are) these |
 | suññāgārāni | noun | nt.nom.pl | empty dwellings, uninhabited places |
 | jhāyatha | verb | imp.2.pl | meditate!, contemplate! |
-| mā pamād'attha | ind+m+imp | | don't be negligent! |
+| mā pamād'attha | ind+verb | | don't be negligent! |
 | mā | ind | | do not, may one not, don't let |
 | pacchā | ind | | afterwards, later, in the future |
 | vippaṭisārino | adj | masc.nom.pl | remorseful, regretful, sorry |

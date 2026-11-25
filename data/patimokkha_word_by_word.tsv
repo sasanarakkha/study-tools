@@ -62,7 +62,7 @@ patta + kalla"	accusative tappurisa	patta + kall<b>aṃ</b>		NI	nidānuddeso	yad
 2	santā	prp	masc nom pl of santa, prp of atthi			present	being, existing	√as (be)	1	a	√as > sa	sa + nta				NI	nidānuddeso	pātimokkhaṃ uddisissāmi, taṃ sabb'eva <b>santā</b> sādhukaṃ suṇoma manasi karoma.		
 2	sādhukaṃ	ind	adv			well, carefully, thoroughly						sādhu + ka + aṃ				NI	nidānuddeso	pātimokkhaṃ uddisissāmi, taṃ sabb'eva santā <b>sādhukaṃ</b> suṇoma manasi karoma.		
 1	suṇoma	verb	imp 1st pl of suṇoti	+acc		we must listen		√su (hear)	4	ṇo	√su + ṇo > suṇo	suṇo + ti				NI	nidānuddeso	pātimokkhaṃ uddisissāmi, taṃ sabb'eva santā sādhukaṃ <b>suṇoma</b> manasi karoma.		
-1	manasikaroma	comp verb	imp 1st pl of manasikaroti, comp verb			we must pay attention, keep in mind	we must make in mind					manasi + karoti	comp verb	manasi + karoti		NI	nidānuddeso	pātimokkhaṃ uddisissāmi, taṃ sabb'eva santā sādhukaṃ suṇoma <b>manasi karoma</b>.		
+1	manasikaroma	comp verb	imp 1st pl of manasikaroti, comp verb			we must pay attention, keep in mind	we must make in mind					manasi + karoti		manasi + karoti		NI	nidānuddeso	pātimokkhaṃ uddisissāmi, taṃ sabb'eva santā sādhukaṃ suṇoma <b>manasi karoma</b>.		
 1	- manasi	noun	masc loc sg of manas			in mind		√man (think)	3	ya		√man + as				NI	nidānuddeso	pātimokkhaṃ uddisissāmi, taṃ sabb'eva santā sādhukaṃ suṇoma <b>manasi</b> karoma.		
 1	- karoma	verb	imp 1st pl of karoti	+acc		we must make		√kar (do, make)	7	o	√kar + o > karo	karo + ti				NI	nidānuddeso	pātimokkhaṃ uddisissāmi, taṃ sabb'eva santā sādhukaṃ suṇoma manasi <b>karoma</b>.		
 1	I shall recite the Disciplinary Code. May we who are all present listen and pay attention to it well.															NI	nidānuddeso	pātimokkhaṃ uddisissāmi, taṃ sabb'eva santā sādhukaṃ suṇoma manasi karoma.		
@@ -246,7 +246,7 @@ patta + kalla"	accusative tappurisa	patta + kall<b>aṃ</b>		NI	nidānuddeso	yad
 1	sikkhaṃ	noun	fem acc sg, from sikkhati			training (in sīla)		√sikkh (train)	1	a		√sikkh + ā				PA 1	methunadhamma sikkhāpadaṃ	yo pana bhikkhu bhikkhūnaṃ sikkhāsājīvasamāpanno <b>sikkhaṃ</b> appaccakkhāya dubbalyaṃ anāvikatvā		
 1	appaccakkhāya	verb	ger of na + paccakkhāti	+acc		not rejecting, not giving up		√khā (tell, announce)	1	a		na + pati + ā + √khā + ya			apaccakkhāya	PA 1	methunadhamma sikkhāpadaṃ	yo pana bhikkhu bhikkhūnaṃ sikkhāsājīvasamāpanno sikkhaṃ <b>appaccakkhāya</b> dubbalyaṃ anāvikatvā		
 1	dubbalyaṃ	noun	nt acc sg of dubbalya			weakness	not strong state	√bal (be strong)	1	a		dur + √bal + ya				PA 1	methunadhamma sikkhāpadaṃ	yo pana bhikkhu bhikkhūnaṃ sikkhāsājīvasamāpanno sikkhaṃ appaccakkhāya <b>dubbalyaṃ</b> anāvikatvā		
-1	anāvikatvā	verb	abs of āvikaroti, comp verb	+acc		having not openly revealed	having not made open					an + āvi + katvā	comp verb	āvi + katvā		PA 1	methunadhamma sikkhāpadaṃ	yo pana bhikkhu bhikkhūnaṃ sikkhāsājīvasamāpanno sikkhaṃ appaccakkhāya dubbalyaṃ <b>anāvikatvā</b>		
+1	anāvikatvā	verb	abs of āvikaroti, comp verb	+acc		having not openly revealed	having not made open					an + āvi + katvā		āvi + katvā		PA 1	methunadhamma sikkhāpadaṃ	yo pana bhikkhu bhikkhūnaṃ sikkhāsājīvasamāpanno sikkhaṃ appaccakkhāya dubbalyaṃ <b>anāvikatvā</b>		
 2	- an	ind	neg			not						na > an				PA 1	methunadhamma sikkhāpadaṃ	yo pana bhikkhu bhikkhūnaṃ sikkhāsājīvasamāpanno sikkhaṃ appaccakkhāya dubbalyaṃ <b>an</b>āvikatvā		
 4	- āvi	ind	adv			openly; in full view; face to face										PA 1	methunadhamma sikkhāpadaṃ	yo pana bhikkhu bhikkhūnaṃ sikkhāsājīvasamāpanno sikkhaṃ appaccakkhāya dubbalyaṃ an<b>āvi</b>katvā		
 2	- katvā	verb	abs of karoti			having made	having done	√kar (do, make)	7	o		√kar + tvā				PA 1	methunadhamma sikkhāpadaṃ	yo pana bhikkhu bhikkhūnaṃ sikkhāsājīvasamāpanno sikkhaṃ appaccakkhāya dubbalyaṃ anāvi<b>katvā</b>		
@@ -763,7 +763,7 @@ uttarimanussa + dhamma"		PA 4	uttarimanussadhammasikkhāpadaṃ	yo pana bhikkhu 
 124	pana	ind				then, now, so, but										SA 7	vihārakārasikkhāpadaṃ	mahallakaṃ pana bhikkhunā vihāraṃ kārayamānena sassāmikaṃ att'uddesaṃ bhikkhū abhinetabbā vatthudesanāya		
 39	bhikkhunā	noun	masc instr sg of bhikkhu, from bhikkhati			by a monk, monastic	beggar, mendicant	√bhikkh (beg)	1	a		√bhikkh + u				SA 7	vihārakārasikkhāpadaṃ	mahallakaṃ pana <b>bhikkhunā</b> vihāraṃ kārayamānena sassāmikaṃ att'uddesaṃ bhikkhū abhinetabbā vatthudesanāya		
 3	vihāraṃ	noun	masc acc sg of vihāra, from viharati			building, house	living place	√har (live)	1	a		vi + √har + *a				SA 7	vihārakārasikkhāpadaṃ	mahallakaṃ pana bhikkhunā <b>vihāraṃ</b> kārayamānena sassāmikaṃ att'uddesaṃ bhikkhū abhinetabbā vatthudesanāya		
-9	kārayamānena	prp	masc instr sg of kārayamāna, from kāreti			by (the monk) building	causing to make	√kar (do, make)	7	*aya	√kar + *aya > kāraya (caus)	kāraya + māna	kāraya + māna	kāraya + māna		SA 7	vihārakārasikkhāpadaṃ	mahallakaṃ pana bhikkhunā vihāraṃ <b>kārayamānena</b> sassāmikaṃ att'uddesaṃ bhikkhū abhinetabbā vatthudesanāya		
+9	kārayamānena	prp	masc instr sg of kārayamāna, from kāreti			by (the monk) building	causing to make	√kar (do, make)	7	*aya	√kar + *aya > kāraya (caus)	kāraya + māna		kāraya + māna		SA 7	vihārakārasikkhāpadaṃ	mahallakaṃ pana bhikkhunā vihāraṃ <b>kārayamānena</b> sassāmikaṃ att'uddesaṃ bhikkhū abhinetabbā vatthudesanāya		
 1	sassāmikaṃ	adj	masc acc sg of sassāmika, from sāmī, comp			with a benefactor, with a donor	with master					sa + sāmī + ka	kammadhāraya	sa + sāmika		SA 7	vihārakārasikkhāpadaṃ	mahallakaṃ pana bhikkhunā vihāraṃ kārayamānena <b>sassāmikaṃ</b> att'uddesaṃ bhikkhū abhinetabbā vatthudesanāya		
 2	attuddesaṃ	adj	masc acc sg of attuddesa, comp			designated for oneself						atta + uddesa	dative tappurisa	attano + uddesa		SA 7	vihārakārasikkhāpadaṃ	mahallakaṃ pana bhikkhunā vihāraṃ kārayamānena sassāmikaṃ <b>att'uddesaṃ</b> bhikkhū abhinetabbā vatthudesanāya		
 22	bhikkhū	noun	masc nom pl, from bhikkhati			monks, monastics	beggars, mendicants	√bhikkh (beg)	1	a		√bhikkh + u				SA 7	vihārakārasikkhāpadaṃ	mahallakaṃ pana bhikkhunā vihāraṃ kārayamānena sassāmikaṃ att'uddesaṃ <b>bhikkhū</b> abhinetabbā vatthudesanāya		
@@ -2192,7 +2192,7 @@ He knows us, he speaks, and this is acceptable to us too""."															SA 11
 220	vā	ind	conj			or, either or										NP 10	rājasikkhāpadaṃ	bhikkhuṃ pan'eva uddissa rājā vā rājabhoggo vā brāhmaṇo vā gahapatiko vā dūtena cīvaracetāpanaṃ pahiṇeyya		
 1	gahapatiko	noun	masc nom sg of gahapatika			householder, layman	lord of the house					gaha + pati + ka				NP 10	rājasikkhāpadaṃ	bhikkhuṃ pan'eva uddissa rājā vā rājabhoggo vā brāhmaṇo vā <b>gahapatiko</b> vā dūtena cīvaracetāpanaṃ pahiṇeyya		
 220	vā	ind	conj			or, either or										NP 10	rājasikkhāpadaṃ	bhikkhuṃ pan'eva uddissa rājā vā rājabhoggo vā brāhmaṇo vā gahapatiko vā dūtena cīvaracetāpanaṃ pahiṇeyya		
-1	dūtena	masc	masc instr sg of dūta			by messenger	runner	√dū (go, run)	1	a		√dū + ta				NP 10	rājasikkhāpadaṃ	bhikkhuṃ pan'eva uddissa rājā vā rājabhoggo vā brāhmaṇo vā gahapatiko vā <b>dūtena</b> cīvaracetāpanaṃ pahiṇeyya		
+1	dūtena	noun	masc instr sg of dūta			by messenger	runner	√dū (go, run)	1	a		√dū + ta				NP 10	rājasikkhāpadaṃ	bhikkhuṃ pan'eva uddissa rājā vā rājabhoggo vā brāhmaṇo vā gahapatiko vā <b>dūtena</b> cīvaracetāpanaṃ pahiṇeyya		
 6	cīvaracetāpanaṃ	noun	nt nom sg of cīvaracetāpana, comp			robe fund, robe account	fund for robe					cīvara + cetāpana	dative tappurisa	cīvarassa + cetāpana		NP 10	rājasikkhāpadaṃ	bhikkhuṃ pan'eva uddissa rājā vā rājabhoggo vā brāhmaṇo vā gahapatiko vā dūtena cīvaracetāpanaṃ pahiṇeyya		
 1	pahiṇeyya	verb	opt 3rd sg of pahiṇāti			he should send		√hi (send)	4	ṇā	√hi + ṇā > hiṇā	pa + hiṇā + ti				NP 10	rājasikkhāpadaṃ	bhikkhuṃ pan'eva uddissa rājā vā rājabhoggo vā brāhmaṇo vā gahapatiko vā dūtena cīvaracetāpanaṃ <b>pahiṇeyya</b>		
 1	Now, should a king or a royal official or a brahmin or householder send by messenger a robe-fund for the sake of a monk,															NP 10	rājasikkhāpadaṃ	bhikkhuṃ pan'eva uddissa rājā vā rājabhoggo vā brāhmaṇo vā gahapatiko vā dūtena cīvaracetāpanaṃ pahiṇeyya		
@@ -2209,7 +2209,7 @@ He knows us, he speaks, and this is acceptable to us too""."															SA 11
 1	so ce dūto taṃ bhikkhuṃ upasaṅkamitvā evaṃ vadeyya																			
 37	so	pron	masc nom sg of ta			he, that										NP 10	rājasikkhāpadaṃ	so ce dūto taṃ bhikkhuṃ upasaṅkamitvā evaṃ vadeyya		
 38	ce	ind	cond			if										NP 10	rājasikkhāpadaṃ	so ce dūto taṃ bhikkhuṃ upasaṅkamitvā evaṃ vadeyya		
-5	dūto	masc	masc nom sg of dūta			messenger	runner	√dū (go, run)	1	a		√dū + ta				NP 10	rājasikkhāpadaṃ	so ce <b>dūto</b> taṃ bhikkhuṃ upasaṅkamitvā evaṃ vadeyya		
+5	dūto	noun	masc nom sg of dūta			messenger	runner	√dū (go, run)	1	a		√dū + ta				NP 10	rājasikkhāpadaṃ	so ce <b>dūto</b> taṃ bhikkhuṃ upasaṅkamitvā evaṃ vadeyya		
 36	taṃ	pron	masc/fem/nt acc sg of ta			that										NP 10	rājasikkhāpadaṃ	so ce dūto taṃ bhikkhuṃ upasaṅkamitvā evaṃ vadeyya		
 26	bhikkhuṃ	noun	masc acc sg, from bhikkhati			monk, monastic	beggar, mendicant	√bhikkh (beg)	1	a		√bhikkh + u				NP 10	rājasikkhāpadaṃ	so ce dūto taṃ bhikkhuṃ upasaṅkamitvā evaṃ vadeyya		
 7	upasaṅkamitvā	verb	abs of upasaṅkamati			having approached	having gone near	√kam (go)	1	a		upa + saṃ + √kam + itvā				NP 10	rājasikkhāpadaṃ	so ce dūto taṃ bhikkhuṃ upasaṅkamitvā evaṃ vadeyya		
@@ -2236,7 +2236,7 @@ He knows us, he speaks, and this is acceptable to us too""."															SA 11
 15	tena	pron	masc instr sg of ta			by him; by that										NP 10	rājasikkhāpadaṃ	tena bhikkhunā so dūto evam'assa vacanīyo		
 39	bhikkhunā	noun	masc instr sg of bhikkhu, from bhikkhati			by a monk, monastic	beggar, mendicant	√bhikkh (beg)	1	a		√bhikkh + u				NP 10	rājasikkhāpadaṃ	tena bhikkhunā so dūto evam'assa vacanīyo		
 37	so	pron	masc nom sg of ta			he, that										NP 10	rājasikkhāpadaṃ	tena bhikkhunā so dūto evam'assa vacanīyo		
-5	dūto	masc	masc nom sg of dūta			messenger	runner	√dū (go, run)	1	a		√dū + ta				NP 10	rājasikkhāpadaṃ	tena bhikkhunā so dūto evam'assa vacanīyo		
+5	dūto	noun	masc nom sg of dūta			messenger	runner	√dū (go, run)	1	a		√dū + ta				NP 10	rājasikkhāpadaṃ	tena bhikkhunā so dūto evam'assa vacanīyo		
 8	evamassa	comp	sandhi, adv + opt			thus should be						evaṃ + assa				NP 10	rājasikkhāpadaṃ	tena bhikkhunā so dūto evam'assa vacanīyo		
 8	vacanīyo	ptp	masc nom sg of vacanīya			should be spoken, told, addressed	to be said	√vac (speak)	1	a		√vac + anīya				NP 10	rājasikkhāpadaṃ	tena bhikkhunā so dūto evam'assa vacanīyo		
 1	by that monk that messenger should be spoken to thus:															NP 10	rājasikkhāpadaṃ	tena bhikkhunā so dūto evam'assa vacanīyo		
@@ -2262,7 +2262,7 @@ He knows us, he speaks, and this is acceptable to us too""."															SA 11
 1	so ce dūto taṃ bhikkhuṃ evaṃ vadeyya, atthi pan'āyasmato koci veyyāvaccakaro'ti.																			
 37	so	pron	masc nom sg of ta			he, that										NP 10	rājasikkhāpadaṃ	so ce dūto taṃ bhikkhuṃ evaṃ vadeyya, atthi pan'āyasmato koci veyyāvaccakaro'ti.		
 38	ce	ind	cond			if										NP 10	rājasikkhāpadaṃ	so ce dūto taṃ bhikkhuṃ evaṃ vadeyya, atthi pan'āyasmato koci veyyāvaccakaro'ti.		
-5	dūto	masc	masc nom sg of dūta			messenger	runner	√dū (go, run)	1	a		√dū + ta				NP 10	rājasikkhāpadaṃ	so ce dūto taṃ bhikkhuṃ evaṃ vadeyya, atthi pan'āyasmato koci veyyāvaccakaro'ti.		
+5	dūto	noun	masc nom sg of dūta			messenger	runner	√dū (go, run)	1	a		√dū + ta				NP 10	rājasikkhāpadaṃ	so ce dūto taṃ bhikkhuṃ evaṃ vadeyya, atthi pan'āyasmato koci veyyāvaccakaro'ti.		
 36	taṃ	pron	masc/fem/nt acc sg of ta			that										NP 10	rājasikkhāpadaṃ	so ce dūto taṃ bhikkhuṃ evaṃ vadeyya, atthi pan'āyasmato koci veyyāvaccakaro'ti.		
 26	bhikkhuṃ	noun	masc acc sg, from bhikkhati			monk, monastic	beggar, mendicant	√bhikkh (beg)	1	a		√bhikkh + u				NP 10	rājasikkhāpadaṃ	so ce dūto taṃ bhikkhuṃ evaṃ vadeyya, atthi pan'āyasmato koci veyyāvaccakaro'ti.		
 20	evaṃ	ind	ind, adv			thus, like this										NP 10	rājasikkhāpadaṃ	so ce dūto taṃ bhikkhuṃ evaṃ vadeyya, atthi pan'āyasmato koci veyyāvaccakaro'ti.		
@@ -2300,7 +2300,7 @@ He knows us, he speaks, and this is acceptable to us too""."															SA 11
 1	so ce dūto taṃ veyyāvaccakaraṃ saññāpetvā taṃ bhikkhuṃ upasaṅkamitvā evaṃ vadeyya																			
 37	so	pron	masc nom sg of ta			he, that										NP 10	rājasikkhāpadaṃ	so ce dūto taṃ veyyāvaccakaraṃ saññāpetvā taṃ bhikkhuṃ upasaṅkamitvā evaṃ vadeyya		
 38	ce	ind	cond			if										NP 10	rājasikkhāpadaṃ	so ce dūto taṃ veyyāvaccakaraṃ saññāpetvā taṃ bhikkhuṃ upasaṅkamitvā evaṃ vadeyya		
-5	dūto	masc	masc nom sg of dūta			messenger	runner	√dū (go, run)	1	a		√dū + ta				NP 10	rājasikkhāpadaṃ	so ce dūto taṃ veyyāvaccakaraṃ saññāpetvā taṃ bhikkhuṃ upasaṅkamitvā evaṃ vadeyya		
+5	dūto	noun	masc nom sg of dūta			messenger	runner	√dū (go, run)	1	a		√dū + ta				NP 10	rājasikkhāpadaṃ	so ce dūto taṃ veyyāvaccakaraṃ saññāpetvā taṃ bhikkhuṃ upasaṅkamitvā evaṃ vadeyya		
 36	taṃ	pron	masc/fem/nt acc sg of ta			that										NP 10	rājasikkhāpadaṃ	so ce dūto taṃ veyyāvaccakaraṃ saññāpetvā taṃ bhikkhuṃ upasaṅkamitvā evaṃ vadeyya		
 2	veyyāvaccakaraṃ	noun	masc acc sg of veyyāvaccakara, comp			helper, assistant, steward	service maker					veyyāvacca + kara	accusative tappurisa	veyyāvacc<b>aṃ</b> + kara		NP 10	rājasikkhāpadaṃ	so ce dūto taṃ <b>veyyāvaccakaraṃ</b> saññāpetvā taṃ bhikkhuṃ upasaṅkamitvā evaṃ vadeyya		
 1	saññāpetvā	verb	abs of saññāpeti			having instructed, having informed	having caused to know	√ñā (know)	5	*āpe	√ñā + āpe > ñāpe	saṃ + ñāpe + tvā				NP 10	rājasikkhāpadaṃ	so ce dūto taṃ veyyāvaccakaraṃ <b>saññāpetvā</b> taṃ bhikkhuṃ upasaṅkamitvā evaṃ vadeyya		
@@ -2415,7 +2415,7 @@ from where would be"						yato + assa				NP 10	rājasikkhāpadaṃ	no ce abhinip
 4	sāmaṃ	ind	adv, acc sg of sa			by oneself						sa + āmaṃ				NP 10	rājasikkhāpadaṃ	no ce abhinipphādeyya, yat'assa cīvaracetāpanaṃ ābhataṃ, tattha <b>sāmaṃ</b> vā gantabbaṃ, dūto vā pāhetabbo		
 220	vā	ind	conj			or, either or										NP 10	rājasikkhāpadaṃ	no ce abhinipphādeyya, yat'assa cīvaracetāpanaṃ ābhataṃ, tattha sāmaṃ vā gantabbaṃ, dūto vā pāhetabbo		
 1	gantabbaṃ	ptp	nt nom sg of gantabba			he should go	to be gone	√gam (go)	1	a		√gam + tabba				NP 10	rājasikkhāpadaṃ	no ce abhinipphādeyya, yat'assa cīvaracetāpanaṃ ābhataṃ, tattha sāmaṃ vā <b>gantabbaṃ</b>, dūto vā pāhetabbo		
-5	dūto	masc	masc nom sg of dūta			messenger	runner	√dū (go, run)	1	a		√dū + ta				NP 10	rājasikkhāpadaṃ	no ce abhinipphādeyya, yat'assa cīvaracetāpanaṃ ābhataṃ, tattha sāmaṃ vā gantabbaṃ, dūto vā pāhetabbo		
+5	dūto	noun	masc nom sg of dūta			messenger	runner	√dū (go, run)	1	a		√dū + ta				NP 10	rājasikkhāpadaṃ	no ce abhinipphādeyya, yat'assa cīvaracetāpanaṃ ābhataṃ, tattha sāmaṃ vā gantabbaṃ, dūto vā pāhetabbo		
 220	vā	ind	conj			or, either or										NP 10	rājasikkhāpadaṃ	no ce abhinipphādeyya, yat'assa cīvaracetāpanaṃ ābhataṃ, tattha sāmaṃ vā gantabbaṃ, dūto vā pāhetabbo		
 1	pāhetabbo	ptp	masc nom sg of pāhetabba, ptp of pāheti			should be sent	to cause to be sent	√hi (send)	4	*e	√hi + *e > he	pa + he + tabba				NP 10	rājasikkhāpadaṃ	no ce abhinipphādeyya, yat'assa cīvaracetāpanaṃ ābhataṃ, tattha sāmaṃ vā gantabbaṃ, dūto vā <b>pāhetabbo</b>		
 1	If he would succeed in obtaining, (then) from wherever the robe-fund may have been brought, there (he) should go himself, or a messenger should be sent															NP 10	rājasikkhāpadaṃ	no ce abhinipphādeyya, yat'assa cīvaracetāpanaṃ ābhataṃ, tattha sāmaṃ vā gantabbaṃ, dūto vā pāhetabbo		
@@ -2583,7 +2583,7 @@ from where would be"						yato + assa				NP 10	rājasikkhāpadaṃ	no ce abhinip
 145	bhikkhu	noun	masc nom sg, from bhikkhati			monk, monastic	beggar, mendicant	√bhikkh (beg)	1	a		√bhikkh + u				NP 15	nisīdanasanthatasikkhāpadaṃ	anādā ce bhikkhu purāṇasanthatassa sāmantā sugatavidatthiṃ, navaṃ nisīdanasanthataṃ kārāpeyya, nissaggiyaṃ pācittiyaṃ.		
 2	purāṇasanthatassa	noun	nt gen sg of purāṇasanthata, comp			of used rug; old felt						purāṇa + santhata	kammadhāraya	purāṇa + santhata		NP 15	nisīdanasanthatasikkhāpadaṃ	anādā ce bhikkhu purāṇasanthatassa sāmantā sugatavidatthiṃ, navaṃ nisīdanasanthataṃ kārāpeyya, nissaggiyaṃ pācittiyaṃ.		
 2	sāmantā	ind	adv, abl sg of sāmanta			all around; surrounding; bordering	from all ends					saṃ + anta + *a + ā				NP 15	nisīdanasanthatasikkhāpadaṃ	anādā ce bhikkhu purāṇasanthatassa sāmantā sugatavidatthiṃ, navaṃ nisīdanasanthataṃ kārāpeyya, nissaggiyaṃ pācittiyaṃ.		
-1	sugatavidatthiṃ	noun	fem acc sg, comp			the standard span	well-gone span					sugata + vidatthi	sugatassa + vidatthi			NP 15	nisīdanasanthatasikkhāpadaṃ	anādā ce bhikkhu purāṇasanthatassa sāmantā <b>sugatavidatthiṃ</b>, navaṃ nisīdanasanthataṃ kārāpeyya, nissaggiyaṃ pācittiyaṃ.		
+1	sugatavidatthiṃ	noun	fem acc sg, comp			the standard span	well-gone span					sugata + vidatthi	kammadhāraya	sugata + vidatthi		NP 15	nisīdanasanthatasikkhāpadaṃ	anādā ce bhikkhu purāṇasanthatassa sāmantā <b>sugatavidatthiṃ</b>, navaṃ nisīdanasanthataṃ kārāpeyya, nissaggiyaṃ pācittiyaṃ.		
 9	navaṃ	adj	nt acc sg of nava			new										NP 15	nisīdanasanthatasikkhāpadaṃ	anādā ce bhikkhu purāṇasanthatassa sāmantā sugatavidatthiṃ, navaṃ nisīdanasanthataṃ kārāpeyya, nissaggiyaṃ pācittiyaṃ.		
 2	nisīdanasanthataṃ	noun	nt acc sg of nisīdanasanthata, comp			sitting rug; sitting felt	sitting spread					nisīdana + santhata	dative tappurisa	nisīdanassa + santhata		NP 15	nisīdanasanthatasikkhāpadaṃ	anādā ce bhikkhu purāṇasanthatassa sāmantā sugatavidatthiṃ, navaṃ nisīdanasanthataṃ kārāpeyya, nissaggiyaṃ pācittiyaṃ.		
 8	kārāpeyya	verb	opt 3rd sg of kārāpeti			he should make	cause to make	√kar (do, make)	7	*āpe	√kar + *āpe > kārāpe	kārāpe + ti				NP 15	nisīdanasanthatasikkhāpadaṃ	anādā ce bhikkhu purāṇasanthatassa sāmantā sugatavidatthiṃ, navaṃ nisīdanasanthataṃ kārāpeyya, nissaggiyaṃ pācittiyaṃ.		
@@ -2704,7 +2704,7 @@ from where would be"						yato + assa				NP 10	rājasikkhāpadaṃ	no ce abhinip
 2	dasāhaparamaṃ	ind	adv, acc sg of dasāhaparama, comp			for ten days at the most, for a maximum of ten days						dasa + aha + paramaṃ	abyayībhāva	dasāha + paramaṃ		NP 21	pattasikkhāpadaṃ	das'āhaparamaṃ atirekapatto dhāretabbo, taṃ atikkāmayato nissaggiyaṃ pācittiyaṃ.		
 1	atirekapatto	noun	masc nom sg of atirekapatta, comp			extra bowl						atireka + patta	kammadhāraya	atireka + patta		NP 21	pattasikkhāpadaṃ	das'āhaparamaṃ <b>atirekapatto</b> dhāretabbo, taṃ atikkāmayato nissaggiyaṃ pācittiyaṃ.		
 2	- atireka	adj				extra, surplus		√ric (be empty)	2	ṃa		ati + √ric > rek + *a				NP 21	pattasikkhāpadaṃ	das'āhaparamaṃ <b>atireka</b>patto dhāretabbo, taṃ atikkāmayato nissaggiyaṃ pācittiyaṃ.		
-1	- patto	masc	masc nom sg of patta			bowl		√pā (drink)	1	a		√pā + ta				NP 21	pattasikkhāpadaṃ	das'āhaparamaṃ atireka<b>patto</b> dhāretabbo, taṃ atikkāmayato nissaggiyaṃ pācittiyaṃ.		
+1	- patto	noun	masc nom sg of patta			bowl		√pā (drink)	1	a		√pā + ta				NP 21	pattasikkhāpadaṃ	das'āhaparamaṃ atireka<b>patto</b> dhāretabbo, taṃ atikkāmayato nissaggiyaṃ pācittiyaṃ.		
 1	dhāretabbo	ptp	masc nom sg of dhāretabba			can be kept	to be carried	√dhar (hold)	8	*e	√dhar + *e > dhāre	dhāre + tabba				NP 21	pattasikkhāpadaṃ	das'āhaparamaṃ atirekapatto <b>dhāretabbo</b>, taṃ atikkāmayato nissaggiyaṃ pācittiyaṃ.		
 36	taṃ	pron	masc/fem/nt acc sg of ta			that										NP 21	pattasikkhāpadaṃ	das'āhaparamaṃ atirekapatto dhāretabbo, taṃ atikkāmayato nissaggiyaṃ pācittiyaṃ.		
 7	atikkāmayato	prp	masc dat sg of atikkāmanta			for (one) going beyond, exceeding	causing to go too far	√kam (go)	1	*aya	√kam + *aya > kāmaya (caus)	ati + kāmaya + nta				NP 21	pattasikkhāpadaṃ	das'āhaparamaṃ atirekapatto dhāretabbo, taṃ atikkāmayato nissaggiyaṃ pācittiyaṃ.		
@@ -2732,7 +2732,7 @@ from where would be"						yato + assa				NP 10	rājasikkhāpadaṃ	no ce abhinip
 15	tena	pron	masc instr sg of ta			by him; by that										NP 22	ūnapañcabandhanasikkhāpadaṃ	tena bhikkhunā so patto bhikkhuparisāya nissajitabbo		
 39	bhikkhunā	noun	masc instr sg of bhikkhu, from bhikkhati			by a monk, monastic	beggar, mendicant	√bhikkh (beg)	1	a		√bhikkh + u				NP 22	ūnapañcabandhanasikkhāpadaṃ	tena bhikkhunā so patto bhikkhuparisāya nissajitabbo		
 37	so	pron	masc nom sg of ta			he, that										NP 22	ūnapañcabandhanasikkhāpadaṃ	tena bhikkhunā so patto bhikkhuparisāya nissajitabbo		
-2	patto	masc	masc nom sg of patta			bowl		√pā (drink)	1	a		√pā + ta				NP 22	ūnapañcabandhanasikkhāpadaṃ	tena bhikkhunā so <b>patto</b> bhikkhuparisāya nissajitabbo		
+2	patto	noun	masc nom sg of patta			bowl		√pā (drink)	1	a		√pā + ta				NP 22	ūnapañcabandhanasikkhāpadaṃ	tena bhikkhunā so <b>patto</b> bhikkhuparisāya nissajitabbo		
 2	bhikkhuparisāya	noun	fem dat sg of bhikkhuparisā, comp			to the assembly of monks						bhikkhu + parisā	genitive tappurisa	bhikkh<b>ūnam</b> + parisā		NP 22	ūnapañcabandhanasikkhāpadaṃ	tena bhikkhunā so patto <b>bhikkhuparisāya</b> nissajitabbo		
 5	- bhikkhu	noun	masc, from bhikkhati			monk, monastic	beggar, mendicant	√bhikkh (beg)	1	a		√bhikkh + u				NP 22	ūnapañcabandhanasikkhāpadaṃ	tena bhikkhunā so patto bhikkhuparisāya nissajitabbo		
 1	- parisāya	noun	fem dat sg of parisā			to the group, assembly	sitting around	√sad (sink, sit, settle)	1	a		pari + √sad + ā				NP 22	ūnapañcabandhanasikkhāpadaṃ	tena bhikkhunā so patto bhikkhu<b>parisāya</b> nissajitabbo		
@@ -2754,7 +2754,7 @@ from where would be"						yato + assa				NP 10	rājasikkhāpadaṃ	no ce abhinip
 15	ayaṃ	pron	masc/fem nom sg of ima			this									ayante	NP 22	ūnapañcabandhanasikkhāpadaṃ	yo ca tassā bhikkhuparisāya pattapariyanto, so tassa bhikkhuno padātabbo, ayaṃ te bhikkhu patto yāva bhedanāya dhāretabbo'ti		
 6	te 3	pron	2nd dat sg of tvaṃ			for you										NP 22	ūnapañcabandhanasikkhāpadaṃ	yo ca tassā bhikkhuparisāya pattapariyanto, so tassa bhikkhuno padātabbo, ayaṃ te bhikkhu patto yāva bhedanāya dhāretabbo'ti		
 2	bhikkhu 2	noun	masc voc sg, from bhikkhati			o monk! o monastic!	beggar, mendicant	√bhikkh (beg)	1	a		√bhikkh + u				NP 22	ūnapañcabandhanasikkhāpadaṃ	yo ca tassā bhikkhuparisāya pattapariyanto, so tassa bhikkhuno padātabbo, ayaṃ te <b>bhikkhu</b> patto yāva bhedanāya dhāretabbo'ti		
-2	patto	masc	masc nom sg of patta			bowl		√pā (drink)	1	a		√pā + ta				NP 22	ūnapañcabandhanasikkhāpadaṃ	yo ca tassā bhikkhuparisāya pattapariyanto, so tassa bhikkhuno padātabbo, ayaṃ te bhikkhu patto yāva bhedanāya dhāretabbo'ti		
+2	patto	noun	masc nom sg of patta			bowl		√pā (drink)	1	a		√pā + ta				NP 22	ūnapañcabandhanasikkhāpadaṃ	yo ca tassā bhikkhuparisāya pattapariyanto, so tassa bhikkhuno padātabbo, ayaṃ te bhikkhu patto yāva bhedanāya dhāretabbo'ti		
 6	yāva	ind	adv, prep	+dat		until, as long as										NP 22	ūnapañcabandhanasikkhāpadaṃ	yo ca tassā bhikkhuparisāya pattapariyanto, so tassa bhikkhuno padātabbo, ayaṃ te bhikkhu patto <b>yāva</b> bhedanāya dhāretabbo'ti		
 1	bhedanāya	noun	nt, dat sg of bhedana			breaking	for breaking	√bhid (break)	2	ṃa		√bhid + *ana				NP 22	ūnapañcabandhanasikkhāpadaṃ	yo ca tassā bhikkhuparisāya pattapariyanto, so tassa bhikkhuno padātabbo, ayaṃ te bhikkhu patto yāva <b>bhedanāya</b> dhāretabbo'ti		
 1	dhāretabboti	comp	sandhi, ptp + ind									dhāretabbo + iti				NP 22	ūnapañcabandhanasikkhāpadaṃ	yo ca tassā bhikkhuparisāya pattapariyanto, so tassa bhikkhuno padātabbo, ayaṃ te bhikkhu patto yāva bhedanāya <b>dhāretabbo'ti</b>		
@@ -3353,7 +3353,7 @@ uttarimanussa + dhamma"		PC 08	bhūtārocanasikkhāpadaṃ	yo pana bhikkhu anupa
 "	yo pana bhikkhu <b>saṅghike</b> vihāre seyyaṃ santharitvā vā santharāpetvā vā taṃ pakkamanto n'eva uddhareyya, na uddharāpeyya, anāpucchaṃ vā gaccheyya, pācittiyaṃ.		
 3	vihāre	noun	masc loc sg of vihāra			in a dwelling, residence	in living place	√har (live)	1	a		vi + √har + *a				PC 15	"dutiyasenāsanasikkhāpadaṃ
 "	yo pana bhikkhu saṅghike <b>vihāre</b> seyyaṃ santharitvā vā santharāpetvā vā taṃ pakkamanto n'eva uddhareyya, na uddharāpeyya, anāpucchaṃ vā gaccheyya, pācittiyaṃ.		
-4	seyyaṃ	noun	fem acc sg of seyyā, comp			bedding		√sī (lie, sleep)	1	a		√sī > se + *yā	fem acc sg of seyyā			PC 15	"dutiyasenāsanasikkhāpadaṃ
+4	seyyaṃ	noun	fem acc sg of seyyā, comp			bedding		√sī (lie, sleep)	1	a		√sī > se + *yā				PC 15	"dutiyasenāsanasikkhāpadaṃ
 "	yo pana bhikkhu saṅghike vihāre <b>seyyaṃ</b> santharitvā vā santharāpetvā vā taṃ pakkamanto n'eva uddhareyya, na uddharāpeyya, anāpucchaṃ vā gaccheyya, pācittiyaṃ.		
 2	santharitvā	verb	abs of santharati			having placed out	having spread out	√thar (spread, expand)	1	a		saṃ + √thar + itvā				PC 15	"dutiyasenāsanasikkhāpadaṃ
 "	yo pana bhikkhu saṅghike vihāre seyyaṃ santharitvā vā santharāpetvā vā taṃ pakkamanto n'eva uddhareyya, na uddharāpeyya, anāpucchaṃ vā gaccheyya, pācittiyaṃ.		
@@ -3401,7 +3401,7 @@ uttarimanussa + dhamma"		PC 08	bhūtārocanasikkhāpadaṃ	yo pana bhikkhu anupa
 26	bhikkhuṃ	noun	masc acc sg, from bhikkhati			monk, monastic	beggar, mendicant	√bhikkh (beg)	1	a		√bhikkh + u				PC 16	anupakhajjasikkhāpadaṃ	yo pana bhikkhu saṅghike vihāre jānaṃ pubb'upagataṃ bhikkhuṃ anupakhajja seyyaṃ kappeyya yassa sambādho bhavissati, so pakkamissatī'ti etadeva paccayaṃ karitvā anaññaṃ, pācittiyaṃ.		
 2	anupakhajja	verb	ger of anupakkhandati			encroaching, invading		√khand (jump)	1	a		anu + pa + √khand + ya			"anūpakhajja
 "	PC 16	anupakhajjasikkhāpadaṃ	yo pana bhikkhu saṅghike vihāre jānaṃ pubb'upagataṃ bhikkhuṃ <b>anupakhajja</b> seyyaṃ kappeyya yassa sambādho bhavissati, so pakkamissatī'ti etadeva paccayaṃ karitvā anaññaṃ, pācittiyaṃ.		
-4	seyyaṃ	noun	fem acc sg of seyyā, comp			bedding		√sī (lie, sleep)	1	a		√sī > se + *yā	fem acc sg of seyyā			PC 16	anupakhajjasikkhāpadaṃ	yo pana bhikkhu saṅghike vihāre jānaṃ pubb'upagataṃ bhikkhuṃ anupakhajja seyyaṃ kappeyya yassa sambādho bhavissati, so pakkamissatī'ti etadeva paccayaṃ karitvā anaññaṃ, pācittiyaṃ.		
+4	seyyaṃ	noun	fem acc sg of seyyā, comp			bedding		√sī (lie, sleep)	1	a		√sī > se + *yā				PC 16	anupakhajjasikkhāpadaṃ	yo pana bhikkhu saṅghike vihāre jānaṃ pubb'upagataṃ bhikkhuṃ anupakhajja seyyaṃ kappeyya yassa sambādho bhavissati, so pakkamissatī'ti etadeva paccayaṃ karitvā anaññaṃ, pācittiyaṃ.		
 11	kappeyya	verb	opt 3rd sg of kappeti	+acc		should take, use	make suitable	√kapp (be fit, be suitable)	1	*e	√kapp + *e > kappe (caus)	kappe + ti				PC 16	anupakhajjasikkhāpadaṃ	yo pana bhikkhu saṅghike vihāre jānaṃ pubb'upagataṃ bhikkhuṃ anupakhajja seyyaṃ kappeyya yassa sambādho bhavissati, so pakkamissatī'ti etadeva paccayaṃ karitvā anaññaṃ, pācittiyaṃ.		
 3	yassa	pron	masc dat sg of ya			for whoever										PC 16	anupakhajjasikkhāpadaṃ	yo pana bhikkhu saṅghike vihāre jānaṃ pubb'upagataṃ bhikkhuṃ anupakhajja seyyaṃ kappeyya yassa sambādho bhavissati, so pakkamissatī'ti etadeva paccayaṃ karitvā anaññaṃ, pācittiyaṃ.		
 1	sambādho	noun	masc nom sg of sambhāda			crowding, inconvenience, discomfort	pressure	√bādh (press)	1	a		saṃ + √bhād + a				PC 16	anupakhajjasikkhāpadaṃ	yo pana bhikkhu saṅghike vihāre jānaṃ pubb'upagataṃ bhikkhuṃ anupakhajja seyyaṃ kappeyya yassa <b>sambādho</b> bhavissati, so pakkamissatī'ti etadeva paccayaṃ karitvā anaññaṃ, pācittiyaṃ.		
@@ -3987,7 +3987,7 @@ uttarimanussa + dhamma"		PC 08	bhūtārocanasikkhāpadaṃ	yo pana bhikkhu anupa
 3	adinnaṃ	noun	nt acc sg of adinna, pp of na + dadāti, neg			something not given		√dā (give)	1	a		na + √dā + na				PC 40	dantaponasikkhāpadaṃ	yo pana bhikkhu adinnaṃ mukhadvāraṃ āhāraṃ āhareyya aññatra udakadantapoṇā, pācittiyaṃ.		
 2	mukhadvāraṃ	noun	nt acc sg of mukhadvāra, comp			mouth, (comm) throat	face entrance, mouth door					mukha + dvāra	genitive tappurisa	mukh<b>assa</b> + dvāra		PC 40	dantaponasikkhāpadaṃ	yo pana bhikkhu adinnaṃ <b>mukhadvāraṃ</b> āhāraṃ āhareyya aññatra udakadantapoṇā, pācittiyaṃ.		
 1	- mukha	noun	nt			mouth, face										PC 40	dantaponasikkhāpadaṃ	yo pana bhikkhu adinnaṃ <b>mukha</b>dvāraṃ āhāraṃ āhareyya aññatra udakadantapoṇā, pācittiyaṃ.		
-1	- dvāraṃ	noun	nt acc sg  of dvāra			entrance		√dvar (obstruct)	1	a		√dvar + a				PC 40	dantaponasikkhāpadaṃ	yo pana bhikkhu adinnaṃ mukha<b>dvāraṃ</b> āhāraṃ āhareyya aññatra udakadantapoṇā, pācittiyaṃ.		
+1	- dvāraṃ	noun	nt acc sg of dvāra			entrance		√dvar (obstruct)	1	a		√dvar + a				PC 40	dantaponasikkhāpadaṃ	yo pana bhikkhu adinnaṃ mukha<b>dvāraṃ</b> āhāraṃ āhareyya aññatra udakadantapoṇā, pācittiyaṃ.		
 1	āhāraṃ	noun	masc acc sg of āhāra			food	bring here	√har (take, seize)	1	a		ā + √har + *a				PC 40	dantaponasikkhāpadaṃ	yo pana bhikkhu adinnaṃ mukhadvāraṃ <b>āhāraṃ</b> āhareyya aññatra udakadantapoṇā, pācittiyaṃ.		
 1	āhareyya	verb	opt 3rd sg of āharati			he would take, convey	bring	√har (take, seize)	1	a	√har + a > hara	ā + hara + ti				PC 40	dantaponasikkhāpadaṃ	yo pana bhikkhu adinnaṃ mukhadvāraṃ āhāraṃ <b>āhareyya</b> aññatra udakadantapoṇā, pācittiyaṃ.		
 26	aññatra	ind	ind, adv	+abl		apart (from), except (for)	other (than)					añña + tra				PC 40	dantaponasikkhāpadaṃ	yo pana bhikkhu adinnaṃ mukhadvāraṃ āhāraṃ āhareyya aññatra udakadantapoṇā, pācittiyaṃ.		
@@ -4088,8 +4088,8 @@ uttarimanussa + dhamma"		PC 08	bhūtārocanasikkhāpadaṃ	yo pana bhikkhu anupa
 99	yo	pron	masc nom sg of ya			whichever, whoever										PC 43	sabhojanasikkhāpadaṃ	yo pana bhikkhu sabhojane kule anupakhajja nisajjaṃ kappeyya, pācittiyaṃ.		
 124	pana	ind				then, now, so, but										PC 43	sabhojanasikkhāpadaṃ	yo pana bhikkhu sabhojane kule anupakhajja nisajjaṃ kappeyya, pācittiyaṃ.		
 145	bhikkhu	noun	masc nom sg, from bhikkhati			monk, monastic	beggar, mendicant	√bhikkh (beg)	1	a		√bhikkh + u				PC 43	sabhojanasikkhāpadaṃ	yo pana bhikkhu sabhojane kule anupakhajja nisajjaṃ kappeyya, pācittiyaṃ.		
-1	sabhojane 1	adj	nt loc sg  of sabhojana			in (a family) amorously engaged; lustful	with meal (or)enjoyment	√bhuj (eat, enjoy)	2	ṃa		sa + √bhuj + *ana				PC 43	sabhojanasikkhāpadaṃ	yo pana bhikkhu <b>sabhojane</b> kule anupakhajja nisajjaṃ kappeyya, pācittiyaṃ.	see sabhojane 2	
-1	sabhojane 2	adj	nt loc sg  of sabhojana, comp			in (a family) with two people						sa + ubho + jana	kammadhāraya	sa + ubhojana		PC 43	sabhojanasikkhāpadaṃ	yo pana bhikkhu <b>sabhojane</b> kule anupakhajja nisajjaṃ kappeyya, pācittiyaṃ.	see sabhojane 1	
+1	sabhojane 1	adj	nt loc sg of sabhojana			in (a family) amorously engaged; lustful	with meal (or)enjoyment	√bhuj (eat, enjoy)	2	ṃa		sa + √bhuj + *ana				PC 43	sabhojanasikkhāpadaṃ	yo pana bhikkhu <b>sabhojane</b> kule anupakhajja nisajjaṃ kappeyya, pācittiyaṃ.	see sabhojane 2	
+1	sabhojane 2	adj	nt loc sg of sabhojana, comp			in (a family) with two people						sa + ubho + jana	kammadhāraya	sa + ubhojana		PC 43	sabhojanasikkhāpadaṃ	yo pana bhikkhu <b>sabhojane</b> kule anupakhajja nisajjaṃ kappeyya, pācittiyaṃ.	see sabhojane 1	
 1	kule	noun	nt loc sg of kula			in a family		√kul (be close)	1	a		√kul + a				PC 43	sabhojanasikkhāpadaṃ	yo pana bhikkhu sabhojane <b>kule</b> anupakhajja nisajjaṃ kappeyya, pācittiyaṃ.		
 2	anupakhajja	verb	ger of anupakkhandati			encroaching, invading		√khand (jump)	1	a		anu + pa + √khand + ya			"anūpakhajja
 "	PC 43	sabhojanasikkhāpadaṃ	yo pana bhikkhu sabhojane kule anupakhajja nisajjaṃ kappeyya, pācittiyaṃ.		
@@ -4709,7 +4709,7 @@ uttarimanussa + dhamma"		PC 08	bhūtārocanasikkhāpadaṃ	yo pana bhikkhu anupa
 220	vā	ind	conj			or, either or										PC 69	ukkhittasambhogasikkhāpadaṃ	yo pana bhikkhu jānaṃ tathāvādinā bhikkhunā akaṭ'ānudhammena taṃ diṭṭhiṃ appaṭinissaṭṭhena saddhiṃ sambhuñjeyya vā saṃvaseyya vā saha vā seyyaṃ kappeyya, pācittiyaṃ.		
 2	saha	ind	prep	+instr		with										PC 69	ukkhittasambhogasikkhāpadaṃ	yo pana bhikkhu jānaṃ tathāvādinā bhikkhunā akaṭ'ānudhammena taṃ diṭṭhiṃ appaṭinissaṭṭhena saddhiṃ sambhuñjeyya vā saṃvaseyya vā <b>saha</b> vā seyyaṃ kappeyya, pācittiyaṃ.		
 220	vā	ind	conj			or, either or										PC 69	ukkhittasambhogasikkhāpadaṃ	yo pana bhikkhu jānaṃ tathāvādinā bhikkhunā akaṭ'ānudhammena taṃ diṭṭhiṃ appaṭinissaṭṭhena saddhiṃ sambhuñjeyya vā saṃvaseyya vā saha vā seyyaṃ kappeyya, pācittiyaṃ.		
-4	seyyaṃ	noun	fem acc sg of seyyā, comp			bedding		√sī (lie, sleep)	1	a		√sī > se + *yā	fem acc sg of seyyā			PC 69	ukkhittasambhogasikkhāpadaṃ	yo pana bhikkhu jānaṃ tathāvādinā bhikkhunā akaṭ'ānudhammena taṃ diṭṭhiṃ appaṭinissaṭṭhena saddhiṃ sambhuñjeyya vā saṃvaseyya vā saha vā seyyaṃ kappeyya, pācittiyaṃ.		
+4	seyyaṃ	noun	fem acc sg of seyyā, comp			bedding		√sī (lie, sleep)	1	a		√sī > se + *yā				PC 69	ukkhittasambhogasikkhāpadaṃ	yo pana bhikkhu jānaṃ tathāvādinā bhikkhunā akaṭ'ānudhammena taṃ diṭṭhiṃ appaṭinissaṭṭhena saddhiṃ sambhuñjeyya vā saṃvaseyya vā saha vā seyyaṃ kappeyya, pācittiyaṃ.		
 11	kappeyya	verb	opt 3rd sg of kappeti	+acc		should take, use	make suitable	√kapp (be fit, be suitable)	1	*e	√kapp + *e > kappe (caus)	kappe + ti				PC 69	ukkhittasambhogasikkhāpadaṃ	yo pana bhikkhu jānaṃ tathāvādinā bhikkhunā akaṭ'ānudhammena taṃ diṭṭhiṃ appaṭinissaṭṭhena saddhiṃ sambhuñjeyya vā saṃvaseyya vā saha vā seyyaṃ kappeyya, pācittiyaṃ.		
 122	pācittiyaṃ	noun	nt nom sg of pācittiya	+loc		offence requiring confession, offence involving expiation										PC 69	ukkhittasambhogasikkhāpadaṃ	yo pana bhikkhu jānaṃ tathāvādinā bhikkhunā akaṭ'ānudhammena taṃ diṭṭhiṃ appaṭinissaṭṭhena saddhiṃ sambhuñjeyya vā saṃvaseyya vā saha vā seyyaṃ kappeyya, pācittiyaṃ.		
 1	If any monk should knowingly associate with, or should affiliate with, or should make use of a sleeping place together with a monk who is speaking thus, not dealt with according to the rule, who has not relinquished that view, there is an offence requiring confession.															PC 69	ukkhittasambhogasikkhāpadaṃ	yo pana bhikkhu jānaṃ tathāvādinā bhikkhunā akaṭ'ānudhammena taṃ diṭṭhiṃ appaṭinissaṭṭhena saddhiṃ sambhuñjeyya vā saṃvaseyya vā saha vā seyyaṃ kappeyya, pācittiyaṃ.		
@@ -4858,7 +4858,7 @@ uttarimanussa + dhamma"		PC 08	bhūtārocanasikkhāpadaṃ	yo pana bhikkhu anupa
 220	vā	ind	conj			or, either or										PC 70	kaṇṭakasikkhāpadaṃ	yo pana bhikkhu jānaṃ tathānāsitaṃ samaṇ'uddesaṃ upalāpeyya vā, upaṭṭhāpeyya vā, sambhuñjeyya vā, saha vā seyyaṃ kappeyya, pācittiyaṃ.		
 2	saha	ind	prep	+instr		with										PC 70	kaṇṭakasikkhāpadaṃ	yo pana bhikkhu jānaṃ tathānāsitaṃ samaṇ'uddesaṃ upalāpeyya vā, upaṭṭhāpeyya vā, sambhuñjeyya vā, saha vā seyyaṃ kappeyya, pācittiyaṃ.		
 220	vā	ind	conj			or, either or										PC 70	kaṇṭakasikkhāpadaṃ	yo pana bhikkhu jānaṃ tathānāsitaṃ samaṇ'uddesaṃ upalāpeyya vā, upaṭṭhāpeyya vā, sambhuñjeyya vā, saha vā seyyaṃ kappeyya, pācittiyaṃ.		
-4	seyyaṃ	noun	fem acc sg of seyyā, comp			bedding		√sī (lie, sleep)	1	a		√sī > se + *yā	fem acc sg of seyyā			PC 70	kaṇṭakasikkhāpadaṃ	yo pana bhikkhu jānaṃ tathānāsitaṃ samaṇ'uddesaṃ upalāpeyya vā, upaṭṭhāpeyya vā, sambhuñjeyya vā, saha vā seyyaṃ kappeyya, pācittiyaṃ.		
+4	seyyaṃ	noun	fem acc sg of seyyā, comp			bedding		√sī (lie, sleep)	1	a		√sī > se + *yā				PC 70	kaṇṭakasikkhāpadaṃ	yo pana bhikkhu jānaṃ tathānāsitaṃ samaṇ'uddesaṃ upalāpeyya vā, upaṭṭhāpeyya vā, sambhuñjeyya vā, saha vā seyyaṃ kappeyya, pācittiyaṃ.		
 11	kappeyya	verb	opt 3rd sg of kappeti	+acc		should take, use	make suitable	√kapp (be fit, be suitable)	1	*e	√kapp + *e > kappe (caus)	kappe + ti				PC 70	kaṇṭakasikkhāpadaṃ	yo pana bhikkhu jānaṃ tathānāsitaṃ samaṇ'uddesaṃ upalāpeyya vā, upaṭṭhāpeyya vā, sambhuñjeyya vā, saha vā seyyaṃ kappeyya, pācittiyaṃ.		
 122	pācittiyaṃ	noun	nt nom sg of pācittiya	+loc		offence requiring confession, offence involving expiation										PC 70	kaṇṭakasikkhāpadaṃ	yo pana bhikkhu jānaṃ tathānāsitaṃ samaṇ'uddesaṃ upalāpeyya vā, upaṭṭhāpeyya vā, sambhuñjeyya vā, saha vā seyyaṃ kappeyya, pācittiyaṃ.		
 1	If any monk should knowingly befriend such an expelled novice, or should make [him] attend [to himself], or should associate with [him], or should make use of a sleeping place together with [him], there is an offence requiring confession.															PC 70	kaṇṭakasikkhāpadaṃ	yo pana bhikkhu jānaṃ tathānāsitaṃ samaṇ'uddesaṃ upalāpeyya vā, upaṭṭhāpeyya vā, sambhuñjeyya vā, saha vā seyyaṃ kappeyya, pācittiyaṃ.		
@@ -5044,7 +5044,7 @@ uttarimanussa + dhamma"		PC 08	bhūtārocanasikkhāpadaṃ	yo pana bhikkhu anupa
 79	na	ind	neg			not										PC 73	mohanasikkhāpadaṃ	tassa te, āvuso, alābhā, tassa te dulladdhaṃ, yaṃ tvaṃ pātimokkhe uddissamāne na sādhukaṃ aṭṭhikatvā manasikarosī'ti, idaṃ tasmiṃ mohanake pācittiyaṃ.		
 2	sādhukaṃ	ind	adv			well, carefully, thoroughly						sādhu + ka + aṃ				PC 73	mohanasikkhāpadaṃ	tassa te, āvuso, alābhā, tassa te dulladdhaṃ, yaṃ tvaṃ pātimokkhe uddissamāne na sādhukaṃ aṭṭhikatvā manasikarosī'ti, idaṃ tasmiṃ mohanake pācittiyaṃ.		
 1	aṭṭhikatvā	verb	abs of aṭṭhiṃ karoti, comp vb			having given importance; having focused	having made purpose					aṭṭhaṃ > aṭṭhiṃ + katvā			aṭṭhiṃ katvā	PC 73	mohanasikkhāpadaṃ	tassa te, āvuso, alābhā, tassa te dulladdhaṃ, yaṃ tvaṃ pātimokkhe uddissamāne na sādhukaṃ <b>aṭṭhikatvā</b> manasikarosī'ti, idaṃ tasmiṃ mohanake pācittiyaṃ.		
-1	- aṭṭhi	noun	masc			purpose, goal		√ar  (move, attain)	1	a		√ar + tha > aṭṭhi				PC 73	mohanasikkhāpadaṃ	tassa te, āvuso, alābhā, tassa te dulladdhaṃ, yaṃ tvaṃ pātimokkhe uddissamāne na sādhukaṃ <b>aṭṭhi</b>katvā manasikarosī'ti, idaṃ tasmiṃ mohanake pācittiyaṃ.		a > i before √kar
+1	- aṭṭhi	noun	masc			purpose, goal		√ar (move, attain)	1	a		√ar + tha > aṭṭhi				PC 73	mohanasikkhāpadaṃ	tassa te, āvuso, alābhā, tassa te dulladdhaṃ, yaṃ tvaṃ pātimokkhe uddissamāne na sādhukaṃ <b>aṭṭhi</b>katvā manasikarosī'ti, idaṃ tasmiṃ mohanake pācittiyaṃ.		a > i before √kar
 2	- katvā	verb	abs of karoti			having made		√kar (do, make)	7	o		√kar + tvā				PC 73	mohanasikkhāpadaṃ	tassa te, āvuso, alābhā, tassa te dulladdhaṃ, yaṃ tvaṃ pātimokkhe uddissamāne na sādhukaṃ aṭṭhi<b>katvā</b> manasikarosī'ti, idaṃ tasmiṃ mohanake pācittiyaṃ.		
 1	manasikarosīti	comp	sandhi, pr + ind									manasi + karosi + iti				PC 73	mohanasikkhāpadaṃ	tassa te, āvuso, alābhā, tassa te dulladdhaṃ, yaṃ tvaṃ pātimokkhe uddissamāne na sādhukaṃ aṭṭhikatvā manasik<b>arosī'ti</b>, idaṃ tasmiṃ mohanake pācittiyaṃ.		
 1	- manasikarosi	verb	pr 2nd sg of manasikaroti, comp vb			pay attention; bring to mind	make in mind					manasi + karoti				PC 73	mohanasikkhāpadaṃ	tassa te, āvuso, alābhā, tassa te dulladdhaṃ, yaṃ tvaṃ pātimokkhe uddissamāne na sādhukaṃ aṭṭhikatvā <b>manasikarosī</b>'ti, idaṃ tasmiṃ mohanake pācittiyaṃ.		
@@ -5917,7 +5917,7 @@ uttarimanussa + dhamma"		PC 08	bhūtārocanasikkhāpadaṃ	yo pana bhikkhu anupa
 1	na ujjagghikāya antaraghare gamissāmī'ti sikkhā karaṇīyā.																			
 1	SE 11																			
 79	na	ind	neg			not										SE 11	ujjagghikasikkhāpadaṃ	na ujjagghikāya antaraghare gamissāmī'ti sikkhā karaṇīyā.		
-2	ujjagghikāya	fem	fem instr sg of ujjagghikā			with loud laughter		√jaggh (laugh)	1	a		ud + √jaggh + ikā				SE 11	ujjagghikasikkhāpadaṃ	na <b>ujjagghikāya</b> antaraghare gamissāmī'ti sikkhā karaṇīyā.		
+2	ujjagghikāya	noun	fem instr sg of ujjagghikā			with loud laughter		√jaggh (laugh)	1	a		ud + √jaggh + ikā				SE 11	ujjagghikasikkhāpadaṃ	na <b>ujjagghikāya</b> antaraghare gamissāmī'ti sikkhā karaṇīyā.		
 26	antaraghare	noun	nt loc sg of antaraghara, comp			inside the village, in inhabited area	in-between house					antara + ghara	kammadhāraya	antara + ghara		SE 11	ujjagghikasikkhāpadaṃ	na ujjagghikāya antaraghare gamissāmī'ti sikkhā karaṇīyā.		
 12	gamissāmīti	comp	sandhi, fut + ind									gamissāmi + iti				SE 11	ujjagghikasikkhāpadaṃ	na ujjagghikāya antaraghare gamissāmī'ti sikkhā karaṇīyā.		
 75	sikkhā	noun	fem nom sg			training, precept, training precept		√sikkh (train)	1	a		√sikkh + ā				SE 11	ujjagghikasikkhāpadaṃ	na ujjagghikāya antaraghare gamissāmī'ti sikkhā karaṇīyā.		
@@ -5926,7 +5926,7 @@ uttarimanussa + dhamma"		PC 08	bhūtārocanasikkhāpadaṃ	yo pana bhikkhu anupa
 1	na ujjagghikāya antaraghare nisīdissāmīti sikkhā karaṇīyā.																			
 1	SE 12																			
 79	na	ind	neg			not										SE 12	ujjagghikasikkhāpadaṃ	na ujjagghikāya antaraghare nisīdissāmīti sikkhā karaṇīyā.		
-2	ujjagghikāya	fem	fem instr sg of ujjagghikā			with loud laughter		√jaggh (laugh)	1	a		ud + √jaggh + ikā				SE 12	ujjagghikasikkhāpadaṃ	na ujjagghikāya antaraghare nisīdissāmīti sikkhā karaṇīyā.		
+2	ujjagghikāya	noun	fem instr sg of ujjagghikā			with loud laughter		√jaggh (laugh)	1	a		ud + √jaggh + ikā				SE 12	ujjagghikasikkhāpadaṃ	na ujjagghikāya antaraghare nisīdissāmīti sikkhā karaṇīyā.		
 26	antaraghare	noun	nt loc sg of antaraghara, comp			inside the village, in inhabited area	in-between house					antara + ghara	kammadhāraya	antara + ghara		SE 12	ujjagghikasikkhāpadaṃ	na ujjagghikāya antaraghare nisīdissāmīti sikkhā karaṇīyā.		
 12	nisīdissāmīti	comp	sandhi, fut + ind									nisīdissāmi + iti				SE 12	ujjagghikasikkhāpadaṃ	na ujjagghikāya antaraghare nisīdissāmīti sikkhā karaṇīyā.		
 75	sikkhā	noun	fem nom sg			training, precept, training precept		√sikkh (train)	1	a		√sikkh + ā				SE 12	ujjagghikasikkhāpadaṃ	na ujjagghikāya antaraghare nisīdissāmīti sikkhā karaṇīyā.		
@@ -6536,7 +6536,7 @@ uttarimanussa + dhamma"		PC 08	bhūtārocanasikkhāpadaṃ	yo pana bhikkhu anupa
 1	SE 65																			
 79	na	ind	neg		neg	not										SE 65	pallatthikasikkhāpadaṃ	na pallatthikāya nisinnassa agilānassa dhammaṃ desessāmī'ti sikkhā karaṇīyā.		
 2	pallatthikāya	noun	fem instr sg of pallatthikā		fem instr sg of pallatthikā	sitting posture with something clasped around the knees	thrown around	√as (throw)	3	ya		pari > pali > pall + √as + ta + ikā				SE 65	pallatthikasikkhāpadaṃ	na pallatthikāya nisinnassa agilānassa dhammaṃ desessāmī'ti sikkhā karaṇīyā.		
-4	nisinnassa	pp	masc dat sg of nisinna			to (a person) seated, sitting		√sad	1	a	√sad + a > sīda	ni + sīda + na				SE 65	pallatthikasikkhāpadaṃ	na pallatthikāya <b>nisinnassa</b> agilānassa dhammaṃ desessāmī'ti sikkhā karaṇīyā.		
+4	nisinnassa	pp	masc dat sg of nisinna			to (a person) seated, sitting		√sad (sink, sit, settle)	1	a	√sad + a > sīda	ni + sīda + na				SE 65	pallatthikasikkhāpadaṃ	na pallatthikāya <b>nisinnassa</b> agilānassa dhammaṃ desessāmī'ti sikkhā karaṇīyā.		
 16	agilānassa	adj	masc dat sg of agilāna		masc dat sg of agilāna	to (someone who is) not sick		√gilā (be sick, tired)	3	ya		na + √gilā + ana				SE 65	pallatthikasikkhāpadaṃ	na pallatthikāya nisinnassa agilānassa dhammaṃ desessāmī'ti sikkhā karaṇīyā.		
 25	dhammaṃ	noun	masc acc sg of dhamma		masc acc sg of dhamma	teaching, Dhamma		√dhar (hold)	1	a		√dhar + ma				SE 65	pallatthikasikkhāpadaṃ	na pallatthikāya nisinnassa agilānassa dhammaṃ desessāmī'ti sikkhā karaṇīyā.		
 16	desessāmīti	comp	sandhi, fut + ind		sandhi, fut + ind							desissāmi + iti			"desissāmīti
@@ -6578,7 +6578,7 @@ uttarimanussa + dhamma"		PC 08	bhūtārocanasikkhāpadaṃ	yo pana bhikkhu anupa
 1	chamāyaṃ	noun	fem loc sg of chamā			on the earth		√kham (endure)	1	a		√kham > cham + ā			chamāya	SE 68	chamāsikkhāpadaṃ	na <b>chamāyaṃ</b> nisīditvā āsane nisinnassa agilānassa dhammaṃ desessāmī'ti sikkhā karaṇīyā.		
 2	nisīditvā	verb	abs of nisīdati			having sat down		√sad (sink, sit, settle)	1	a	√sad + a > sīda	ni + sīda + ti				SE 68	chamāsikkhāpadaṃ	na chamāyaṃ <b>nisīditvā</b> āsane nisinnassa agilānassa dhammaṃ desessāmī'ti sikkhā karaṇīyā.		
 6	āsane	noun	nt loc sg of āsana		nt loc sg of āsana	on a seat		√ās (sit)	1	a		√ās + ana				SE 68	chamāsikkhāpadaṃ	na chamāyaṃ nisīditvā āsane nisinnassa agilānassa dhammaṃ desessāmī'ti sikkhā karaṇīyā.		
-4	nisinnassa	pp	masc dat sg of nisinna		masc dat sg of nisinna	to (a person) seated, sitting		√sad	1	a	√sad + a > sīda	ni + sīda + na				SE 68	chamāsikkhāpadaṃ	na chamāyaṃ nisīditvā āsane nisinnassa agilānassa dhammaṃ desessāmī'ti sikkhā karaṇīyā.		
+4	nisinnassa	pp	masc dat sg of nisinna		masc dat sg of nisinna	to (a person) seated, sitting		√sad (sink, sit, settle)	1	a	√sad + a > sīda	ni + sīda + na				SE 68	chamāsikkhāpadaṃ	na chamāyaṃ nisīditvā āsane nisinnassa agilānassa dhammaṃ desessāmī'ti sikkhā karaṇīyā.		
 16	agilānassa	adj	masc dat sg of agilāna		masc dat sg of agilāna	to (someone who is) not sick		√gilā (be sick, tired)	3	ya		na + √gilā + ana				SE 68	chamāsikkhāpadaṃ	na chamāyaṃ nisīditvā āsane nisinnassa agilānassa dhammaṃ desessāmī'ti sikkhā karaṇīyā.		
 25	dhammaṃ	noun	masc acc sg of dhamma		masc acc sg of dhamma	teaching, Dhamma		√dhar (hold)	1	a		√dhar + ma				SE 68	chamāsikkhāpadaṃ	na chamāyaṃ nisīditvā āsane nisinnassa agilānassa dhammaṃ desessāmī'ti sikkhā karaṇīyā.		
 16	desessāmīti	comp	sandhi, fut + ind		sandhi, fut + ind							desissāmi + iti			"desissāmīti
@@ -6594,7 +6594,7 @@ uttarimanussa + dhamma"		PC 08	bhūtārocanasikkhāpadaṃ	yo pana bhikkhu anupa
 2	nisīditvā	verb	abs of nisīdati		abs of nisīdati	having sat down		√sad (sink, sit, settle)	1	a	√sad + a > sīda	ni + sīda + ti				SE 69	nīcāsanasikkhāpadaṃ	na nīce āsane nisīditvā ucce āsane nisinnassa agilānassa dhammaṃ desessāmī'ti sikkhā karaṇīyā.		
 1	ucce	adj	nt loc sg of ucca			on a high						ud + tya				SE 69	nīcāsanasikkhāpadaṃ	na nīce āsane nisīditvā <b>ucce</b> āsane nisinnassa agilānassa dhammaṃ desessāmī'ti sikkhā karaṇīyā.		
 6	āsane	noun	nt loc sg of āsana		nt loc sg of āsana	on a seat		√ās (sit)	1	a		√ās + ana				SE 69	nīcāsanasikkhāpadaṃ	na nīce āsane nisīditvā ucce āsane nisinnassa agilānassa dhammaṃ desessāmī'ti sikkhā karaṇīyā.		
-4	nisinnassa	pp	masc dat sg of nisinna		masc dat sg of nisinna	to (a person) seated, sitting		√sad	1	a	√sad + a > sīda	ni + sīda + na				SE 69	nīcāsanasikkhāpadaṃ	na nīce āsane nisīditvā ucce āsane nisinnassa agilānassa dhammaṃ desessāmī'ti sikkhā karaṇīyā.		
+4	nisinnassa	pp	masc dat sg of nisinna		masc dat sg of nisinna	to (a person) seated, sitting		√sad (sink, sit, settle)	1	a	√sad + a > sīda	ni + sīda + na				SE 69	nīcāsanasikkhāpadaṃ	na nīce āsane nisīditvā ucce āsane nisinnassa agilānassa dhammaṃ desessāmī'ti sikkhā karaṇīyā.		
 16	agilānassa	adj	masc dat sg of agilāna		masc dat sg of agilāna	to (someone who is) not sick		√gilā (be sick, tired)	3	ya		na + √gilā + ana				SE 69	nīcāsanasikkhāpadaṃ	na nīce āsane nisīditvā ucce āsane nisinnassa agilānassa dhammaṃ desessāmī'ti sikkhā karaṇīyā.		
 25	dhammaṃ	noun	masc acc sg of dhamma		masc acc sg of dhamma	teaching, Dhamma		√dhar (hold)	1	a		√dhar + ma				SE 69	nīcāsanasikkhāpadaṃ	na nīce āsane nisīditvā ucce āsane nisinnassa agilānassa dhammaṃ desessāmī'ti sikkhā karaṇīyā.		
 16	desessāmīti	comp	sandhi, fut + ind		sandhi, fut + ind							desissāmi + iti			"desissāmīti
@@ -6606,7 +6606,7 @@ uttarimanussa + dhamma"		PC 08	bhūtārocanasikkhāpadaṃ	yo pana bhikkhu anupa
 1	SE 70																			
 79	na	ind	neg		neg	not										SE 70	ṭhitasikkhāpadaṃ	na ṭhito nisinnassa agilānassa dhammaṃ desessāmīti sikkhā karaṇīyā.		
 3	ṭhito	pp	masc nom sg of ṭhita		masc nom sg of ṭhita	a (monk) standing	stood	√ṭhā (stand)	1	a		√ṭhā + ita				SE 70	ṭhitasikkhāpadaṃ	na ṭhito nisinnassa agilānassa dhammaṃ desessāmīti sikkhā karaṇīyā.		
-4	nisinnassa	pp	masc dat sg of nisinna		masc dat sg of nisinna	to (a person) seated, sitting		√sad	1	a	√sad + a > sīda	ni + sīda + na				SE 70	ṭhitasikkhāpadaṃ	na ṭhito nisinnassa agilānassa dhammaṃ desessāmīti sikkhā karaṇīyā.		
+4	nisinnassa	pp	masc dat sg of nisinna		masc dat sg of nisinna	to (a person) seated, sitting		√sad (sink, sit, settle)	1	a	√sad + a > sīda	ni + sīda + na				SE 70	ṭhitasikkhāpadaṃ	na ṭhito nisinnassa agilānassa dhammaṃ desessāmīti sikkhā karaṇīyā.		
 16	agilānassa	adj	masc dat sg of agilāna		masc dat sg of agilāna	to (someone who is) not sick		√gilā (be sick, tired)	3	ya		na + √gilā + ana				SE 70	ṭhitasikkhāpadaṃ	na ṭhito nisinnassa agilānassa dhammaṃ desessāmīti sikkhā karaṇīyā.		
 25	dhammaṃ	noun	masc acc sg of dhamma		masc acc sg of dhamma	teaching, Dhamma		√dhar (hold)	1	a		√dhar + ma				SE 70	ṭhitasikkhāpadaṃ	na ṭhito nisinnassa agilānassa dhammaṃ desessāmīti sikkhā karaṇīyā.		
 16	desessāmīti	comp	sandhi, fut + ind		sandhi, fut + ind							desissāmi + iti			"desissāmīti
@@ -6916,4 +6916,4 @@ uttarimanussa + dhamma"		PC 08	bhūtārocanasikkhāpadaṃ	yo pana bhikkhu anupa
 2	niṭṭhitaṃ	pp	nt nom sg of niṭṭhita			finished; completed; accomplished; lit. stood down 						ni + √ṭhā + ita				AS	adhikaraṇasamathā	bhikkhupātimokkhaṃ <b>niṭṭhitaṃ</b>		
 1	The Disciplinary Code of the Bhikkhu has been finished															AS	adhikaraṇasamathā	bhikkhupātimokkhaṃ niṭṭhitaṃ		
 1	sādhu sādhu sādhu!																			
-5	sādhu	ind	excl	+dat	excl	it is good (for); it would be good (if)	good	√sādh (accomplish)	3	ya		√sādh + u				AS	adhikaraṇasamathā	sādhu sādhu sādhu!
+5	sādhu	ind	excl	+dat	excl	it is good (for); it would be good (if)	good	√sādh (accomplish)	3	ya		√sādh + u				AS	adhikaraṇasamathā	sādhu sādhu sādhu!		

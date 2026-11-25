@@ -44,7 +44,7 @@ mār'ātirekam'abhiyujjhita-sabba-rattiṃ, ghoram'pan'āḷavakam'akkhama-thadd
 | ghoram' | adj | | terrible, awful, dreadful |
 | pana' | ind | | moreover, and now, but |
 | āḷavakam' | noun | masc.acc.sg | the yakkha of Āḷavī, Āḷavaka |
-| akkhama- | adj | impatient (with), intolerant (of), not able to | endure |
+| akkhama- | adj | | impatient (with), intolerant (of), not able to endure |
 | thaddha- | adj | | proud, arrogant, lit. stiff |
 | yakkhaṃ | noun | masc.acc.sg | supernatural being, spirit, demon, yakkha |
 | khantī- | noun | | patience, endurance, tolerance |
@@ -97,7 +97,7 @@ ukkhitta-khaggam’atihattha-sudāruṇan'taṃ, dhāvan'ti-yojana-path'aṅguli
 | taṃ | pron | masc.acc.sg | that |
 | dhāvaṃ- | prp | masc.nom.sg | running; racing; sprinting |
 | ti- | adj | | three (3) |
-| yojana- | noun | measure of length; approximately twenty | kilometres |
+| yojana- | noun | | measure of length; approximately twenty kilometres |
 | patha- | noun | | way, path |
 | aṅguli- | noun | | finger |
 | mālavantaṃ | adj | masc.acc.sg | garlanded-with |
@@ -122,7 +122,7 @@ katvāna kaṭṭham'udaraṃ iva gabbhinīyā, ciñcāya duṭṭha-vacanaṃ j
 | udaraṃ | noun | nt.acc.sg | stomach, belly |
 | iva | ind | | like, as |
 | gabbhiniyā | adj | fem.gen.sg | of pregnant |
-| ciñcāya | noun | fem.inst.sg | by Ciñca (tamarind tree) |
+| ciñcāya | noun | fem.ins.sg | by Ciñca (tamarind tree) |
 | duṭṭha- | adj | | wicked, evil, bad, corrupt |
 | vacanaṃ | noun | nt | word, utterance, talk, statement |
 | janakāya- | noun | masc | crowd of people, lit. people body |
@@ -150,11 +150,11 @@ saccaṃ vihāya mati-saccaka-vāda-ketuṃ, vād’ābhiropita-manaṃ ati-andh
 | vāda- | noun | | speech, statement, assertion, what is said |
 | ketuṃ | noun | | pride, arrogance. (or)<br>wisdom; discernment |
 | vāda- | noun | | debate, argument, disputation |
-| abhiropita- | adj | put on top, placed, (of an argument) refuted | debunked, disproved |
+| abhiropita- | pp | | put on top, placed, (of an argument) refuted, debunked, disproved |
 | manaṃ | noun | | mind, mental faculty, intellect |
 | atiandha | adj | | thoroughly blind; absolutely sightless |
 | bhūtaṃ | pp | masc.acc.sg | become, born |
-| paññā- | noun | wisdom, knowledge, intelligence, intellect | understanding, insight |
+| paññā- | noun | | wisdom, knowledge, intelligence, intellect, understanding, insight |
 | padīpa- | noun | | lamp, light, lighting |
 | jalito | adj | masc.nom.sg | bright, shining, blazing |
 | jitavā | verb | abs | having conquered; having subdued. |

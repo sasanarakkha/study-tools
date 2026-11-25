@@ -30,7 +30,7 @@ atthi imasmiṃ kāye kesā lomā nakhā dantā taco, maṃsaṃ nhāru aṭṭh
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
-| atthi | verb | pres.3.pl | there are |
+| atthi | verb | pr.3.pl | there are |
 | imasmiṃ | pron | masc.loc.sg | in this |
 | kāye | noun | masc.loc.sg | in body |
 | kesā | noun | masc.nom.pl | hairs of the head |

@@ -79,7 +79,7 @@ yāvakīvañca bhikkhave bhikkhū apaññattaṃ na paññāpessanti, paññatta
 | paññattaṃ | pp | masc.acc.sg | formulated, prescribed, decreed, declared |
 | na | ind | | not |
 | samucchindissanti, | verb | fut.3.pl | cut off completely, uproot, eradicate |
-| yathā- | ind | like, as, according to, on account of, because of | how |
+| yathā- | ind | | like, as, according to, on account of, because of, how |
 | paññattesu | pp | masc.loc.pl | in formulated, prescribed, decreed, declared |
 | sikkhāpadesu | noun | nt.loc.pl | in precepts, instructions, training rules |
 | samādāya | verb | ger | accepting, undertaking, taking up |
@@ -171,7 +171,7 @@ yāvakīvañca bhikkhave bhikkhū paccattaññeva satiṃ upaṭṭhāpessanti: 
 | yeva | ind | | just, only, even, even so, yet, also |
 | satiṃ | noun | fem.acc.sg | mindfulness, presence, recollection, awareness |
 | upaṭṭhāpessanti: | verb | fut.3.pl | will cause to attend, set up, make sure is present |
-| kinti | ind | inter | how then? in what way? |
+| kinti | ind | interr | how then? in what way? |
 | anāgatā | adj | masc.nom.pl | not yet come, future |
 | ca | ind | | and |
 | pesalā | adj | masc.nom.pl | lovable, pleasant, well-behaved amiable |

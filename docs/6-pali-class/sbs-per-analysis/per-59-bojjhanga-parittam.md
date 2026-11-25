@@ -131,7 +131,7 @@ pahīnā te ca ābādhā tiṇṇannam'pi mahesinaṃ, magg'āhata-kilesā va pa
 | kilesā | noun | masc.nom.pl | defilements, impurities |
 | va | ind | | like, as |
 | patti- | noun | | reaching, attainment (of), getting |
-| anuppatti- | masc | | following attainment (of), after getting |
+| anuppatti- | noun | | following attainment (of), after getting |
 | dhammataṃ | noun | fem.acc.sg | normal custom, habit; what is to be expected; the usual way |
 
 **Those diseases were abandoned by the three great seers, just as defilements are demolished by the path, what is to be expected from attainment after attainment.**

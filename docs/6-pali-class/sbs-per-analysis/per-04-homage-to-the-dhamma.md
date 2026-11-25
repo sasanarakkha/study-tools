@@ -10,7 +10,7 @@ handa mayaṃ dhammābhitthutiṃ karomase
 | mayaṃ | pron | 1.nom.pl | we |
 | dhamma- | noun | | the Teaching |
 | abhitthutiṃ | noun | fem.acc.sg | high praise |
-| karomase | verb | imp.ref.pr.1.pl | let us make; let us act; we must perform |
+| karomase | verb | imp.refl.1.pl | let us make; let us act; we must perform |
 
 **now let us perform the high praise to the Teaching**
 

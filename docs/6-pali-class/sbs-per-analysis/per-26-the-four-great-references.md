@@ -170,7 +170,7 @@ addhā idaṃ na ceva tassa bhagavato vacanaṃ arahato sammāsambuddhassa; tass
 | therassa | noun | masc.gen.sg | of elder |
 | duggahitan'ti | adj | nt.nom.sg | incorrectly understood, poorly grasped, taken in the wrong wayincorrectly understood, |
 | iti | ind | | thus, this is, and so |
-| h'etaṃ | ind+pn | nt.acc.sg | indeed this, certainly this |
+| h'etaṃ | ind+pron | nt.acc.sg | indeed this, certainly this |
 | chaḍḍeyyātha | verb | opt.2.pl | you should throw away, discard, drop |
 
 **Definitely this is not the word of the Blessed One, the worthy one, the perfectly enlightened one, but incorrectly understood by that elder. Thus indeed you should discard it.**

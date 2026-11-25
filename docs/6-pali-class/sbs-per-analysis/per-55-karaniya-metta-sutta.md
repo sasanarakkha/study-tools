@@ -17,7 +17,7 @@ suvaco c'assa mudu, anatimānī
 | --- | --- | --- | --- |
 | karaṇīyaṃ | ptp | nt.nom.sg | should be done, must be done, ought to be made |
 | attha- | noun | | goal, profit, good, welfare, benefit |
-| | adj | masc.ins.sg | by skillful |
+| kusalena | adj | masc.ins.sg | by skillful |
 | yaṃ | pron | nt.acc.sg | that which |
 | taṃ | pron | nt.acc.sg | that, he |
 | santaṃ | pp | nt.acc.sg | calmed, tranquil, peaceful |
@@ -204,13 +204,13 @@ nāññam-aññassa dukkham-iccheyya.
 | na | ind | | not |
 | paro | noun | masc.nom.sg | other, another (person) |
 | paraṃ | noun | masc.acc.sg | other, another (person) |
-| nikubbetha | verb | opt.3.sg refl | should cheat; should deceive; should defrauds; lit. should make down |
+| nikubbetha | verb | opt.refl.3.sg | should cheat; should deceive; should defrauds; lit. should make down |
 
 **one another should not deceive**
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
-| na-atimaññetha | verb | opt.3.sg refl | should not despise, scorn, look down (on), have contempt (for), condescending (about); lit. should not think too much |
+| na-atimaññetha | verb | opt.refl.3.sg | should not despise, scorn, look down (on), have contempt (for), condescending (about); lit. should not think too much |
 | katthaci | adv | | somewhere, anywhere |
 | naṃ | pron | masc.acc.sg | that, hiṃ |
 | kañci | pron | masc.acc.sg | someone, anyone |
@@ -229,7 +229,7 @@ nāññam-aññassa dukkham-iccheyya.
 | --- | --- | --- | --- |
 | na- | ind | | not |
 | aññaṃ-aññassa | adj | masc.dat.sg | lit. one to another |
-| dukkhaṃ- | noun | discomfort, suffering, pain, unease, probleṃ | trouble |
+| dukkhaṃ- | noun | | discomfort, suffering, pain, unease, problem, trouble |
 | iccheyya | verb | opt.3.sg | could wishes; should desires |
 
 **one to anothershould not wish suffering**
@@ -336,7 +336,7 @@ brahmam'etaṃ vihāraṃ idha'm'āhu.
 | etaṃ | pron | masc.acc.sg | this |
 | vihāraṃ | noun | masc.acc.sg | a dwelling place; an abode |
 | idha- | ind | adv | here in this place, in this regard, in this case |
-| āhu | verb | pref.p.3.pl | they said, they call |
+| āhu | verb | perf.3.pl | they said, they call |
 
 **here they call this a sublime dwelling.**
 

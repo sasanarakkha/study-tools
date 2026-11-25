@@ -87,7 +87,7 @@ Developers maintaining the study-tools website.
 ## Sutta Reference Links
 
 - References in `docs/6-pali-class/sbs-per-analysis/` and `docs/6-pali-class/suttas/` link to the parallel-text mirror `https://s.dhamma.gift`.
-- SN/AN use sutta anchors (`#sn22.102`, `#an10.48`); MN links to the sutta page only; DN uses section ids (`#dn16.21`) where they exist, otherwise the sutta page.
+- SN/AN use sutta anchors (`#sn22.102`, `#an10.48`); MN links to the sutta page only; DN uses section ids without a `dn` prefix (`#16.21`, matching the page's element ids) where they exist, otherwise the sutta page.
 - The SBS book numbers some books sequentially: `TH 251` → Thag 16.4, `TH 257` → Thag 16.10, `SNP 8` → Snp 1.8, `Snp 22` → Snp 2.10, `KN 1.7` → Kp 7, `KN 7.5` → Pv 5.
 - s.dhamma.gift hosts no Abhidhamma or commentary, so `VIBH`, `DS`, `Abhi-A` and `KN-a` references stay plain text.
 - Verify every anchor against the target page's own ids before adding it; the site resolves merged ranges such as `#an3.156` → `an3.156-162`.

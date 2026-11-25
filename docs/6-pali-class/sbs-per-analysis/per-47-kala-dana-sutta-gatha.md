@@ -12,7 +12,7 @@ kāle dadanti sappaññā, vadaññū vītamaccharā. kālena dinnaṃ ariyesu, 
 | sapaññā | adj | masc.nom.pl | wise, intelligent, lit. with wisdom |
 | vadaññū | adj | masc.nom.pl | generous, giving, liberal |
 | vīta-maccharā | adj | masc.nom.pl | selfless, not selfish |
-| kālena | ind | timely, at the right moment, at a suitable time, at the | proper time |
+| kālena | ind | adv | timely, at the right moment, at a suitable time, at the proper time |
 | dinnaṃ | pp | nt.acc.sg | given, offered |
 | ariyesu | noun | masc.loc.pl | in noble men, men of integrity |
 | uju-bhūtesu | adj | masc.loc.pl | in straight, upright, lit. become straight |
@@ -51,7 +51,7 @@ tasmā dade appaṭivāna-citto, yattha dinnaṃ mahapphalaṃ. puññāni paral
 | --- | --- | --- | --- |
 | tasmā | ind | | therefore, that is why, lit. from that |
 | dade | verb | opt.3.sg | he should give |
-| appaṭivāna- | adj | with confidence, without regret, lit. not shrinking | back |
+| appaṭivāna- | adj | | with confidence, without regret, lit. not shrinking back |
 | citto | adj | masc.nom.sg | with mind |
 | yattha | ind | | wherever, where |
 | dinnaṃ | pp | masc.acc.sg | given, offered |

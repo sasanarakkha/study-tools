@@ -8,10 +8,10 @@ handa mayaṃ tāyana-gāthāyo bhaṇāmase
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
-| handa | ind | emp | now! let's |
+| handa | ind | excl | now! let's |
 | mayaṃ | pron | 1.nom.pl | we |
 | tāyana- | noun | | name of a deity; lit. protecting; preserving |
-| gāthāyo | noun | fem nom pl | verse; poem; stanza |
+| gāthāyo | noun | fem.acc.pl | verse; poem; stanza |
 | bhaṇāmase | verb | imp.reflx.3.pl | we must speak; say; we must tell; let us chant; let us proclaim |
 
 **Now let us chant the verse of Tāyana (protecting)**

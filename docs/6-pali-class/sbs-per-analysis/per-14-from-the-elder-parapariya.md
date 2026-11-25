@@ -33,11 +33,11 @@ matt-aṭṭhiyaṃ abhuñjiṃsu, santuṭṭhā itarītare.
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
-| sītavātaparittāṇaṃ | nt.n.s | | protection from cold and wind |
+| sītavātaparittāṇaṃ | ind | adv | for protection from cold and wind |
 | \>sīta- | noun | | cool; cold. |
 | \>vāta- | noun | | wind |
 | \>parittāṇaṃ | noun | nt.nom.sg | protection, refuge, safety |
-| hirikopīnachādanaṃ | nt.n.s | | covering that which arouses shyness |
+| hirikopīnachādanaṃ | ind | adv | for covering that which arouses shyness |
 | \>hirikopīna- | noun | | that which arouses shyness, private parts |
 | \>chādanaṃ | noun | nt.nom.sg | covering; clothing |
 

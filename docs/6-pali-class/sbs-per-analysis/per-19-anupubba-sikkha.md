@@ -92,7 +92,7 @@ so aparena samayena appaṃ vā bhogakkhandhaṃ pahāya mahantaṃ vā bhogakkh
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
 | so | pron | masc.nom.sg | he |
-| aparena samayena | idioṃ | | at another time, later |
+| aparena samayena | idiom | | at another time, later |
 | appaṃ | adj | masc.acc.sg | short, small, insignificant |
 | vā | ind | | or |
 | bhogakkhandhaṃ | noun | masc.acc.sg | mass of wealth, mountain of wealth |
@@ -186,7 +186,7 @@ ehi tvaṃ bhikkhu sīlavā hohi pātimokkhasaṃvarasaṃvuto viharāhi ācāra
 | vajjesu | noun | masc.loc.pl | in faults |
 | bhayadassāvī | noun | masc.nom.sg | one, realising the danger |
 | samādāya | verb | abs | having accepted |
-| sikkhassu | verb | imp.ref.2.sg | you must train yourself |
+| sikkhassu | verb | imp.refl.2.sg | you must train yourself |
 | sikkhāpadesū'”ti | noun | nt.loc.pl | in precepts; religious rules |
 
 **Come you, monk, be of moral habit, you must live restrained and controlled by the precepts, you should be accomplished in behaviour and pasture, realising the danger in the slightest fault and, having accepted rules, train yourself in according to them.**
@@ -375,7 +375,7 @@ samphappalāpaṃ pahāya samphappalāpā paṭivirato hoti kālavādī bhūtav�
 | nidhānavatiṃ | adj | fem.acc.sg | worth treasuring, worth recording |
 | vācaṃ | noun | fem.acc.sg | speech, words, statement |
 | bhāsitā | noun | masc.nom.sg | speaker |
-| kālena | ind | timely, at the right moment, at a suitable time, at | the proper time |
+| kālena | ind | adv | timely, at the right moment, at a suitable time, at the proper time |
 | sāpadesaṃ | adj | fem.acc.sg | with reason, reasonable |
 | pariyantavatiṃ | adj | fem.acc.sg | restricted, within limits, with defined purpose |
 | atthasaṃhitaṃ | adj | fem.acc.sg | profitable, meaningful, beneficial, lit. connected with good |
@@ -418,7 +418,7 @@ mālā-gandha-vilepana-dhāraṇa-maṇḍana-vibhūsana-ṭṭhānā paṭivira
 | --- | --- | --- | --- |
 | mālā- | noun | | garland, wreath |
 | gandha- | noun | | perfume, fragrance, scent |
-| vilepana- | noun | oil, unguent, ointment, cosmetics, make-up | perfume |
+| vilepana- | noun | | oil, unguent, ointment, cosmetics, make-up, perfume |
 | dhāraṇa- | noun | | wearing |
 | maṇḍana- | noun | | adornment, embellishment |
 | vibhūsana- | noun | | decoration, adornment |
@@ -557,7 +557,7 @@ ukkoṭanavañcananikatisāciyogā paṭivirato hoti
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
-| ukkoṭana- | noun | taking bribes, bribery, corruption, crooked | dealing |
+| ukkoṭana- | noun | | taking bribes, bribery, corruption, crooked dealing |
 | vañcana- | noun | | fraud, deception, cheating |
 | nikati- | noun | | cheating, fraud |
 | sāciyogā | noun | masc.abl.sg | from crooked dealing, deceit |
@@ -615,7 +615,7 @@ evameva bhikkhu santuṭṭho hoti kāyaparihārikena cīvarena kucchiparihārik
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
-| evameva | kho | ind | in the same way |
+| evameva | sandhi | | in the same way |
 | bhikkhu | noun | masc.nom.sg | monk |
 | santuṭṭho | pp | masc.nom.sg | satisfied, pleased, content |
 | hoti | verb | pr.3.sg | he is |
@@ -771,7 +771,7 @@ ehi tvaṃ bhikkhu bhojane mattaññū hohi. paṭisankhā yoniso āhāraṃ āh
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
-| ehi tvaṃ | v + pn | imp.2.sg | come you! |
+| ehi tvaṃ | verb + pron | imp.2.sg | come you! |
 | bhojane | noun | nt.loc.sg | in eating, taking food |
 | mattaññū | adj | masc.nom.sg | knowing the measure or limit; moderate |
 | hohi | verb | imp.2.sg | you must be |
@@ -806,7 +806,7 @@ neva davāya na madāya na maṇḍanāya na vibhūsanāya yāva'd'eva imassa k�
 | paṭihaṅkhāmi | verb | fut.1.sg | I will destroy, will put an end to will terminate |
 | navañ'ca | adj | fem.acc.sg | new, fresh and |
 | vedanaṃ | noun | fem.acc.sg | painful sensation, suffering, pain |
-| na-uppādessāmi | v.caus | fut.1.sg | I will not produce; cause to arise |
+| na-uppādessāmi | verb | fut.caus.1.sg | I will not produce; cause to arise |
 | yātrā | noun | fem.nom.sg | going on, livelihood, support of life way of going on, vehicle, carry on |
 | ca | ind | | and |
 | me | pron | 1.dat.sg | for me |
@@ -827,7 +827,7 @@ ehi tvaṃ bhikkhu jāgariyaṃ anuyutto viharāhi,
 | ehi tvaṃ | verb | imp.2.sg | come you! |
 | jāgariyaṃ | noun | fem.acc.sg | keeping awake, watchfulness, vigilance |
 | anuyutto | pp | masc.nom.sg | applying oneself to, dealing with, practising given to, intent upon |
-| viharāhi | verb | imp.sg.sg | you must stay |
+| viharāhi | verb | imp.2.sg | you must stay |
 
 **Come you, monk, dwell intent on vigilance!**
 
@@ -991,7 +991,7 @@ so pacchābhattaṃ piṇḍapātapaṭikkanto nisīdati pallankaṃ ābhujitvā
 | paṇidhāya | verb | abs | guiding, directing, determining |
 | parimukhaṃ | ind | adv | as first priority, to the fore, in front |
 | satiṃ | noun | fem.acc.sg | mindfulness |
-| upaṭṭhapetvā | v.caus | abs | having caused to attend, having set up having made sure is present |
+| upaṭṭhapetvā | verb | abs.caus | having caused to attend, having set up having made sure is present |
 
 **Afternoon, he returned from collection of alms, sat down, folded cross-legged sitting position, directing body straightly, and established mindfulness to the fore**
 
@@ -1165,7 +1165,7 @@ so evaṃ samāhite citte parisuddhe pariyodāte anangaṇe vigatūpakkilese mud
 | cutūpapāta- | noun | | falling and arising, death and rebirth |
 | ñāṇāya | noun | nt.dat.sg | to knowledge, understanding, insight |
 | āsavānaṃ | noun | masc.gen.pl | of impurities, taints |
-| khaya- | noun | exhaustion (of), extinction (of), depletion (of) | annihilation (of), destruction (of) |
+| khaya- | noun | | exhaustion (of), extinction (of), depletion (of), annihilation (of), destruction (of) |
 | ñāṇāya | noun | nt.dat.sg | to knowledge of destruction |
 | cittaṃ | noun | nt.acc.sg | mind |
 | abhininnāmeti | verb | aor.3.sg | he turned or directed |

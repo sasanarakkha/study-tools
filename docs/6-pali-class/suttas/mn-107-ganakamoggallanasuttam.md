@@ -23,7 +23,7 @@ evaṃ me sutaṃ, ekaṃ samayaṃ bhagavā sāvatthiyaṃ viharati pubb’ār�
 | viharati | verb | pr.3rd.sg | he lives, stays | |
 | pubbārāme | noun | masc.loc.sg | In Pubbārāma | |
 | migāramātupāsāde. | noun | masc.loc.sg | in Migāramātupāsāda; in the palace of Migara’s mother | chaṭṭhī tappurisa |
-| \#migāramātuyā | noun | fem.gen.sg. | Migāra’s mother | chaṭṭhī tappurisa |
+| \#migāramātuyā | noun | fem.gen.sg | Migāra’s mother | chaṭṭhī tappurisa |
 | \#\#migārassa | noun | masc. | of Migāra | |
 | \#\#mātuyā | noun | fem. | mother | |
 | \#pāsāde | noun | masc. | in the mansion, palace | |
@@ -129,7 +129,7 @@ imesampi hi, bho gotama, issāsānaṃ dissati anupubbasikkhā anupubbakiriyā a
 
 | Pāli | POS | Grammar | English | Construction |
 | --- | --- | --- | --- | --- |
-| imesam’pi | pn | masc.dat.pl | for these too | |
+| imesam’pi | pron | masc.dat.pl | for these too | |
 | hi | ind | emph | indeed | |
 | bho gotama, | noun | masc.voc.sg | master Gotama | |
 | issāsānaṃ | noun | masc.dat/gen.pl | for/of archers | |
@@ -153,7 +153,7 @@ amhākampi hi, bho gotama, gaṇakānaṃ gaṇanājīvānaṃ dissati anupubbas
 | bho gotama, | noun | masc.voc.sg | master Gotama | |
 | gaṇakānaṃ | noun | masc.dat.pl | for accountants | √gaṇ･8 \*e (calculate, group)+ aka |
 | gaṇanājīvānaṃ | adj | masc.dat.pl | who make a living by counting; whose livelihood is counting | tatiyā tappurisa |
-| \#gaṇanena | noun | nt.instr.sg. | counting | √gaṇ･8 \*e (calculate, group)+ana |
+| \#gaṇanena | noun | nt.instr.sg | counting | √gaṇ･8 \*e (calculate, group)+ana |
 | \#ājīvānaṃ | noun | masc.dat.pl | livelihood; living; subsistence | ā√jīv･1 a (live)+a+aṃ |
 | dissati | verb | pr.pass.3rd.sg | seems; appears, can be seen | |
 | anupubba-sikkhā | noun | fem.nom.sg | gradual training | |
@@ -216,7 +216,7 @@ satampi mayaṃ, bho gotama, gaṇāpema, bhiyyopi gaṇāpema.
 | satampi | sandhi | | one hundred also | |
 | \#satam | card | nt.nom.sg | one hundred | |
 | \#api | ind | | also; too | |
-| mayaṃ, | pn | 1st.nom.pl | we | |
+| mayaṃ, | pron | 1st.nom.pl | we | |
 | bho gotama, | noun | masc.voc.sg | master Gotama | |
 | gaṇāpema, | verb | pr.caus.1st.pl | we cause to count, calculate | |
 | bhiyyo’pi | sandhi | | greater than that too | |
@@ -229,7 +229,7 @@ sakkā nu kho, bho gotama, imasmimpi dhammavinaye evameva anupubbasikkhā anupub
 | Pāli | POS | Grammar | English | Construction |
 | --- | --- | --- | --- | --- |
 | sakkā | ind | adv | it is possible | |
-| nu kho, | ind | interr. | ? | |
+| nu kho, | ind | interr | ? | |
 | bho gotama, | noun | masc.voc.sg | master Gotama | |
 | imasmim’pi | sandhi | | in this too | |
 | \#imasmiṃ | pron | masc.loc.sg | in this | |
@@ -283,14 +283,14 @@ seyyathāpi, brāhmaṇa, dakkho assadammako bhaddaṃ assājānīyaṃ labhitv�
 | labhitvā | verb | abs | having got; having obtained; having attained. | |
 | paṭhamena-eva | ind | adv | just at the beginning, first of all | |
 | mukhādhāne | noun | nt.loc.sg | in (regard to) the bit [of a bridle] | sattamī tappurisa |
-| \#mukhe | noun | nt. loc.sg | in the mouth | |
+| \#mukhe | noun | nt.loc.sg | in the mouth | |
 | \#ādhāne | noun | nt.loc.sg | placing; putting; keeping; (comm) strongly | |
 | kāraṇaṃ | noun | masc.acc.sg | the action, task | |
 | kāreti, | verb | pr.caus.3rd.sg | causes to do, makes perform | √kar･7 \*e (do, make)+ \*e \> kāre (caus) |
 | atha | ind | | then; and also | |
 | uttariṃ | ind | adv | over; beyond; further; moreover; additional | |
 | kāraṇaṃ | noun | masc.acc.sg | the action, task | √kar･7 \*e (do, make)\> kāre (caus)+ aṇa+aṃ |
-| kāreti; | veerb | pr.caus.3rd.sg | causes to do, makes perform | √kar･7 \*e (do, make)\> kāre (caus)+ti |
+| kāreti; | verb | pr.caus.3rd.sg | causes to do, makes perform | √kar･7 \*e (do, make)\> kāre (caus)+ti |
 
 **Brahman, even a skilled trainer of horses, having got a horse of good breed first of all makes it perform the task with bridle, then makes it perform a further task.**
 
@@ -315,7 +315,7 @@ evameva kho, brāhmaṇa, tathāgato purisadammaṃ labhitvā paṭhamaṃ eva�
 | Pāli | POS | Grammar | English | Construction |
 | --- | --- | --- | --- | --- |
 | ‘ehi tvaṃ, | verb | imp.2nd.sg | come you! | |
-| \#ehi | verb | imp.2nd sg | come! | |
+| \#ehi | verb | imp.2nd.sg | come! | |
 | \#tvaṃ | pron | 2nd.nom.sg | you | |
 | bhikkhu, | noun | masc.voc.sg | monk! | |
 | sīlavā | noun | masc.nom.sg | virtuous; observing the moral practices | √sīl×1 a (conduct oneself)+ a + vant\>ā\>sīlavā |
@@ -425,7 +425,7 @@ yatvādhikaraṇamenaṃ cakkhundriyaṃ asaṃvutaṃ viharantaṃ abhijjhādom
 | akusalā | adj | masc.nom.pl | unskilful | |
 | dhammā | noun | masc.nom.pl | qualities | |
 | anvāssaveyyuṃ | verb | opt.3rd.pl | could attack, befall; overwhelm | anu\>anv + ā√su･1 a (flow) + a \> sava+eyyuṃ |
-| tassa | pn | masc.dat.sg | for that | |
+| tassa | pron | masc.dat.sg | for that | |
 | saṃvarāya | noun | masc.dat.sg | for restraint | |
 | paṭipajjāhi; | verb | imp.2nd.sg | you should practice | pati√pad･3 ya (go, step)+ ya \> (dy \> jj)\> pajja+āhi |
 
@@ -563,7 +563,7 @@ neva davāya na madāya na maṇḍanāya na vibhūsanāya, yāvadeva imassa kā
 | yāva’d’eva | sandhi | | just up to; as far as | |
 | \#yāva | ind | adv | up to; as far as | |
 | \#eva | ind | emph | just; only | |
-| imassa | pn | masc.gen.sg | of this | |
+| imassa | pron | masc.gen.sg | of this | |
 | kāyassa | noun | masc.gen.sg | of body | |
 | ṭhitiyā | noun | fem.dat.sg | for (the sake of) continuity; longevity; maintenance, keeping up | √ṭhā･1 a (stand)+ ti + iyā |
 | yāpanāya | noun | nt.dat.sg | for sustenance; nourishment; keeping up (lit: cause to keep going) | √yā･1 \*āpe (go)+ āpe \> yāpe (caus)+ ana + āya |
@@ -591,7 +591,7 @@ neva davāya na madāya na maṇḍanāya na vibhūsanāya, yāvadeva imassa kā
 | bhavissati | verb | fut.3rd.sg | it will be | |
 | anavajjatā ca | noun | fem.nom.sg | blamelessness; faultlessness and | |
 | phāsuvihāro cā’ti | sandhi | | “...and living in ease; comfortable mode of life” | |
-| phāsuvihāro | noun | masc. nom.sg | living in ease; comfortable mode of living | kammadhāraya |
+| phāsuvihāro | noun | masc.nom.sg | living in ease; comfortable mode of living | kammadhāraya |
 | \#phāsu | adj | masc. | easy; comfortable | |
 | \#vihāro | noun | masc.nom.sg | mode of living; way of life | vi+√har･1 a (live) \> hār + \*a+o |
 | ca | ind | conj | and | |
@@ -626,7 +626,7 @@ neva davāya na madāya na maṇḍanāya na vibhūsanāya, yāvadeva imassa kā
 | ‘ehi tvaṃ, | verb | imp.2nd.sg | come you! | |
 | jāgariyaṃ | noun | fem.acc.sg | keeping awake, watchfulness, vigilance | √jāgar･1 a (be awake, watchful)+ iya+aṃ |
 | anuyutto | pp | masc.nom.sg | devoted to; practicing, given to, applying [oneself] | anu√yuj･2 ṃa (yoke, join)+(j \> t)\> ta |
-| viharāhi, | verb | imp.2nd.sg. | dwell; remain | |
+| viharāhi, | verb | imp.2nd.sg | dwell; remain | |
 
 **Come, monk, dwell applying [yourself] to vigilance**
 
@@ -735,7 +735,7 @@ rattiyā pacchimaṃ yāmaṃ paccuṭṭhāya caṅkamena nisajjāya āvaraṇ�
 | samannāgato | adj | masc.nom.sg | endowed with; possessed of | saṃ + anu \> ann + ā +√gam･1 a (go)+(mt \> t)\> ta+o |
 | hohi, | verb | imp.2nd.sg | be | |
 | abhikkante | pp (as noun) | nt.loc.sg | in going forward | abhi√kam･1 a (go)(m \> n) +ta+e |
-| paṭikkante | pp. (as noun) | nt.loc.sg | in going back; returning (loc abs) | pati√kam･1 a (go)+ta+e |
+| paṭikkante | pp (as noun) | nt.loc.sg | in going back; returning (loc abs) | pati√kam･1 a (go)+ta+e |
 | sampajānakārī | adj | masc.nom.sg | [one who is] attentive; mindful (lit: making awareness) | dutiyā tappurisa |
 | \#sampajānaṃ | adj | masc.acc.sg | clearly aware; fully knowing | |
 | \#kārī | noun | masc.nom.sg | doer; maker | √kar･7 o (do, make)\> kār + \*ī |
@@ -887,7 +887,7 @@ so pacchābhattaṃ piṇḍapātapaṭikkanto nisīdati pallaṅkaṃ ābhujitv
 | \#pari | ind | prefix | around; completely | |
 | \#mukhaṃ | noun | nt.acc.sg | front foremost | |
 | satiṃ | noun | fem.acc.sg | mindfulness | √sar･1 a (remember)+ti+iṃ |
-| upaṭṭhapetvā | verb | abs. caus | having set up; having made sure is present (lit: having caused to stand near) | upa√ṭhā･1 \*āpe (stand)+ āpe \> ṭhāpe \> ṭhape (caus, irreg)+ tvā |
+| upaṭṭhapetvā | verb | abs.caus | having set up; having made sure is present (lit: having caused to stand near) | upa√ṭhā･1 \*āpe (stand)+ āpe \> ṭhāpe \> ṭhape (caus, irreg)+ tvā |
 
 **After returning from alms-round, after the meal, he sits down, having folded [his legs] in a cross-legged sitting position, with his body straight, with the intention of setting up mindfulness to the fore.**
 
@@ -1010,7 +1010,7 @@ so ime pañca nīvaraṇe pahāya cetaso upakkilese paññāya dubbalīkaraṇe,
 | pahāya | verb | ger | giving up; abandoning | |
 | cetaso | noun | masc.gen.sg | of the mind | |
 | upakkilese | noun | masc.acc.pl | impurities; defilements | upa+√kilis･3 ya (be dirty, be molested)\> kiles + \*a+e |
-| paññāya | noun | fen.gen.sg | of wisdom | pa√ñā･5 nā (know)+ya |
+| paññāya | noun | fem.gen.sg | of wisdom | pa√ñā･5 nā (know)+ya |
 | dubbalīkaraṇe | adj | masc.acc.pl | which weaken (lit: weak making) | |
 | vivicceva | sandhi | | just secluding oneself (from) | |
 | \#vivicca | verb | ger | separating (from) | vi√vic･1 a (separate)+ya(y \> c) |
@@ -1202,7 +1202,7 @@ ye kho te, brāhmaṇa, bhikkhū sekkhā apattamānasā anuttaraṃ yogakkhema�
 | yogakkhemaṃ | noun | masc.acc.sg | spiritual success; enlightenment (lit: rest from the yoke) | pañcamī tappurisa |
 | \#yogasmā | noun | masc.abl.sg | from the yoke; bond | √yuj･2 \*e (yoke, join)+ \*e \> yoje (caus)+a+asmā |
 | \#khemaṃ | noun | masc.acc.sg | rest; safety | √khi×1 a (live, abide peacefully) \> khe + \*ma |
-| patthayamānā | prp | masc.nom.pl.medium | wishing (for themselves); aspiring (for themselves) | pa√atth･8 \*aya (wish for)+ aya \> atthaya+ māna+ā |
+| patthayamānā | prp | masc.nom.pl (medium) | wishing (for themselves); aspiring (for themselves) | pa√atth･8 \*aya (wish for)+ aya \> atthaya+ māna+ā |
 | viharanti | verb | pr.3rd.pl | dwell; abide; remain | |
 | tesu | pron | masc.loc.pl | in (regard to) them | |
 | me | pron | 1st.gen.sg | my | |
@@ -1286,7 +1286,7 @@ evaṃ vutte, gaṇakamoggallāno brāhmaṇo bhagavantaṃ etadavoca —
 | --- | --- | --- | --- | --- |
 | kiṃ nu kho | idiom | | how indeed!; why on earth!; which is it then | |
 | kiṃ | ind | interr | how; what | |
-| nu | ind | interr. part. | ? | |
+| nu | ind | interr (particle) | ? | |
 | kho | ind | emph | indeed; surely | |
 | bhoto | noun | masc.gen.sg | of Master | |
 | gotamassa | noun | masc.gen.sg | of Gotama | |
@@ -1340,7 +1340,7 @@ evaṃ vutte, gaṇakamoggallāno brāhmaṇo bhagavantaṃ etadavoca —
 | --- | --- | --- | --- | --- |
 | ko nu kho, | idiom | | who; what indeed | |
 | ko | pron | masc.nom.sg | who; what | |
-| nu | ind | interr. part. | ? | |
+| nu | ind | interr (particle) | ? | |
 | kho | ind | emph | indeed | |
 | bho gotama, | noun | masc.voc.sg | master Gotama | |
 | hetu | noun | masc.nom.sg | the cause; the reason | |
@@ -1427,7 +1427,7 @@ yathā te khameyya tathā naṃ byākareyyāsi. taṃ kiṃ maññasi, brāhma�
 | \#gāmissa | adj | masc.gen.sg | (in) going to | |
 | maggassā”ti | sandhi | | “...of the road” | |
 | \#maggassa | noun | masc.gen.sg | of the way; the road | |
-| \#iti | ind | quotation | “” | |
+| \#iti | ind | quotation mark | “” | |
 
 **You should answer it as you choose (lit: as it would be acceptable to you). Are you competent in (i.e. familiar with) the way to Rajagaha?”**
 
@@ -1444,7 +1444,7 @@ yathā te khameyya tathā naṃ byākareyyāsi. taṃ kiṃ maññasi, brāhma�
 | \#gāmissa | adj | masc.gen.sg | (in) going to | |
 | maggassā”ti | sandhi | | “... of the road” | |
 | \#maggassa | noun | masc.gen.sg | of the road | |
-| \#iti | ind | quotation | “” | |
+| \#iti | ind | quotation mark | “” | |
 
 **“Yes, sir, I am competent in (i.e. familiar with) the road to Rājagaha.”**
 
@@ -1487,7 +1487,7 @@ so taṃ upasaṅkamitvā evaṃ vadeyya — ‘icchāmahaṃ, bhante, rājagaha
 | maggaṃ | noun | masc.acc.sg | the road | |
 | upadisā’ti | sandhi | | “...show” | |
 | \#upadisa | verb | imp.2nd.sg | show; point out | upa√dis･1 a (point out, explain)+ a \> disa |
-| \#iti | ind | quotation | “” | |
+| \#iti | ind | quotation mark | “” | |
 
 **Having approached you he would say, ‘show me the road to Rājagaha.’**
 
@@ -1558,13 +1558,13 @@ tena muhuttaṃ gaccha, tena muhuttaṃ gantvā dakkhissasi rājagahassa ārāma
 | \#vanānaṃ | noun | masc.gen.pl | of woods | |
 | \#rāmaṇeyyakaṃ | adj | masc.acc.sg | delightfulness; pleasentness | |
 | bhūmirāmaṇeyyakaṃ | adj | masc.acc.sg | delighfulness of a place; lovlineness of an area | chaṭṭhī tappurisa |
-| \#bhūmīnaṃ | noun | fem.gen.pl. | of regions; areas | √bhū･1 a (be, become)+mi |
+| \#bhūmīnaṃ | noun | fem.gen.pl | of regions; areas | √bhū･1 a (be, become)+mi |
 | \#rāmaṇeyyakaṃ | adj | masc.acc.sg | delighfulness of a place; lovlineness of an area | |
 | pokkharaṇīrāmaṇeyyakan’ti | sandhi | | “.... delighfulness of a lotus pond; lovlineness of a lotus pool ” | |
 | \#pokkharaṇīrāmaṇeyyakaṃ | adj | masc.acc.sg | delightful as a lotus pond | chaṭṭhī tappurisa |
 | \#\#pokkharaṇīnaṃ | noun | fem. | of lotus ponds | |
 | \#\#rāmaṇeyyakaṃ | adj | masc.acc.sg | delightful; pleasing | |
-| \#iti | ind | quotation | “” | |
+| \#iti | ind | quotation mark | “” | |
 
 **Go by that [road] for a while [and] you will see Rājagaha, pleasant as a park, delightful as a wood, a pleasant region, delightful as a lotus pond.”**
 
@@ -1626,7 +1626,7 @@ ko nu kho, brāhmaṇa, hetu ko paccayo yaṃ tiṭṭhateva rājagahaṃ, tiṭ
 | Pāli | POS | Grammar | English | Construction |
 | --- | --- | --- | --- | --- |
 | ko | pron | masc.nom.sg | what | |
-| nu | ind | interr. part. | ? | |
+| nu | ind | interr (particle) | ? | |
 | kho | ind | emph | indeed | |
 | brāhmaṇa | noun | masc.voc.sg | brahman | |
 | hetu | noun | masc.nom.sg | reason | |
@@ -1660,7 +1660,7 @@ ko nu kho, brāhmaṇa, hetu ko paccayo yaṃ tiṭṭhateva rājagahaṃ, tiṭ
 | rājagahaṃ | noun | masc.acc.sg | Rājagaha | |
 | gaccheyyā”ti | sandhi | | “...would go” | |
 | \#gaccheyya | verb | opt.3rd.sg | would go | |
-| \#iti | ind | quotation | “” | |
+| \#iti | ind | quotation mark | “” | |
 
 **“Brahman, what indeed is the reason, what is the cause that since Rājagaha indeed exists and the road going to Rājagaha exists, and you, as encourager, exists, and yet thus being advised, thus being instructed by you, one man, having taken the wrong road, would go facing westward [and] one would go safely to Rājagaha?”**
 
@@ -1668,7 +1668,7 @@ ko nu kho, brāhmaṇa, hetu ko paccayo yaṃ tiṭṭhateva rājagahaṃ, tiṭ
 
 | Pāli | POS | Grammar | English | Construction |
 | --- | --- | --- | --- | --- |
-| ettha | ind. | adv. | here, in this regard | |
+| ettha | ind | adv | here, in this regard | |
 | kyāhaṃ | sandhi | | what I | |
 | \#kiṃ | pron | nt.nom.sg | what | |
 | \#ahaṃ | pron | 1st.nom.sg | I | |
@@ -1680,7 +1680,7 @@ ko nu kho, brāhmaṇa, hetu ko paccayo yaṃ tiṭṭhateva rājagahaṃ, tiṭ
 | \#\#akkhāyī | adj | masc.nom.sg | declaring; telling | ā + √khā + ī] |
 | \#ahaṃ | pron | 1st.nom.sg | I | |
 | bho gotama | noun | masc.voc.sg | master Gotama | |
-| iti | ind | quotation | “” | |
+| iti | ind | quotation mark | “” | |
 
 **“What [can] I do here, master Gotama? I am [only] the [one who] shows the way, master Gotama.”**
 
@@ -1953,7 +1953,7 @@ evaṃ vutte, gaṇakamoggallāno brāhmaṇo bhagavantaṃ etadavoca —
 | ovādo | noun | masc.nom.sg | instruction | |
 | paramajjadhammesu | sandhi | | highest among the teachings of today; supreme among the current doctrines | |
 | \#parama | adj | masc. | highest | |
-| \#ajja | insd | adv | today | |
+| \#ajja | ind | adv | today | |
 | \#dhammesu | noun | masc.loc.pl | among the teachings; doctrines | |
 
 **Just as the fragrant powder from black sandalwood root is said to be the best of fragrant roots, and red sandalwood is said to be the best of fragrant heartwoods, and jasmine is said to be the best of floral scents, in the same way, the instruction of master Gotama is supreme among the current doctrines.**
@@ -2050,7 +2050,7 @@ esāhaṃ bhavantaṃ gotamaṃ saraṇaṃ gacchāmi dhammañca bhikkhusaṅgha
 | saraṇaṃ | noun | nt.acc.sg | for refuge | |
 | gatan”t | sandhi | | “...has gone” | |
 | \#gataṃ | pp | masc.acc.sg | has gone | √gam + ta |
-| \#iti | ind | quotation | “” | |
+| \#iti | ind | quotation mark | “” | |
 
 **“I go for refuge to Master Gotama, and to the Teaching, and to the community of monks. Let Master Gotama remember me [as] a lay disciple [who] has gone [to him] for refuge from today onwards until death.”**
 

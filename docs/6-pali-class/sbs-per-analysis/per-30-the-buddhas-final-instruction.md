@@ -4,7 +4,7 @@
 
 Buddha-pacchima-ovāda
 
-[DN 16.36](https://s.dhamma.gift/dn/dn16/index.html#dn16.36)
+[DN 16.36](https://s.dhamma.gift/dn/dn16/index.html#16.36)
 siyā kho tumhākaṃ evam'assa
 
 | Pāli | POS | Grammar | English |
@@ -49,12 +49,12 @@ yo vo mayā dhammo ca vinayo ca desito paññatto so vo mam'accayena satthā
 | so | pron | masc.nom.sg | that |
 | vo | pron | 2.dat.pl | for you all |
 | mama- | pron | 1.gen.sg | of me, my |
-| accayena | ind | after the passing (of), after the lapse (of) | lit. with gone past |
+| accayena | ind | adv | after the passing (of), after the lapse (of), lit. with gone past |
 | satthā | noun | masc.nom.sg | master, teacher |
 
 **Ānanda, whatever Teaching and Discipline was explained and formulated by me to you, that will be a teacher for you after my passing away.**
 
-[DN 16.21](https://s.dhamma.gift/dn/dn16/index.html#dn16.21)
+[DN 16.21](https://s.dhamma.gift/dn/dn16/index.html#16.21)
 handa dāni bhikkhave āmantayāmi vo
 vayadhammā saṅkhārā
 appamādena sampādetha

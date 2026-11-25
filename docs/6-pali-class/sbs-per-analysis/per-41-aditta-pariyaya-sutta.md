@@ -49,7 +49,7 @@ cakkhuṃ bhikkhave ādittaṃ, rūpā ādittā, cakkhuviññāṇaṃ āditta�
 | rūpā | noun | nt.nom.pl | objects of the eye, shapes, sights |
 | cakkhuviññāṇaṃ | noun | nt.nom.sg | eye consciousness |
 | cakkhusamphasso | noun | masc.nom.sg | contact with the eye |
-| yampidaṃ | idioṃ | | whatever indeed this |
+| yampidaṃ | idiom | | whatever indeed this |
 | cakkhusamphassa- | noun | | contact with the eye |
 | paccayā | noun | masc.abl.sg | from cause (for), supporting condition (for) precondition (for), prerequisite (for), requirement (for) |
 | uppajjati | verb | pr.3.sg | appears, arises, takes place |
@@ -60,7 +60,7 @@ cakkhuṃ bhikkhave ādittaṃ, rūpā ādittā, cakkhuviññāṇaṃ āditta�
 | vā | ind | | or |
 | adukkhamasukhaṃ | adj | nt.nom.sg | neutral, neither unpleasant nor pleasant, neither comfortable nor uncomfortable |
 | vā | ind | | or |
-| tam'pi | idioṃ | that too, he too, even that, just that, that very | thing |
+| tam'pi | idiom | | that too, he too, even that, just that, that very thing |
 | ādittaṃ | adj | nt.nom.sg | blazing, burning, on fire |
 
 **Eye is burning, shapes are burning, eye consciousness is burning, contact with the eye is burning, whatever arises from contact with the eye as condition, what felt pleasant, unpleasant or neither unpleasant nor pleasant – that too are burning.**
@@ -174,7 +174,7 @@ evaṃ passaṃ, bhikkhave, sutavā ariyasāvako cakkhusmim'pi nibbindati, rūpe
 | rūpesu'pi | noun | nt.loc.pl | and in matter, material forms |
 | cakkhuviññāṇe'pi | noun | nt.loc.sg | and in eye consciousness |
 | cakkhusamphasse'pi | noun | masc.loc.sg | and in contact with the eye |
-| yampidaṃ | idioṃ | | whatever indeed this |
+| yampidaṃ | idiom | | whatever indeed this |
 | cakkhusamphassa- | noun | | contact with the eye |
 | paccayā | noun | masc.abl.sg | from cause (for), supporting condition (for) precondition (for), prerequisite (for), requirement (for) |
 | uppajjati | verb | pr.3.sg | appears, arises, takes place |
@@ -217,7 +217,7 @@ nibbindaṃ virajjati, virāgā vimuccati, vimuttasmiṃ vimuttam' iti ñāṇa�
 | nibbindaṃ | prp | masc.nom.sg | being disenchanted, being disinterested being disillusioned, losing interest |
 | virajjati | verb | pr.3.sg | becomes detached, loses interest, becomes dispassionate, gets bored |
 | virāgā | noun | abl.sg | form fading of desire; dispassion; detachment; indifference |
-| vimuccati | v.pass | pr.3.sg | is released, becomes free |
+| vimuccati | verb | pr.pass.3.sg | is released, becomes free |
 | vimuttasmiṃ | pp | masc.loc.sg | when freed, liberated, emancipated |
 | vimuttaṃ- | pp | nt.nom.sg | freed, liberated, emancipated |
 | iti | ind | | this is |

@@ -32,7 +32,7 @@ visaṅkhāra-gataṃ cittaṃ – taṇhānaṃ khayam-ajjhagā
 | gaha-kāraka | noun | masc.voc.sg | house builder, mason, carpenter |
 | diṭṭho' | pp | masc.nom.sg | seen, found |
 | asi | verb | pr.2.sg | you are |
-| puna | ind | adv. | again, once more |
+| puna | ind | adv | again, once more |
 | gehaṃ | noun | masc.acc.sg | house, dwelling |
 | na | ind | | not |
 | kāhasi | verb | fut.2.sg | you will make, you will build |
@@ -47,7 +47,7 @@ visaṅkhāra-gataṃ cittaṃ – taṇhānaṃ khayam-ajjhagā
 | cittaṃ | noun | nt.nom.sg | mind |
 | taṇhānaṃ | noun | fem.gen.pl | of cravings, wanting, desires, lit. thirst |
 | khayam- | noun | masc.acc.sg | exhaustion (of), extinction (of), depletion (of) annihilation (of), destruction (of) |
-| ajjhagā | verb | imper.3.sg | got, obtained, achieved, experienced |
+| ajjhagā | verb | imperf.3.sg | got, obtained, achieved, experienced |
 
 **House builder, you are seen! You will not build the house again! All your rafters are broken, the ridgepole is destroyed. Mind has gone into an unconditioned state and achieved the exhaustion of cravings.**
 

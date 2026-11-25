@@ -11,7 +11,7 @@ handa mayaṃ ratanattaya-paṇāma-gāthāyo ceva saṃvegaparikittana-pāṭha
 | ratanattaya- | noun | nt. | the triad of gems, triple gem (the Buddha, the Dhamma & the Saṅgha) |
 | paṇāma- | noun | masc. | salutation; bending; adoration; bowing down |
 | gāthāyo | noun | fem.acc.pl | verses, poems, stanzas, lit. singing style |
-| ceva | idioṃ | | and even, as well as |
+| ceva | idiom | | and even, as well as |
 | saṃvega- | noun | masc. | dismay, fear, anxiety, dread, shock, feeling of urgency |
 | parikittana- | noun | | highly praising; (or) expounding; proclaiming, lit: praising all around |
 | pāṭhaṃ | noun | masc.acc.sg | reading, text, passage; lit: utterance |
@@ -175,7 +175,7 @@ vandāmi saṅghaṃ aham-ādarena taṃ
 | ekanta- | adj | | absolute, total, perfect, complete<br>(or)<br>only; merely; just |
 | abhipūjaneyyakaṃ | adj | nt.acc.sg | to be highly worshiped, strongly venerated |
 | vatthu-ttayaṃ | noun | masc.acc.sg | Triple Gem (the Buddha, the Dhamma and the Saṅgha); lit. three things |
-| vandayatā | pp | masc.instr.sg. | by respected; revered; honoured |
+| vandayatā | prp | masc.ins.sg | by respected; revered; honoured |
 
 **by venerating thus this perfect Triple Gem, which should be strongly venerated
 (or)
@@ -255,7 +255,7 @@ jātipi dukkhā, jarāpi dukkhā, maraṇampi dukkhaṃ, soka-parideva-dukkha-do
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
-| jāti | noun | f.n.sg | birth, rebirth, conception |
+| jāti | noun | fem.nom.sg | birth, rebirth, conception |
 | pi | ind | | also, and also, even so |
 | dukkhā | adj | fem.nom.sg | uncomfortable, painful, unpleasant, causing misery |
 | jarā | noun | fem.nom.sg | old age, growing old, decay, ageing |
@@ -266,7 +266,7 @@ jātipi dukkhā, jarāpi dukkhā, maraṇampi dukkhaṃ, soka-parideva-dukkha-do
 | dukkhaṃ | adj | nt.nom.sg | uncomfortable, painful, unpleasant; unsatisfactory |
 | soka- | noun | | grief, sorrow, sadness |
 | parideva- | noun | | mourning, lament, wail, cry |
-| dukkha- | noun | discomfort, suffering, pain, unease | something unsatisfactory, problem, trouble |
+| dukkha- | noun | | discomfort, suffering, pain, unease, something unsatisfactory, problem, trouble |
 | domanassa- | noun | | (mental) suffering, distress, dissatisfaction |
 | upāyāsā | noun | masc.nom.pl | irritation, mental disturbance, mental affliction |
 | pi | ind | | also, and also, even so |
@@ -298,7 +298,7 @@ yampicchaṃ na labhati tampi dukkhaṃ
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
-| yam-(p)-icchaṃ | m.ac.s | | what one is desiring |
+| yam-(p)-icchaṃ | sandhi | masc.acc.sg | what one is desiring |
 | \>yaṃ | pron | masc.acc.sg | which, that which, who, one who |
 | \>icchaṃ | prp | masc.acc.sg | wishing for, desiring, wanting |
 | na | ind | | not |
@@ -326,15 +326,15 @@ seyyathīdaṃ rūpūpādānakkhandho vedanūpādānakkhandho saññūpādānakk
 | --- | --- | --- | --- |
 | seyyathidaṃ | ind | adv | i.e., as follows, lit. (like) that like this |
 | rūpa- | | | form, matter, material thing, materiality |
-| upādānakkhandho | m.n.s | | aggregate of clinging |
+| upādānakkhandho | noun | masc.nom.sg | aggregate of clinging |
 | vedan- | | | experience, feeling, sensation |
-| upādānakkhandho | m.n.s | | aggregate of clinging |
+| upādānakkhandho | noun | masc.nom.sg | aggregate of clinging |
 | saññā- | | | perception, conception, recognition |
-| upādānakkhandho | m.n.s | | aggregate of clinging |
+| upādānakkhandho | noun | masc.nom.sg | aggregate of clinging |
 | saṅkhāra- | | | intention, volitional formation |
-| upādānakkhandho | m.n.s | | aggregate of clinging |
+| upādānakkhandho | noun | masc.nom.sg | aggregate of clinging |
 | viññāṇa- | | | consciousness, awareness, sentience, knowing |
-| upādānakkhandho | m.n.s | | aggregate of clinging |
+| upādānakkhandho | noun | masc.nom.sg | aggregate of clinging |
 
 **they are: form aggregate of clinging, feeling aggregate of clinging, perception aggregate of clinging, volitional formation aggregate of clinging, consciousness aggregate of clinging.**
 
@@ -458,7 +458,7 @@ appevanāmimassa kevalassa dukkhakkhandhassa antakiriyā paññāyethā'ti
 | kevalassa | adj | masc.gen.sg | of whole, total |
 | dukkhakkhandhassa | noun | masc.gen.sg | of heap of suffering, mass of suffering |
 | antakiriyā | noun | fem.nom.sg | relief, making an end, ending |
-| paññāyethā'ti | verb | opt.ref.3.sg | it could be clearly known, it would be evident |
+| paññāyethā'ti | verb | opt.refl.3.sg | it could be clearly known, it would be evident |
 
 **it would be good if an ending of this whole mass of suffering would be evident**
 

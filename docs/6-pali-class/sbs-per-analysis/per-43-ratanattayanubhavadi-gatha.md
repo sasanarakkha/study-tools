@@ -16,7 +16,7 @@ ratanattay'ānubhāvena ratanattaya-tejasā, dukkha-roga-bhayā-verā sokā satt
 | ānubhāvena | noun | masc.ins.sg | by splendor, majesty, magnificence, pomp |
 | ratanattaya- | noun | | three jewels, triple gem, three treasures |
 | tejasā | noun | masc.ins.sg | by radiance, glory, splendor, power |
-| dukkha- | noun | discomfort, suffering, pain, unease, something | unsatisfactory, problem, trouble |
+| dukkha- | noun | | discomfort, suffering, pain, unease, something unsatisfactory, problem, trouble |
 | roga- | noun | | disease, illness |
 | bhayā- | noun | nt.nom.pl | fear, fright, terror, dismay |
 | verā | noun | masc.nom.pl | hatred, ill-will, animosity |

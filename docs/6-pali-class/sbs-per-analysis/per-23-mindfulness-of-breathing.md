@@ -82,7 +82,7 @@ idha, bhikkhave, bhikkhu araññagato vā rukkhamūlagato vā suññāgāragato 
 | paṇidhāya | verb | ger | guiding, directing, determining |
 | parimukhaṃ | ind | adv | as first priority, to the fore, in front of |
 | satiṃ | noun | fem.acc.sg | mindfulness, presence, awareness |
-| upaṭṭhapetvā | v.caus | abs | having caused to attend, having set up having made sure is present |
+| upaṭṭhapetvā | verb | abs.caus | having caused to attend, having set up having made sure is present |
 
 **Here monk, having gone to the forest, to the root of a tree, or to an empty dwelling, sits down, having folded cross-legged sitting position, directing body erectly and having set up mindfulness in front of hiṃ**
 
@@ -170,7 +170,7 @@ passambhayaṃ kāyasaṅkhāraṃ assasissāmī'ti sikkhati, passambhayaṃ kā
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
-| passambhayaṃ | prp.caus | masc.nom.sg | calming, stilling, settling |
+| passambhayaṃ | prp | masc.nom.sg (caus) | calming, stilling, settling |
 | kāya- | noun | masc | body |
 | saṅkhāraṃ | noun | masc.acc.sg | condition, construction, formation intention |
 | assasissāmī'ti | verb | fut.3.sg | I will breathe in; inhale |
@@ -180,7 +180,7 @@ passambhayaṃ kāyasaṅkhāraṃ assasissāmī'ti sikkhati, passambhayaṃ kā
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
-| passambhayaṃ | prp.caus | masc.nom.sg | calming, stilling, settling |
+| passambhayaṃ | prp | masc.nom.sg (caus) | calming, stilling, settling |
 | kāya- | noun | masc | body |
 | saṅkhāraṃ | noun | masc.acc.sg | condition, construction, formation intention |
 | passasissāmī'ti | verb | fut.3.sg | I will breathe out |

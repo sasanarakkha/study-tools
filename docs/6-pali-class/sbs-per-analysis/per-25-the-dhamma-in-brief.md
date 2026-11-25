@@ -50,7 +50,7 @@ sādhu me, bhante, bhagavā saṃkhittena dhammaṃ desetu, yamahaṃ bhagavato 
 | appamattā | adj | fem.nom.sg | vigilant; careful; alert |
 | ātāpinī | adj | fem.nom.sg | ardent; strenuous, active |
 | pahitattā | adj | fem.nom.sg | resolute, with intention |
-| vihareyyaṃ- | verb | opt.ref.1.sg | I could stay, I might dwell |
+| vihareyyaṃ- | verb | opt.refl.1.sg | I could stay, I might dwell |
 | iti | ind | | ” |
 
 **Venerable Sir, It would be good if the Blessed One would teach me the Dhamma in brief, whatever having heard the Teaching of the Blessed One, I might dwell alone, secluded, vigilant, ardent and resolute**
@@ -63,7 +63,7 @@ ye ca kho tvaṃ, gotamī, dhamme jāneyyāsi
 | ca | ind | | but, and |
 | kho | ind | | indeed, definitely |
 | tvaṃ | pron | 2.nom.sg | you |
-| gotamī | noun | fem.v.sg | Gotami |
+| gotamī | noun | fem.voc.sg | Gotami |
 | dhamme | noun | masc.acc.pl | qualities |
 | jāneyyāsi | verb | opt.2.sg | you might know, find |
 

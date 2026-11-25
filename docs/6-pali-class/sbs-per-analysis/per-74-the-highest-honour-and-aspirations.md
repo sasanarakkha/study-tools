@@ -43,7 +43,7 @@ iminā puñña-kammena mā me bāla-samāgamo. sataṃ samāgamo hotu, yāva nib
 | puñña- | noun | | merit; righteousness |
 | kammena | noun | nt.ins.sg | by action, deed |
 | mā | ind | | don't, may not |
-| me | pron | 1.g.sg | to me, for me |
+| me | pron | 1.gen.sg | to me, for me |
 | bāla- | adj | | ignorant; foolish |
 | samāgamo | noun | masc.nom.sg | assembly, meeting |
 
@@ -60,7 +60,7 @@ iminā puñña-kammena mā me bāla-samāgamo. sataṃ samāgamo hotu, yāva nib
 
 **may I have a assembly with virtuous people, up to reaching freedom from desire.**
 
-[DN 16.27](https://s.dhamma.gift/dn/dn16/index.html#dn16.27)
+[DN 16.27](https://s.dhamma.gift/dn/dn16/index.html#16.27)
 yo kho bhikkhu vā bhikkhunī vā upāsako vā upāsikā vā dhamm'ānudhamma-ppaṭipanno viharati sāmīcippaṭipanno anudhammacārī,
 
 | Pāli | POS | Grammar | English |

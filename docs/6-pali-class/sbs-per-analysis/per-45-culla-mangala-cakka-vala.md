@@ -83,7 +83,7 @@ dukkha-roga-bhayā verā sokā sattu c'upaddavā anekā antarāyā pi vinassantu
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
-| dukkha- | noun | discomfort, suffering, pain, unease, something | unsatisfactory, problem, trouble |
+| dukkha- | noun | | discomfort, suffering, pain, unease, something unsatisfactory, problem, trouble |
 | roga- | noun | | disease, illness |
 | bhayā- | noun | nt.nom.pl | fear, fright, terror, dismay |
 | verā | noun | masc.nom.pl | hatred, ill-will |

@@ -50,7 +50,7 @@ jayanto bodhiyā mūle, sakyānaṃ nandi-vaḍḍhano. evaṃ tvaṃ vijayo hoh
 | tvaṃ | pron | 2.nom.sg | you |
 | vijayo | adj | masc.nom.sg | victorious; conquering, mastering; surpassing |
 | hohi | verb | pr.2.sg | may you be |
-| jayassu | verbimp.reflx.2.s | | may you win, attain |
+| jayassu | verb | imp.refl.2.sg | may you win, attain |
 | jaya- | noun | | victory, conquest, winning |
 | maṅgale | noun | nt.acc.pl | what is auspicious, blessings, good omens, prosperities |
 

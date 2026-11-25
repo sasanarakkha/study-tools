@@ -12,7 +12,7 @@ dve'me bhikkhave antā pabbajitena na sevitabbā
 | dve- | adj | masc.nom.pl | two (2) |
 | ime | pron | masc.nom.pl | these |
 | antā | noun | masc.nom.pl | ends, sides, extremes |
-| pabbajitena | masc | masc.ins.sg | by monk, one who has gone forth |
+| pabbajitena | noun | masc.ins.sg | by monk, one who has gone forth |
 | na | ind | | not |
 | sevitabbā | pp | masc.nom.pl | should be associated with, affiliated, pursued with |
 
@@ -133,7 +133,7 @@ jātipi dukkhā, jarāpi dukkhā, byādhipi dukkho, maraṇampi dukkhaṃ, soka-
 | dukkhaṃ | adj | nt.nom.sg | uncomfortable, painful, unpleasant; unsatisfactory |
 | soka- | noun | | grief, sorrow, sadness |
 | parideva- | noun | | mourning, lament, wail, cry |
-| dukkha- | noun | discomfort, suffering, pain, unease | something unsatisfactory, problem, trouble |
+| dukkha- | noun | | discomfort, suffering, pain, unease, something unsatisfactory, problem, trouble |
 | domanassa- | noun | | (mental) suffering, distress, dissatisfaction |
 | upāyāsā | noun | masc.nom.pl | irritation, mental disturbance, mental affliction |
 | pi | ind | | also, and also, even so |
@@ -165,7 +165,7 @@ yampicchaṃ na labhati tampi dukkhaṃ
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
-| yam-(p)-icchaṃ | sandhi | m.acc.sg | what (one) is desiring |
+| yam-(p)-icchaṃ | sandhi | masc.acc.sg | what (one) is desiring |
 | \>yaṃ | pron | masc.acc.sg | which, that which, who, one who |
 | \>icchaṃ | adj | masc.acc.sg | wishing for, desiring, wanting |
 | na | ind | neg | not |
@@ -245,7 +245,7 @@ idaṃ dukkhaṃ ariya-saccan-ti me bhikkhave pubbe ananussutesu dhammesu cakkhu
 | dukkhaṃ | | noun | nt.ac.s discomfort, suffering, pain, unease, something unsatisfactory, problem, trouble |
 | ariyasaccaṃ'ti | noun | nt.nom.sg | truth of the Buddha, noble truth |
 | me | | pron | 1.dat.s to me, for me |
-| pubbe | ind | from loc.sg | before, previously, formerly, in the past |
+| pubbe | ind | adv (from loc.sg) | before, previously, formerly, in the past |
 | ananussutesu | adj | masc.loc.pl | with regard to not heard |
 | dhammesu | noun | masc.loc.pl | with regard to things |
 | cakkhuṃ | noun | nt.nom.sg | seeing, power of seeing; vision |
@@ -283,7 +283,7 @@ taṃ kho pan'idaṃ dukkhaṃ ariya-saccaṃ pariññātan-ti
 | kho | ind | | indeed, surely, certainly, truly |
 | pana- | ind | | moreover, and now, but |
 | idaṃ | pron | nt.nom.sg | this |
-| dukkhaṃ | noun | nt.acc.sg. | discomfort, suffering, pain, unease, something unsatisfactory, problem, trouble |
+| dukkhaṃ | noun | nt.acc.sg | discomfort, suffering, pain, unease, something unsatisfactory, problem, trouble |
 | ariya-saccaṃ | noun | nt.nom.sg | truth of the Buddha, noble truth |
 | pariññātan'ti | pp | nt.nom.sg | completely comprehended, fully understood |
 
@@ -388,7 +388,7 @@ n'eva tāvāhaṃ bhikkhave sadevake loke samārake sabrahmake sassamaṇa-brāh
 | anuttaraṃ | adj | fem.acc.sg | highest (of), unsurpassed (by), incomparable (to) superior (to) |
 | sammā-sambodhiṃ | noun | fem.acc.sg | perfect awakening |
 | abhisambuddho'ti | pp | masc.nom.sg | completely realised, discovered, lit. woken up to |
-| paccaññāsiṃ | verbaor.1.s | | I admitted, I claimed |
+| paccaññāsiṃ | verb | aor.1.sg | I admitted, I claimed |
 
 **That long, I did not claim that I perfectly understood the unsurpassed perfect awakening, in this world with devas, Māras and Brahmas, among the population with its priests and renunciants, kings and commoners**
 

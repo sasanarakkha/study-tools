@@ -43,7 +43,7 @@ tam'mayaṃ bhagavantaṃ sadhammaṃ sasaṅghaṃ
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
 | taṃ- | pron | masc.acc.sg | that |
-| mayaṃ | pron | 1.nom. | we |
+| mayaṃ | pron | 1.nom.pl | we |
 | bhagavantaṃ | noun | masc.acc.sg | the Blessed One |
 | sa- | pron | | one's own, his own OR with |
 | dhammaṃ | noun | masc.acc.sg | the Teaching |
@@ -123,7 +123,7 @@ arahaṃ sammāsambuddho bhagavā
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
 | arahaṃ | noun | masc.nom.sg | enlightened being, 4th stage of the path, lit. worthy one |
-| sammā- | ind | adv. | completely, thoroughly, fully, totally perfectly, rightly, correctly |
+| sammā- | ind | adv | completely, thoroughly, fully, totally perfectly, rightly, correctly |
 | sambuddho | noun | masc.nom.sg | awakened one, Buddha, who is wide awake |
 | bhagavā | noun | masc.nom.sg | Sublime One, Blessed One, Fortunate One, the Buddha |
 

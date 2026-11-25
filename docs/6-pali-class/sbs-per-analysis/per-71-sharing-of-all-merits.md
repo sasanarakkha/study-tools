@@ -19,7 +19,7 @@ puññass'idāni katassa yān'aññāni katāni me, tesañ'ca bhāgino hontu sat
 | katāni | pp | nt.nom.pl | done |
 | me | pron | 1.ins.sg | by me |
 | tesañ'ca | pron | masc.gen.pl | of them, to them, to those |
-| bhāgino | noun | masc.nom.p | shareholder, who shares (in), who partakes (in) |
+| bhāgino | noun | masc.nom.pl | shareholder, who shares (in), who partakes (in) |
 | hontu | verb | imp.3.pl | may they be |
 | satta- | noun | | living being |
 | ananta- | adj | | infinite, endless, boundless, without limit |
@@ -97,7 +97,7 @@ khemappadañ'ca pappontu tesāsā sijjhataṃ subhā
 | mayā | pron | 1.ins.sg | by me |
 | dinnānaṃ- | pp | nt.dat.pl | to given, offered |
 | puññānaṃ | noun | nt.dat.pl | to merits, good deeds, lit. (mental) purity |
-| anumodana- | noun | rejoicing, satisfaction, thanks, appreciation | blessing, thanksgiving. |
+| anumodana- | noun | | rejoicing, satisfaction, thanks, appreciation, blessing, thanksgiving. |
 | hetunā | adj | masc.ins.sg | by reason, cause |
 | sabbe | adj | masc.nom.pl | all |
 | sattā | noun | masc.nom.pl | living beings |
@@ -109,7 +109,7 @@ khemappadañ'ca pappontu tesāsā sijjhataṃ subhā
 | khema- | adj | | well, safe, secure, at peace, at rest |
 | padañ'ca | noun | masc.acc.sg | and place, position, state |
 | pappontu | verb | imp.3.pl | may they obtain, attain, get, experience |
-| tesāsāṃ | ? | | |
+| tesāsāṃ | sandhi | | |
 | sijjhataṃ=sijjhanaṃ | noun | nt.acc.sg | happening; success. |
 | subhā | adj | nt.nom.pl | auspicious, lucky, pleasant |
 

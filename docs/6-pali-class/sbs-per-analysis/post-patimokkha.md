@@ -16,7 +16,7 @@ handa mayaṃ buddhassa bhagavato pubbabhaganamakāraṃ karomase
 | namakāraṃ | noun | nt.acc.sg | action of homage, act of veneration, homage- paying |
 | \>nama | noun | | homage, veneration |
 | \>kāraṃ | noun | nt.acc.sg | deed, action, service |
-| karomase | verb | ref.imp.1.pl | we should do, let us make, act, perform |
+| karomase | verb | imp.refl.1.pl | we should do, let us make, act, perform |
 
 **now let us make preliminary act of veneration to the Buddha, the Blessed One**
 

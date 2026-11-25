@@ -37,11 +37,10 @@ The second pass re-checked every location and count in the first version against
 
 ### Structural (highest priority)
 
-1. **MN 107 has no ID column** (5 columns against 6 everywhere else). It also uses `para N` markers, apostrophe sandhi (`ten’upasaṅkami`), and its own POS labels (`pn`, `ord`, `(pp as) adj`). — **re-check: undecided — owner decision: add an ID column to MN 107, or accept its 5-column layout. The `pn`/`ord`/apostrophe-sandhi drift is also an owner convention call.**
+1. **MN 107 has no ID column** (5 columns against 6 everywhere else). It also uses `para N` markers, apostrophe sandhi (`ten’upasaṅkami`), and its own POS labels (`pn`, `ord`, `(pp as) adj`). — **re-check: undecided — owner decision: add an ID column to MN 107, or accept its 5-column layout. The `pn`/`ord`/apostrophe-sandhi drift is also an owner convention call. — interim 2026-11-25 verify_key pass: MN 107 POS `pn` → `pron` at :132, :219, :428, :566 (verify_key vocabulary); the layout decision is still open**
 2. **The ID column is largely empty in many SN files.** Counting all filled rows:
    - Worst: `35-232` 430 of 531 rows without an ID, `35-247` 342 of 536, `22-82` 320 of 523, `35-241` 286 of 526, `35-70` 229 of 320, `22-59` 193 of 346. — **re-check: undecided — each missing ID must be looked up in DPD row by row; count not re-checked**
-   - Every SN 35 file is affected (between 48% and 81% of rows). — **re-check: undecided — same as 42 (sub-bullet of it); percentages not re-checked**
-   - Complete: `22-12`, `22-18`, `22-23`, `22-24`, `22-28`, `56-1`, `56-5`, `56-13`, `56-25`, `56-27`, `56-28`. The other SN 56 files miss at most 7 rows each. — **re-check: drop: not a defect, only context for 42 (lists the files that are complete)**
+   - Every SN 35 file is affected (between 48% and 81% of rows). — **re-check: undecided — same as the "Worst" sub-bullet above; percentages not re-checked**
 3. **Stub tables have no header row.** The first vocabulary word sits above the `| --- |` line, so it renders as the table header (e.g. `| 9320 | asaṅkhataṃ |` in SN 43). Affected tables: SN 43 (3), SN 45 (7), SN 46 (7), SN 47 (8), SN 12 (7). — **re-check: adjust: insert `| ID | Pāli | POS | Grammar | English | Construction |` followed by a `| --- | --- | --- | --- | --- | --- |` line above the FIRST vocabulary row of each stub table (e.g. above `maggasamyutta-samyutta-sn-45.md:35`), and delete the old `| --- |` separator line that sat below the first vocabulary row (SN 43/45/46/47/12); count not re-checked (7)**
 4. **`nidana-samyutta-sn-12.md` lines 818–862 have 7 columns** instead of 6 (45 rows). — **re-check: adjust: `nidana-samyutta-sn-12.md:818–845`: drop the 7th, empty cell from every row, so `| --- |` ×7 becomes ×6. Delete the all-empty rows 846–862 (they hold no data). (8)**
 5. **The example row leaked in as a table header** at `nidana-samyutta-sn-12.md:371` and `sn-35/35-232.md:662`. The second sits under a duplicate of the preceding translation. — **re-check: adjust: delete the leaked example header and separator at `nidana-samyutta-sn-12.md:371–372` and `sn-35/35-232.md:662–663`. The duplicate translation claimed for 35-232 is not visible at 640–663. (7)**
@@ -60,26 +59,24 @@ The second pass re-checked every location and count in the first version against
 - **Headings:** `SN 43.1` against `SN46.1`; title case is mixed (`Aniccasutta` / `tatiyāssādasutta`); "Bojjhaṅgasaṃyutta Saṃyutta" and "Maggasaṃyutta Saṃyutta" are redundant; `56-28` lacks the `---` after the full text. — **re-check: undecided — owner decision: heading style (`SN 43.1`/`SN46.1`, title case). Plain fixes: `# Maggasaṃyutta Saṃyutta` → `# Maggasaṃyutta` (same for Bojjhaṅga), and add `---` after the full text in 56-28.**
 - **Quotes:** curly quotes and apostrophes appear in MN 107, the SN 12, 43, 45 and 46 files and 15 of the 18 SN 56 files, and nowhere else. — **re-check: undecided**
 - **Capitals:** 15 of the 18 SN 56 files capitalise the first word of each Pāli sentence, and the capital is carried into the table (`Appamattakāni`, `Āditte`, `Kiṃ`). All other files are lower case. — **re-check: undecided**
-- **Stray characters:** 80 construction cells have an unbalanced `[` or `]`; there are escaped backticks (``opt.3rd.sg\` `` at `22-95:356`, `:360`, `22-82:58`), bold inside a cell (`aññathābhāv**ino**`), and a capital inside a word (`nibbindatI`, `22-59:397`, `:399`). — **re-check: adjust: `22-95:356`, `:360` `opt.3rd.sg\`` → `opt.3rd.sg`; `22-82:58` `pr.3rd.sg\`` → `pr.3rd.sg`; the `nibbindatI` → `nibbindati` fix is covered by the † typo item (`rūpasssa`, `##rajā`, `viharāti`, `nibbindatI`) — implement it there only. The bold `aññathābhāv**ino**` was not found by the excerpt check. The count of 80 brackets was not re-checked. (7)**
+- **Stray characters:** 80 construction cells have an unbalanced `[` or `]`; there are escaped backticks (``opt.3rd.sg\` `` at `22-95:356`, `:360`, `22-82:58`), bold inside a cell (`aññathābhāv**ino**`), and a capital inside a word (`nibbindatI`, `22-59:397`, `:399`). — **re-check: adjust: `22-95:356`, `:360` `opt.3rd.sg\`` → `opt.3rd.sg`; `22-82:58` `pr.3rd.sg\`` → `pr.3rd.sg`; the `nibbindatI` → `nibbindati` fix is covered by the † typo item (`rūpasssa`, `##rajā`, `viharāti`, `nibbindatI`) — implement it there only. The bold `aññathābhāv**ino**` was not found by the excerpt check. The count of 80 brackets was not re-checked. (7) — partly done 2026-11-25 verify_key pass: the escaped backticks are fixed; the unbalanced brackets, the bold and `nibbindatI` remain**
 
 ### Label vocabulary
 
 - **POS has 66 distinct values.**
-  - Typos: `veerb`, `insd`, `nou`, `prom`, `pron.`, `ind.`, `adj (app)`, `inf` for `ind` (`sace`, `22-82:133`). — **re-check: adjust: `22-82:133` `| sace | inf |` → `| sace | ind |` (DPD: sace ind). `veerb`/`insd`/`nou`/`prom`/`adj (app)` have no location and were not found. (7)**
-  - Gender used as POS: `masc` (`35-28:268`), `nt` (6 times in `56-44`). — **re-check: adjust: `35-28:268` `| \#attano | masc |` → `| \#attano | noun |` (DPD: masc, gen sg of atta). The six `nt` POS cells in `56-44` are not located. (8)**
+  - Typos: `veerb`, `insd`, `nou`, `prom`, `pron.`, `ind.`, `adj (app)`, `inf` for `ind` (`sace`, `22-82:133`). — **re-check: adjust: `22-82:133` `| sace | inf |` → `| sace | ind |` (DPD: sace ind). `veerb`/`insd`/`nou`/`prom`/`adj (app)` have no location and were not found. (7) — partly done 2026-11-25 verify_key pass: `veerb` (mn107:293), `insd` (mn107:1956), `nou` (35-60:58, :105), `prom` (22-23:62, 22-82:148), `pron.` (22-94:290, :356), `ind.` (mn107:1671) fixed; `22-82:133` and `adj (app)` not touched**
   - Synonyms: `ptp` / `fpp` / `adj (ptp)`; `pp (adj)` / `pp/adj` / `pp(adj)` / `adj (pp)` / `(pp as) adj`. — **re-check: undecided**
   - Nine rows have no POS. — **re-check: undecided — the nine rows are not located; each POS must be read from DPD; count not re-checked**
 - **Grammar has about 300 distinct values.**
-  - Typos: `masc.nomsg` (18), `masc.acc.g` (9), `masc.voc,sg` (6), `masc.genb.sg` (4), `nt.acc.ag` (2), `nt.inst.sg` (2), `fen.gen.sg`, `nt.no.sg`, `masc.nomm.sg`, `masc.nom.pl.medium`. — **re-check: adjust: `masc.nomsg`→`masc.nom.sg`, `masc.acc.g`→`masc.acc.sg`, `masc.voc,sg`→`masc.voc.sg`, `masc.genb.sg`→`masc.gen.sg`, `nt.acc.ag`→`nt.acc.sg`, `nt.inst.sg`→`nt.instr.sg`, `fen.gen.sg`→`fem.gen.sg`, `nt.no.sg`→`nt.nom.sg`, `masc.nomm.sg`→`masc.nom.sg`. `masc.nom.pl.medium` stays undecided. Count not re-checked. (6)**
+  - Typos: `masc.nomsg` (18), `masc.acc.g` (9), `masc.voc,sg` (6), `masc.genb.sg` (4), `nt.acc.ag` (2), `nt.inst.sg` (2), `fen.gen.sg`, `nt.no.sg`, `masc.nomm.sg`, `masc.nom.pl.medium`. — **re-check: adjust: `masc.nomsg`→`masc.nom.sg`, `masc.acc.g`→`masc.acc.sg`, `masc.voc,sg`→`masc.voc.sg`, `masc.genb.sg`→`masc.gen.sg`, `nt.acc.ag`→`nt.acc.sg`, `nt.inst.sg`→`nt.instr.sg`, `fen.gen.sg`→`fem.gen.sg`, `nt.no.sg`→`nt.nom.sg`, `masc.nomm.sg`→`masc.nom.sg`. `masc.nom.pl.medium` stays undecided. Count not re-checked. (6) — partly done 2026-11-25 verify_key pass: every listed tag corrected as stated; `masc.nom.pl.medium` set to `masc.nom.pl (medium)` (mn107:1205), still undecided**
   - Impossible tags: `masc.fem.sg`, `masc.fem.nom`, `nt.masc.pl`, `fem.nom.acc`. — **re-check: undecided — each row's case and gender must be read from its passage. The located instances are handled at 134 and 147; the rest are not located.**
-  - Variants: `abs` / `abs.` / `ger` / `ger/abs` / `abs/ger`; `reflex` / `reflx`; `loc abs` / `loc. abs` / `loc.abs`; `quotation mark` / `quotation` / `quote`. — **re-check: undecided**
+  - Variants: `abs` / `abs.` / `ger` / `ger/abs` / `abs/ger`; `reflex` / `reflx`; `loc abs` / `loc. abs` / `loc.abs`; `quotation mark` / `quotation` / `quote`. — **re-check: undecided — interim 2026-11-25 verify_key pass: `abs.` → `abs`, `abs caus`/`abs. caus` → `abs.caus`, MN 107 `quotation` → `quotation mark`; the convention is still open**
 - **Compound types mix Pāli and English.**
   - `chaṭṭhī tappurisa` (155) sits beside `genitive tappurisa`, `accusative`, `locative`, `instrumental`, `dative`, `ablative tappurisa?`. — **re-check: undecided**
   - Misspellings: `chaṭṭa`, `chaṭṭha`, `chatti`, `dutiya`, `sattāni tappurisa (?)`, `kammādhāraya`, `avyayībhāva`. — **re-check: adjust: `chaṭṭa`/`chaṭṭha`/`chatti` → `chaṭṭhī`; `dutiya` → `dutiyā`; `sattāni tappurisa (?)` → `sattamī tappurisa`; `kammādhāraya` → `kammadhāraya` (DPD labels). Drop `avyayībhāva`: DPD headword spelling. (7)**
   - The bahubbīhi notation has seven spellings (`kammadhāraya\> bahubbīhi`, `kammadhāraya \> bahubbīhi`, `kammadhāraya\>bahubbīhi`, `kammadhāraya \>bahubbīhi`, `kammadhāraya\><br>bahubbīhi`, `kammadhāraya as bahubbīhi`, plain `bahubbīhi`). — **re-check: undecided**
 - **The Construction column holds three kinds of content:** root derivation, compound type, and free commentary ("*probably truncated ablative (Bodhi)", "(the entire chain is a dvanda)"). — **re-check: undecided**
 - **Two derivation notations:** MN 107 uses the full DPD style (`ni√sad･1 a (sink, sit, settle)+…`); the SN files use `ni + √sad + a + na`. — **re-check: undecided**
-- **178 non-present verbs carry a present-tense construction** ending in `+ ti` (100 optatives, 52 futures, 26 imperatives; e.g. `desessāmi` → `√dis + *e + ti`), while others show the real ending. — **re-check: drop: owner pattern**
 - **35 rows have a truncated construction** (11 distinct: `√vad`, `[√vad`, `vi + ā + √pad`, `nī + √sar`, `saṃ + √chid`, `√caj`, `nī + √yat`, `vi + √likh`, `ud + √i`, `upa + ni + √khip`, `vi + √takk`). — **re-check: undecided — only `22-94:54` `√vad` → `vada + āmi` is settled (DPD vadāmi). DPD silent on the other ten (√pad, √sar, √chid, √caj, √yat, √likh, √i, √khip, √takk); rows not located; count not re-checked.**
 - **Prefix dropped from the construction** in MN 107: `āhāreyyāsi` (`:548`), `paripūreti` (`:1060`), `parisodhehi` (`:643`), `parisodheti` (`:909`), `paṭipucchissāmi` (`:1405`). — **re-check: adjust: MN107 `:548` `√har･1` → `ā√har･1`; `:1060` `√pūr･1` → `pari√pūr･1`; `:643`, `:909` `√sudh･3` → `pari√sudh･3`; `:1405` `√pucch･1` → `paṭi√pucch･1`. This follows the file's own `pari√sand･1` at `:1059`; DPD paripūreti `pari + pūre + ti`, parisodheti `pari + sodhe + ti`. DPD silent: āhāreyyāsi, paṭipucchissāmi (7)**
 
@@ -108,7 +105,6 @@ Rows marked † were added in the second pass.
 | `56-47:65` | `ummujjanto` POS `pp` | prp | keep (7) — DPD silent: ummujjanto |
 | `22-26:23` | `anabhisambuddhassa` POS `noun` | pp | keep (7) — DPD silent: anabhisambuddhassa |
 | `22-58:188` | `akkhātā` pp, `ā + √khā + ta` | agent noun (akkhātar), not a pp | adjust: `22-58:188` `\| akkhātā \| pp \|` → `\| akkhātā \| noun \|` and construction `ā + √khā + ta` → `ā + √khā + tar` (DPD akkhātar: masc, agent, from akkhāti) (9) |
-| `35-28:268` | `attano` POS `masc` | pron/noun | drop: duplicate of 69 |
 | `35-241:645` | `atthāya` POS `adj` | noun | keep (9) — DPD: atthāya masc dat sg |
 | `22-12:29` | `evaṃ` ind, grammar `adj` | adv | keep (9) — DPD: evaṃ ind, adv |
 | † `mn107:1006` | `so` POS `ind` | pron masc.nom.sg | keep (8) — `mn107:1006` `\| so \| ind \| \|` → `\| so \| pron \| masc.nom.sg \|` (DPD so 1.1: pron, masc nom sg of ta; the English column already says "he"; the translation says "Thus") |
@@ -144,7 +140,6 @@ Rows marked † were added in the second pass.
 | † `35-118:245`, `:247` | `tadupādānaṃ`, `#upādānaṃ` masc.nom.sg | nt.nom.sg (as at `:135`, `:137`) | keep (9) |
 | † `35-136:67` | `phoṭṭhabbārāmā` masc.loc.pl | nom.pl | keep (9) |
 | † `56-13:133` | `#kāmesu` masc.loc.sg | loc.pl | keep (9) |
-| † `56-13:126` | `tatratatrābhinandinī` masc.fem.sg | fem.nom.sg | keep (9) |
 | † `56-31:142–147` | `#saṃhitaṃ`, `nādibrahmacariya+kaṃ` and its two members, masc.nom.pl | nt.nom.sg | keep (8) — rows 142, 143, 145 and 147 → `nt.nom.sg`, agreeing with `etaṃ`/`atthasaṃhitaṃ` (:140) |
 | † `56-42:243` | `jātisaṃvattanike+pi` masc.loc.pl | acc.pl (agrees with `saṅkhāre`, tagged acc.pl in the next row) | keep (9) |
 | † `56-49:56` | `#pabbatarājā` masc.gen.pl | nom.sg | keep (9) |
@@ -162,13 +157,10 @@ Rows marked † were added in the second pass.
 | `35-53:51` (10) | `jānato` construction `√ñā + nā + a` | `+ nta` | adjust: 35-53:51 (and the other rows behind "(10)") `√ñā + nā + a` → `√ñā + nā + nta + to` (as `passato` at :53); count not re-checked (7) |
 | `22-78:262`, `22-26:27`, `35-230:163` | `samānā`, `sato`, `santi` with `sa + √as` | no `sa` prefix | adjust: in DPD `sa` is the form √as takes, not a prefix. 22-26:27 `sa + √as + a + nta` → `sa + nta + to` (DPD sato); 35-230:163 `sa + √as + a + nti` → `sa + nti` (DPD santi 2.1); 22-78:262 `sa + √as + a + māna` → `sa + māna` (DPD samāna 2.1, prp of atthi, √as) (8) |
 | † `mn107:953` | `sato` "mindful" with `sa√as … (be)` | √sar + ta (as at `mn107:679`) | keep (9) — DPD sata 1.1: pp of sarati, `√sar + ta`, "mindful" |
-| † `22-63:76`, `35-28:282` | `anupādiyamāno`, `anupādāya` with `√ādā` | `ā + √dā` | drop: DPD anupādāya has root √ādā and construction `na > an + upa + √ādā + ya`, so the source matches DPD |
-| † `22-78:117` | `baddhā` with `√badh` | √bandh | drop: DPD baddha 1 is `√badh + ta` (root √badh), so 22-78:117 matches DPD |
-| † `mn107:944` | `#thīna` with `√thī + ana` | `+ na` | drop: DPD thīna is `√thī + ana`, so the source matches DPD (the cell only has a stray trailing `+`) |
 
 ### Reclassified: not a definite error
 
-- `labheyyaṃ` (`35-241:532`, 4 rows) and `puccheyyaṃ` (`22-82:127`) tagged reflexive. The first version called these "ordinary active optatives". In traditional grammar `-eyyaṃ` is the attanopada (reflexive) 1st.sg optative ending and `-eyyāmi` the active one, so the tag is defensible. Modern grammars list `-eyyaṃ` as active. Decide one convention in the schema and apply it; the gloss "I would obtain myself" should go either way. — **re-check: undecided — owner decision: one label for the -eyyaṃ 1st.sg optative (reflexive or active), then the gloss; also `opt.reflx.` vs `opt. reflex.` notation**
+- `labheyyaṃ` (`35-241:532`, 4 rows) and `puccheyyaṃ` (`22-82:127`) tagged reflexive. The first version called these "ordinary active optatives". In traditional grammar `-eyyaṃ` is the attanopada (reflexive) 1st.sg optative ending and `-eyyāmi` the active one, so the tag is defensible. Modern grammars list `-eyyaṃ` as active. Decide one convention in the schema and apply it; the gloss "I would obtain myself" should go either way. — **re-check: undecided — owner decision: one label for the -eyyaṃ 1st.sg optative (reflexive or active), then the gloss; also `opt.reflx.` vs `opt. reflex.` notation — interim 2026-11-25 verify_key pass: `opt. reflex.1st.sg` at 22-82:127 respaced to `opt.reflex.1st.sg`; the convention is still open**
 
 ### Wrong gender
 
@@ -177,15 +169,12 @@ Rows marked † were added in the second pass.
   - SN files: `rūpesu` (`35-70:90`); † `rūpasmim+api` (`22-59:390`, `22-95:554`); † `#rūpe` (`22-102:34`); † `#phoṭṭhabbesu` (`35-136:68`); † `#kulānaṃ` (`22-63:243`); † `#kiṃ` (`56-1:36`). — **re-check: keep (9) — DPD rūpa, phoṭṭhabba, kula nt; kiṃ 1 pron nt**
 - **Masc tagged nt:** `pāde` (`mn107:676`); † `pādaṃ` (`mn107:677`); `attena` (`35-85:50`); † `anuggahāya` (`mn107:576`); † `dhamme` (`35-247:537`). — **re-check: keep (7) — DPD pāda 1 masc; anuggaha 2.1 masc ("support; help"). DPD silent: attena, dhamme**
 - **Fem tagged otherwise:** `gīvaṃ` nt (`56-47:69`); `appaṭivānī` masc (`56-34:64`); `dukkhanirodhagāminī` masc (`56-1:122`, but fem at `56-1:65`); † `sassamaṇabrāhmaṇiyā` masc (`22-26:202`); † `paññāpanā`, `paṭṭhapanā`, `vivaraṇā`, `vibhajanā` nt (`56-38:160–163`; `ācikkhaṇā` at `:157` is fem); † `paññāpanāya` nt (`22-82:494`). — **re-check: adjust: 56-47:69 `nt.acc.sg` → `fem.acc.sg` (DPD gīvā fem); 56-1:122 `masc.nom.sg` → `fem.nom.sg`; 22-26:202 `masc.loc.sg` → `fem.loc.sg`; 56-38:160–163 `nt.nom.sg` → `fem.nom.sg` (DPD paññāpanā, paṭṭhapanā, vivaraṇā, vibhajanā fem). Remove `appaṭivānī` (DPD: masc, as the source has it) and `paññāpanāya` (DPD: nt, dat sg of paññāpana) from the finding (8)**
-- **Self-contradicting:** `cittāni` tagged `nt.masc.pl` (`35-28:284`). — **re-check: adjust: 35-28:284 `nt.masc.pl` → `nt.nom.pl` (subject of vimucciṃsu) (9)**
 - **Split within one file:** `jāgariyaṃ` fem and nt, `bhojane` nt and masc, `satisampajaññena` nt and masc (all MN 107); `kulānaṃ` nt and masc across files. — **re-check: adjust: mn107:627 `| jāgariyaṃ | noun | fem.acc.sg |` → `nt.acc.sg` (DPD jāgariya nt; :717 and :1874 already nt). bhojane, satisampajaññena and kulānaṃ repeat 176/177 (DPD bhojana, satisampajañña, kula nt) (8)**
 
 ### Wrong or doubtful compound analysis
 
 - `khīṇāsavā`, `katakaraṇīyā` given as "dutiyā tappurisa" (`mn107:1225, 1229`): these are bahubbīhi. — **re-check: adjust: mn107:1225 `dutiyā tappurisa` → `kammadhāraya as bahubbīhi` (DPD khīṇāsava: kammadhāraya > bahubbīhi); :1229 `dutiyā tappurisa` → `dutiyā tappurisa as bahubbīhi` (DPD katakaraṇīya: dutiyā tappurisa > bahubbīhi; cf. :1232) (9)**
-- `attamanā` given as "chaṭṭhī tappurisa" (`35-28:267`): bahubbīhi. — **re-check: drop: DPD attamana is adj, chaṭṭhī tappurisa (attano + mana), so 35-28:267 matches DPD**
 - `bhikkhusahassena` given as "digu" (`35-28:45`, and `bhikkhusahassassa` at `:281`): chaṭṭhī tappurisa. `chappāṇake` given as "kammadhāraya" (`35-247:293`): this one is the digu. — **re-check: adjust: keep 35-28:45 and :281 `digu` (DPD bhikkhusahassa: nt, digu bhikkhū + sahassa); 35-247:293 `chappāṇake` `kammadhāraya` → `digu`. DPD silent: chappāṇaka (6)**
-- `dhammamayo` given as "instrumental tappurisa" (`35-228:104`, `:110`): `-maya` is a suffix, not a compound member. — **re-check: drop: DPD lists maya as "adj, in comps" (a compound member), so treating it as a member matches DPD. `instrumental tappurisa` vs `tatiyā tappurisa` wording is a convention question**
 - `pātimokkhasaṃvarasaṃvuto` given as "sattamī tappurisa" (`mn107:323`): tatiyā. — **re-check: adjust: mn107:323 `sattamī tappurisa` → `tatiyā tappurisa`; :324 `#pātimokkhe | noun | masc.loc.sg` → `#pātimokkhasaṃvarena | noun | masc.instr.sg`; :325 → `#saṃvuto | pp | masc.nom.sg` (DPD pātimokkhasaṃvarasaṃvuta: tatiyā tappurisa pātimokkhasaṃvarena + saṃvuta) (9)**
 - † `piṇḍapātapaṭikkanto` given as "dutiyā tappurisa" (`mn107:875`): pañcamī ("returned from alms round"). — **re-check: adjust: mn107:875 `dutiyā tappurisa` → `pañcamī tappurisa`; :876 `#piṇḍapātaṃ | noun | masc.acc.sg` → `#piṇḍapātasmā | noun | masc.abl.sg` (DPD piṇḍapātapaṭikkanta: pañcamī tappurisa piṇḍapātasmā + paṭikkanta; -asmā as the file's :1036, :1203) (9)**
 - † `savitakkaṃ`, `savicāraṃ` given as "kammadhāraya" (`mn107:1029, 1032`): bahubbīhi. — **re-check: adjust: DPD gives savitakka and savicāra as "adj, from vitakka/vicāra" with no compound type, so neither kammadhāraya nor bahubbīhi: mn107:1029 `kammadhāraya` → `sa + vi + √takk + a`; :1032 `kammadhāraya` → `sa + vi + cāre + a` (6)**
@@ -198,25 +187,16 @@ Rows marked † were added in the second pass.
 ### Other doubtful rows (lower certainty, worth a second look)
 
 - `bhūmirāmaṇeyyakaṃ` adj masc.acc.sg (`mn107:1560`), and the sister compounds at `mn107:1556–1566`: these look like neuter nouns. — **re-check: adjust: mn107:1554–1566 set every `…rāmaṇeyyakaṃ` row to POS `noun`, grammar `nt.acc.sg` (1554 has no grammar; the others are masc.acc.sg, with adj/noun mixed) (DPD rāmaṇeyyaka 2: nt, "delightfulness; loveliness") (8)**
-- `khemaṃ` noun masc.acc.sg (`mn107:1204`). — **re-check: drop: DPD yogakkhema is masc and khema 2 is masc ("safety"), so mn107:1202 and :1204 `masc.acc.sg` match DPD**
-- `saṃhitaṃ`: see definite errors. — **re-check: drop: duplicate of 148**
 - `vutte` masc.loc.sg (`mn107:1273`) against nt.loc.sg (`35-241:246`). — **re-check: adjust: mn107:1273 `masc.loc.sg (loc abs)` → `nt.loc.sg (loc abs)` (as 35-241:246). DPD silent: vutte / evaṃ vutte (DPD vutta 2.1 gives pp only, no gender) (7)**
-- `doṇiṃ` tagged `fem.nom.acc` (`35-246:243`): fem.acc.sg. — **re-check: keep (9)**
-- `nibbānaninnā` tagged `masc.fem.nom` (`35-241:230`). — **re-check: adjust: 35-241:230 `masc.fem.nom` → `fem.nom.sg` (agrees with sammādiṭṭhi) (8)**
 - `#gayāyaṃ` as a member of `gayāsīse` tagged fem.gen.sg (`35-28:42`): the form is locative; the genitive member would be `gayāya`. — **re-check: keep (8)**
 - `me` 1st.instr.sg glossed "to me" (`mn107:17`): gloss does not match the tag ("by me"). — **re-check: keep (8)**
-- `aññamañña` labelled "dutiyā tappurisa" (`56-47:159`). — **re-check: drop: DPD aññamañña is dutiyā tappurisa (aññaṃ + añña), so the source matches DPD**
 - `āvuso` POS ind with grammar `masc.voc.sg` (`35-232:97`). — **re-check: adjust: 35-232:97 grammar `masc.voc.sg` → `voc.sg` (DPD: ind, voc sg & pl) (6)**
-- † `daḷhāya` pp with `√dah + ta` (`35-247:303`): `daḷha` is normally an adjective, and √dah is "burn". — **re-check: drop: DPD daḷha 1 is the pp of √dah (`√dah + ta > daḍha > daḷha`, "strong"), so the source matches DPD**
 - † `thullaphusitake` noun nt.loc.sg (`22-95:150`): agrees with `deve`, so masc and adjectival. — **re-check: adjust: 22-95:150 `noun | nt.loc.sg (loc abs)` → `adj | masc.loc.sg (loc abs)` (DPD thullaphusitaka 2: adj, kammadhāraya > bahubbīhi, "with big fat droplets") (9)**
 - † `āmisacakkhu` nt.nom.sg (`35-230:45`): qualifies `maccho`. — **re-check: adjust: 35-230:45 `nt.nom.sg` → `masc.nom.sg` (DPD: adj; qualifies maccho) (8)**
 - † `Āditte` masc.loc.sg (`56-34:25`): with `cele vā sīse vā`, nt. — **re-check: adjust: 56-34:25 `masc.loc.sg` → `nt.loc.sg` (8)**
 - † `saddhā` fem.instr.sg (`mn107:1775`): ablative in "saddhā agārasmā anagāriyaṃ pabbajitā". — **re-check: adjust: mn107:1775 `fem.instr.sg` → `fem.abl.sg` (parallel to `agārasmā`; translation "not because of faith"). DPD silent: saddhā as an ablative form (DPD saddhā gives fem only) (5)**
 - † `sugatā` masc.nom.sg (`22-63:90`), `upadhāraṇe` nt.acc.pl (`35-246:252`), `āyaṃ` pron fem.nom.sg (`35-246:333`), `asatī` prp fem.nom.sg (`35-246:331`): form and tag disagree; check against the sentence. — **re-check: adjust: 22-63:90 `sugatā | noun | masc.nom.sg` → `sugata | noun | masc.voc.sg` (sugata + iti, parallel to bhagavā at :88; DPD sugata 2 masc); 35-246:333 `āyaṃ` → `ayaṃ` (kira + ayaṃ; fem.nom.sg stays); 35-246:331 POS `prp` → `adj` and `na + √as + a + nta` → `na > a + sa + nta + tī` (DPD asatī); 35-246:252 `upadhāraṇe` keeps `nt.acc.pl` (DPD upadhāraṇa 1 nt), gloss `headstock(s)` → `tuning cords` (DPD "(of a vīṇā) tuning cords") (7)**
-- † `sārapariyesanaṃ` ind adv (`22-95:335`): object of `caramāno`, so a noun in the accusative. — **re-check: drop: DPD sārapariyesanaṃ is ind, adv, acc sg of sārapariyesana, so the source matches DPD**
 - † `#mattāyo` POS pp (`56-49:33`): noun. — **re-check: keep (9) — DPD mattā: fem noun**
-- † `dukā`, `tikā`, `catukkā`, `chakkā`, `aṭṭhakā`, `dasakā` nt.nom.pl (`mn107:192–208`): the `-ā` ending points to masc. — **re-check: drop: DPD duka 1 nt (2 masc), tika 2 nt, catukka 2 nt, so the nt tags match DPD; the -ā ending alone does not make them masc. chakka, aṭṭhaka, dasaka not in DPD**
-- † `#sacchi` POS adj (`22-63:263`): indeclinable. — **re-check: drop: DPD sacchi is "adj, in comps", so the source matches DPD**
 - † `passena` nt (`mn107:671`), `padakkhiṇaṃ` fem (`22-63:216`), `vajjesu` masc (`mn107:335`), `#pheṇa` nt (`22-95:58`), `#pubbuḷe` nt (`22-95:92`), `#saṃvaccharā` "nt (or masc.)" (`56-38:67`), `#addhānaṃ` nt.nom.sg (`56-21:53`): gender to be checked against DPD. — **re-check: adjust: remove the items DPD confirms: `#pheṇa` nt (DPD nt), `padakkhiṇaṃ` fem (DPD: acc sg of padakkhiṇā; idiom fem + abs), `#addhānaṃ` nt (DPD idiom nt + pr). mn107:671 `passena | noun | nt.instr.sg` → `ind | adv` (DPD: ind, adv, instr sg of passa); mn107:335 `vajjesu` `masc.loc.pl` → `nt.loc.pl` (DPD vajja 2.1 nt, "fault"); 56-38:67 `#saṃvaccharā (ca)` `nt.nom.pl (or masc.)` → `masc.nom.pl` (DPD saṃvacchara 2 masc; -ā plural, dvanda head masc.nom.pl at :65). #pubbuḷe (22-95:92) goes under 236 (7)**
 - † `kiccakaraṇīyesu` "kammadhāraya" (`35-241:357`): probably dvanda. `giriguhaṃ` (`mn107:831`), `gijjhakūṭe` (`35-118:29`), `chandarāgavemattatā` (`22-82:342`) "kammadhāraya": probably chaṭṭhī tappurisa. — **re-check: adjust: 22-82:342 `kammadhāraya` → `pañcamī tappurisa` (DPD: chandarāgehi + vemattatā). Drop the rest: DPD kiccakaraṇīya, giriguhā and gijjhakūṭa are kammadhāraya, so 35-241:357, mn107:831 and 35-118:29 match DPD (9)**
 
@@ -256,10 +236,7 @@ Places where the table does not carry the words of its passage (confirmed by eye
 
 - Passive against active: `virajjati`, `vimuccati`, `nirujjhati` are `pr.pass` in some files and `pr` in others. — **re-check: undecided — owner decision: whether the grammar column marks passive. DPD: vimuccati and nirujjhati are "pr, pass"; virajjati is "pr, from rajjati" (not passive). Locations not listed in the finding**
 - Causative marking: `deseti` / `desessāmi` appear both as `pr.caus` / `fut.caus` and plain `pr` / `fut`. — **re-check: undecided — owner decision: whether the grammar column marks causative. DPD: deseti is "pr, caus of disati". Locations not listed in the finding**
-- `addasā` is `imperf` once (`35-241:76`); all similar forms are `aor`. — **re-check: drop: DPD gives addasā as "imperf of √dis", so `35-241:76` imperf is correct. If anything is wrong, it is the other rows tagged `aor`**
-- `ger` is used for `-ya` forms and `abs` for `-tvā` forms in most files, but `ger/abs`, `abs/ger` and `abs` on `-ya` forms (`samādāya`, `viññāya` in MN 107) also occur. — **re-check: drop: owner pattern**
-- Cardinal numbers: `x.nom.pl`, `masc.x.pl`, `(in comps)` and plain gender labels are all used. — **re-check: undecided — owner decision: one label for cardinals (DPD uses "card, x pl" for dve and "nt nom pl" for cattāri)**
-- Reflexive optatives: see "Reclassified" above. — **re-check: drop: only a pointer, a duplicate of audit line 171 (reflexive optatives, already undecided)**
+- Cardinal numbers: `x.nom.pl`, `masc.x.pl`, `(in comps)` and plain gender labels are all used. — **re-check: undecided — owner decision: one label for cardinals (DPD uses "card, x pl" for dve and "nt nom pl" for cattāri) — interim 2026-11-25 verify_key pass: `x.pl` → `x (pl)` (22-59:36, 56-13:67), `masc.x.pl` → `x (masc.pl)` (35-247:294, :572); the label is still open**
 
 ## Translation findings †
 
@@ -273,7 +250,6 @@ Line numbers are the first line of the table whose bold translation is affected.
 | `22-59:328` | sabbaṃ viññāṇaṃ | "all form should be seen" | consciousness | keep (9) |
 | `22-94:135` | viññāṇaṃ aniccaṃ dukkhaṃ | "[that is] permanent, suffering" | impermanent | keep (9) |
 | `22-82:525` | nāmarūpaṃ hetu… viññāṇakkhandhassa | "Contact [is] the cause…" | name-and-form | keep (9) |
-| `22-95:49` | pheṇapiṇḍe sāro | "in a water bubble?" | in a lump of foam | drop: duplicate of audit line 236. The passage at 22-95:47 still reads `udakapubbuḷe`, so the translation matches the current text; fix the passage and the translation together under 236 |
 | `22-102:54` | mahānaṅgalena | "with a great soil" | plough | keep (9) |
 | `22-78:256` | bho (4 times, devas to each other) | "Venerable Sir" | "sirs" / "friends" | keep (8) |
 | `35-228:97` | dhammamayaṃ vegaṃ | "current made of forms" | mental objects (copied from the eye section) | keep (9) |
@@ -293,7 +269,6 @@ Line numbers are the first line of the table whose bold translation is affected.
 - `22-78:156`: `sugato`. — **re-check: adjust: 22-78:217 "endowed with knowledge and moral conduct, knower of the world" → "endowed with knowledge and moral conduct, the Fortunate One, knower of the world" (DPD sugata 2 "Accomplished One; Fortunate One"; the file glosses it "Fortunate One" at 22-63:90) (8)**
 - `22-82:639`: `ariya` in "sutavā ariyasāvako". — **re-check: adjust: 22-82:698 "the learned disciple" → "the learned noble disciple" (DPD ariya 1 "noble") (9)**
 - `22-94:199`, `:228`, `:323`: `vibhajati` in each list; `:288`, `:354`: `tathāgatena`. — **re-check: adjust: 22-94:224, :284 (twice), :350 "he reveals [it], [and] he elucidates [it]" → "he reveals [it], he analyses [it] in detail, [and] he elucidates [it]" (DPD vibhajati 1); :319 and :385 "thus being pointed out" → "thus being pointed out by the Tathāgata" (8)**
-- `35-118:151`, `35-230:161`: see table-against-text. — **re-check: drop: only a pointer, a duplicate of audit lines 250 (35-118:151) and 249 (35-230:161)**
 - `35-241:430`: `kasambujāto`. — **re-check: adjust: 35-241:474 "rotten inside, overflowing [with lust]." → "rotten inside, overflowing [with lust], filthy." (DPD kasambujāta "rotten; filthy; rubbish") (7)**
 - `35-246:68`: "so evaṃ vadeyya"; `:287`: "ettha ca mahājano ativelaṃ pamatto palaḷito". — **re-check: adjust: 35-246:114 "He would hear the sound of a lute. Hey," → "He would hear the sound of a lute. He would say thus: Hey,"; 35-246:353 add at the end, after "just like anything [else].": " And yet the people are excessively heedless over this and led astray [by it]." (DPD pamatta "heedless"; palaḷita "deluded; misled") (8)**
 - `35-93:50`: "rūpā aniccā vipariṇāmino aññathābhāvino". — **re-check: adjust: 35-93:80, after "The eye [is] impermanent, changing, becoming otherwise." insert "Forms [are] impermanent, changing, becoming otherwise." (passage :47 confirmed) (9)**
@@ -314,7 +289,6 @@ Line numbers are the first line of the table whose bold translation is affected.
 
 ### Doubtful
 
-- `22-95:324`: `akukkukajātaṃ` as "not crooked" (commentary: without a fruit-bud core). — **re-check: drop: DPD akukkukajāta is "growing straight up; not crooked; (comm) without a solid core", so "not crooked" at 22-95:404 matches DPD**
 - `35-230:131`, `:161`: `gilitabaḷiso mārassa` as "swallowed the bait of death"; `baḷisa` is "hook" elsewhere in the file. — **re-check: adjust: 35-230:156 "has swallowed the bait of death" → "has swallowed Māra's hook"; :203 "has not swallowed the bait of death" → "has not swallowed Māra's hook" (DPD gilitabaḷisa "swallowed the hook; taken the bait (of)": "bait" is also within DPD, so this is a consistency fix with baḷisa "hook" in the same file) (6)**
 - `35-241:286`: `nandīrāga` as "desire and lust" (delight and lust). — **re-check: adjust: 35-241:331 "a designation for desire and lust" → "a designation for delight and desire" (DPD nandīrāga "delight and desire") (8)**
 - `35-246:39`: "santiṭṭhati sannisīdati ekodi hoti samādhiyati": four verbs, the last not clearly rendered. — **re-check: adjust: 35-246:63 "it becomes internally composed, [it] settles down, [it] calms down, is unified." → "it stands still internally, settles down, becomes unified, [and] becomes composed." (DPD santiṭṭhati "stands still", sannisīdati "settles down", ekodi hoti "becomes one", samādhiyati "becomes composed") (8)**
@@ -361,16 +335,16 @@ Optional follow-up: turn the checks used for this audit into a permanent verifie
 
 | Category | SN 22.12–28 | 22.33–59 | 22.63–78 | 22.82 | 22.94 | 22.95–102 | 35.24–60 | 35.70–93 | 35.118–230 | 35.232 | 35.241 | 35.246 | 35.247, 56.1 | 56.5–25 | 56.27–38 | 56.42–49 | MN 107 a | MN 107 b | MN 107 c | Total | Conf. ≥ 8 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| A. Pāli and grammar content errors | 10 | 17 | 8 | 7 | 9 | 18 | 23 | 6 | 10 | 9 | 9 | 8 | 17 | 12 | 12 | 17 | 10 | 23 | 15 | 240 | 127 |
+| A. Pāli and grammar content errors | 8 | 16 | 8 | 7 | 9 | 17 | 23 | 6 | 10 | 9 | 9 | 8 | 17 | 12 | 12 | 17 | 10 | 23 | 15 | 236 | 123 |
 | B. Tables, paradigms and lists that disagree with each other or themselves | 5 | 7 | 14 | 4 | 10 | 5 | 5 | 4 | 14 | 4 | 5 | 3 | 8 | 15 | 6 | 9 | 11 | 9 | 21 | 159 | 119 |
 | C. Translation and gloss problems | 5 | 3 | 1 | 6 | 0 | 5 | 2 | 2 | 6 | 6 | 2 | 2 | 5 | 1 | 3 | 4 | 5 | 5 | 8 | 71 | 43 |
-| D. English typos and grammar | 2 | 3 | 13 | 10 | 4 | 14 | 8 | 5 | 7 | 10 | 4 | 0 | 3 | 8 | 3 | 15 | 6 | 15 | 15 | 145 | 117 |
+| D. English typos and grammar | 2 | 3 | 12 | 6 | 4 | 14 | 6 | 5 | 6 | 10 | 4 | 0 | 3 | 8 | 3 | 15 | 5 | 15 | 14 | 135 | 107 |
 | E. Markdown defects that affect rendering | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 1 | 2 | 2 |
-| F. Convention drift | 4 | 12 | 19 | 6 | 5 | 2 | 1 | 16 | 4 | 10 | 1 | 8 | 12 | 2 | 16 | 17 | 27 | 17 | 3 | 182 | 105 |
+| F. Convention drift | 4 | 12 | 19 | 6 | 3 | 2 | 0 | 16 | 4 | 7 | 1 | 8 | 10 | 2 | 16 | 10 | 21 | 16 | 3 | 160 | 84 |
 | G. Links | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | H. Data to re-verify (forms, references, counts) | 1 | 6 | 1 | 2 | 1 | 0 | 0 | 5 | 0 | 2 | 1 | 2 | 11 | 9 | 12 | 1 | 4 | 0 | 2 | 60 | 10 |
 | I. Further details on the material under review | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 9 | 0 | 10 | 5 |
-| **Total** | **27** | **48** | **56** | **35** | **29** | **44** | **39** | **38** | **41** | **41** | **22** | **23** | **56** | **47** | **52** | **63** | **65** | **78** | **65** | **869** | **528** |
+| **Total** | **25** | **47** | **55** | **31** | **27** | **43** | **36** | **38** | **40** | **38** | **22** | **23** | **54** | **47** | **52** | **56** | **58** | **77** | **64** | **833** | **493** |
 
 Method: each of the 19 slices of `docs/6-pali-class/suttas/` was read line by line (Opus; MN 107 read by Fable and finalised by Opus), every Pāḷi item was checked against DPD, and every excerpt was checked with `verify_rows.py`. Rows the old audit already has are left out.
 Date: 2026-11-16. Location is `<file>.md:<line>` under `docs/6-pali-class/suttas/`; a row that cites several lines lists every line that carries the excerpt.
@@ -383,9 +357,7 @@ Conf. below 8 means "check before changing". Rows with no concrete Suggested are
 | sn-22/22-12.md:75 | `\| 36370 \| nāparaṃ \| noun \| nt.nom.sg \|` | `nāparaṃ` is the sandhi `na + aparaṃ`, not a noun (DPD has `apara` but no `nāparaṃ` headword) | POS `sandhi`, Grammar `ind+adj`, Construction `na + aparaṃ` | 6 |
 | sn-22/22-18.md:82 | `aniccasambhūtā \| adj \| nt.nom.pl` | DPD `aniccasambhūta` is an adj, so it takes the gender of `saṅkhārā` (masc.nom.pl, line 84) and cannot be neuter. The known item at line 86 is `niccā`, a different row | `masc.nom.pl` | 8 |
 | sn-22/22-23.md:15 | `[√dis + \*e + ti` | Stray `[` at the start of the construction (the `+ ti` ending is the known global finding) | `√dis + \*e + ti` | 9 |
-| sn-22/22-23.md:62 | `\| ime \| prom \|` | POS typo (DPD `ima`: pron) | `pron` | 9 |
 | sn-22/22-26.md:27 | `\| sato \| prp \| masc.dat.sg \|` | DPD: `sato` is prp, masc gen sg of santa, gen abs. It agrees with `anabhisambuddhassa` and `bodhisattassa` (lines 23–24, tagged gen abs). The known item for this line is the Construction cell (`sa + √as`); this row is the Grammar cell | `masc.gen.sg (gen abs)` | 9 |
-| sn-22/22-26.md:115 | `masc.gensg` | Grammar tag typo | `masc.gen.sg` | 9 |
 | sn-22/22-26.md:191 | `\| yathābhūtaṃ \| sandhi \| ind \|` | DPD `yathābhūtaṃ`: ind, adv, abyayībhāva compound, not a sandhi | POS `ind`, Grammar `adv` | 9 |
 | sn-22/22-26.md:243 | `\| yathābhūtaṃ \| sandhi \| ind \|` | Same as line 191 (DPD: ind, adv, abyayībhāva) | POS `ind`, Grammar `adv` | 9 |
 | sn-22/22-28.md:104 | `\| vedanāya \| noun \| fem.loc.sg \| in feeling \|` | `vedanāya … assādo` parallels `rūpassa assādo` and `saṅkhārānaṃ` (gen.pl, line 115), so it is genitive. The translation (line 149) has "of feeling" | `fem.gen.sg`, gloss `of feeling` | 8 |
@@ -395,7 +367,6 @@ Conf. below 8 means "check before changing". Rows with no concrete Suggested are
 | sn-22/22-33.md:134 | `\| 38883 \| no \| ind \| neg \| no; not \|` | In `na hi no etaṃ … attā` the negation is `na`; `no` is the pronoun (DPD `no 2.3` pron 1st dat pl), as `10868 no pron 1st.dat.pl` at 22-58:120. Table cell only; the known item at 22-33:125 is the translation | `\| 10868 \| no \| pron \| 1st.dat.pl \| our; for us \|` | 8 |
 | sn-22/22-58.md:7 | `ko adhippayāso, adhippāyaso, kiṃ nānākaraṇaṃ` | Variant reading pasted into the text; DPD has only `adhippayāsa`, and :13, :88 and :172 have only `adhippayāso` | `ko adhippayāso, kiṃ nānākaraṇaṃ` | 8 |
 | sn-22/22-58.md:198 | `maggānugā \| adj \| masc.nom.pl` | Compound type given as genitive (`chaṭṭha`, member `#maggassa` at :199); DPD `maggānuga` is `dutiyā tappurisa maggaṃ + anuga`. The misspelling `chaṭṭha` itself is already known | Construction `dutiyā tappurisa`; member at :199 `\| \| \#maggaṃ \| noun \| masc.acc.sg \| the path \| \|` | 8 |
-| sn-22/22-59.md:32 | `\| 29605 \| tatra \| ind \| abl \|` | `tatra` "there; in that place" is DPD `ind, adv`, not ablative; 22-58:92 tags it `adv` | `\| 29605 \| tatra \| ind \| adv \|` | 8 |
 | sn-22/22-59.md:59 | `anattā \| adj \| nt.nom.sg` | `anattā` cannot be nt.nom.sg of an adjective (that is `anattaṃ`); it stands unchanged with fem `vedanā` and pl `saṅkhārā`, so it is the noun `anattā` masc.nom.sg. Saved DPD output has no `anattā`/`anatta` line | `anattā \| noun \| masc.nom.sg` (DPD lookup: anattā) | 7 |
 | sn-22/22-59.md:88 | `anattā \| adj \| nt.nom.sg` | As :59 | `anattā \| noun \| masc.nom.sg` (DPD lookup: anattā) | 7 |
 | sn-22/22-59.md:115 | `anattā \| adj \| nt.nom.sg` | As :59; subject `vedanā` is fem, so nt is wrong in any reading | `anattā \| noun \| masc.nom.sg` (DPD lookup: anattā) | 7 |
@@ -440,7 +411,6 @@ Conf. below 8 means "check before changing". Rows with no concrete Suggested are
 | sn-22/22-95.md:566 | `virāgā \| noun \| masc.instr.sg` | `virāgā` is the ablative singular of masc `virāga` (DPD virāga 1.1 masc; instr. would be `virāgena`) | `virāgā \| noun \| masc.abl.sg` | 8 |
 | sn-22/22-95.md:573 | `nāparaṃ \| noun \| nt.nom.sg` | `nāparaṃ` is sandhi of `na + aparaṃ` (DPD apara 1 adj "further"), not a noun | `nāparaṃ \| sandhi \| ind+adj` with construction `na + aparaṃ` | 7 |
 | sn-22/22-95.md:370 | `vi + nī + √bhuj + a + anta` | Present participle suffix doubled `a`; DPD vinibbhujati is `√bhuj 2 a` (vi + nī + bhuja + ti), and all other prp rows in the file use `a + nta` (e.g. line 152 `√vass + a + nta`) | `vi + nī + √bhuj + a + nta` | 8 |
-| sn-22/22-95.md:337 | `\#pariyesana+ṃ \| noun\>adj \| fem.nom.sg\>adv` | The form ending in `-ṃ` is the accusative, not the nominative; DPD sārapariyesanaṃ is "ind, adv, acc sg of sārapariyesana" (sāra + pariyesanā + aṃ). The known item cites only the compound row at line 335; this is the member row | `\#pariyesana+ṃ \| noun\>adj \| fem.acc.sg\>adv` | 8 |
 | sn-22/22-102.md:124 | `na + √aggh + a + ti` | Grammar is `pr.3rd.pl` but the construction gives the 3rd sg ending (DPD agghati `√aggh a`, aggha + ti) | `na + √aggh + a + nti` | 8 |
 | sn-22/22-102.md:210 | `sabbaṃ \| pron \| nt.acc.sg` | Qualifies `kāmarāgaṃ` (masc.acc.sg; DPD kāmarāga masc); other `sabbaṃ kāmarāgaṃ` rows tag masc | `sabbaṃ \| pron \| masc.acc.sg` | 8 |
 | sn-22/22-102.md:256 | `sabbaṃ \| pron \| nt.acc.sg` | Qualifies `kāmarāgaṃ` (masc.acc.sg; DPD kāmarāga masc) | `sabbaṃ \| pron \| masc.acc.sg` | 8 |
@@ -641,7 +611,7 @@ Conf. below 8 means "check before changing". Rows with no concrete Suggested are
 | sn-22/22-63.md:131 | `viññāṇaṃ \| noun \| nt.acc.sg` | passage :115 has `viññāṇaṃ upādiyamāno baddho`; the table goes from `viññāṇaṃ` (:131) straight to `baddho` (:132), so `upādiyamāno` is missing | insert after :131 `\| 16367 \| upādiyamāno \| prp \| masc.nom.sg (+acc) \| one clinging (lit: taking near) \| upa + √ādā + ya + māna \|` (copy of :122) | 8 |
 | sn-22/22-63.md:180 | `viññāṇaṃ \| noun \| nt.acc.sg` | passage :152 has `viññāṇaṃ upādiyamāno baddho`; table goes from `viññāṇaṃ` (:180) to `baddho` (:181), `upādiyamāno` missing | insert after :180 `\| 16367 \| upādiyamāno \| prp \| masc.nom.sg (+acc) \| one clinging (lit: taking near) \| upa + √ādā + ya + māna \|` (copy of :171) | 8 |
 | sn-22/22-71.md:126 | `rūpaṃ \| noun \| nt.nom.sg \| form` | the passage (:59) reads `sabbaṃ viññāṇaṃ` here (the viññāṇa repetition); the table repeats `rūpaṃ` | `viññāṇaṃ \| noun \| nt.nom.sg \| consciousness` | 9 |
-| sn-22/22-71.md:153 | `kathaṃ \| ind \| adv-interr \| how?` | the passage (:145) reads `evaṃ passato`, not `kathaṃ` | `evaṃ \| ind \| adv \| thus; in this way` (as :149; DPD evaṃ 1) | 9 |
+| sn-22/22-71.md:153 | `kathaṃ \| ind \| adv, interr \| how?` | the passage (:145) reads `evaṃ passato`, not `kathaṃ` | `evaṃ \| ind \| adv \| thus; in this way` (as :149; DPD evaṃ 1) | 9 |
 | sn-22/22-71.md:65 | `21657 \| \#kiñci \| ind` | the same word in the same idiom at :117 is ID 21658, pron nt.nom.sg; DPD has both (kiñci 1 ind, kiñci 2 pron nt nom sg), and here it goes with nt `rūpaṃ` as at :117 | `21658 \| \#kiñci \| pron \| nt.nom.sg \| some; something` as :117 (DPD kiñci 2) | 7 |
 | sn-22/22-71.md:70 | `\#anāgata (ca) \| adj \| masc.` | three adjective members of one dvanda labelled `nt.` (:69), `masc.` (:70), `masc` (:71) | `nt.` as :69 | 6 |
 | sn-22/22-71.md:71 | `\#paccuppanna (ca) \| adj \| masc` | as :70 | `nt.` as :69 | 6 |
@@ -651,7 +621,7 @@ Conf. below 8 means "check before changing". Rows with no concrete Suggested are
 | sn-22/22-78.md:81 | `\#bila \| noun \| nt.` | English cell empty | `hole` (DPD bila 2) | 8 |
 | sn-22/22-78.md:135 | `\#mahā \| adj \| masc` | English cell empty | `great` (DPD mahā 2) | 8 |
 | sn-22/22-78.md:115 | `daḷhehi \| pp (adj) \| masc.instr.pl` | `daḷhehi` agrees with `varattehi`, which :116 tags `nt.instr.pl`; DPD varatta is nt | `nt.instr.pl` | 8 |
-| sn-22/22-82.md:127 | `puccheyyaṃ \| verb \| opt. reflex.1st.sg \| I would ask` | Text has `puccheyyāhaṃ` (:123); the table has no row for `ahaṃ` (DPD pron "I"); the known :127 item concerns only the reflexive tag | Add row `\| \| ahaṃ \| pron \| 1st.nom.sg \| I \| \|` after :127 | 8 |
+| sn-22/22-82.md:127 | `puccheyyaṃ \| verb \| opt.reflex.1st.sg \| I would ask` | Text has `puccheyyāhaṃ` (:123); the table has no row for `ahaṃ` (DPD pron "I"); the known :127 item concerns only the reflexive tag | Add row `\| \| ahaṃ \| pron \| 1st.nom.sg \| I \| \|` after :127 | 8 |
 | sn-22/22-82.md:259 | `\| \| kho pana \| idiom \| ind+ind \| indeed \| \|` | Text has `ime kho, bhikkhu` (:233), no `pana` | `\| \| kho \| ind \| emph \| indeed \| \|` | 8 |
 | sn-22/22-82.md:580 | `\#ariyassa \| noun \| masc.gen.sg \| of the noble ones` | Singular tag with plural gloss; DPD ariyadhamma 2 resolves the member as `ariyassa` (sg), so the gloss is the wrong cell | `\#ariyassa \| noun \| masc.gen.sg \| of the noble one` | 7 |
 | sn-22/22-82.md:584 | `\#ariyassa \| noun \| masc.gen.sg \| of the noble ones` | Singular tag with plural gloss; DPD ariyadhamma 2 resolves the member as `ariyassa` (sg), so the gloss is the wrong cell | `\#ariyassa \| noun \| masc.gen.sg \| of the noble one` | 7 |
@@ -746,7 +716,7 @@ Conf. below 8 means "check before changing". Rows with no concrete Suggested are
 | mn-107-ganakamoggallanasuttam.md:112 | `\#\#kaḷevarā \| noun \| masc \| step` | Member tagged masc while the compound it heads is nt.abl.sg at lines 108 and 110; DPD `kaḷevara 3` (stair; step) is nt | `\#\#kaḷevarā \| noun \| nt.abl.sg \| step` | 8 |
 | mn-107-ganakamoggallanasuttam.md:610 | `\#mattaṃ \| adj \| masc.acc.sg \| measure` | Same member of `mattaññū` is `noun \| fem.acc.sg` at line 542; DPD `mattā` fem, `mattaññū` = `mattaṃ + ñū` | `\#mattaṃ \| noun \| fem.acc.sg \| measure` | 8 |
 | mn-107-ganakamoggallanasuttam.md:573 | `brahmacariya \| noun \| nt \| holy life; spiritual path \| kammadhāraya` | The text has one compound `brahmacariyānuggahāya` (DPD `brahmacariyānuggaha` masc, catutthī tappurisa); the table splits it into two top-level rows (`brahmacariya`, `anuggahāya` at line 576) with no row and no compound type for the whole. The gender of `anuggahāya` at 576 is a separate known item | Add a parent row `brahmacariyānuggahāya \| noun \| masc.dat.sg \| for assistance in the holy life \| catutthī tappurisa` and mark lines 573 and 576 as `\#` members (573–575 members one level deeper) | 8 |
-| mn-107-ganakamoggallanasuttam.md:594 | `phāsuvihāro \| noun \| masc. nom.sg` | Members of the sandhi row `phāsuvihāro cā’ti` (line 593) lack the `\#` marker at lines 594, 597, 598, and the compound members at 595–596 are then one level too high | `\#phāsuvihāro`, `\#\#phāsu`, `\#\#vihāro`, `\#ca`, `\#iti` | 7 |
+| mn-107-ganakamoggallanasuttam.md:594 | `phāsuvihāro \| noun \| masc.nom.sg` | Members of the sandhi row `phāsuvihāro cā’ti` (line 593) lack the `\#` marker at lines 594, 597, 598, and the compound members at 595–596 are then one level too high | `\#phāsuvihāro`, `\#\#phāsu`, `\#\#vihāro`, `\#ca`, `\#iti` | 7 |
 | mn-107-ganakamoggallanasuttam.md:270 | `seyyathāpi, brāhmaṇa, dakkho` | `brāhmaṇa` in the passage has no row in the table (lines 274–293) | Add after line 274: `\| brāhmaṇa, \| noun \| masc.voc.sg \| Brahman \| \|` (as line 258) | 8 |
 | mn-107-ganakamoggallanasuttam.md:349 | `“yato kho, brāhmaṇa, bhikkhu sīlavā hoti` | `brāhmaṇa` in the passage has no row in the table (lines 353–380) | Add after line 353: `\| brāhmaṇa, \| noun \| masc.voc.sg \| Brahman \| \|` | 8 |
 | mn-107-ganakamoggallanasuttam.md:384 | `‘ehi tvaṃ, bhikkhu, indriyesu` | `bhikkhu` in the passage has no row in the table (lines 388–406) | Add after line 389: `\| bhikkhu, \| noun \| masc.voc.sg \| monk! \| \|` (as line 320) | 8 |
@@ -876,7 +846,6 @@ Conf. below 8 means "check before changing". Rows with no concrete Suggested are
 | sn-22/22-63.md:220 | `Blessed Ones statement` | missing apostrophe | `Blessed One's statement` | 9 |
 | sn-22/22-63.md:260 | `by ones own` | missing apostrophe | `by one's own` | 9 |
 | sn-22/22-63.md:263 | `with ones own eyes` | missing apostrophe (DPD sacchi: "with one's own eyes"). English cell only; the known item on this line concerns the POS cell | `with one's own eyes` | 9 |
-| sn-22/22-78.md:185 | `masc.gen.p` | grammar tag typo | `masc.gen.pl` | 9 |
 | sn-22/22-78.md:148 | `of might power` | typo | `of mighty power` | 8 |
 | sn-22/22-78.md:307 | `of might power` | typo | `of mighty power` | 8 |
 | sn-22/22-78.md:46 | `lions roar` | missing apostrophe | `lion's roar` | 9 |
@@ -887,10 +856,6 @@ Conf. below 8 means "check before changing". Rows with no concrete Suggested are
 | sn-22/22-82.md:222 | `from clinging-aggregate; aggregate of form that is clung to` | "from" is a typo for "form" | `form clinging-aggregate; aggregate of form that is clung to` | 8 |
 | sn-22/22-82.md:266 | `Certainly, Monk, these five aggregates` | Capital "Monk" mid-sentence; lower case elsewhere | `Certainly, monk, these five aggregates` | 7 |
 | sn-22/22-82.md:349 | `bhagavā avoca —idha, bhikkhu` | Missing space after em dash (cf. :29 `avoca — idha`) | `bhagavā avoca — idha, bhikkhu` | 8 |
-| sn-22/22-82.md:600 | `attato \| ind \| abv (abl.sg)` | Typo `abv` for `adv` | `attato \| ind \| adv (abl.sg)` | 8 |
-| sn-22/22-82.md:615 | `attato \| ind \| abv (abl.sg)` | Typo `abv` for `adv` | `attato \| ind \| adv (abl.sg)` | 8 |
-| sn-22/22-82.md:661 | `attato \| ind \| abv (abl.sg)` | Typo `abv` for `adv` | `attato \| ind \| adv (abl.sg)` | 8 |
-| sn-22/22-82.md:683 | `attato \| ind \| abv (abl.sg)` | Typo `abv` for `adv` | `attato \| ind \| adv (abl.sg)` | 8 |
 | sn-22/22-82.md:62 | `in Migāra's Mothers mansion` | Missing possessive apostrophe | `in Migāra's Mother's mansion` | 8 |
 | sn-22/22-82.md:95 | `in Migāra's Mothers mansion` | Missing possessive apostrophe | `in Migāra's Mother's mansion` | 8 |
 | sn-22/22-94.md:131 | `permanent, stable. eternal` | Full stop inside a list | `permanent, stable, eternal` | 9 |
@@ -911,8 +876,6 @@ Conf. below 8 means "check before changing". Rows with no concrete Suggested are
 | sn-22/22-102.md:180 | `lust in regard for sensual pleasure` | Wrong preposition | `lust in regard to sensual pleasure` | 7 |
 | sn-22/22-102.md:211 | `lust in regard for sensual pleasure` | Wrong preposition | `lust in regard to sensual pleasure` | 7 |
 | sn-22/22-102.md:257 | `lust in regard for sensual pleasure` | Wrong preposition | `lust in regard to sensual pleasure` | 7 |
-| sn-35/35-60.md:58 | `vedanāya+api \| nou` | POS typo `nou` | `noun` | 9 |
-| sn-35/35-60.md:105 | `vedanāya+api \| nou` | POS typo `nou` | `noun` | 9 |
 | sn-35/35-60.md:71 | `fully understood by me....**` | Four full stops | `fully understood by me…**` | 6 |
 | sn-35/35-28.md:41 | `at Gayas Head` | Missing apostrophe | `at Gaya's Head` | 8 |
 | sn-35/35-28.md:85 | `at Gayas Head` | Missing apostrophe | `at Gaya's Head` | 8 |
@@ -930,7 +893,6 @@ Conf. below 8 means "check before changing". Rows with no concrete Suggested are
 | sn-35/35-228.md:82 | `with sharks(s)` | Doubled plural | `with shark(s)` | 9 |
 | sn-35/35-228.md:124 | `with sharks(s)` | Doubled plural | `with shark(s)` | 9 |
 | sn-35/35-230.md:31 | `bait-gone- hook` | Stray space inside hyphenated gloss | `bait-gone-hook` | 8 |
-| sn-35/35-230.md:81 | `masc.nompl` | Tag typo (missing full stop) | `masc.nom.pl` | 9 |
 | sn-35/35-232.md:59 | `(lit: in sages landing)` | Missing possessive apostrophe | `(lit: in sages' landing)` | 7 |
 | sn-35/35-232.md:113 | `How is it, friend Sāriputta [that]` | Missing comma after the vocative | `How is it, friend Sāriputta, [that]` | 6 |
 | sn-35/35-232.md:123 | `koṭṭhika \| noun \| masc.voc.sg \| koṭṭhika` | Proper name in the English column is lower case | English cell `Koṭṭhika` | 8 |
@@ -977,7 +939,6 @@ Conf. below 8 means "check before changing". Rows with no concrete Suggested are
 | mn-107-ganakamoggallanasuttam.md:24 | `In Pubbārāma` | Capital "In" inside a gloss cell (all other glosses lower case: "in Savatthi", line 22) | `in Pubbārāma` | 8 |
 | mn-107-ganakamoggallanasuttam.md:194 | `triads; groups of threes` | "groups of threes" (other rows: "groups of two", "groups of four") | `triads; groups of three` | 8 |
 | mn-107-ganakamoggallanasuttam.md:197 | `five.` | Stray full stop in the gloss (other numerals have none) | `five` | 8 |
-| mn-107-ganakamoggallanasuttam.md:293 | `veerb` | POS label misspelt | `verb` | 10 |
 | mn-107-ganakamoggallanasuttam.md:371 | `(lit: [one] who has seen]` | Bracket opened with `(` and closed with `]` | `(lit: [one] who has seen)` | 9 |
 | mn-107-ganakamoggallanasuttam.md:522 | `\*from where; whence;) since` | Opening bracket typed as `\*`; line 353 has the same gloss with `(` | `(from where; whence;) since` | 9 |
 | mn-107-ganakamoggallanasuttam.md:776 | `in in the action` | Doubled word | `in the action` | 9 |
@@ -1008,7 +969,6 @@ Conf. below 8 means "check before changing". Rows with no concrete Suggested are
 | mn-107-ganakamoggallanasuttam.md:1815 | `lazy; in active` | Split word. | `lazy; inactive` | 9 |
 | mn-107-ganakamoggallanasuttam.md:1837 | `pr.3rd.sg (+instr) \| live together` | Verb form does not agree with 3rd singular; line 1909 has "lives together". | `pr.3rd.sg (+instr) \| lives together` | 8 |
 | mn-107-ganakamoggallanasuttam.md:1864 | `kammadhārayaas bahubbīhi` | Space missing. | `kammadhāraya as bahubbīhi` | 9 |
-| mn-107-ganakamoggallanasuttam.md:1956 | `\#ajja \| insd \| adv \| today` | Typo in the POS; line 2045 has `ind`. | `\#ajja \| ind \| adv \| today` | 9 |
 | mn-107-ganakamoggallanasuttam.md:2016 | `pa + √kās + \*e + ita]` | Stray closing bracket. | `pa + √kās + \*e + ita` | 9 |
 
 ### E. Markdown defects that affect rendering
@@ -1034,7 +994,7 @@ Conf. below 8 means "check before changing". Rows with no concrete Suggested are
 | sn-22/22-58.md:51 | `vedanāya … saññāya... saṅkhārānaṃ...` | `…` and `...` mixed in one line | `vedanāya … saññāya … saṅkhārānaṃ …` | 8 |
 | sn-22/22-59.md:11, 223 | `… vedanā... saññā... saṅkhārā... viññāṇaṃ` | `...` beside `…` in the same passage | `… vedanā … saññā … saṅkhārā … viññāṇaṃ` | 8 |
 | sn-22/22-59.md:15, 326 | `yā kāci vedanā … yā kāci saññā ... ye keci saṅkhārā ...` | `…` and `...` mixed in one line | `yā kāci vedanā … yā kāci saññā … ye keci saṅkhārā …` | 8 |
-| sn-22/22-58.md:77 | `fem.instr.sg (abl)` | Same word tagged `fem.instr.sg\*` with a note at :26, :40, :63 | `fem.instr.sg\*` with Construction `\*probably truncated ablative (Bodhi)` | 7 |
+| sn-22/22-58.md:77 | `fem.instr.sg (abl)` | Same word tagged `fem.instr.sg (\*)` with a note at :26, :40, :63 | `fem.instr.sg (\*)` with Construction `\*probably truncated ablative (Bodhi)` | 7 |
 | sn-22/22-58.md:124 | `\| \| bhagavaṃ \| noun \| masc. (form in comps)` | Compound member without the `\#` marker (cf. :118, :127) | `\| \| \#bhagavaṃ \| noun \| masc. (form in comps)` | 8 |
 | sn-22/22-58.md:128 | `\| 40858 \| paṭisaraṇā \| noun \| masc.nom.pl` | Compound member of `bhagavaṃpaṭisaraṇā` without the `\#` marker (cf. :125) | `\| 40858 \| \#paṭisaraṇā \| noun \| masc.nom.pl` | 8 |
 | sn-22/22-59.md:289 | `\#paccuppanna (ca) \| noun \| masc \|` | Gender label without full stop (`masc.` at :288) | `\#paccuppanna (ca) \| noun \| masc. \|` | 8 |
@@ -1065,12 +1025,9 @@ Conf. below 8 means "check before changing". Rows with no concrete Suggested are
 | sn-22/22-82.md:400 | `yā kāci vedanā... yā kāci saññā ... ye keci saṅkhārā...` | Three-dot ellipsis, inconsistently spaced; :349 and :523 in the same file use `…` | `yā kāci vedanā … yā kāci saññā … ye keci saṅkhārā …` | 6 |
 | sn-22/22-94.md:131 | `[of] which I, too, say: it does not exist.` | Lower-case quoted clause; all other quotes start `It` | `[of] which I, too, say: It does not exist.` | 6 |
 | sn-22/22-94.md:163 | `atthi \| verb \| pr.3rd.sg \| it exists` | Same word glossed `it is; it exists` on lines 63, 147, 179, 191 | `atthi \| verb \| pr.3rd.sg \| it is; it exists` | 6 |
-| sn-22/22-94.md:290 | `yo \| pron. \| masc.nom.sg` | POS `pron.` with a full stop; `pron` everywhere else | `yo \| pron \| masc.nom.sg` | 9 |
-| sn-22/22-94.md:356 | `yo \| pron. \| masc.nom.sg` | As line 290 | `yo \| pron \| masc.nom.sg` | 9 |
 | sn-22/22-94.md:391 | `se+ yathā+api` | Uneven spacing around `+` in the construction | `se + yathā + api` | 7 |
 | sn-22/22-95.md:375 | `\#sāraṃ \| noun \| masc.acc.sg \| heartwood` | `#` marks compound members, but `sāraṃ` in `kuto sāraṃ` is an independent word | `sāraṃ \| noun \| masc.acc.sg \| heartwood` | 7 |
 | sn-22/22-95.md:496 | `\#māyāya \| noun \| fem.loc.sg` | `#` marks compound members, but `māyāya` is an independent word | `māyāya \| noun \| fem.loc.sg` | 7 |
-| sn-35/35-28.md:250 | `nt. nom.sg` | Stray space inside the grammar tag | `nt.nom.sg` | 9 |
 | sn-35/35-70.md:7 | `viññūhī ti.` | `viññūhī ti` written with a space; the same word is `viññūhīti` at lines 5, 15, 19 | `viññūhīti.` | 7 |
 | sn-35/35-70.md:63 | `viññūhī ti.` | Same split `viññūhī ti` as line 7; elsewhere `viññūhīti` | `viññūhīti.` | 7 |
 | sn-35/35-70.md:148 | `viññūhī ti.` | Same split `viññūhī ti`; the full-text copy of this passage (line 11) has `viññūhīti` | `viññūhīti.` | 7 |
@@ -1094,9 +1051,6 @@ Conf. below 8 means "check before changing". Rows with no concrete Suggested are
 | sn-35/35-232.md:9 | `saṃyojanaṃ... . na mano` | Pe-ellipsis written `... .` (dots, space, full stop); line 35 writes the same gap as ` ... ` | `saṃyojanaṃ ... na mano` | 5 |
 | sn-35/35-232.md:21 | `saṃyojanaṃ... . na mano` | Same `... .` ellipsis drift as line 9 | `saṃyojanaṃ ... na mano` | 5 |
 | sn-35/35-232.md:29 | `dukkhakkhayāya... .` | Same `... .` ellipsis drift as line 9 | `dukkhakkhayāya ...` | 5 |
-| sn-35/35-232.md:56 | `mahākoṭṭhiko \| noun \| masc. nom.sg` | Space inside grammar tag; all other rows write `masc.nom.sg` | `masc.nom.sg` | 8 |
-| sn-35/35-232.md:65 | `mahākoṭṭhiko \| noun \| masc. nom.sg` | Space inside grammar tag | `masc.nom.sg` | 8 |
-| sn-35/35-232.md:91 | `mahākoṭṭhiko \| noun \| masc. nom.sg` | Space inside grammar tag | `masc.nom.sg` | 8 |
 | sn-35/35-232.md:113 | `eye?...[Is]` | Three dots and no spaces; the other translations use `…` | `eye? … [Is]` | 6 |
 | sn-35/35-232.md:116 | `saṃyojanaṃ... . na mano` | Same `... .` ellipsis drift as line 9 | `saṃyojanaṃ ... na mano` | 5 |
 | sn-35/35-232.md:254 | `saṃyojanaṃ... . na mano` | Same `... .` ellipsis drift as line 9 | `saṃyojanaṃ ... na mano` | 5 |
@@ -1120,8 +1074,6 @@ Conf. below 8 means "check before changing". Rows with no concrete Suggested are
 | sn-56/56-1.md:60 | `38097 \| nirodho \| noun` | Compound-member row lacks the `\#` marker | `38097 \| \#nirodho \| noun` | 8 |
 | sn-56/56-1.md:99 | `30148 \| tasmā \| ind` | Sandhi-member row lacks the `\#` marker (cf. `35-247.md:719`) | `30148 \| \#tasmā \| ind` | 8 |
 | sn-56/56-1.md:100 | `13936 \| iha \| ind` | Sandhi-member row lacks the `\#` marker | `13936 \| \#iha \| ind` | 8 |
-| sn-56/56-1.md:107 | `masc. nom.sg` | Stray space in grammar tag | `masc.nom.sg` | 9 |
-| sn-56/56-1.md:114 | `masc. nom.sg` | Stray space in grammar tag | `masc.nom.sg` | 9 |
 | sn-56/56-13.md:224 | `right-view, right-intention, right-speech, right-action, right-livelihood, right effort, right mindfulness, right concentration` | First five factors hyphenated, last three not; the table glosses (:204–213) are unhyphenated. | `right view, right intention, right speech, right action, right livelihood, right effort, right mindfulness, right concentration` | 9 |
 | sn-56/56-25.md:25 | `√dis + a + nta + to` | `passato` rows add the case ending (`+ to`: :25, :35, :52, :59, :75, :84, :93) while `jānato`, `ajānato`, `apassato` rows (:22, :30, :31, :34 …) stop at `nta`. | `√dis + a + nta` on every `passato` row | 7 |
 | sn-56/56-31.md:147 | `kammadhāraya+kā` | Construction cell carries a stray `+kā` suffix not used elsewhere in the file (the known item for :142–147 covers only the Grammar cells) | `kammadhāraya` | 6 |
@@ -1148,24 +1100,11 @@ Conf. below 8 means "check before changing". Rows with no concrete Suggested are
 | sn-56/56-44.md:13 | `sammā dukkhassantaṃ karissāmī’ti` | `dukkhassantaṃ` without apostrophe; `dukkhass’antaṃ` at :3, :17, :21, :25 | `sammā dukkhass’antaṃ karissāmī’ti` | 8 |
 | sn-56/56-44.md:60 | `sammā dukkhassantaṃ karissāmī’ti` | same apostrophe drift | `sammā dukkhass’antaṃ karissāmī’ti` | 8 |
 | sn-56/56-44.md:21, 146 | `yo evaṃ vadeyya: ‘Ahaṃ dukkhaṃ` | colon before the quotation here; a comma in all other instances of `vadeyya, ‘Ahaṃ` | `yo evaṃ vadeyya, ‘Ahaṃ dukkhaṃ` | 6 |
-| sn-56/56-44.md:51 | `\| ṭhānaṃ \| nt \| nt.nom.sg \|` | POS column holds a gender (`nt`) instead of `noun` | `\| ṭhānaṃ \| noun \| nt.nom.sg \|` | 9 |
-| sn-56/56-44.md:82 | `\| ṭhānaṃ \| nt \| nt.nom.sg \|` | POS `nt` instead of `noun` | `\| ṭhānaṃ \| noun \| nt.nom.sg \|` | 9 |
-| sn-56/56-44.md:108 | `\| ṭhānaṃ \| nt \| nt.nom.sg \|` | POS `nt` instead of `noun` | `\| ṭhānaṃ \| noun \| nt.nom.sg \|` | 9 |
-| sn-56/56-44.md:139 | `\| ṭhānaṃ \| nt \| nt.nom.sg \|` | POS `nt` instead of `noun` | `\| ṭhānaṃ \| noun \| nt.nom.sg \|` | 9 |
-| sn-56/56-44.md:164, 189 | `\| ṭhānaṃ \| nt \| nt.nom.sg \|` | POS `nt` instead of `noun` | `\| ṭhānaṃ \| noun \| nt.nom.sg \|` | 9 |
-| sn-56/56-44.md:78 | `fut.caus.1st. sg` | stray dot-space inside the grammar label | `fut.caus.1st.sg` | 9 |
-| sn-56/56-44.md:162 | `fut.caus.1st. sg` | stray dot-space inside the grammar label | `fut.caus.1st.sg` | 9 |
 | sn-56/56-47.md:97 | `\| 65082 \| So \| pron \|` | capital carried into the table although `so` is mid-sentence in the text (`Khippataraṃ kho so`); not the known sentence-initial capitals item, since the text itself is lower case here | `\| 65082 \| so \| pron \|` | 8 |
 | sn-56/56-49.md:123 | `\| 17871 \| Etadeva \| sandhi \|` | capital carried into the table although the word is mid-sentence in the text (`abhisametāvino etadeva`, :106); not the known sentence-initial capitals item | `\| 17871 \| etadeva \| sandhi \|` | 9 |
 | mn-107-ganakamoggallanasuttam.md:59 | `√raj 3ya (to desire, attach)` | Root notation without the `･` separator and with "to" in the meaning; the file's style is `√root･N sign (meaning)` | `√raj･3 ya (desire, attach)` | 7 |
 | mn-107-ganakamoggallanasuttam.md:321 | `√sīl×1 a (conduct oneself)` | `×` used instead of `･` between root and class | `√sīl･1 a (conduct oneself)` | 8 |
 | mn-107-ganakamoggallanasuttam.md:559 | `√dū×1 a (go, run)` | `×` used instead of `･` between root and class | `√dū･1 a (go, run)` | 8 |
-| mn-107-ganakamoggallanasuttam.md:318 | `imp.2nd sg` | Space instead of dot in the grammar tag | `imp.2nd.sg` | 9 |
-| mn-107-ganakamoggallanasuttam.md:286 | `nt. loc.sg` | Space inside the grammar tag | `nt.loc.sg` | 9 |
-| mn-107-ganakamoggallanasuttam.md:594 | `masc. nom.sg` | Space inside the grammar tag | `masc.nom.sg` | 9 |
-| mn-107-ganakamoggallanasuttam.md:26 | `fem.gen.sg.` | Trailing dot on a full grammar tag (others have none) | `fem.gen.sg` | 8 |
-| mn-107-ganakamoggallanasuttam.md:156 | `nt.instr.sg.` | Trailing dot on a full grammar tag | `nt.instr.sg` | 8 |
-| mn-107-ganakamoggallanasuttam.md:629 | `imp.2nd.sg.` | Trailing dot on a full grammar tag (line 328 has `imp.2nd.sg`) | `imp.2nd.sg` | 8 |
 | mn-107-ganakamoggallanasuttam.md:399 | `nimittag’gāhī` | Apostrophe inside a compound (not a sandhi junction); lines 404 and 474 write the same pattern without it | `nimittaggāhī` | 8 |
 | mn-107-ganakamoggallanasuttam.md:216 | `satampi \| sandhi` | Sandhi row without the apostrophe the file uses in the same pattern (`imesam’pi` 113, `amhākam’pi` 149, `imasmim’pi` 234) | `satam’pi` | 6 |
 | mn-107-ganakamoggallanasuttam.md:150 | `\#amhākam` | Resolved sandhi member keeps final `m`; other resolved members restore `ṃ` (`\#imesaṃ` 114, `\#imasmiṃ` 235) | `\#amhākaṃ` | 7 |
@@ -1192,7 +1131,6 @@ Conf. below 8 means "check before changing". Rows with no concrete Suggested are
 | mn-107-ganakamoggallanasuttam.md:754 | `\| sampajānakārī \| noun \| masc.nom.sg \|` | POS `noun` against DPD adj and `adj` at :739, :744 | `adj` | 8 |
 | mn-107-ganakamoggallanasuttam.md:777 | `\| sampajānakārī \| noun \| masc.nom.sg \|` | POS `noun` against DPD adj and `adj` at :739, :744 | `adj` | 8 |
 | mn-107-ganakamoggallanasuttam.md:792 | `\| sampajānakārī \| noun \| masc.nom.sg \|` | POS `noun` against DPD adj and `adj` at :739, :744 | `adj` | 8 |
-| mn-107-ganakamoggallanasuttam.md:738 | `\| pp. (as noun) \|` | Label drift: `pp (as noun)` at :737, `noun (pp)` at :742–746 and :762–788 | `pp (as noun)` (or `noun (pp)` throughout :737–738) | 7 |
 | mn-107-ganakamoggallanasuttam.md:738 | `pati√kam･1 a (go)+ta+e` | The assimilation `(m \> n)` given for the same verb at :737 and :879 is missing. (The prefix `pati` agrees with DPD `paṭikkanta` construction pati + √kam + ta; `paṭi` at :879 is the variant) | `pati√kam･1 a (go)(m \> n)+ta+e` | 6 |
 | mn-107-ganakamoggallanasuttam.md:883 | `√uj×1 a (be straight)` | `×` instead of the `･` used in every other root reference | `√uj･1 a (be straight)` | 6 |
 | mn-107-ganakamoggallanasuttam.md:1204 | `√khi×1 a (live, abide peacefully)` | `×` instead of `･` | `√khi･1 a (live, abide peacefully)` | 6 |
@@ -1202,7 +1140,7 @@ Conf. below 8 means "check before changing". Rows with no concrete Suggested are
 | mn-107-ganakamoggallanasuttam.md:1110 | `\| dutiyaṃ \| adj \| nt.acc.sg \| the second \|` | POS `adj`; DPD `dutiya 1` ordin, and the other ordinals are `ord` (`paṭhamaṃ` :1041, `tatiyaṃ` :1149, `catutthaṃ` :1181) | `ord` | 8 |
 | mn-107-ganakamoggallanasuttam.md:823 | `\| \#āsana (ca) \| noun \| nt.acc.sg \| seat \|` | Compound member written as a stem but tagged with a case; the stem beside it (:822) has gender only. Same at :919 `\#padosa (ca)` masc.acc.sg, :944 `\#thīna (ca)` nt.acc.sg, :1040 `\#sukha (ca)` nt.acc.sg, :1263 `\#sampajañña (ca)` nt.dat.sg | `nt.` (gender only for stem-form members; likewise on the four other lines) | 5 |
 | mn-107-ganakamoggallanasuttam.md:1407 | `In that case, Brahman, I will ask` | "Brahman" has a capital here; the translations at lines 1467, 1665 and 1706 write "brahman". | `In that case, brahman, I will ask` | 6 |
-| mn-107-ganakamoggallanasuttam.md:1671 | `ettha \| ind. \| adv. \| here, in this regard` | Full stops after `ind` and `adv`; the same word at line 1733 and all other rows have none. | `ettha \| ind \| adv \| here; in this regard` | 8 |
+| mn-107-ganakamoggallanasuttam.md:1671 | `ettha \| ind \| adv \| here, in this regard` | Gloss separator: the same word at line 1733 and all other rows use `;`. | `ettha \| ind \| adv \| here; in this regard` | 8 — partly done 2026-11-25 verify_key pass: POS/Grammar dots removed; the gloss punctuation change is not applied |
 | mn-107-ganakamoggallanasuttam.md:1970, 1977, 2001, 2010, 2018, 2041, 2055 | `Master` | "Master Gotama" has a capital from line 1970 to the end; lines 1675, 1685, 1768, 1835, 1839, 1907, 1911, 1918 and 1959 write "master Gotama". | One spelling throughout; `master` is the majority in this file | 7 |
 
 ### G. Links
@@ -1266,9 +1204,9 @@ None.
 | sn-56/56-34.md:5 | `Āditte, bhante, cele vā sīse vā` | Closing `”ti` (:9) with no opening quote; edition-dependent | Check the source edition; if it opens the quote: `“Āditte, bhante, cele vā sīse vā` | 6 |
 | sn-56/56-34.md:21 | `Āditte, bhikkhave, cele vā sīse vā` | Closing `”ti` with no opening quote; edition-dependent | Check the source edition; if it opens the quote: `“Āditte, bhikkhave, cele vā sīse vā` | 6 |
 | sn-56/56-34.md:39 | `Āditte, bhante, cele vā sīse vā` | Closing `”ti` (:41) with no opening quote; edition-dependent | Check the source edition; if it opens the quote: `“Āditte, bhante, cele vā sīse vā` | 6 |
-| sn-56/56-42.md:34 | `\| \| Ye hi keci \| gen. pron \| \| whatever \| \|` | POS `gen. pron` is not a label used anywhere else; the row duplicates the three member rows that follow, which carry no `#` | owner decision: drop the row or relabel it (e.g. POS `idiom`) and mark the member rows with `#` | 5 |
+| sn-56/56-42.md:34 | `\| \| Ye hi keci \| pron (gen.) \| \| whatever \| \|` | POS `gen. pron` (now `pron (gen.)`, 2026-11-25) is not a label used anywhere else; the row duplicates the three member rows that follow, which carry no `#` | owner decision: drop the row or relabel it (e.g. POS `idiom`) and mark the member rows with `#` | 5 |
 | mn-107-ganakamoggallanasuttam.md:103 | `pacchimasopānakaḷevarā: imesampi` | Colon after `kaḷevarā` and after `ajjhene` in the Pāli passage; the source edition may have `;` in both places, and the parallel sentences end `issatthe.` / `saṅkhāne.` | Check against the source edition; if confirmed, `pacchimasopānakaḷevarā; imesampi … ajjhene;` | 5 |
-| mn-107-ganakamoggallanasuttam.md:428 | `tassa \| pn \| masc.dat.sg \| for that` | `tassa saṃvarāya` can be read as genitive "for the restraint of that [faculty]"; the row reads it as dative and the translation at line 432 as "for that [reason]". Line 500 glosses the same word "to that" | Owner to decide dat or gen; if gen: `gen.sg \| of that [faculty]` here and at line 500, translation "practise for its restraint" | 5 |
+| mn-107-ganakamoggallanasuttam.md:428 | `tassa \| pron \| masc.dat.sg \| for that` | `tassa saṃvarāya` can be read as genitive "for the restraint of that [faculty]"; the row reads it as dative and the translation at line 432 as "for that [reason]". Line 500 glosses the same word "to that" | Owner to decide dat or gen; if gen: `gen.sg \| of that [faculty]` here and at line 500, translation "practise for its restraint" | 5 |
 | mn-107-ganakamoggallanasuttam.md:470 | `manasā \| noun \| masc.instr.sg` | `mano` tagged masc; saved DPD has only `mana` adj (in comps) and `manindriya` = `mano + indriya` (man**aso**), so the noun's gender is not in the saved output | DPD lookup `mano` (manas group); if nt, `nt.instr.sg` | 5 |
 | mn-107-ganakamoggallanasuttam.md:685 | `\#manasi \| noun \| masc.loc.sg` | `mano` tagged masc; saved DPD has only `mana` adj (in comps), so the noun's gender is not in the saved output | DPD lookup `mano` (manas group); if nt, `nt.loc.sg` | 5 |
 | mn-107-ganakamoggallanasuttam.md:1926 | `\#kāla \| noun \| masc. \| necklace plant` | The member glosses ("necklace plant" + "fragrant", line 1927) do not add up to the compound gloss at line 1925. DPD has the word as `kāḷānusārī` (no headword `kālānusārī`): masc, dutiyā tappurisa kāḷaṃ + anusārī, "fragrant powder from black sandalwood", so the compound type at line 1925 agrees; the member meanings are not in the saved DPD files. | DPD lookup `kāḷa` and `anusārī` for the member glosses of lines 1926–1927 | 5 |
@@ -1279,12 +1217,12 @@ None.
 | Location | Current | Problem | Suggested | Conf. |
 | --- | --- | --- | --- | --- |
 | mn-107-ganakamoggallanasuttam.md:489 | `yato + adhikaraṇa + enaṃ` | From line 489 to line 538 the Construction column switches to the short SN-style notation (`na + saṃ + √var + ta`, `vi + √nī + a + ti`, `√i + a + hi`), then returns to the full style at line 543. The same words have full-style constructions at lines 419–442, so this block looks pasted from another hand | Rewrite lines 489–538 in the full style, copying from the parallel rows at lines 419–442 and 309 | 7 |
-| mn-107-ganakamoggallanasuttam.md:946 | `pa + √hā + ya` | Short SN-style construction inside MN 107, which the global finding (audit line 81) says uses the full DPD style; the same word has the full notation at :901 | `pa√hā･1 a (abandon)+ya` | 8 |
-| mn-107-ganakamoggallanasuttam.md:776 | `√kar (r \> m) + ma + e` | Short SN-style construction without root class or meaning (refines audit line 81: MN 107 mixes both notations) | `√kar･7 o (do, make)(r \> m)+ma+e` | 6 |
-| mn-107-ganakamoggallanasuttam.md:704 | `pari + √sudh + \*e + ti` | Short SN-style construction (refines audit line 81; the `+ ti` ending on an imperative is covered by the known global finding) | `pari√sudh･3 \*e (be pure)+ \*e \> sodhe (caus)+hi` | 6 |
-| mn-107-ganakamoggallanasuttam.md:1308 | `na + ā + √rādh + \*e + ti]` | Stray `]` at the end; short SN-style construction (refines audit line 81), while :1304 has the full one | `na + ā√rādh･3 \*e (succeed, please)+ e \> rādhe (caus)+enti` | 8 |
-| mn-107-ganakamoggallanasuttam.md:1325 | `ava + √vad + īya + māna]` | Stray `]`; short construction (refines audit line 81), while :1297 has the full one | Copy the construction of :1297 | 8 |
-| mn-107-ganakamoggallanasuttam.md:1327 | `anu + √sās + īya + māna]` | Stray `]`; short construction (refines audit line 81), while :1299 has the full one | Copy the construction of :1299 | 8 |
-| mn-107-ganakamoggallanasuttam.md:1331 | `ā + √rādh + \*e + ti]` | Stray `]`; short construction (refines audit line 81), while :1304 has the full one | `ā√rādh･3 \*e (succeed, please)+ e \> rādhe (caus)+enti` | 8 |
-| mn-107-ganakamoggallanasuttam.md:1333 | `\| nārādhentī”ti. \| verb+ind \| pr.3rd.pl \|` | SN-style `verb+ind` row inside MN 107 (refines audit line 57: MN 107 also mixes sandhi conventions); the same word at :1307–1309 is a `sandhi` row with `\#nārādhenti` (pr.caus.3rd.pl) and `\#iti` member rows | `\| nārādhentī”ti. \| sandhi \| \| “...do not obtain/accomplish…” \| \|` plus the member rows of :1308–1309 | 6 |
+| mn-107-ganakamoggallanasuttam.md:946 | `pa + √hā + ya` | Short SN-style construction inside MN 107, which the global finding (the global finding "Two derivation notations") says uses the full DPD style; the same word has the full notation at :901 | `pa√hā･1 a (abandon)+ya` | 8 |
+| mn-107-ganakamoggallanasuttam.md:776 | `√kar (r \> m) + ma + e` | Short SN-style construction without root class or meaning (refines the global finding "Two derivation notations": MN 107 mixes both notations) | `√kar･7 o (do, make)(r \> m)+ma+e` | 6 |
+| mn-107-ganakamoggallanasuttam.md:704 | `pari + √sudh + \*e + ti` | Short SN-style construction (refines the global finding "Two derivation notations"; the `+ ti` ending on an imperative is covered by the known global finding) | `pari√sudh･3 \*e (be pure)+ \*e \> sodhe (caus)+hi` | 6 |
+| mn-107-ganakamoggallanasuttam.md:1308 | `na + ā + √rādh + \*e + ti]` | Stray `]` at the end; short SN-style construction (refines the global finding "Two derivation notations"), while :1304 has the full one | `na + ā√rādh･3 \*e (succeed, please)+ e \> rādhe (caus)+enti` | 8 |
+| mn-107-ganakamoggallanasuttam.md:1325 | `ava + √vad + īya + māna]` | Stray `]`; short construction (refines the global finding "Two derivation notations"), while :1297 has the full one | Copy the construction of :1297 | 8 |
+| mn-107-ganakamoggallanasuttam.md:1327 | `anu + √sās + īya + māna]` | Stray `]`; short construction (refines the global finding "Two derivation notations"), while :1299 has the full one | Copy the construction of :1299 | 8 |
+| mn-107-ganakamoggallanasuttam.md:1331 | `ā + √rādh + \*e + ti]` | Stray `]`; short construction (refines the global finding "Two derivation notations"), while :1304 has the full one | `ā√rādh･3 \*e (succeed, please)+ e \> rādhe (caus)+enti` | 8 |
+| mn-107-ganakamoggallanasuttam.md:1333 | `\| nārādhentī”ti. \| verb+ind \| pr.3rd.pl \|` | SN-style `verb+ind` row inside MN 107 (refines the convention finding "Sandhi": MN 107 also mixes sandhi conventions); the same word at :1307–1309 is a `sandhi` row with `\#nārādhenti` (pr.caus.3rd.pl) and `\#iti` member rows | `\| nārādhentī”ti. \| sandhi \| \| “...do not obtain/accomplish…” \| \|` plus the member rows of :1308–1309 | 6 |
 | mn-107-ganakamoggallanasuttam.md:1388 | `\| nārādhentī”ti? \| verb+ind \| pr.3rd.pl \|` | Same: `verb+ind` and `pr.3rd.pl` against `sandhi` and `pr.caus.3rd.pl` at :1307–1308 | `\| nārādhentī”ti? \| sandhi \| \| “...do not obtain/accomplish…” \| \|` plus the member rows of :1308–1309 | 6 |

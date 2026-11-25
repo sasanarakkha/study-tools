@@ -95,7 +95,7 @@ mā kiñci pāpam-āgamā.
 | mā | ind | | may not |
 | kiñci | pron | nt.nom.sg | some, something, anything |
 | pāpaṃ- | adj | nt.nom.sg | evil, bad |
-| agamā | v.refl | aor.3.sg | came (to), arrived (at), went |
+| agamā | verb | imperf.3.sg | came (to), arrived (at), went |
 
 **all creatures, all breathing things, entire beings; may all find fortune; may they not come to any evil.**
 

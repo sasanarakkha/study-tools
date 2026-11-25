@@ -25,7 +25,7 @@ vevaṇṇiy-amhi ajjhupagato'ti, pabbajitena abhiṇhaṃ paccavekkhitabbaṃ
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
-| vevaṇṇiya- | adj | state of having no caste, who change | appearance, social order; lit. discoloured |
+| vevaṇṇiya- | adj | | state of having no caste, who change appearance, social order; lit. discoloured |
 | amhi | verb | pr.1.sg | I am |
 | ajjhūpagato' ti | pp | masc.nom.sg | arrived, reached |
 

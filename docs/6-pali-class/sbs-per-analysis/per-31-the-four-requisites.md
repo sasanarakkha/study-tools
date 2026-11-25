@@ -25,7 +25,7 @@ paṭisaṅkhā yoniso cīvaraṃ paṭisevāmi yāva'd'eva sītassa paṭighāt
 | samphassānaṃ | noun | masc.dat.pl | for contacts |
 | paṭighātāya. | noun | masc.dat.sg | for purpose of warding off, staying repulsion, beating off |
 | yāva'd'eva | ind | | as much as, only as much as |
-| hirikopīna- | noun | that which arouses shyness, private shameful | parts |
+| hirikopīna- | noun | | that which arouses shyness, private shameful parts |
 | paṭicchādaṃ- | noun | | covering, clothes, clothing |
 | attha | noun | masc.acc.sg | use, function, purpose |
 
@@ -60,7 +60,7 @@ na-uppādessāmi yātrā ca me bhavissati anavajjatā ca phāsuvihāro cā'ti
 | paṭihaṅkhāmi | verb | fut.1.sg | I will destroy, will put an end to will terminate |
 | navañ'ca | adj | fem.acc.sg | new, fresh and |
 | vedanaṃ | noun | fem.acc.sg | painful sensation, suffering, pain |
-| na-uppādessāmi | v.caus | fut.1.sg | I will not produce; cause to arise |
+| na-uppādessāmi | verb | fut.caus.1.sg | I will not produce; cause to arise |
 | yātrā | noun | fem.nom.sg | going on, livelihood, support of life way of going on, vehicle, carry on |
 | ca | ind | | and |
 | me | pron | 1.dat.sg | for me |
@@ -90,10 +90,10 @@ paṭisaṅkhā yoniso senāsanaṃ paṭisevāmi yāva'd'eva sītassa paṭigh�
 | samphassānaṃ | noun | masc.dat.pl | for touches; contacts |
 | paṭighātāya. | noun | masc.dat.sg | for purpose of warding off, staying repulsion, beating off |
 | yāva'd'eva | ind | | as much as, only as much as |
-| utuparissaya- | noun | inclement weather, harsh climate | lit. danger of the season |
+| utuparissaya- | noun | | inclement weather, harsh climate, lit. danger of the season |
 | vinodanaṃ | noun | nt.acc.sg | driving out, dispelling, removal |
-| paṭisallāna- | noun | privacy, seclusion, solitude | lit. sticking to oneself |
-| ārāma- | noun | enjoyment, delight, pleasureenjoyment | delight, pleasure |
+| paṭisallāna- | noun | | privacy, seclusion, solitude, lit. sticking to oneself |
+| ārāma- | noun | | enjoyment, delight, pleasure |
 | atthaṃ | noun | masc.acc.sg | use, function, purpose |
 
 **wisely reflecting I use the lodging only to ward off cold, for ward off heat, for ward off the touch of flies, mosquitoes, wind & heat, and creeping animals, only for the sake of removal the danger of the season and delight in seclusion.**

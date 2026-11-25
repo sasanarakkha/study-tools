@@ -10,8 +10,8 @@ mettā-sahagatena cetasā ekaṃ disaṃ pharitvā viharati
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
 | mettā- | noun | | friendliness |
-| sahagatena | pp | nt.i.sg | with full of |
-| cetasā | noun | nt.i.sg | with a mind |
+| sahagatena | adj | masc.ins.sg | with full of |
+| cetasā | noun | masc.ins.sg | with a mind |
 | ekaṃ | adj | fem.acc.sg | one |
 | disaṃ | noun | fem.acc.sg | direction |
 | pharitvā | verb | abs | having filled |

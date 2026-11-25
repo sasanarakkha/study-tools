@@ -45,8 +45,8 @@ mettaṃ karotha mānusiyā pajāya.
 | --- | --- | --- | --- |
 | tasmā | ind | | therefore |
 | hi | ind | | indeed |
-| bhūtā | noun | masc.v.pl | o beings, ghosts, spirits |
-| nisāmetha | v.caus | imp.2.pl | may you attend, listen, observe, be careful of lit: cause to calm down (and listern) |
+| bhūtā | noun | masc.voc.pl | o beings, ghosts, spirits |
+| nisāmetha | verb | imp.caus.2.pl | may you attend, listen, observe, be careful of lit: cause to calm down (and listern) |
 | sabbe | pron | masc.nom.pl | all; every; whole; entire |
 | mettaṃ | noun | fem.acc.sg | goodwill; friendliness; benevolence |
 | karotha | verb | imp.2.pl | may you do; act; make |
@@ -107,7 +107,7 @@ etena saccena suvatthi hotu.
 | paṇītaṃ | adj | nt.nom.sg | superior, sublime, refined; lit. directed towards |
 | etena | pron | nt.ins.sg | by this |
 | saccena | noun | nt.ins.sg | by the truth |
-| suvatthi | noun | safety, well-being, blessing | su+[v]+√as+ti |
+| suvatthi | noun | fem.nom.sg | safety, well-being, blessing; su+[v]+√as+ti |
 | hotu | verb | imp.3.sg | may it be |
 
 **this, too, is a superior treasure in the Buddha. by this truth may there be well-being.**
@@ -200,7 +200,7 @@ laddhā mudhā nibbutiṃ bhuñjamānā.
 | manasā | noun | masc.ins.sg | with mind |
 | daḷhena, | adj | masc.ins.sg | with firm, strong, solid; steady, |
 | nikkāmino | adj | masc.ins.sg | with effort, endurance, persistence, lit. going out |
-| gotama- | adj | family name of the Buddha; lit. of the Gotama | clan |
+| gotama- | noun | | family name of the Buddha; lit. of the Gotama clan |
 | sāsanamhi | noun | masc.loc.sg | in the Teaching, message |
 | te | pron | masc.nom.pl | those |
 | patti- | noun | fem | attainment, acquisition |
@@ -391,7 +391,7 @@ nibbanti dhīrā yath'āyaṃ padīpo.
 | navaṃ | adj | nt.nom.sg | new, fresh |
 | natthi | verb | pr.3.sg | there is no |
 | sambhavaṃ, | noun | nt.nom.sg | origin; birth |
-| viratta- | pp | detached (from); without desire (for); | become indifferent (to); lost interest (in) |
+| viratta- | pp | | detached (from); without desire (for); become indifferent (to); lost interest (in) |
 | citta- | noun | | mind |
 | āyatike | adj | masc.loc.sg | in future |
 | bhavasmiṃ | noun | masc.loc.sg | being, existence, becoming |
@@ -417,7 +417,7 @@ buddhaṃ namassāma suvatthi hotu.
 | pūjitaṃ, | pp | masc.acc.sg | worshipped, venerated, honored |
 | buddhaṃ | noun | masc.acc.sg | the Buddha |
 | namassāma | verb | imp.1.pl | let us worship, venerate, honor, pay honor |
-| suvatthi | noun | safety, well-being, blessing | su+[v]+√as+ti |
+| suvatthi | noun | fem.nom.sg | safety, well-being, blessing; su+[v]+√as+ti |
 | hotu | verb | imp.3.sg | may it be |
 
 **let us pay homage to the Buddha, the such become worshipped by humans and gods. may there be well-being**

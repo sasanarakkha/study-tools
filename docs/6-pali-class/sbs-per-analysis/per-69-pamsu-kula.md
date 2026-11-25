@@ -2,7 +2,7 @@
 
 **Paṃsu-Kūla for the Dead**
 
-[DN 16.37](https://s.dhamma.gift/dn/dn16/index.html#dn16.37)
+[DN 16.37](https://s.dhamma.gift/dn/dn16/index.html#16.37)
 
 aniccā vata saṅkhārā
 

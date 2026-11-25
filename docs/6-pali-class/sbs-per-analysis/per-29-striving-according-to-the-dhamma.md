@@ -283,7 +283,7 @@ yesaṃ mayaṃ paribhuñjāma cīvara-piṇḍapāta-senāsana-gilānappaccaya-
 | kārā | noun | masc.nom.pl | actions, deeds, services |
 | amhesu | pron | masc.loc.sg | in us |
 | mahapphalā | adj | masc.nom.pl | rich in result, great result |
-| bhavissanti | pt | fut.3.pl | will be |
+| bhavissanti | verb | fut.3.pl | will be |
 | mahānisaṃsā | adj | masc.nom.pl | rich in profit; merit; good result |
 
 **of those, whose robes, alms-food, lodging, supports for the sick and medicinal requisites we use, those actions to us will bring them grate result and grate merit**

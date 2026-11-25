@@ -57,7 +57,7 @@ upasaṅkamitvā bhagavantaṃ abhivādetvā ekam-antaṃ aṭṭhāsi. ekam-ant
 | sā | pron | fem.nom.sg | that, she |
 | devatā | noun | fem.nom.sg | deity |
 | bhagavantaṃ | noun | masc.acc.sg | Fortunate One, the Buddha |
-| gāthāya | noun | fem.ins | with verse, stanza, line of poetry |
+| gāthāya | noun | fem.ins.sg | with verse, stanza, line of poetry |
 | ajjhabhāsi | verb | aor.3.sg | addressed; spoke |
 
 **having approached, having paid homage to the Fortunate One, she stood on one side. standing on one side, that deity addressed to the Fortunate One with verse:**
@@ -254,7 +254,7 @@ tapo ca brahma-cariyañ'ca,
 | ca | ind | | and |
 | ariyasaccānaṃ- | noun | masc.gen.pl | of noble truths. |
 | dassanaṃ; | noun | nt.nom.sg | seeing, looking; noticing |
-| nibbāna- | noun | going out (of a lamp), extinguishment (of a fire) | quenching, peace |
+| nibbāna- | noun | | going out (of a lamp), extinguishment (of a fire), quenching, peace |
 | sacchikiriyā | noun | fem.nom.sg | realisation; experiencing. |
 | ca | ind | | and |
 

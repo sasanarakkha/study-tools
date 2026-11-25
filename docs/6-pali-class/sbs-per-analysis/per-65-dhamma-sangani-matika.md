@@ -43,9 +43,9 @@ upādinn'upādāniyā dhammā. anupādinn'upādāniyā dhammā. anupādinn'ānup
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
-| upādinna- | pp | grasped, clung to, attached to, taken as mine”, | acquired |
+| upādinna- | pp | | grasped, clung to, attached to, taken as mine”, acquired |
 | upādāniyā | adj | masc.nom.pl | which can be grasped, which could be clung to connected with grasping |
-| anupādinna- | pp | not grasped, not clung to, not attached to | not taken as mine”, not acquired |
+| anupādinna- | pp | | not grasped, not clung to, not attached to, not taken as mine”, not acquired |
 | anupādāniyā | adj | masc.nom.pl | which cannot be grasped, which could not be clung to, not connected with grasping |
 
 **Dhammas clung and can be grasped to, dhammas not clung but can be grasped to, dhammas neither clung nor can be grasped to**

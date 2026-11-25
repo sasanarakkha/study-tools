@@ -42,7 +42,7 @@ vedanā-paccayā taṇhā; taṇhā-paccayā upādānaṃ; upādāna-paccayā bh
 | jarāmaraṇaṃ | noun | nt.nom.sg | aging and death |
 | soka- | noun | | grief, sorrow, sadness |
 | parideva- | noun | | mourning, lament, wail, cry |
-| dukkhadomanass- | noun | pain and stress, physical pain and mental | suffering |
+| dukkhadomanass- | noun | | pain and stress, physical pain and mental suffering |
 | upāyāsā | noun | masc.nom.pl | afflictions, agitations, troubles |
 | sambhavanti | verb | pr.3.pl | are produced, come together, arise together |
 
@@ -81,7 +81,7 @@ dukkhe aññāṇaṃ, dukkhasamudaye aññāṇaṃ, dukkhanirodhe aññāṇa�
 | aññāṇaṃ | noun | nt.nom.sg | ignorance (of), lack of understanding (of), not knowing (about) |
 | dukkhanirodhe | noun | masc.loc.sg | in cessation of suffering, disappearance of suffering |
 | aññāṇaṃ | noun | nt.nom.sg | ignorance (of), lack of understanding (of), not knowing (about) |
-| dukkhanirodha- | noun | cessation of suffering, disappearance of | suffering |
+| dukkhanirodha- | noun | | cessation of suffering, disappearance of suffering |
 | gāminiyā | adj | fem.loc.sg | leading to |
 | paṭipadāya | noun | fem.loc.sg | way, path of progress, path of practice |
 | aññāṇaṃ | noun | nt.nom.sg | ignorance (of), lack of understanding (of), not knowing (about) |
@@ -380,7 +380,7 @@ bhavo duvidhena – atthi kammabhavo, atthi upapattibhavo.
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
 | bhavo | noun | masc.nom.sg | becoming, being, existence |
-| duvidhena – | ind | in two ways; as of two kinds; in a twofold | way. |
+| duvidhena – | ind | adv | in two ways; as of two kinds; in a twofold way. |
 | atthi | verb | pr.3.sg | there is, there exists |
 | kamma- | noun | | action, deed, doing |
 | bhavo | noun | masc.nom.sg | becoming, being, existence |
@@ -576,7 +576,7 @@ tattha katamo soko?
 | byasanena | noun | masc.ins.sg | by misfortune, disaster, calamity, loss |
 | sīla- | noun | | behaviour, conduct, integrity |
 | byasanena | noun | masc.ins.sg | by misfortune, disaster, calamity, loss |
-| diṭṭhi- | noun | view, belief, opinion, concept, theory | opinion, attitude |
+| diṭṭhi- | noun | | view, belief, opinion, concept, theory, opinion, attitude |
 | byasanena | noun | masc.ins.sg | by misfortune, disaster, calamity, loss |
 | aññataraññatarena | adj | masc.ins.sg | by one or other; all kinds |
 | byasanena | noun | masc.ins.sg | by misfortune, disaster, calamity, loss |

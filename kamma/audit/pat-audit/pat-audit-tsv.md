@@ -1,6 +1,6 @@
 # Pātimokkha audit — rearranged for the TSV source
 
-Source audit: written 2026-11-10 against the old `docs/` md files, then re-keyed to `data/patimokkha_word_by_word.tsv` (the old file is deleted). **No suggestion was added, changed or judged; only items still present in the TSV were kept.** For the issue #24 review. On 2026-11-13 the items the owner approved (corpus-wide section and rules NI to SA 11, line 1076) were applied to the TSV and removed from this list; the corpus-wide and rule items left here are the ones marked `(?)` / `(??)` and everything after SA 11 line 1076. Applying them did not shift any TSV line number.
+Source audit: written 2026-11-10 against the old `docs/` md files, then re-keyed to `data/patimokkha_word_by_word.tsv` (the old file is deleted). **No suggestion was added, changed or judged; only items still present in the TSV were kept.** For the issue #24 review. On 2026-11-13 the items the owner approved (corpus-wide section and rules NI to SA 11, line 1076) were applied to the TSV and removed from this list; the corpus-wide and rule items left here are the ones marked `(?)` / `(??)` and everything after SA 11 line 1076. Applying them did not shift any TSV line number. On 2026-11-25 the items applied by the verify_key pass and every item re-checked as `drop` were removed as well.
 
 ## How to read
 
@@ -37,12 +37,10 @@ Source audit: written 2026-11-10 against the old `docs/` md files, then re-keyed
 
 ### SA 12 · dubbaca (TSV from line 1156)
 
-- TSV 1220 `[gloss]` `akāsi` "(venerable) make!" — stands with `mā`, prohibitive — **re-check: drop: the `mā` row glosses "don't!", so `akāsi` "(venerable) make!" already gives the prohibitive; the grammar `aor 3rd sg of karoti` matches DPD (6)**
 - TSV 1259 `[grammar]` `vuṭṭḥāpana` → `vuṭṭhāpana` — **re-check: keep (10)**
 
 ### SA 13 · kuladūsaka (TSV from line 1292)
 
-- TSV 1300, 1363, 1368, 1468 `[same-word]` `√har (live)` against `√har (carry)` elsewhere — **re-check: drop: DPD viharati 1/2 have root √har 3 "live", so "√har (live)" on 1300 is right; "√har (carry)" elsewhere is √har 1, a different root. 1363, 1368 and 1468 are √vas (9)**
 - TSV 1307 `[translation]` "depending on a certain village or town who is a corrupter of families": the relative clause attaches to the town instead of the monk — **re-check: adjust: TSV 1307 → "Now, a monk who is a corrupter of families, who is of bad behaviour, lives depending on a certain village or town." (8)**
 - TSV 1362, 1467 `[grammar]` `imamhā`: `nt abl sg` → masc abl sg (with `āvāsā`) — **re-check: keep (9)**
 - TSV 1398, 1442 `[grammar]` construction `bhaya + gāmino` → `bhaya + gāmī` (as the parallel rows) — **re-check: keep (8)**
@@ -57,7 +55,6 @@ Source audit: written 2026-11-10 against the old `docs/` md files, then re-keyed
 
 ### AN 1 · paṭhamaaniyata (TSV from line 1632)
 
-- TSV 1639 `[grammar]` `raho`: `adv, masc nom sg of rahas` — `rahas` is nt; indeclinable — **re-check: drop: DPD raho 1 = "ind, adv, masc nom sg of rahas" and DPD gives rahas as masc, so the TSV matches DPD exactly (9)**
 - TSV 1642 `[gloss]` typo "doint" — **re-check: adjust: TSV 1642 "sufficiently fit for doint (it)" → "sufficiently fit for doing (it)" (10)**
 - TSV 1650 `[grammar]` `taṃ` (in `tamenaṃ`): `fem acc sg` → masc acc sg (the monk) — **re-check: keep (9)**
 - TSV 1667, 1682 `[translation]` "dealt in accordance to"; "This is too an uncertain case." — **re-check: adjust: TSV 1667 "speak in accordance to one" → "speak in accordance with one"; 1682 "should be dealt in accordance to one" → "should be dealt with in accordance with one". AN 1 has no "too" sentence (8)**
@@ -103,20 +100,16 @@ Source audit: written 2026-11-10 against the old `docs/` md files, then re-keyed
 
 ### NP 9 · dutiyaupakkhaṭa (TSV from line 2110)
 
-- TSV 2110 `[pali-text]` heading `paccekacīvaracetāpanā upakkhaṭā honti`: CST reads `-cetāpannāni upakkhaṭāni`; if the masculine reading is intended, the rows should not say `nt nom pl` (check edition) — **re-check: drop: the variant column (2119, 2121, 2123, 2124) already records the CST -cetāpannāni / upakkhaṭāni; the heading follows the base reading (6)**
-- TSV 2119, 2124 `[grammar]` `paccekacīvaracetāpanā`, `upakkhaṭā`: `nt nom pl` — nt pl would be `-āni`; see Pāli text — **re-check: drop: -ā is an accepted nt nom pl ending, so `nt nom pl` fits the base reading, and the -āni variant is recorded (6)**
 - TSV 2126, 2173 `[translation]` "of an unrelated male householders … has been set up"; "for a such and such a robe" — **re-check: adjust: TSV 2126 → "Now, the individual robe-funds of two unrelated male householders or female householders have been set up for the sake of a monk"; 2173 "for a such and such a robe" → "for such and such a robe" (9)**
 - TSV 2148 `[gloss]` locative glossed as genitive: `cīvare` "of robe" — **re-check: adjust: TSV 2148 meaning "of robe" → "to the robe" (DPD idiom cīvare vikappaṃ āpajjati) (8)**
 
 ### NP 10 · rāja (TSV from line 2182)
 
 - TSV 2187 `[gloss]` typo "offical" — **re-check: adjust: TSV 2187 "king's offical" → "king's official" (10)**
-- TSV 2195, 2212, 2239, 2265, 2303, 2418 `[format]` POS column holds a gender (`masc` / `fem` / `nt`) → `noun` — **re-check: keep (10)**
 - TSV 2208 `[translation]` `cetāpetvā`: "Having bought" (NP 8, NP 10) against "exchanged" (NP 9 and the row glosses) — **re-check: adjust: TSV 2208 "Having bought a robe with this robe-fund, clothe" → "Having exchanged this robe-fund for a robe, clothe". This is for consistency only: DPD allows both (6)**
 - TSV 2227 `[grammar]` `patiggaṇhāti` → `paṭiggaṇhāti` — **re-check: keep (8)**
 - TSV 2258 `[grammar]` `kappiyanti | sandhi, pr + ind` → adj + ind — **re-check: keep (9)**
 - TSV 2351 `[gloss]` instrumental glossed as ablative: `cīvarena` "from a robe" in `attho me cīvarena` — **re-check: adjust: still present. TSV 2351 meaning "from a robe" → "(need) of a robe" (instr with attho; translation 2353 has "need of a robe") (8)**
-- TSV 2377 `[doubtful]` `uddissa ṭhātabbaṃ` rendered "for the sake of (it)" — **re-check: drop: DPD uddissa 1 "in the name of; on account of; for the sake of" supports "for the sake of (it)" (6)**
 - TSV 2407 `[doubtful]` `yatassa`: `assa` given as both pronoun and optative; the translation fits only the optative — **re-check: adjust: follow DPD yatassa (adv + pron). TSV 2407 grammar → `sandhi, adv + pron`, meaning → "from where for him; from where his"; delete opt row 2411 `- assa 2`; 2421 "may have been brought" → "was brought" (6)**
 - TSV 2421 `[translation]` `no ce abhinipphādeyya` translated "If he would succeed in obtaining" — the negation is dropped: "If he should not succeed" — **re-check: keep (10)**
 - TSV 2438, 2456 `[translation]` `āyasmanto`, `vo`, `yuñjantu` are plural; the translations have "Sir", "Let the sir get back what is his"; `pahiṇittha` is "sent", not "conveyed" — **re-check: adjust: TSV 2438 "Sir, whichever robe-fund you conveyed" → "Sirs, whichever robe-fund you sent"; 2456 "Let the sir get back what is his." → "Let the sirs get back what is theirs." (8)**
@@ -150,14 +143,9 @@ Source audit: written 2026-11-10 against the old `docs/` md files, then re-keyed
 
 - TSV 2697 `[grammar]` lemma `of kosiyavagga` → `of eḷakalomavagga` — **re-check: keep (9)**
 
-### NP 21 · patta (TSV from line 2704)
-
-- TSV 2707 `[format]` POS column holds a gender (`masc` / `fem` / `nt`) → `noun` — **re-check: keep (10)**
-
 ### NP 22 · ūnapañcabandhana (TSV from line 2716)
 
 - TSV 2731 `[pali-text]` heading `nissajitabbo` (the row lemma is `nissajjitabba`) (check edition) — **re-check: undecided: confirm the base-edition spelling nissajitabbo against nissajjitabbo (variant col 2739; DPD headword nissajjitabba). If it is a typo, swap the pali and variant on 2739 and fix heading 2731**
-- TSV 2735, 2757 `[format]` POS column holds a gender (`masc` / `fem` / `nt`) → `noun` — **re-check: keep (10)**
 
 ### NP 23 · bhesajja (TSV from line 2771)
 
@@ -188,12 +176,7 @@ Source audit: written 2026-11-10 against the old `docs/` md files, then re-keyed
 ### NP 29 · sāsaṅka (TSV from line 3023)
 
 - TSV 3023 `[grammar]` `upavassaṃ` lemma `from upavassati` → `upavasati` — **re-check: keep (9)**
-- TSV 3023, 3048, 3070, 3079, 3085 `[same-word]` `√har (live)` against `√har (carry)` elsewhere — **re-check: drop: DPD viharati 1/2 have root √har 3 "live", so "√har (live)" on 3048 is right; "√har (carry)" elsewhere is √har 1, a different root. 3023, 3070, 3079 and 3085 are √vas (9)**
 - TSV 3070 `[grammar]` lemma `vippāvāsa` → `vippavāsa` — **re-check: keep (10)**
-
-### NP 30 · pariṇata (TSV from line 3093)
-
-- TSV 3100 `[grammar]` `attano`: `masc dat sg` with `atthāya (+gen)` → gen sg (as `paṇītabhojana`) — **re-check: drop: TSV 3100 is `attano pariṇāmeyya`, with no atthāya; dat "for oneself" is right (DPD attano 1) (8)**
 
 ### NP · nissaggiyapācittiyā (TSV from line 3112)
 
@@ -211,14 +194,6 @@ Source audit: written 2026-11-10 against the old `docs/` md files, then re-keyed
 ### PC 09 · duṭṭhullārocana (TSV from line 3258)
 
 - TSV 3262 `[grammar]` lemma `of duṭṭhalla` → `duṭṭhulla` — **re-check: keep (9)**
-
-### PC 10 · pathavīkhaṇana (TSV from line 3272)
-
-- TSV 3272, 3275 `[pali-text]` heading `paṭhaviṃ` against the lemma and title `pathavī` (check edition) — **re-check: drop: row and heading agree (paṭhaviṃ); variant column already records pathaviṃ; lemma pathavī follows the DPD headword. Spelling variant, no inconsistency to fix**
-
-### PC 11 · bhūtagāma (TSV from line 3290)
-
-- TSV 3290 `[doubtful]` `bhūtagāmapātabyatāya | fem loc sg`: could be instrumental or dative — **re-check: drop: loc fits the pācittiyaṃ +loc pattern (cf. udake hassadhamme pācittiyaṃ); the translation "in destruction" matches**
 
 ### PC 16 · anupakhajja (TSV from line 3391)
 
@@ -238,10 +213,6 @@ Source audit: written 2026-11-10 against the old `docs/` md files, then re-keyed
 - TSV 3475 `[format]` raw line break inside the Pāli word itself (`aggaḷaṭṭhapanāya⏎`, also in its lemma) — **re-check: adjust: problem still present (embedded newlines). 3475–3478 join into one row: form "aggaḷaṭṭhapanāya", grammar "nt dat sg of aggaḷaṭṭhapana, comp" (stem, not the inflected form), variant "aggalaṭṭhapanāya" (8)**
 - TSV 3490 `[grammar]` `pariyāyaṃ`: `nt nom sg` → masc acc sg — **re-check: keep (8)**
 - TSV 3496, 3508 `[translation]` "standing on a few crops" for `appaharite ṭhitena` (sense: "standing where there is little vegetation"); also "upto", and "can be arranged" for a ptp — **re-check: adjust: 3496 "can be arranged" → "should be arranged", "standing on a few crops" → "standing where there is little vegetation", "upto" → "up to"; 3508 "even standing on a few crops" → "even standing where there is little vegetation" (7)**
-
-### PC 20 · sappāṇaka (TSV from line 3511)
-
-- TSV 3526 `[translation]` "on grass or clay", while the table makes `tiṇaṃ` and `mattikaṃ` accusative objects — **re-check: drop: siñcati takes the thing sprinkled in the acc; "pour water … on grass or clay" is a correct rendering of tiṇaṃ/mattikaṃ as acc**
 
 ### PC 22 · atthaṅgata (TSV from line 3545)
 
@@ -340,10 +311,6 @@ Source audit: written 2026-11-10 against the old `docs/` md files, then re-keyed
 - TSV 4386 `[grammar]` `karaṇānaṃ`: `nt gen sg` → gen pl (parent row has pl) — **re-check: keep (9)**
 - TSV 4400 `[gloss]` `anādā` "not adding, not having included" → "not having taken" — **re-check: adjust: 4400 meaning → "not having applied; not taking" (DPD anādā: not taking; not including; not applying) (7)**
 
-### PC 60 · apanidhāna (TSV from line 4436)
-
-- TSV 4450 `[doubtful]` "dative tappurisa" with a genitive in the construction (`attano + uddesa`, `vatthuno + desanā`, `pattassa + dhovana`, `pānīyassa + thālaka`, `ālokāya + sandhi` …) — **re-check: drop: kāyassa, attano, vatthuno, pattassa, pānīyassa and ālokāya are all identical in dat and gen, so the construction does not contradict "dative tappurisa"**
-
 ### PC 63 · ukkoṭana (TSV from line 4501)
 
 - TSV 4508 `[grammar]` `nihatādhikaraṇaṃ | accusative tappurisa | nihata + adhikaraṇaṃ` — pp + noun is a kammadhāraya; construction should not be inflected — **re-check: adjust: 4508 compound type "accusative tappurisa" → "kammadhāraya"; compound construction "nihata + adhikaraṇaṃ" → "nihata + adhikaraṇa"; construction "<b>nihata + adhikaraṇa</b>" → remove the stray <b> tags (8)**
@@ -366,7 +333,6 @@ Source audit: written 2026-11-10 against the old `docs/` md files, then re-keyed
 
 - TSV 4695 `[gloss]` `- vādinā` "with a view" → "(one) who asserts" — **re-check: keep (8)**
 - TSV 4704 `[grammar]` `appaṭinissaṭṭhena`: `masc nom sg` → masc instr sg — **re-check: keep (9)**
-- TSV 4713 `[gloss]` `kappeyya` "should take, use" with `seyyaṃ` — `seyyaṃ kappeti` is "lie down" — **re-check: drop: DPD kappeti 5 includes "adopts; takes up; uses", so "should take, use" + seyyaṃ "bedding" works word by word; the translation "make use of a sleeping place" matches**
 
 ### PC 70 · kaṇṭaka (TSV from line 4718)
 
@@ -380,7 +346,6 @@ Source audit: written 2026-11-10 against the old `docs/` md files, then re-keyed
 - TSV 4786 `[format]` `pana` after `evañca` is not in the heading — **re-check: adjust: delete pana row 4786 (heading 4784 reads "evañca so samaṇuddeso"); if the edition has pana, add it to the heading instead (6)**
 - TSV 4832, 4833, 4834 `[convention]` `kaṇṭaka` member rows `cara`, `pire` lack the `- ` prefix (`carapire`) — **re-check: adjust: 4833 "cara" → "- cara", 4834 "pire" → "- pire", 4836 "- pi" → "- - pi", 4837 "- re" → "- - re" (8)**
 - TSV 4833 `[grammar]` lemma `of caratu` → `carati` — **re-check: keep (7)**
-- TSV 4862 `[gloss]` `kappeyya` "should take, use" with `seyyaṃ` — `seyyaṃ kappeti` is "lie down" — **re-check: drop: same as 369; DPD kappeti 5 "uses" supports the gloss; the translation is consistent**
 
 ### PC 71 · sahadhammika (TSV from line 4873)
 
@@ -449,11 +414,8 @@ Source audit: written 2026-11-10 against the old `docs/` md files, then re-keyed
 
 ### PD 2 · dutiyapāṭidesanīya (TSV from line 5603)
 
-- TSV 5621, 5625, 5636, 5658 `[grammar]` `detha`, `apasakka`: lemma `of detu`, `apasakkatu` → `deti`, `apasakkati` — **re-check: drop: DPD itself uses this style (cara 2 = "imp 2nd sg of caratu"; detu is a DPD headword "imp of deti"), so "of detu" / "of apasakkatu, from apasakkati" follow DPD convention**
 - TSV 5625 `[format]` an extra `detha` row after `dethāti`, without prefix or `iti` row — **re-check: gone**
 - TSV 5639, 5661 `[grammar]` `yāva | +dat` → conjunction, governs nothing — **re-check: adjust: TSV 5639, 5661 grammar "adv, prep" → "adv"; case column "+dat" → empty (DPD yāva 1 ind, adv; conjunction "as long as") (8)**
-- TSV 5645 `[pali-text]` `ekassa'pi` (check edition) — **re-check: drop: the apostrophe for sandhi is the TSV's usual style (tatr'idaṃ, muddh'ābhisittassa, sen'āsanesu), and ekassa + api is analysed correctly at 5646–5647**
-- TSV 5651, 5652 `[format]` one heading word, two rows (`nappaṭibhāseyya 1`, `2`) (?) — **re-check: drop: the two rows are deliberate alternative readings, each pointing to the other in the notes column; translation 5656 follows sense 1. Removing one would lose data**
 - TSV 5677 `[grammar]` lemma `of paṭidesati` → `paṭideseti` — **re-check: keep (9)**
 
 ### PD 3 · tatiyapāṭidesanīya (TSV from line 5682)
@@ -470,10 +432,6 @@ Source audit: written 2026-11-10 against the old `docs/` md files, then re-keyed
 
 - TSV 5879 `[grammar]` `- cakkhu`: `adj | masc nom sg | with eyes` → noun nt, "eye" — **re-check: keep (8)**
 
-### SE 11 · ujjagghika (TSV from line 5919)
-
-- TSV 5920, 5929 `[format]` POS column holds a gender (`masc` / `fem` / `nt`) → `noun` — **re-check: keep (9)**
-
 ### SE 15 · kāyappacālaka (TSV from line 5955)
 
 - TSV 5958 `[grammar]` lemma `of pacālakaṃ` → `pacālaka` — **re-check: keep (9)**
@@ -489,10 +447,6 @@ Source audit: written 2026-11-10 against the old `docs/` md files, then re-keyed
 ### SE 37 · sūpodanaviññatti (TSV from line 6186)
 
 - TSV 6192 `[grammar]` `attano`: `masc dat sg` with `atthāya (+gen)` → gen sg (as `paṇītabhojana`) — **re-check: adjust: the text is still there (mech "gone" comes from the "(+gen)" notation). TSV 6192 grammar "masc dat sg of atta" → "masc gen sg of atta"; meaning "for oneself" → "one's own" (DPD attano 2) (7)**
-
-### SE 38 · ujjhānasaññī (TSV from line 6201)
-
-- TSV 6208 `[gloss]` `olokessāmi` "I will look down" → "look at" — **re-check: drop: DPD oloketi "looks; looks down (at); examines" covers the current gloss "I will look down" (7)**
 
 ### SE 41 · anāhaṭa (TSV from line 6240)
 
@@ -522,7 +476,6 @@ Source audit: written 2026-11-10 against the old `docs/` md files, then re-keyed
 
 ### AS · adhikaraṇasamathā (TSV from line 6731)
 
-- TSV 6750 `[pali-text]` `paṭiññāya kāretabbo` here against `kāretabbaṃ` at the later occurrence (check edition) — **re-check: drop: every AS row (6750–6786) reads paṭiññāya kāretabbo, and kāretabbaṃ is already in the variant column at 6771. No conflicting occurrence in the TSV (mech match at 1885 is an unrelated NP 3 line)**
 - TSV 6753 `[grammar]` lemma `of samukhā`, construction `sa + mukha` → `sammukhā`, `saṃ + mukha` — **re-check: adjust: TSV 6753 grammar "adv, abl sg of samukhā" → "adv, abl sg of sammukha"; construction "sa + mukha + ā" → "saṃ + mukha + ā" (DPD sammukhā) (9)**
 - TSV 6758 `[grammar]` lemma `of sativinayo` → `of sativinaya` — **re-check: keep (9)**
 - TSV 6777, 6779 `[grammar]` `pāpiyyasikā` built as `pāpa + iya + [s] + ikā` and as `tassa + pāpiya > pāpiyya + [s] + ikā` — **re-check: adjust: keep 6777 (it matches DPD tassapāpiyyasikā "tassa + pāpiya > pāpiyya + [s] + ikā"); change 6779 construction "pāpa + iya + [s] + ikā" → "pāpiya > pāpiyya + [s] + ikā" to match it (pāpiyyasikā has no DPD headword) (7)**
@@ -689,7 +642,7 @@ Conf. below 8 means "check before changing". Rows with no concrete Suggested are
 | patimokkha_word_by_word.tsv:1649 | `taṃ + enaṃ` … `kammadhāraya` | A sandhi row (`sandhi, pron + pron`) carries a compound type and compound construction; no other sandhi row does, and DPD tamenaṃ (sandhi) has none. Same at 1741. | Empty the compound_type and compound_construction cells in 1649 and 1741 | 7 |
 | patimokkha_word_by_word.tsv:1842 | `√dhar (hold)` | The root in group 8 is glossed `√dhar (hold)` here but `√dhar (wear, hold, carry)` in group 8 at 1809; `√dhar (hold)` is the group 1 root of dhamma (1626). | `√dhar (wear, hold, carry)` | 4 |
 | patimokkha_word_by_word.tsv:1992 | `kammadhāraya > bahubbīhi` | compound_construction cell is empty; the parallel 1986 has `acchinna + cīvara`; DPD naṭṭhacīvara: `naṭṭha + cīvara`. | `naṭṭha + cīvara` | 8 |
-| patimokkha_word_by_word.tsv:2586 | `sugata + vidatthi` … `sugatassa + vidatthi` | Column shift: `sugatassa + vidatthi` sits in the compound_type cell and compound_construction is empty. 2572 and DPD have `kammadhāraya`, `sugata + vidatthi`. 2572 also has no lemma (`fem nom sg, comp`), and its literal meaning "well gone hand-length" differs from 2586 and DPD ("well-gone span"). | 2586: compound_type `kammadhāraya`, compound_construction `sugata + vidatthi`; 2572: grammar `fem nom sg of sugatavidatthi, comp`, literal `well-gone span` | 7 |
+| patimokkha_word_by_word.tsv:2586 | `sugata + vidatthi` … `sugatassa + vidatthi` | Column shift: `sugatassa + vidatthi` sits in the compound_type cell and compound_construction is empty. 2572 and DPD have `kammadhāraya`, `sugata + vidatthi`. 2572 also has no lemma (`fem nom sg, comp`), and its literal meaning "well gone hand-length" differs from 2586 and DPD ("well-gone span"). | 2586: compound_type `kammadhāraya`, compound_construction `sugata + vidatthi`; 2572: grammar `fem nom sg of sugatavidatthi, comp`, literal `well-gone span` | 7 — partly done 2026-11-25 verify_key pass: 2586 now `kammadhāraya`, `sugata + vidatthi`; the 2572 part is still open |
 | patimokkha_word_by_word.tsv:2341 | `dve + ti` … `dvanda` … `dva + ti` | Construction says `dve` and the compound construction says `dva`, against each other and against DPD (dvatti: construction `dvi + ti`, compound construction `dvi <b>vā</b> ti <b>vā</b>`; dvattikkhattuṃ: `dvi + ti + kkhattuṃ`). The host rows 2340 and 2355 also have `dve + ti + kkhattuṃ`. | 2341 construction `dvi + ti`, compound_construction `dvi <b>vā</b> ti <b>vā</b>`; 2340, 2355 construction `dvi + ti + kkhattuṃ` | 6 |
 | patimokkha_word_by_word.tsv:2368 | `catu + kkhattuṃ` … `abyayībhāva` | `kkhattuṃ` is tagged `suffix`, `taddhita` at 2344, so a numeral + `kkhattuṃ` is a derivative, not a compound (DPD catukkhattuṃ, chakkhattuṃ: `ind, adv, from …`, no comp; only dvattikkhattuṃ is `comp`). Yet 2368, 2369, 2380, 2381 are `adv, comp` with type `abyayībhāva`, while `dvattikkhattuṃ` (2340, 2355) and `- chakkhattuṃ` (2371) are `adv, comp` with no type. | Empty the compound_type and compound_construction cells in 2368, 2369, 2380, 2381 and drop `, comp` there and in 2371 (keep `comp` in 2340, 2355 for `dvatti`) | 7 |
 | patimokkha_word_by_word.tsv:2281 | `accusative tappurisa` | `atthika` governs the instrumental (the rule itself has `attho me … cīvarena`, 2351); DPD cīvaratthika: `tatiyā tappurisa cīvar<b>ena</b> + atthika`. Same at 2335 (`cīvaraṃ + atthika`). | `instrumental tappurisa`, `cīvar<b>ena</b> + atthika` | 8 |
@@ -710,7 +663,7 @@ Conf. below 8 means "check before changing". Rows with no concrete Suggested are
 | patimokkha_word_by_word.tsv:3199 | `dvi + rattāni` | The two digu rows are expanded differently: `dvi + rattāni` (stem form) at 3199, `tīṇi + rattāni` (inflected) at 3202. DPD diratta: `digu dv<b>e</b> + ratt<b>āni</b>`. | `dve + rattāni` | 6 |
 | patimokkha_word_by_word.tsv:3205 | `fem acc sg of sahaseyyā, comp` | Grammar has `, comp` and there are member rows, but compound_type and compound_construction are empty. Same at 3217. DPD sahaseyyā: `kammadhāraya saha + seyyā`. | compound_type `kammadhāraya`; compound_construction `saha + seyyā`, in 3205 and 3217 | 7 |
 | patimokkha_word_by_word.tsv:3237 | `puris<b>aṃ</b> + viggaha` | `purisaviggaha` is typed `accusative tappurisa` with literal "taken man form"; DPD has `kammadhāraya purisa + viggaha` ("male; male human being"). | compound_type `kammadhāraya`; compound_construction `purisa + viggaha` (as DPD) | 6 |
-| patimokkha_word_by_word.tsv:3356 | `fem acc sg of seyyā, comp` | `seyyaṃ` is not a compound, and the compound_type cell holds a copy of the grammar (`fem acc sg of seyyā`). Same at 3404. The same word at 3207 has neither. | grammar `fem acc sg of seyyā`; empty the compound_type cell, in 3356 and 3404 | 9 |
+| patimokkha_word_by_word.tsv:3356 | `fem acc sg of seyyā, comp` | `seyyaṃ` is not a compound, and the compound_type cell holds a copy of the grammar (`fem acc sg of seyyā`). Same at 3404. The same word at 3207 has neither. | grammar `fem acc sg of seyyā`; empty the compound_type cell, in 3356 and 3404 | 9 — partly done 2026-11-25 verify_key pass: compound_type emptied in 3356 and 3404; the grammar `, comp` is not changed |
 | patimokkha_word_by_word.tsv:3413 | `sandhi, pron + ind` … `just this, only this` | Construction cell is empty for the sandhi row `etadeva`; every other sandhi row gives the parts (`na + eva` 3332, `pakkamissati + iti` 3410). DPD etadeva: `etad + eva`. | `etad + eva` | 8 |
 | patimokkha_word_by_word.tsv:3486 | `dvi + ti + chadana` | same as slice 2 row (2341): the first member of `dvatti` is written `dvi` (3486), `dve` (3488 construction) and `dva` (3488 compound construction). DPD dvatti: construction `dvi + ti`, `dvanda dvi vā ti vā`; so 3486 is right and 3488 should follow it. | 3488 construction `dvi + ti`; 3488 compound_construction `dvi + ti`; 3486 unchanged | 6 |
 | patimokkha_word_by_word.tsv:3539 | `√bhikkh + u + nī` | Construction of `bhikkhunī` written two ways: `√bhikkh + u + nī` (3539, 3554, 3568, 3595) and `√bhikkh + u + [n] + ī` (3565, 3579, 3607, 3620, 3633, 3674, 3704, 3723). DPD has neither: `√bhikkh + u + inī`. The first group also lacks the literal meaning. | Construction `√bhikkh + u + inī` (DPD) in all twelve rows; literal `female beggar` (sg rows) or `female beggars` (pl rows) in 3539, 3554, 3568, 3595 | 5 |
@@ -731,13 +684,13 @@ Conf. below 8 means "check before changing". Rows with no concrete Suggested are
 | patimokkha_word_by_word.tsv:4465 | `looking for` | The same member `apekkho` is glossed "seeking, wanting" with literal "looking out" and `+loc` at 4309, but "looking for" with literal "looking away" and no case note at 4465. | 4465 meaning `seeking, wanting`, literal `looking out`, case `+loc` | 6 |
 | patimokkha_word_by_word.tsv:4305 | `na + √gilā + na` | same as slice 4 row (3975): construction of `agilāna` (4161 has `na + √gilā + ana`; DPD agilāna `na > a + √gilā + ana`). The literal cell repeats the meaning. | `na + √gilā + ana` | 7 |
 | patimokkha_word_by_word.tsv:4283 | `√dhar (hold, carry)` | same as slice 2 row (1842): root gloss differs. `√dhar (hold, carry)` at 4283 and 4430; `√dhar (hold)` at 4507, 4597, 4605 and 4645. | One gloss in all rows, e.g. `√dhar (hold, carry)` | 5 |
-| patimokkha_word_by_word.tsv:4712 | `fem acc sg of seyyā, comp` | same as slice 3 row (3356): `seyyaṃ` is not a compound (DPD seyyā: `fem, from sayati`), and the compound_type cell holds a copy of the grammar. | grammar `fem acc sg of seyyā`; empty the compound_type cell | 9 |
+| patimokkha_word_by_word.tsv:4712 | `fem acc sg of seyyā, comp` | same as slice 3 row (3356): `seyyaṃ` is not a compound (DPD seyyā: `fem, from sayati`), and the compound_type cell holds a copy of the grammar. | grammar `fem acc sg of seyyā`; empty the compound_type cell | 9 — partly done 2026-11-25 verify_key pass: compound_type emptied; the grammar `, comp` is not changed |
 | patimokkha_word_by_word.tsv:4909 | `ā + √ñā + tabba` | Root `√ñā` has group `1`, sign `a` here, but group `5`, sign `nā` at 4848 and 4988 (DPD aññātabba: `√ñā nā`). 4730 and 4966 are known items for the base. | root_gp `5`, root_sign `nā` in 4909 (and in 4730 and 4966, together with the known base fix) | 8 |
 | patimokkha_word_by_word.tsv:4994 | `dve + ti + kkhattuṃ` | same as slice 4 row (3837): the first member of `dvatti` is written `dve`. DPD dvattikkhattuṃ: `ind, adv, comp, from dvatti`, `dvi + ti + kkhattuṃ`, no compound type. The row's grammar `adv, comp` gives no source. | construction `dvi + ti + kkhattuṃ`; grammar `adv, comp, from dvatti` | 6 |
 | patimokkha_word_by_word.tsv:4800 | `ajja + agge` | The construction does not give the `t` of `ajjatagge` (sentence cell `ajja't'agge`). The grammar is `adv, comp` with no compound type or compound construction, although member rows follow (4801, 4802). DPD ajjatagge: `abyayībhāva ajja + agge`, construction `ajja + [t] + agga + e`. | construction `ajja + [t] + agga + e`; compound_type `abyayībhāva`; compound_construction `ajja + agge` | 7 |
 | patimokkha_word_by_word.tsv:4727 | `√bhaj > bhag + avant` | same as slice 5 row (4596): the construction, literal meaning and capital of `bhagavant` are written two ways. First form: 4727, 4736, 4777. Second (`√bhaj + a + vant`, "Fortunate one"): 4756, 4761, 4765, 4809. DPD: `√bhaj > bhag + a + vant`, "Fortunate One". | `√bhaj > bhag + a + vant`, literal `having fortune`, gloss `Fortunate One` in all seven rows | 7 |
 | patimokkha_word_by_word.tsv:4792 | `pa + gaṇhā + ti` | same as slice 5 row (4664): the base cell is empty although the root sign `ṇhā` is given. | base `√gah + ṇhā > gaṇhā` | 7 |
-| patimokkha_word_by_word.tsv:4861 | `fem acc sg of seyyā, comp` | same as slice 5 row (4712, B) and slice 3 row (3356): `seyyaṃ` is not a compound, and the compound_type cell holds a copy of the grammar. | grammar `fem acc sg of seyyā`; empty the compound_type cell | 9 |
+| patimokkha_word_by_word.tsv:4861 | `fem acc sg of seyyā, comp` | same as slice 5 row (4712, B) and slice 3 row (3356): `seyyaṃ` is not a compound, and the compound_type cell holds a copy of the grammar. | grammar `fem acc sg of seyyā`; empty the compound_type cell | 9 — partly done 2026-11-25 verify_key pass: compound_type emptied; the grammar `, comp` is not changed |
 | patimokkha_word_by_word.tsv:4900 | `√dhar (hold, carry)` | same as slice 2 row (1842): root gloss differs. `√dhar (hold, carry)` at 4900 and 5160; `√dhar (hold)` at 4728, 4734, 4774, 4969 and 5168. | One gloss in all rows, e.g. `√dhar (hold, carry)` | 5 |
 | patimokkha_word_by_word.tsv:5022 | `masc nom sg of yathādhamma, comp` | same as slice 5 row (4505): `yathādhamma` is typed plain `kammadhāraya`; DPD has `kammadhāraya > bahubbīhi yathā + dhamma`. pos `adj` is right. | compound_type `kammadhāraya > bahubbīhi`; keep pos `adj` | 6 |
 | patimokkha_word_by_word.tsv:4955 | `adv, acc sg of anvaḍḍhamāsa, comp` | Compound type `abyayībhāva` is given, but the compound construction cell is empty (as at 4325, slice 5). DPD anvaḍḍhamāsaṃ: `anu + aḍḍhamāsa + aṃ`, no compound type. Same at 4976. | compound_construction `anu + aḍḍhamāsa` in 4955 and 4976 | 5 |
@@ -778,7 +731,7 @@ Conf. below 8 means "check before changing". Rows with no concrete Suggested are
 | patimokkha_word_by_word.tsv:6494 | `nt abl sg of karaṇīya, ptp of karoti` | same as slice 7 row (6462): the normally empty sixth column holds a copy of the grammar cell in almost every repeated-word row from 6485 to 6919 (e.g. 6485, 6489, 6490, 6491, 6493, and so on to 6919); in the fifteen `karaṇīyā` rows the copy contradicts the grammar cell of the same row (`fem nom sg of karaṇīya 2, ptp of karoti`): 6494, 6507, 6520, 6533, 6545, 6560, 6573, 6587, 6603, 6615, 6629, 6643, 6656, 6671, 6685. | Empty the sixth column in the whole range (owner decision if the column is meant to hold something) | 6 |
 | patimokkha_word_by_word.tsv:6512 | `yāna + gata` | Compounds of a noun and a pp that depend on each other by case are typed `kammadhāraya` with no case in the compound construction: 6512 (`yānagata`), 6525 (`sayana + gata`), 6885 (`sutta + āgata`), 6888 (`sutta + pariyāpanna`); the parallel 6486 and 6499 are `locative tappurisa`. DPD: yānagata `dutiyā tappurisa yān<b>aṃ</b> + gata`; sayanagata `dutiyā tappurisa sayan<b>aṃ</b> + gata`; suttāgata `sattamī tappurisa sutt<b>esu</b> + āgata`; suttapariyāpanna `sattamī tappurisa sutt<b>esu</b> + pariyāpanna`. | 6512 `accusative tappurisa`, `yān<b>aṃ</b> + gata`; 6525 `accusative tappurisa`, `sayan<b>aṃ</b> + gata`; 6885 `locative tappurisa`, `sutt<b>esu</b> + āgata`; 6888 `locative tappurisa`, `sutt<b>esu</b> + pariyāpanna` | 7 |
 | patimokkha_word_by_word.tsv:6649 | `na + √gilā + na` | same as slice 7 row (6191): construction of `agilāna` is `na + √gilā + na` at 6649, 6662, 6676 against `na + √gilā + ana` in the fifteen `agilānassa` rows (6489 to 6638; DPD agilāna `na > a + √gilā + ana`); the meaning `is not ill` is a clause for an adjective, against `not sick` in the literal cell and `to (someone who is) not sick` in the dative rows. | construction `na + √gilā + ana`, meaning `not ill` in 6649, 6662, 6676 | 6 |
-| patimokkha_word_by_word.tsv:6697 | `√sikkh (learn, train)` | Root glosses differ between rows: `√sikkh (learn, train)` at 6697, 6726, 6871 against `√sikkh (train)` in every `sikkhā` row and 6905; `√sad` with no gloss at 6539, 6581, 6597, 6609 against `√sad (sink, sit, settle)` at 6579, 6594. (DPD lookup prints no root glosses; file-internal comparison only.) | `√sikkh (train)` in 6697, 6726, 6871; `√sad (sink, sit, settle)` in 6539, 6581, 6597, 6609 | 5 |
+| patimokkha_word_by_word.tsv:6697 | `√sikkh (learn, train)` | Root glosses differ between rows: `√sikkh (learn, train)` at 6697, 6726, 6871 against `√sikkh (train)` in every `sikkhā` row and 6905; `√sad` with no gloss at 6539, 6581, 6597, 6609 against `√sad (sink, sit, settle)` at 6579, 6594. (DPD lookup prints no root glosses; file-internal comparison only.) | `√sikkh (train)` in 6697, 6726, 6871; `√sad (sink, sit, settle)` in 6539, 6581, 6597, 6609 | 5 — partly done 2026-11-25 verify_key pass: `√sad (sink, sit, settle)` in 6539, 6581, 6597, 6609; the `√sikkh` rows not touched |
 | patimokkha_word_by_word.tsv:6743 | `nt gen pl of uppannuppanna` | same as slice 7 row (6255): compounds with member rows but no `, comp`, compound type or compound construction: 6743 (`uppannuppannānaṃ`), 6777 (`tassapāpiyyasikā`). DPD: uppannuppanna `adj, comp`, `dvanda uppanna ca uppanna ca`; tassapāpiyyasikā `fem, comp`, `alutta chaṭṭhī tappurisa t<b>assa</b> + pāpiyyasikā`. (Known item 6777 concerns the construction cell; this is grammar, type and compound construction.) | 6743 `nt gen pl of uppannuppanna, comp`, type `dvanda`, compound construction `uppanna ca uppanna ca`; 6777 `fem nom sg of tassapāpiyyasikā, comp`, type `alutta genitive tappurisa`, compound construction `t<b>assa</b> + pāpiyyasikā` | 6 |
 | patimokkha_word_by_word.tsv:6770 | `pati + √ñā + ā` | The construction has a root but the root, group and sign cells are empty; other rooted nouns have them filled (`√sar (remember)` 6759). DPD paṭiññā: `√ñā nā`. The meaning `acknowledging; admitting; confirming` is also not in the instrumental of the row (literal `with acknowledgement`). | root `√ñā (know)`, group `5`, sign `nā` (as proposed for 6089); meaning `by acknowledging; by admitting` | 6 |
 | patimokkha_word_by_word.tsv:6784 | `ava + √thar + a + ka` | The lengthened `thār` is not derived: DPD avatthāraka `ava + √thar > thār + *a + ka`; the file writes the strengthening for the same root at 6910 (`vi + √thar + *a`). | `ava + √thar > thār + *a + ka` | 7 |
@@ -907,7 +860,7 @@ Conf. below 8 means "check before changing". Rows with no concrete Suggested are
 | patimokkha_word_by_word.tsv:3769 | `time offering robe (cloth)` | "of" missing (3766 `time of sickness`, 3774 `time of robe making`). Same at 3816. | `time of offering robe (cloth)` | 8 |
 | patimokkha_word_by_word.tsv:3793 | `time, occasion (or) gathering, assembly` | same as slice 2 row (1722): stray space at a cell edge. Leading space before the meaning at 3793 and before the translation at 3668; trailing space after the translation at 3573, 3651, 3761; trailing space in the variant cell at 3832 (`abhihaṭṭhumpavāreyya `). | Strip the leading and trailing spaces | 7 |
 | patimokkha_word_by_word.tsv:3898 | `which is not left over.` | same as slice 2 row (1722): stray space at a cell edge. Trailing space after the translation at 3898 and 3966; after the meaning at 4007 (`fourth (4th)`), 4052 (`having not got`), 4135 (`being`), 4143 (`among families`); after the grammar at 3908 (`nt`); leading space before the translation at 4085. | Strip the leading and trailing spaces | 7 |
-| patimokkha_word_by_word.tsv:3908 | `√sad + *e` | same as slice 2 row (1667): double space inside a cell. 3908 (before `> sāde`), 3990 (`nt acc sg  of dvāra`), 4091 and 4092 (`nt loc sg  of sabhojana`), 4134 (`provided with food;  with`), 4163 (`+  pavāraṇā`), 4169 (`pati  + √i  + *a`). | Single space in each | 7 |
+| patimokkha_word_by_word.tsv:3908 | `√sad + *e` | same as slice 2 row (1667): double space inside a cell. 3908 (before `> sāde`), 3990 (`nt acc sg  of dvāra`), 4091 and 4092 (`nt loc sg  of sabhojana`), 4134 (`provided with food;  with`), 4163 (`+  pavāraṇā`), 4169 (`pati  + √i  + *a`). | Single space in each | 7 — partly done 2026-11-25 verify_key pass: 3990, 4091, 4092 fixed; the other cells not touched |
 | patimokkha_word_by_word.tsv:3945 | `If any monk, should chew` | Stray comma between subject and verb (3928 has "If any monk should chew"). | `If any monk should chew` | 8 |
 | patimokkha_word_by_word.tsv:3966 | `There are these fine food` | Number agreement; 3981 has "such fine foods". | `There are these fine foods` | 8 |
 | patimokkha_word_by_word.tsv:4008 | `The chapter about eating is fourth` | same as slice 3 row (2701): article missing; and same as slice 2 row (1871): no full stop. 4260 has "is the fifth." | `The chapter about eating is the fourth.` | 6 |
@@ -926,7 +879,7 @@ Conf. below 8 means "check before changing". Rows with no concrete Suggested are
 | patimokkha_word_by_word.tsv:5178 | `vinicchaya+ kathā` | Space missing before `+`, in the construction and in the compound construction. | `vinicchaya + kathā` in both cells | 9 |
 | patimokkha_word_by_word.tsv:4834 | `hey, just (go)! ; (comm) alien` | Stray space before the semicolon. | `hey, just (go)!; (comm) alien` | 7 |
 | patimokkha_word_by_word.tsv:4869 | `seventh (7th)` | same as slice 2 row (1722): stray space at a cell edge. Trailing space after the meaning at 4869 and 4886 (`in this`); after the grammar at 5032 and 5036 (`adv, masc & nt gen sg`); leading space before the translation at 5122. | Strip the leading and trailing spaces | 6 |
-| patimokkha_word_by_word.tsv:4955 | `+ aḍḍha + māsa` | same as slice 2 row (1667): double space inside a cell. After `anu` at 4955 and 4976; after `na` at 5010 (before `+ √ñā + aṇa + ka`); after `√ar` in the root cell of 5047. | Single space in each | 7 |
+| patimokkha_word_by_word.tsv:4955 | `+ aḍḍha + māsa` | same as slice 2 row (1667): double space inside a cell. After `anu` at 4955 and 4976; after `na` at 5010 (before `+ √ñā + aṇa + ka`); after `√ar` in the root cell of 5047. | Single space in each | 7 — partly done 2026-11-25 verify_key pass: the 5047 root cell fixed; the other cells not touched |
 | patimokkha_word_by_word.tsv:4867 | `√an (breath)` | same as slice 3 row (3515): the root gloss is a noun. | `√an (breathe)` | 7 |
 | patimokkha_word_by_word.tsv:5234 | `The chapter about rightful is eighth` | Broken English ("about rightful"), no article before the ordinal and no full stop (slice 5 has "is the sixth"). 5516 (`The chapter about kings is ninth`) lacks the article and the full stop too. | 5234 `The chapter about what is rightful is the eighth.`; 5516 `The chapter about kings is the ninth.` | 7 |
 | patimokkha_word_by_word.tsv:5329 | `apart from an appropriate, urgent duty, there is an offence requiring confession` | same as slice 2 row (1871): translation row without final punctuation. 5329, 5398; 5586 (clause continues, needs a comma). | Add `.` in 5329 and 5398; `,` in 5586 | 6 |
@@ -990,7 +943,7 @@ Conf. below 8 means "check before changing". Rows with no concrete Suggested are
 | patimokkha_word_by_word.tsv:796 | `<b>vatthudesanāya</b>, <b>saṅghādiseso</b>` | `saṅghādiseso` row carries a second, foreign bold | `vatthudesanāya, <b>saṅghādiseso</b>` | 9 |
 | patimokkha_word_by_word.tsv:1106 | `<b>vinayavādī</b>, mā āyasmantānam'pi <b>saṅghabhedo</b>` | `- saṅgha` member row bolds another word and the whole compound | `vinayavādī, mā āyasmantānam'pi <b>saṅgha</b>bhedo` | 9 |
 | patimokkha_word_by_word.tsv:344 | `√sas + tha` | value sits in the `base` cell, `construction` is empty (shifted one cell left) | move `√sas + tha` to `construction`, leave `base` empty | 8 |
-| patimokkha_word_by_word.tsv:766 | `kāraya + māna` … `kāraya + māna` … `kāraya + māna` | construction repeated in the `compound_type` and `compound_construction` cells of a non-compound (clean at 701) | empty `compound_type` and `compound_construction` | 9 |
+| patimokkha_word_by_word.tsv:766 | `kāraya + māna` … `kāraya + māna` … `kāraya + māna` | construction repeated in the `compound_type` and `compound_construction` cells of a non-compound (clean at 701) | empty `compound_type` and `compound_construction` | 9 — partly done 2026-11-25 verify_key pass: compound_type emptied; compound_construction not changed |
 | patimokkha_word_by_word.tsv:313 | `"you are a thief"""` | TSV quoting leaves a lone closing quote in the meaning (`you are a thief"`) | `you are a thief` | 7 |
 | patimokkha_word_by_word.tsv:1257 | `"by helping to rehabilitate one another"""` | same lone closing quote; grammar `sandhi, nt instr sg + ind` against the usual `sandhi, nt + ind` (1206); compound type on a sandhi row | meaning `by helping to rehabilitate one another`, grammar `sandhi, nt + ind` | 7 |
 | patimokkha_word_by_word.tsv:879 | `“If only I could make him fall away from this holy life!,”` | first column (`x`) is empty here and at 880, 1615, 1619; every other row has a number | fill `x` as in the parallel rows (825 has `2`, 826 `1`, 528 `1`, 533 `1`) | 7 |
@@ -1065,7 +1018,7 @@ Conf. below 8 means "check before changing". Rows with no concrete Suggested are
 | patimokkha_word_by_word.tsv:94 | `1st fut sg of vedeti` | order of tense and person; elsewhere `fut 1st sg of …` (57) | `fut 1st sg of vedeti` | 8 |
 | patimokkha_word_by_word.tsv:445 | `ind, adv` | pos `ind` repeated inside the grammar cell; `evaṃ` has `adv` at 106, 107, 217; same doubling at 411, 420, 465, 555, 1029, 1089, 1243, 1379, 1425 | keep `ind, adv` (DPD grammar style, e.g. `iti`: `ind, adv`; `phāsu 3`: `ind, adv, from phusati`) and change `adv` at 106, 107, 217 to `ind, adv` | 6 |
 | patimokkha_word_by_word.tsv:956 | `excl` | `hi` is `emph` at 171; `excl` also at 1116, 1245 | `emph` | 6 |
-| patimokkha_word_by_word.tsv:162 | `ptp of āvikaroti, comp vb` | `comp vb` here and at 167, `comp verb` at 75, 127, 249; pos is `comp verb` at 65 but `verb` at 75, 249 | `comp verb` everywhere, pos `verb` | 8 |
+| patimokkha_word_by_word.tsv:162 | `ptp of āvikaroti, comp vb` | `comp vb` here and at 167, `comp verb` at 75, 127, 249; pos is `comp verb` at 65 but `verb` at 75, 249 | `comp verb` everywhere, pos `verb` | 8 — note 2026-11-25 verify_key pass: the `comp verb` compound_type cells at 65 and 249 were emptied (not a compound type); the grammar/pos convention in this row is still open |
 | patimokkha_word_by_word.tsv:354 | `masc acc of vaṇṇa` | number missing; same at 492 `masc acc of saṃvāsa` and 640 `fem voc of bhaginī` | `masc acc sg of vaṇṇa` (and `sg` in the other two) | 8 |
 | patimokkha_word_by_word.tsv:435 | `instr sg of apara` | gender missing; same at 828, 882, 481 and 1519 (`gen pl of ya`), 1173 (`acc sg of dhammika`) | `masc instr sg of apara`; `masc gen pl of ya`; `nt acc sg of dhammika` | 7 |
 | patimokkha_word_by_word.tsv:162 | `fem nom sg āvikātabba` | `of` missing; same at 164 `fem nom sg kātabba` and 721 `fem instr sg vidatthi` | `fem nom sg of āvikātabba` (and `of` in the other two) | 8 |

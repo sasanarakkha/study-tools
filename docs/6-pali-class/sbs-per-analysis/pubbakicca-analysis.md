@@ -13,7 +13,8 @@ okāsaṃ me bhante thero detu pāṭimokkhaṃ uddesituṃ.
 | detu | verb | imp.3rd.sg | may…give | √dā･1 a (give)+ a \> dāya \> de (irreg)+tu |
 | pāṭimokkhaṃ | noun | masc.acc.sg | disciplinary code | |
 | uddesituṃ | verb | inf | to recite | ud+ √dis･1 a (point out, explain)\>(i \> e)\> des + \*ituṃ |
-| May the venerable elder give me permission to recite the disciplinary code. | | | | |
+
+**May the venerable elder give me permission to recite the disciplinary code.**
 
 *may the senior please give me permission to recite the pātimokkha.*
 
@@ -24,7 +25,8 @@ okāsaṃ me bhante thero detu pāṭimokkhaṃ uddesituṃ.
 | karomi | verb | pr.1st.sg | I make; I do | |
 | āyasmato | noun | masc.dat.sg | to the venerable (one) | |
 | okāsaṃ | noun | masc.acc.sg | permission | |
-| Elder Monk: I give (lit: make) permission to the venerable one. | | | | |
+
+**Elder Monk: I give (lit: make) permission to the venerable one.**
 
 *[eldest bhikkhu: i give permission to the venerable one.]*
 
@@ -39,7 +41,8 @@ uposathakaraṇato pubbe navavidhaṃ pubbakiccaṃ kātabbaṃ hoti:
 | pubbakiccaṃ | noun | nt.nom.sg | preliminary duty | |
 | kātabbaṃ | ptp | nt.nom.sg | should be done | |
 | hoti | verb | pr.3rd.sg | there is; it is | |
-| Before the performance of the observation day ceremony, the nine-fold preliminary duty is to be done. | | | | |
+
+**Before the performance of the observation day ceremony, the nine-fold preliminary duty is to be done.**
 
 *before doing the uposatha the ninefold duty should be done:*
 
@@ -70,7 +73,8 @@ taṇ'ṭhānasammajjanañ'ca; tattha padīp'ujjalanañ'ca; āsanapaññapanañ'
 | chand'āharaṇañ'ca | | | | |
 | chand'ārahānaṃ | adj | masc.gen.pl | and [bringing] the consent of the monks entitled to vote by proxy | |
 | ca | ind | conj | and | |
-| The sweeping of that place; lighting the lamps there; preparing the seats (i.e. mats); preparing drinking water and water for rinsing; and [bringing] the consent of the monks who are entitled to [give their] consent by proxy; | | | | |
+
+**The sweeping of that place; lighting the lamps there; preparing the seats (i.e. mats); preparing drinking water and water for rinsing; and [bringing] the consent of the monks who are entitled to [give their] consent by proxy;**
 
 *the sweeping of that place; the lighting of the lamp there; the spreading of the sitting mats; the setting out of water for drinking and washing*
 
@@ -105,7 +109,8 @@ tesaññ'eva akat'uposathānaṃ pārisuddhiyā'pi āharaṇañ'ca; utu'kkhāna�
 | cā'ti | sandhi | | “...and” | |
 | ca | ind | conj | and | |
 | iti | ind | quotation mark | “” | |
-| and the bringing of purity of those monks who do not participate in the Observation Day ceremony; announcing the season; counting the monks; and the instruction of the nuns.” | | | | |
+
+**and the bringing of purity of those monks who do not participate in the Observation Day ceremony; announcing the season; counting the monks; and the instruction of the nuns.”**
 
 *the bringing of the consent of the bhikkhus who are deserving [to give their] consent; and of those bhikkhus who do not participate in the uposatha the bringing of the purity too; the telling of the season; and the counting of the bhikkhus, the instructing of the bhikkhunīs.*
 
@@ -134,7 +139,8 @@ tattha purimesu catūsu kiccesu padīpakiccaṃ idāni suriy'ālokassa atthitāy
 | katāni | pp | nt.nom.pl | were done | √kar･7 o (do, make)\> (rt \> t)\>+ta+āni |
 | pariniṭṭhitāni | pp | nt.nom.pl | fully accomplished; perfectly completed | pari ni √ṭhā･1 a (stand)+ ita+āni |
 | honti | verb | pr.3rd.pl | are | √hū･1 a (be)+ a \> ho+nti |
-| Regarding the earlier four duties, because of the presence now of sunlight, there is not the duty of [the lighting of] the lamps; the three other [duties] were done, were fully accomplished, by monks knowing the customary practice of monks. | | | | |
+
+**Regarding the earlier four duties, because of the presence now of sunlight, there is not the duty of [the lighting of] the lamps; the three other [duties] were done, were fully accomplished, by monks knowing the customary practice of monks.**
 
 *herein with regards the first four duties there is no duty of [lighting] the lamp because of the state of there being sunlight now, the three other ones have been done and completed by bhikkhus who know the bhikkhus' protocol.*
 
@@ -156,7 +162,8 @@ chand'āharaṇa pārisuddhiāharaṇāni pana imissaṃ sīmāyaṃ hatthapāsa
 | bhikkhūnaṃ | noun | masc.gen.pl | of monks | |
 | abhāvato | noun | masc.nom.sg | absence (of) | |
 | n'atthi | verb | pr.3rd.sg | there is not | |
-| there is not the conveying consent [and] bringing purity because of the absence of [monks] [who] have left the hand’s reach of the seated monks in this boundary. | | | | |
+
+**there is not the conveying consent [and] bringing purity because of the absence of [monks] [who] have left the hand’s reach of the seated monks in this boundary.**
 
 *there is no bringing of consent [and] bringing of purity because of the absence in this boundary of seated bhikkhus who have left arm's length.*
 
@@ -173,7 +180,8 @@ utu'kkhānaṃ nāma ettakaṃ atikkantaṃ ettakaṃ avasiṭṭhan'ti;
 | avasiṭṭhan'ti | sandhi | | “... remaining” | |
 | \#avasiṭṭhaṃ | pp | nt.nom.sg | left over; remaining | ava√sis･8 \*e (remain, distinguish)+ta+ṃ |
 | \#iti | ind | quotation mark | “” | |
-| Announcing the season [is], namely, [announcing] “this many [observance days] have passed, this many are remaining”. | | | | |
+
+**Announcing the season [is], namely, [announcing] “this many [observance days] have passed, this many are remaining”.**
 
 *the so-called “telling the season” is declaring the season thus: this number [of uposathas] have passed, this number [of uposathas] are left*
 
@@ -196,7 +204,8 @@ evaṃ utuācikkhanaṃ. utūn'īdha pana sāsane hemantagimhavassānānaṃ vas
 | vasena | ind | adv | through; by means of (i.e. namely) | |
 | tīṇi | card | nt.nom.pl | three | |
 | honti | verb | pr.3rd.pl | there are | |
-| and so, in the dispensation here, there are three seasons, namely, winter, summer and rainy. | | | | |
+
+**and so, in the dispensation here, there are three seasons, namely, winter, summer and rainy.**
 
 *in this dispensation there are three seasons, [namely] winter, summer, and rains.*
 
@@ -232,7 +241,8 @@ ayaṃ [hemanto'tu / gimho'tu /vassāno'tu], asmiñ'ca utumhi aṭṭha uposath�
 | attha | card | x.nom.pl | eight | |
 | uposathā | noun | masc.nom.pl | observance days | |
 | paripuṇṇā | pp | masc.nom.pl | have been completed | pari√pūr･1 a (fill, fulfil)+ na \>(rn \> ṇṇ) +ā |
-| this [is] the winter season (hot season/rainy season) and in this season [there are] eight observance days; with this fortnight, one observance day has arrived, seven observance days have passed by, eight observance days are remaining (eight observance days have been completed). | | | | |
+
+**this [is] the winter season (hot season/rainy season) and in this season [there are] eight observance days; with this fortnight, one observance day has arrived, seven observance days have passed by, eight observance days are remaining (eight observance days have been completed).**
 
 *this is the winter season, and in this season there are eight uposathas. with this fortnight: one uposatha has arrived, seven uposathas have past, (\# uposathas are left), [eight uposathas completed.]*
 
@@ -247,7 +257,8 @@ iti evaṃ sabbehi āyasmantehi utu'kkhānaṃ dhāretabbaṃ.
 | \#utuṃ | noun | masc.acc.sg | the season | |
 | \#akkhānaṃ | noun | nt.nom.sg | announcing | |
 | dhāretabbaṃ | ptp | nt.nom.sg | should be remembered (lit: should be held) | √dhar･8 \*e (wear, hold, carry)+ \*e \> (a \> ā)\> dhāre+ tabba+ṃ |
-| thus, like this, the announcing of the season is to be remembered by all the venerables. | | | | |
+
+**thus, like this, the announcing of the season is to be remembered by all the venerables.**
 
 *thus the telling of the season is to be borne in mind by all the venerables.*
 
@@ -272,7 +283,8 @@ bhikkhugaṇanā nāma imasmiṃ uposath'agge uposath'atthāya sannipatitā bhik
 | \#iti | ind | quotation mark | “” | |
 | bhikkhūnaṃ | noun | masc.gen.pl | of the monks | |
 | gaṇanā | noun | fem.nom.sg | the counting | |
-| the [so-]called counting the monks in this observance day hall for the sake of this observance day, “this many monks are gathered together,” [is] the counting of the monks [thus]: | | | | |
+
+**the [so-]called counting the monks in this observance day hall for the sake of this observance day, “this many monks are gathered together,” [is] the counting of the monks [thus]:**
 
 imasmiṃ pana uposath'agge [cattāro] bhikkhū sannipatitā honti.
 
@@ -286,7 +298,8 @@ imasmiṃ pana uposath'agge [cattāro] bhikkhū sannipatitā honti.
 | bhikkhū | noun | masc.nom.pl | monks | |
 | sannipatitā | pp | masc.nom.pl | gathered together | |
 | honti | verb | pr.3rd.pl | there are | |
-| and so in this observance day hall there are four monks gathered together. | | | | |
+
+**and so in this observance day hall there are four monks gathered together.**
 
 iti sabbehi āyasmantehi bhikkhugaṇanā'pi dhāretabbā.
 
@@ -300,7 +313,8 @@ iti sabbehi āyasmantehi bhikkhugaṇanā'pi dhāretabbā.
 | \#\#gaṇanā | noun | fem.nom.sg | counting | |
 | \#api | ind | | indeed | |
 | dhāretabbā | ptp | fem.nom.sg | should be remembered | |
-| Thus, indeed, the counting of the monks should be remembered by all the venerables. | | | | |
+
+**Thus, indeed, the counting of the monks should be remembered by all the venerables.**
 
 bhikkhunīnam'ovādo pana samīpe tāsaṃ n'atthitāya n'atthi.
 
@@ -313,7 +327,8 @@ bhikkhunīnam'ovādo pana samīpe tāsaṃ n'atthitāya n'atthi.
 | tāsaṃ | pron | fem.gen.pl | of them | |
 | n'atthitāya | noun | fem.abl.sg | non-existence | na√as･1 a (be)+ ti\>(st \> tth) + tā+āya |
 | n'atthi | verb | pr.3rd.sg | there is not | na√as･1 a (be)+\>(st \> tth)+ ti |
-| There is not instruction of the nuns because of the non-existence of them nearby. | | | | |
+
+**There is not instruction of the nuns because of the non-existence of them nearby.**
 
 *there is no instruction of the bhikkhunīs because of their non-existence in the proximity.*
 
@@ -346,7 +361,8 @@ iti sakaraṇ'okāsānaṃ pubbakiccānaṃ katattā nikkaraṇ'okāsānaṃ pub
 | \#kiccaṃ | noun | nt.nom.sg | duty | |
 | pariniṭṭhitaṃ | pp | nt.nom.sg | fully accomplished; completely finished | |
 | hoti | verb | pr.3rd.sg | is | |
-| Thus, of the opportunities of doing the preliminary duties, because of the opportunity of doing the preliminary duties, with no opportunities to do [those] because of [their] natural state, in this way the nine-fold preliminary duty is fully accomplished. | | | | |
+
+**Thus, of the opportunities of doing the preliminary duties, because of the opportunity of doing the preliminary duties, with no opportunities to do [those] because of [their] natural state, in this way the nine-fold preliminary duty is fully accomplished.**
 
 *thus, because of the state of having been done of the preliminary duties, which had an opportunity of doing (them), and because of the naturalness of the preliminary duties which had no opportunity of doing (them), the nine-fold preliminary function has*
 
@@ -373,7 +389,8 @@ niṭṭhite ca pubbakicce: sace so divaso cātuddasī-paṇṇarasī-sāmaggīn
 | paṇṇaraso | noun | masc.nom.sg | fifteenth day of the lunar fortnight | |
 | cātuddaso | noun | masc.nom.sg | fourteenth day of the lunar fortnight | |
 | sāmaggo | noun | masc.nom.sg | [of the community] all present | |
-| When the preliminary duty has been completed, if the day is either one of the fourteenth, fifteenth lunar fortnight, or of unity; as per today, the fifteenth day Uposatha;<br>(or)<br>since today is the fifteenth day of the lunar fortnight (then) there is Uposatha; | | | | |
+
+**When the preliminary duty has been completed, if the day is either one of the fourteenth, fifteenth lunar fortnight, or of unity; as per today, the fifteenth day Uposatha;<br>(or)<br>since today is the fifteenth day of the lunar fortnight (then) there is Uposatha;**
 
 *when the preliminary duty has been finished: if the day is a certain one of the fourteenth, fifteenth or the unity, like today is the fifteenth day uposatha.*
 
@@ -401,7 +418,8 @@ niṭṭhite ca pubbakicce: sace so divaso cātuddasī-paṇṇarasī-sāmaggīn
 | saṅghena | noun | masc.instr.sg | by the community | |
 | vā | ind | conj | or | |
 | anukkhittā | pp | masc.nom.pl | have not been suspended | |
-| However many monks entitled to participate in the formal act, worthy of participating in the observance day ceremony of the community, four or more than [that], regular, [and] who have not [committed an act] involving defeat or have not been suspended by the community. | | | | |
+
+**However many monks entitled to participate in the formal act, worthy of participating in the observance day ceremony of the community, four or more than [that], regular, [and] who have not [committed an act] involving defeat or have not been suspended by the community.**
 
 *whatever bhikkhus are entitled [to carry out the legal] act, who are qualified for the uposatha of the community, four or more than that, regular, who have not committed*
 
@@ -411,13 +429,14 @@ niṭṭhite ca pubbakicce: sace so divaso cātuddasī-paṇṇarasī-sāmaggīn
 
 | te | pron | masc.nom.pl | they | |
 | --- | --- | --- | --- | --- |
-| ca | ind | and | and | |
+| ca | ind | conj | and | |
 | kho | ind | emph | indeed | |
 | hatthapāsaṃ | noun | masc.acc.sg | hand’s reach | |
 | avijahitvā | verb | abs | having not left | na \> a +vi√hā･1 a (abandon)+ hā + a \>(h \> j)\> jaha+ itvā |
 | ekasīmāyaṃ | noun | fem.loc.sg | in one legal boundary | |
 | ṭhitā | pp | masc.nom.pl | have remained | √ṭhā･1 a (stand)+ itā |
-| and, indeed, they, not having left hand’s reach, have remained in one legal boundary | | | | |
+
+**and, indeed, they, not having left hand’s reach, have remained in one legal boundary**
 
 *and they, not having left arms-length, remain in one boundary,*
 
@@ -439,7 +458,8 @@ niṭṭhite ca pubbakicce: sace so divaso cātuddasī-paṇṇarasī-sāmaggīn
 | ce | ind | cond | if | |
 | na | ind | neg | not | |
 | vijjanti | verb | pr.pass.3rd.pl | are found | √vid + ya \> vijja (pass)\>(dy \> jj\>+anti |
-| and if among them (lit: for them) having offences in common, concerning the matter eating at the wrong time and so on, are not found, | | | | |
+
+**and if among them (lit: for them) having offences in common, concerning the matter eating at the wrong time and so on, are not found,**
 
 *and if among them common offences, founded on eating at the wrong time and so on, are not found,*
 
@@ -462,7 +482,8 @@ niṭṭhite ca pubbakicce: sace so divaso cātuddasī-paṇṇarasī-sāmaggīn
 | \#puggalo | noun | masc.nom.sg | a person | |
 | ce | ind | cond | if | |
 | n'atthi | verb | pr.3rd.sg | there is not | |
-| and if among them in hand’s reach, there is not a person who should be excluded, who should be avoided by means of keeping [him] away from hand’s reach, | | | | |
+
+**and if among them in hand’s reach, there is not a person who should be excluded, who should be avoided by means of keeping [him] away from hand’s reach,**
 
 *and if among them within arms-length there is no person fit to be excluded, who is to be excluded from arms-length by making [him go] outside,*
 
@@ -488,7 +509,8 @@ niṭṭhite ca pubbakicce: sace so divaso cātuddasī-paṇṇarasī-sāmaggīn
 | yuttarūpaṃ | adj | nt.nom.sg (+inf) | proper; suitable | |
 | \#yutta | adj | nt. | proper | |
 | \#rūpaṃ | noun | nt.nom.sg | form | |
-| Thus, that performance of the observance day ceremony endowed with these four characteristics is called “[one that] has reached the suitable [time],” [and] it is proper to do. | | | | |
+
+**Thus, that performance of the observance day ceremony endowed with these four characteristics is called “[one that] has reached the suitable [time],” [and] it is proper to do.**
 
 *then that [legal] act of uposatha endowed with these four characteristics is called “[one that] has reached suitability”, [and is] fit to perform.*
 
@@ -507,7 +529,8 @@ niṭṭhite ca pubbakicce: sace so divaso cātuddasī-paṇṇarasī-sāmaggīn
 | uposatho | noun | masc.nom.sg | the observance day ceremony | |
 | saṅghena | noun | masc.instr.sg | by the community | |
 | anumānetabbo | ptp | masc.nom.sg | is to be permitted; should be allowed (lit: to be caused to be approved) | anu√man･3 \*e (think)\>(a \> ā)\> māne (caus)+ tabbo |
-| having known the fact of the performance of the observance day ceremony being at the right time, it is to be permitted by the community [that] the observance day ceremony is being done now. | | | | |
+
+**having known the fact of the performance of the observance day ceremony being at the right time, it is to be permitted by the community [that] the observance day ceremony is being done now.**
 
 *having known the state of reached suitability of the [legal] act of uposatha, it is to be approved of by the community [that] the uposatha is being done now”.*
 
@@ -532,6 +555,7 @@ niṭṭhite ca pubbakicce: sace so divaso cātuddasī-paṇṇarasī-sāmaggīn
 | uddesituṃ | verb | inf | to recite | ud√dis･1 a (point out, explain) \>(i \> e)\> des + \*ituṃ |
 | ajjhesanaṃ | noun | fem.acc.sg | the invitation | |
 | karomi | verb | pr.1st.sg | I make | |
-| Eldest monk: Having concluded the preliminary work and duties, I make the invitation to recite the disciplinary code with the approval of this seated community of monks. | | | | |
+
+**Eldest monk: Having concluded the preliminary work and duties, I make the invitation to recite the disciplinary code with the approval of this seated community of monks.**
 
 *[eldest bhikkhu: having made to undertake the preparations and preliminary duties i make the invitation to recite the disciplinary code with the approval of the seated community.]*
