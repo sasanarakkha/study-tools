@@ -25,3 +25,6 @@
 - 2026-11-16 [POSITIVE] The restyle thread recorded a dated owner sign-off in plan 5.8 during review, so finalize could archive a visual thread without re-asking, and its Files Changed list matched the tree exactly.
 - 2026-11-16 [WORKFLOW] The restyle thread added `pillow` but only described it in the Website Styling section of `kamma/tech.md`; the project's dependency list still omitted it until finalize caught it.
 - 2026-11-25 [WORKFLOW] Copying anchors from the sibling bpc_key project would have produced wrong links (TH257 pointed at thag16.1, but Pārāpariya's verses are Thag 16.10); resolve each SBS reference against the live page data instead.
+- 2026-11-25 [WORKFLOW] The owner asked me to run the Stop-2 verification commands myself; for script-only changes, run the full command set and report the evidence instead of asking for manual testing.
+- 2026-11-25 [CONFUSION] My first baseline estimate (~40 findings) was far below the real 357 because I counted distinct tokens instead of findings; quote counts from the final checker only.
+- 2026-11-25 [POSITIVE] The independent review caught a TSV physical-line bug and a handoff fix that would have invented data, and found three English rows the old stray check missed.

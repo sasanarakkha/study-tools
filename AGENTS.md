@@ -41,6 +41,10 @@ Scripts that run once (like data migrations or one-time transformations) MUST be
 
 **Never finalize or archive a thread that changes appearance (CSS, theme, layout, colours) or produces an owner-facing generated file (DOCX, PDF), until the owner has explicitly confirmed the look.** Programmatic checks (contrast ratios, computed styles, screenshots inspected by the agent, paragraph-text comparisons) are evidence, not sign-off. Ask, wait for a yes, then archive.
 
+## Script-Only Changes
+
+For a script-only change, run the verification commands yourself and report the output; ask the owner to test only where manual interaction is required.
+
 ## Pre-Completion Validation (MANDATORY)
 
 **Before reporting ANY Python code changes as complete, run ALL of:**

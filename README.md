@@ -72,6 +72,10 @@ These scripts are used for content generation, maintenance, and data integrity:
 - `scripts/grammar_check.py`: Grammar and spelling check for markdown files using LanguageTool (offline, no API key needed).
   - Usage: `uv run scripts/grammar_check.py <file_or_folder>`
   - Pāḷi terms with diacritics are automatically ignored.
+- `scripts/verify_key.py`: Verifies the word-by-word tables in `sbs-per-analysis/`, `suttas/`, `bhikkhu-patimokkha/` and the Pātimokkha TSV (table shape, POS/Grammar/root/compound vocabulary, empty/English word cells, stray characters). Exits 1 on any finding; the current tables have 357 pre-existing findings tracked in `kamma/draft/key-link-test.md`.
+  - Usage: `uv run python scripts/verify_key.py` (all) or `--folder per|sutta|pat|tsv|all`; `--dpd` adds an advisory DPD check.
+- `scripts/check_sutta_links.py`: Checks that every `s.dhamma.gift` link in the two linked folders returns HTTP 200 and that its `#anchor` exists (network; ids cached in `temp/`).
+  - Usage: `uv run python scripts/check_sutta_links.py [paths…] [--refresh]`
 - `scripts/generate_pdfs.py`: Generates PDF for bhikkhu-patimokkha, sbs-per-analysis, and suttas content folders. Output: `output/pdf/`.
   - Usage: `uv run python scripts/generate_pdfs.py` (all folders) or `uv run python scripts/generate_pdfs.py <folder>` (single folder). Use `--html-only` for debug HTML output without running WeasyPrint.
 - `scripts/generate_docx.py`: Generates DOCX for the same three folders. Output: `output/docs/`.
