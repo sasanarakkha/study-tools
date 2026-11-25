@@ -4,7 +4,7 @@
 
 The Gradual Training
 
-**[MN 27 / 38 / 51]**
+**[MN 27](https://s.dhamma.gift/mn/mn27/index.html) / [38](https://s.dhamma.gift/mn/mn38/index.html) / [51](https://s.dhamma.gift/mn/mn51/index.html)**
 
 taṃ dhammaṃ suṇāti gahapati vā gahapatiputto vā aññatarasmiṃ vā kule paccājāto. so taṃ dhammaṃ sutvā tathāgate saddhaṃ paṭilabhati. so tena saddhāpaṭilābhena samannāgato iti paṭisañcikkhati:
 
@@ -121,7 +121,7 @@ so aparena samayena appaṃ vā bhogakkhandhaṃ pahāya mahantaṃ vā bhogakkh
 **Later leaving behind small or large mass of wealth, leaving behind small or large circle of relations, shaving hair and beard, putting on brownish robes, he goes forth from household life to the homelessness.**
 
 
-**[MN 107]**
+**[MN 107](https://s.dhamma.gift/mn/mn107/index.html)**
 
 sakkā nu kho bho gotama imasmim'pi dhammavinaye evam'eva anupubbasikkhā anupubbakiriyā anupubbapaṭipadā paññapetun"ti?
 
@@ -192,7 +192,7 @@ ehi tvaṃ bhikkhu sīlavā hohi pātimokkhasaṃvarasaṃvuto viharāhi ācāra
 **Come you, monk, be of moral habit, you must live restrained and controlled by the precepts, you should be accomplished in behaviour and pasture, realising the danger in the slightest fault and, having accepted rules, train yourself in according to them.**
 
 
-**[MN 51]**
+**[MN 51](https://s.dhamma.gift/mn/mn51/index.html)**
 
 so evaṃ pabbajito samāno bhikkhūnaṃ sikkhāsājīvasamāpanno pāṇātipātaṃ pahāya pāṇātipātā paṭivirato hoti
 
@@ -654,7 +654,7 @@ so iminā ariyena sīlakkhandhena samannāgato ajjhattaṃ anavajjasukhaṃ pa�
 **Possessing this aggregate of noble virtue, he experiences within himself a bliss that is blameless.**
 
 
-**[MN 107]**
+**[MN 107](https://s.dhamma.gift/mn/mn107/index.html)**
 
 tam'enaṃ tathāgato uttariṃ vineti:
 
@@ -1060,7 +1060,7 @@ vicikicchaṃ pahāya tiṇṇavicikiccho viharati akathaṃkathī kusalesu dham
 **Giving up doubt, he dwells crossed beyond doubt, not confused about skillful qualities, cleansing the mind from doubt**
 
 
-**[MN 39]**
+**[MN 39](https://s.dhamma.gift/mn/mn39/index.html)**
 
 bhikkhu yathā iṇaṃ yathā rogaṃ yathā bandhanāgāraṃ yathā dāsabyaṃ yathā kantāraddhānamaggaṃ, ime pañca nīvaraṇe appahīne attani
 
@@ -1246,7 +1246,7 @@ vimuttasmiṃ vimuttamiti ñāṇaṃ hoti: khīṇā jāti vusitaṃ brahmacari
 (or) 'There is nothing (to do more) for such a (liberated) state'**
 
 
-[MN 107]
+[MN 107](https://s.dhamma.gift/mn/mn107/index.html)
 ye kho te bhikkhū sekkhā apattamānasā anuttaraṃ yogakkhemaṃ patthayamānā viharanti, tesu me ayaṃ evarūpī anusāsanī hoti.
 
 | Pāli | POS | Grammar | English |

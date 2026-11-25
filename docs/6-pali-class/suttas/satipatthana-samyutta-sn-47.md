@@ -1,4 +1,4 @@
-# Satipaṭṭhāna Saṃyutta (SN 47)
+# Satipaṭṭhāna Saṃyutta ([SN 47](https://s.dhamma.gift/sn/sn47/index.html))
 
 [SN47.1 Ambapālisutta](#sn471-ambapalisutta)
 
@@ -24,7 +24,7 @@ example:
 | --- | --- | --- | --- | --- | --- |
 | # | abhinimmitaṃ | pp | masc.acc.sg | created; produced | abhi + nī + √mā + ta |
 
-## SN47.1 Ambapālisutta
+## [SN47.1](https://s.dhamma.gift/sn/sn47/index.html#sn47.1) Ambapālisutta
 
 evaṃ me sutaṃ , ekaṃ samayaṃ bhagavā vesāliyaṃ viharati ambapālivane. tatra kho bhagavā … etadavoca
 
@@ -55,7 +55,7 @@ ekāyano ayaṃ, bhikkhave, maggo sattānaṃ visuddhiyā sokaparidevānaṃ sam
 |  |  |  |  |  |  |
 |  |  |  |  |  |  |
 
-## SN47.2 Satisutta
+## [SN47.2](https://s.dhamma.gift/sn/sn47/index.html#sn47.2) Satisutta
 
 sato, bhikkhave, bhikkhu vihareyya sampajāno. ayaṃ vo amhākaṃ anusāsanī. kathañca, bhikkhave, bhikkhu sato hoti? idha, bhikkhave, bhikkhu kāye kāyānupassī viharati ātāpī sampajāno satimā, vineyya loke abhijjhādomanassaṃ; vedanāsu ... citte ... dhammesu dhammānupassī viharati ātāpī sampajāno satimā, vineyya loke abhijjhādomanassaṃ. evaṃ kho, bhikkhave, bhikkhu sato hoti.
 
@@ -81,7 +81,7 @@ kathañca, bhikkhave, bhikkhu sampajāno hoti? idha, bhikkhave, bhikkhu abhikkan
 |  |  |  |  |  |  |
 |  |  |  |  |  |  |
 
-## SN47.4 Sālasutta
+## [SN47.4](https://s.dhamma.gift/sn/sn47/index.html#sn47.4) Sālasutta
 
 ye te, bhikkhave, bhikkhū navā acirapabbajitā adhunāgatā imaṃ dhammavinayaṃ, te vo, bhikkhave, bhikkhū catunnaṃ satipaṭṭhānānaṃ bhāvanāya samādapetabbā nivesetabbā patiṭṭhāpetabbā.
 
@@ -124,7 +124,7 @@ yepi te, bhikkhave, bhikkhū navā acirapabbajitā adhunāgatā imaṃ dhammavin
 |  |  |  |  |  |  |
 |  |  |  |  |  |  |
 
-## SN47.7 Makkaṭasutta
+## [SN47.7](https://s.dhamma.gift/sn/sn47/index.html#sn47.7) Makkaṭasutta
 
 atthi, bhikkhave, himavato pabbatarājassa duggā visamā desā, yattha neva makkaṭānaṃ cārī na manussānaṃ. atthi, bhikkhave, himavato pabbatarājassa duggā visamā desā, yattha makkaṭānañhi kho cārī, na manussānaṃ. atthi, bhikkhave, himavato pabbatarājassa samā bhūmibhāgā ramaṇīyā, yattha makkaṭānañceva cārī manussānañca. tatra, bhikkhave, luddā makkaṭavīthīsu lepaṃ oḍḍenti makkaṭānaṃ bādhanāya.
 
@@ -180,7 +180,7 @@ ko ca, bhikkhave, bhikkhuno gocaro sako pettiko visayo? yadidaṃ , cattāro sat
 |  |  |  |  |  |  |
 |  |  |  |  |  |  |
 
-## SN47.9 Gilānasutta
+## [SN47.9](https://s.dhamma.gift/sn/sn47/index.html#sn47.9) Gilānasutta
 
 evaṃ me sutaṃ, ekaṃ samayaṃ bhagavā vesāliyaṃ viharati veḷuvagāmake. tatra kho bhagavā bhikkhū āmantesi , etha tumhe, bhikkhave, samantā vesāliyā yathāmittaṃ yathāsandiṭṭhaṃ yathāsambhattaṃ vassaṃ upetha. idhevāhaṃ veḷuvagāmake vassaṃ upagacchāmīti.
 
@@ -297,7 +297,7 @@ ye hi keci, ānanda, etarahi vā mamaccaye vā attadīpā viharissanti attasara�
 |  |  |  |  |  |  |
 |  |  |  |  |  |  |
 
-## SN47.19 Sedakasutta
+## [SN47.19](https://s.dhamma.gift/sn/sn47/index.html#sn47.19) Sedakasutta
 
 ekaṃ samayaṃ bhagavā sumbhesu viharati sedakaṃ nāma sumbhānaṃ nigamo. tatra kho bhagavā bhikkhū āmantesi, bhūtapubbaṃ, bhikkhave, caṇḍālavaṃsiko caṇḍālavaṃsaṃ ussāpetvā medakathālikaṃ antevāsiṃ āmantesi, ehi tvaṃ, samma medakathālike, caṇḍālavaṃsaṃ abhiruhitvā mama uparikhandhe tiṭṭhāhīti. evaṃ, ācariyāti kho, bhikkhave, medakathālikā antevāsī caṇḍālavaṃsikassa paṭissutvā caṇḍālavaṃsaṃ abhiruhitvā ācariyassa uparikhandhe aṭṭhāsi.
 
@@ -343,7 +343,7 @@ attānaṃ, bhikkhave, rakkhissāmīti satipaṭṭhānaṃ sevitabbaṃ; para�
 |  |  |  |  |  |  |
 |  |  |  |  |  |  |
 
-## SN47.20 Janapadakalyāṇīsutta
+## [SN47.20](https://s.dhamma.gift/sn/sn47/index.html#sn47.20) Janapadakalyāṇīsutta
 
 seyyathāpi, bhikkhave, janapadakalyāṇī, janapadakalyāṇīti kho, bhikkhave, mahājanakāyo sannipateyya. sā kho panassa janapadakalyāṇī paramapāsāvinī nacce, paramapāsāvinī gīte. janapadakalyāṇī naccati gāyatīti kho, bhikkhave, bhiyyosomattāya mahājanakāyo sannipateyya.
 
@@ -399,7 +399,7 @@ upamā kho myāyaṃ, bhikkhave, katā atthassa viññāpanāya. ayaṃ cevettha
 |  |  |  |  |  |  |
 |  |  |  |  |  |  |
 
-## SN47.29 Sirivaḍḍhasutta
+## [SN47.29](https://s.dhamma.gift/sn/sn47/index.html#sn47.29) Sirivaḍḍhasutta
 
 ekaṃ samayaṃ āyasmā ānando rājagahe viharati veḷuvane kalandakanivāpe. tena kho pana samayena sirivaḍḍho gahapati ābādhiko hoti dukkhito bāḷhagilāno.
 

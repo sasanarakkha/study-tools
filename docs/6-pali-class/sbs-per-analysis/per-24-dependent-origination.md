@@ -4,7 +4,7 @@
 
 Paṭicca-samuppāda
 
-[SN 12.2 / VIBH 6.1 / VIBH 4.1.1]
+[SN 12.2](https://s.dhamma.gift/sn/sn12/index.html#sn12.2) / VIBH 6.1 / VIBH 4.1.1
 avijjā-paccayā saṅkhārā; saṅkhāra-paccayā viññāṇaṃ; viññāṇa-paccayā nāmarūpaṃ; nāmarūpa-paccayā saḷāyatanaṃ; saḷāyatana-paccayā phasso; phassa-paccayā vedanā;
 
 | Pāli | POS | Grammar | English |

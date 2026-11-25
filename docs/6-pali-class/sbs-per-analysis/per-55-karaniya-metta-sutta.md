@@ -2,7 +2,7 @@
 
 **Karaṇīya-Metta-Sutta**
 
-[SNP 8]
+[SNP 8](https://s.dhamma.gift/kn/snp/index.html#snp1.8)
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |

@@ -4,7 +4,7 @@
 
 R aṭṭhapāla-thera-gāthā
 
-[TH 251 / MN 82]
+[TH 251](https://s.dhamma.gift/kn/thag/index.html#thag16.4) / [MN 82](https://s.dhamma.gift/mn/mn82/index.html)
 passa cittakataṃ bimbaṃ – arukāyaṃ samussitaṃ
 āturaṃ bahusaṅkappaṃ – yassa natthi dhuvaṃ ṭhiti
 

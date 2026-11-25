@@ -4,7 +4,7 @@
 
 Pañca-abhiṇha-paccavekkhaṇā
 
-[AN 5.57]
+[AN 5.57](https://s.dhamma.gift/an/an5/index.html#an5.57)
 jarā-dhammo'mhi jaraṃ anatīto
 
 | Pāli | POS | Grammar | English |

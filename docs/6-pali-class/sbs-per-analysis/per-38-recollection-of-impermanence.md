@@ -112,7 +112,7 @@ vata ayaṃ kāyo aciraṃ apeta-viññāṇo chuḍḍho adhisessati paṭhavi�
 
 **indeed this body soon, it will lie on the the ground, thrown away, without consciousness, useless like a rotten piece of wood.**
 
-[DN 16.37]
+[DN 16.37](https://s.dhamma.gift/dn/dn16/index.html#dn16.37)
 aniccā vata saṅkhārā
 
 | Pāli | POS | Grammar | English |

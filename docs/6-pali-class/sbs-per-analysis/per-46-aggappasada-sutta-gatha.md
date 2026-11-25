@@ -2,7 +2,7 @@
 
 **Aggappasāda-Sutta-Gāthā**
 
-[AN 5.32]
+[AN 5.32](https://s.dhamma.gift/an/an5/index.html#an5.32)
 aggato ve pasannānaṃ, aggaṃ dhammaṃ vijānataṃ. agge buddhe pasannānaṃ, dakkhiṇeyye anuttare.
 
 | Pāli | POS | Grammar | English |

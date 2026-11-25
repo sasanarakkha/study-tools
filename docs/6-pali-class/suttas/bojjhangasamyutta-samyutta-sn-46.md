@@ -1,4 +1,4 @@
-# Bojjhaṅgasaṃyutta Saṃyutta (SN 46)
+# Bojjhaṅgasaṃyutta Saṃyutta ([SN 46](https://s.dhamma.gift/sn/sn46/index.html))
 
 [SN46.1 himavantasutta](#sn461-himavantasutta)
 
@@ -22,7 +22,7 @@ example:
 | --- | --- | --- | --- | --- | --- |
 | # | abhinimmitaṃ | pp | masc.acc.sg | created; produced | abhi + nī + √mā + ta |
 
-## SN46.1 himavantasutta
+## [SN46.1](https://s.dhamma.gift/sn/sn46/index.html#sn46.1) himavantasutta
 
 seyyathāpi, bhikkhave, himavantaṃ pabbatarājānaṃ nissāya nāgā kāyaṃ vaḍḍhenti, balaṃ gāhenti; te tattha kāyaṃ vaḍḍhetvā balaṃ gāhetvā kusobbhe otaranti, kusobbhe otaritvā mahāsobbhe otaranti, mahāsobbhe otaritvā kunnadiyo otaranti, kunnadiyo otaritvā mahānadiyo otaranti, mahānadiyo otaritvā mahāsamuddasāgaraṃ otaranti; te tattha mahantattaṃ vepullattaṃ āpajjanti kāyena.
 
@@ -77,7 +77,7 @@ evaṃ kho, bhikkhave, bhikkhu sīlaṃ nissāya sīle patiṭṭhāya satta boj
 |  |  |  |  |  |  |
 |  |  |  |  |  |  |
 
-## SN46.2 kāyasutta
+## [SN46.2](https://s.dhamma.gift/sn/sn46/index.html#sn46.2) kāyasutta
 
 seyyathāpi, bhikkhave, ayaṃ kāyo āhāraṭṭhitiko, āhāraṃ paṭicca tiṭṭhati, anāhāro no tiṭṭhati; evameva kho, bhikkhave, pañca nīvaraṇā āhāraṭṭhitikā, āhāraṃ paṭicca tiṭṭhanti, anāhārā no tiṭṭhanti.
 
@@ -169,7 +169,7 @@ seyyathāpi, bhikkhave, ayaṃ kāyo āhāraṭṭhitiko, āhāraṃ paṭicca t
 |  |  |  |  |  |  |
 |  |  |  |  |  |  |
 
-## SN46.3 sīlasutta
+## [SN46.3](https://s.dhamma.gift/sn/sn46/index.html#sn46.3) sīlasutta
 
 ye te, bhikkhave, bhikkhū sīlasampannā samādhisampannā ñāṇasampannā vimuttisampannā vimuttiñāṇadassanasampannā, dassanampāhaṃ, bhikkhave, tesaṃ bhikkhūnaṃ bahukāraṃ vadāmi; savanampāhaṃ, bhikkhave, tesaṃ bhikkhūnaṃ bahukāraṃ vadāmi; upasaṅkamanampāhaṃ, bhikkhave, tesaṃ bhikkhūnaṃ bahukāraṃ vadāmi; payirupāsanampāhaṃ, bhikkhave, tesaṃ bhikkhūnaṃ bahukāraṃ vadāmi; anussatimpāhaṃ, bhikkhave, tesaṃ bhikkhūnaṃ bahukāraṃ vadāmi; anupabbajjampāhaṃ, bhikkhave, tesaṃ bhikkhūnaṃ bahukāraṃ vadāmi.
 
@@ -223,7 +223,7 @@ taṃ kissa hetu? tathārūpānaṃ, bhikkhave, bhikkhūnaṃ dhammaṃ sutvā d
 |  |  |  |  |  |  |
 |  |  |  |  |  |  |
 
-## SN46.5 bhikkhusutta
+## [SN46.5](https://s.dhamma.gift/sn/sn46/index.html#sn46.5) bhikkhusutta
 
 atha kho aññataro bhikkhu yena bhagavā tenupasaṅkami ... ekamantaṃ nisinno kho so bhikkhu bhagavantaṃ etadavoca , ‘bojjhaṅgā, bojjhaṅgā’ti, bhante, vuccanti. kittāvatā nu kho, bhante, ‘bojjhaṅgā’ti vuccantīti?
 
@@ -248,7 +248,7 @@ tassime satta bojjhaṅge bhāvayato kāmāsavāpi cittaṃ vimuccati, bhavāsav
 |  |  |  |  |  |  |
 |  |  |  |  |  |  |
 
-## SN46.6 kuṇḍaliyasutta
+## [SN46.6](https://s.dhamma.gift/sn/sn46/index.html#sn46.6) kuṇḍaliyasutta
 
 ekaṃ samayaṃ bhagavā sākete viharati añjanavane migadāye. atha kho kuṇḍaliyo paribbājako yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavatā saddhiṃ sammodi. sammodanīyaṃ kathaṃ sāraṇīyaṃ vītisāretvā ekamantaṃ nisīdi. ekamantaṃ nisinno kho kuṇḍaliyo paribbājako bhagavantaṃ etadavoca.
 
@@ -349,7 +349,7 @@ esāhaṃ bhavantaṃ gotamaṃ saraṇaṃ gacchāmi dhammañca bhikkhusaṅgha
 |  |  |  |  |  |  |
 |  |  |  |  |  |  |
 
-## SN46.14 paṭhamagilānasutta
+## [SN46.14](https://s.dhamma.gift/sn/sn46/index.html#sn46.14) paṭhamagilānasutta
 
 ekaṃ samayaṃ bhagavā rājagahe viharati veḷuvane kalandakanivāpe. tena kho pana samayena āyasmā mahākassapo pippaliguhāyaṃ viharati ābādhiko dukkhito bāḷhagilāno. atha kho bhagavā sāyanhasamayaṃ paṭisallānā vuṭṭhito yenāyasmā mahākassapo tenupasaṅkami; upasaṅkamitvā paññatte āsane nisīdi. nisajja kho bhagavā āyasmantaṃ mahākassapaṃ etadavoca, kacci te, kassapa, khamanīyaṃ kacci yāpanīyaṃ? kacci dukkhā vedanā paṭikkamanti, no abhikkamanti; paṭikkamosānaṃ paññāyati, no abhikkamoti?
 
@@ -377,7 +377,7 @@ idamavoca bhagavā. attamano āyasmā mahākassapo bhagavato bhāsitaṃ abhinan
 |  |  |  |  |  |  |
 |  |  |  |  |  |  |
 
-## SN46.53 aggisutta
+## [SN46.53](https://s.dhamma.gift/sn/sn46/index.html#sn46.53) aggisutta
 
 evaṃvādino, bhikkhave, aññatitthiyā paribbājakā evamassu vacanīyā , ‘yasmiṃ, āvuso, samaye līnaṃ cittaṃ hoti, katamesaṃ tasmiṃ samaye bojjhaṅgānaṃ akālo bhāvanāya, katamesaṃ tasmiṃ samaye bojjhaṅgānaṃ kālo bhāvanāya? yasmiṃ panāvuso, samaye uddhataṃ cittaṃ hoti, katamesaṃ tasmiṃ samaye bojjhaṅgānaṃ akālo bhāvanāya, katamesaṃ tasmiṃ samaye bojjhaṅgānaṃ kālo bhāvanāyā’ti?
 

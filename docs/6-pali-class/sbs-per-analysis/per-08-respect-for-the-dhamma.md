@@ -4,7 +4,7 @@
 
 Dhamma-gārava
 
-[sn 6.2]
+[sn 6.2](https://s.dhamma.gift/sn/sn6/index.html#sn6.2)
 ye ca atītā sambuddhā – ye ca buddhā anāgatā
 yo c'etarahi sambuddho – bahunnaṃ soka-nāsano
 
@@ -64,7 +64,7 @@ saddhammo garu-kātabbo – saraṃ buddhāna sāsanaṃ
 
 **Therefore indeed those who are desiring their own welfare, aspiring for greatness, should respect the true Dhamma, recollecting the Buddhas' Teaching.**
 
-[TH 8.195] dhammika-theragāthā
+[TH 8.195](https://s.dhamma.gift/kn/thag/index.html#thag4.10) dhammika-theragāthā
 na hi dhammo adhammo ca – ubho sama-vipākino
 adhammo nirayaṃ neti – dhammo pāpeti suggatiṃ
 

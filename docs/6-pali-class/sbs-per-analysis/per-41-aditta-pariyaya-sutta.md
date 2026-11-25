@@ -4,7 +4,7 @@
 
 The Fire Sermon
 
-[SN 35.28]
+[SN 35.28](https://s.dhamma.gift/sn/sn35/index.html#sn35.28)
 evaṃ me sutaṃ ekaṃ samayaṃ bhagavā gayāyaṃ viharati gayāsīse saddhiṃ bhikkhusahassena. tatra kho bhagavā bhikkhū āmantesi:
 
 | Pāli | POS | Grammar | English |

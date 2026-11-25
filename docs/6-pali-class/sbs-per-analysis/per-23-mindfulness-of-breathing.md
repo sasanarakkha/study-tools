@@ -4,7 +4,7 @@
 
 Ānāpānassati
 
-[MN 118]
+[MN 118](https://s.dhamma.gift/mn/mn118/index.html)
 ānāpānassati bhikkhave bhāvitā bahulī-katā mahapphalā hoti mahā-nisaṃsā
 
 | Pāli | POS | Grammar | English |

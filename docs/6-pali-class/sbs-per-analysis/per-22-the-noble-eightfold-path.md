@@ -4,7 +4,7 @@
 
 Ariy'aṭṭhaṅgika-magga
 
-[DN 22.18]
+[DN 22.18](https://s.dhamma.gift/dn/dn22/index.html#dn22.4.5.4)
 ayam-eva ariyo aṭṭh'aṅgiko maggo seyyathīdaṃ sammā-diṭṭhi sammā-saṅkappo sammā-vācā sammā-kammanto sammā-ājīvo sammā-vāyāmo sammā-sati sammā-samādhi.
 
 | Pāli | POS | Grammar | English |

@@ -60,7 +60,7 @@ iminā puñña-kammena mā me bāla-samāgamo. sataṃ samāgamo hotu, yāva nib
 
 **may I have a assembly with virtuous people, up to reaching freedom from desire.**
 
-DN 16.27
+[DN 16.27](https://s.dhamma.gift/dn/dn16/index.html#dn16.27)
 yo kho bhikkhu vā bhikkhunī vā upāsako vā upāsikā vā dhamm'ānudhamma-ppaṭipanno viharati sāmīcippaṭipanno anudhammacārī,
 
 | Pāli | POS | Grammar | English |

@@ -764,7 +764,7 @@ nominal compound).
 
 *devabhūto manusso vā*
 
-*aggappatto pamodatīti.* (AN 4, 34)
+*aggappatto pamodatīti.* ([AN 4, 34](https://s.dhamma.gift/an/an4/index.html#an4.34))
 
 ### **Translation (5)**
 

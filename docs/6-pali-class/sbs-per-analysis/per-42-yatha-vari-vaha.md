@@ -2,7 +2,7 @@
 
 **Yathā Vāri-Vahā**
 
-[khp 7]
+[khp 7](https://s.dhamma.gift/kn/kp/index.html#kp7)
 yathā vāri-vahā pūrā paripūrenti sāgaraṃ
 
 | Pāli | POS | Grammar | English |
@@ -113,7 +113,7 @@ sukhī dīgh'āyuko bhava
 
 **May you be happy and live long**
 
-[DHP 109]
+[DHP 109](https://s.dhamma.gift/kn/dhp/index.html#dhp109)
 abhivādana-sīlissa niccaṃ vuḍḍhāpacāyino cattāro dhammā vaḍḍhanti āyu vaṇṇo sukhaṃ balaṃ
 
 | Pāli | POS | Grammar | English |

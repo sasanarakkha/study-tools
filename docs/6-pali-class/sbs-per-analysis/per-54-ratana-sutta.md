@@ -2,7 +2,7 @@
 
 **Ratana-Sutta**
 
-[SNP 13]
+[SNP 13](https://s.dhamma.gift/kn/snp/index.html#snp2.1)
 yān'īdha bhūtāni samāgatāni,
 bhummāni vā yāni va antalikkhe.
 sabb'eva bhūtā sumanā bhavantu,

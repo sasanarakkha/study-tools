@@ -2,7 +2,7 @@
 
 **Kāla-Dāna-Sutta-Gāthā**
 
-[AN 5.36]
+[AN 5.36](https://s.dhamma.gift/an/an5/index.html#an5.36)
 kāle dadanti sappaññā, vadaññū vītamaccharā. kālena dinnaṃ ariyesu, ujubhūtesu tādisu. vippasannamanā tassa, vipulā hoti dakkhiṇā.
 
 | Pāli | POS | Grammar | English |

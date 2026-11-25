@@ -27,7 +27,7 @@ yo yassa bhojanaṃ deti, so tassa deti pañca'pi
 Longevity, strength, ease, beauty and intelligence as fifth.**
 
 
-[AN 5.37]
+[AN 5.37](https://s.dhamma.gift/an/an5/index.html#an5.37)
 āyudo balado dhīro, vaṇṇado paṭibhānado. sukhassa dātā medhāvī, sukhaṃ so adhigacchati. āyuṃ datvā balaṃ vaṇṇaṃ, sukhañ'ca paṭibhānakaṃ, dīgh'āyu yasavā hoti, yattha yatth'ūpapajjatī'ti.
 
 | Pāli | POS | Grammar | English |

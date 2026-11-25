@@ -74,7 +74,7 @@ aparājita-pallaṅke, sīse paṭhavi-pokkhare, abhiseke sabba-buddhānaṃ, ag
 
 **In the undefeated cross-legged sitting posture, with (his) head (like) the lotus (above) the ground, and consecrated by all the Buddhas, he is very happy attained the highest.**
 
-[AN 3.156]
+[AN 3.156](https://s.dhamma.gift/an/an3/index.html#an3.156)
 sunakkhattaṃ sumaṅgalaṃ, supabhātaṃ suvuṭṭhitaṃ. sukhaṇo sumuhutto ca, suyiṭṭhaṃ brahmacārisu.
 
 | Pāli | POS | Grammar | English |

@@ -4,7 +4,7 @@
 
 Āhāra-paṭikūla-paccavekkhaṇa-pāṭho
 
-[AN 7.49]
+[AN 7.49](https://s.dhamma.gift/an/an7/index.html#an7.49)
 āhāre paṭikūlasaññāparicitena, bhikkhave, bhikkhuno cetasā bahulaṃ viharato, rasataṇhāya cittaṃ patilīyati patikuṭati pativattati, na sampasāriyati, upekkhā vā pāṭikulyatā vā saṇṭhāti.
 
 | Pāli | POS | Grammar | English |

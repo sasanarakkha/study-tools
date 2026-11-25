@@ -3,7 +3,7 @@
 **Anatta-Lakkhaṇa-Sutta**
 
 The Discourse on the Characteristic of Not-Self
-[SN 22.59]
+[SN 22.59](https://s.dhamma.gift/sn/sn22/index.html#sn22.59)
 evaṃ me sutaṃ — ekaṃ samayaṃ bhagavā sāvatthiyaṃ viharati jetavane anāthapiṇḍikassa ārāme. tatra kho bhagavā pañcavaggiye bhikkhū āmantesi — 'bhikkhavo'ti. 'bhadante'ti te bhikkhū bhagavato paccassosuṃ. bhagavā etadavoca.
 
 | Pāli | POS | Grammar | English |

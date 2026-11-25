@@ -4,7 +4,7 @@
 
 Dvattiṃs'ākāra-paccavekkhaṇa
 
-[dn 22.5]
+[dn 22.5](https://s.dhamma.gift/dn/dn22/index.html)
 ayaṃ kho me kāyo uddhaṃ pādatalā adho kesa-matthakā taca-pariyanto pūro nānappakārassa asucino
 
 | Pāli | POS | Grammar | English |

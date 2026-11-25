@@ -4,7 +4,7 @@
 
 Dhamma-cakkappavattana
 
-[sn 56.11]
+[sn 56.11](https://s.dhamma.gift/sn/sn56/index.html#sn56.11)
 dve'me bhikkhave antā pabbajitena na sevitabbā
 
 | Pāli | POS | Grammar | English |

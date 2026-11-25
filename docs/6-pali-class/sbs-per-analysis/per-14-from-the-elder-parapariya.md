@@ -4,7 +4,7 @@
 
 Pārāpariya-thera-gāthā
 
-[TH 257]
+[TH 257](https://s.dhamma.gift/kn/thag/index.html#thag16.10)
 aññathā loka-nāthamhi, tiṭṭhante purisuttame.
 iriyaṃ āsi bhikkhūnaṃ, aññathā dāni dissati.
 

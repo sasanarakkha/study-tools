@@ -4,7 +4,7 @@
 
 Satta-sambojjhaṅgā
 
-[SN 46.19]
+[SN 46.19](https://s.dhamma.gift/sn/sn46/index.html#sn46.19)
 satt'ime, bhikkhave, bojjhaṅgā bhāvitā bahulīkatā ariyā niyyānikā nīyanti takkarassa sammā dukkhakkhayāya.
 
 | Pāli | POS | Grammar | English |
@@ -24,7 +24,7 @@ satt'ime, bhikkhave, bojjhaṅgā bhāvitā bahulīkatā ariyā niyyānikā nīy
 
 **O monks, these seven factors of awakening, cultivated and practised often, are noble and redemptive, and lead one who practises in accordance with that to the complete destruction of suffering.**
 
-[SN 46.3]
+[SN 46.3](https://s.dhamma.gift/sn/sn46/index.html#sn46.3)
 ye te, bhikkhave, bhikkhū sīlasampannā samādhisampannā ñāṇasampannā vimuttisampannā vimuttiñāṇadassana-sampannā, dassanam'p'āhaṃ, bhikkhave, tesaṃ bhikkhūnaṃ bahukāraṃ vadāmi
 
 | Pāli | POS | Grammar | English |
@@ -199,7 +199,7 @@ so tathāsamāhitaṃ cittaṃ sādhukaṃ ajjhupekkhitā hoti
 
 **He is one who looks on with equanimity at the mind thus composed.**
 
-[SN 46.22]
+[SN 46.22](https://s.dhamma.gift/sn/sn46/index.html#sn46.22)
 ime kho bhikkhave satta bojjhaṅgā ti
 
 **O monks, these are the seven factors of awakening.**

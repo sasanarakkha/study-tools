@@ -6,7 +6,7 @@ Peta-Patti-Dāna
 
 ***
 
-[KN 1.7 / KN 7.5]
+[KN 1.7](https://s.dhamma.gift/kn/kp/index.html#kp7) / [KN 7.5](https://s.dhamma.gift/kn/pv/index.html#pv5)
 idaṃ me ñātinaṃ hotu sukhitā hontu ñātayo
 idaṃ no ñātinaṃ hotu sukhitā hontu ñātayo
 idaṃ vo ñātinaṃ hotu sukhitā hontu ñātayo

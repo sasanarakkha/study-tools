@@ -4,7 +4,7 @@
 
 Cattaro parikkhāra
 
-[MN 2.4]
+[MN 2.4](https://s.dhamma.gift/mn/mn2/index.html)
 paṭisaṅkhā yoniso cīvaraṃ paṭisevāmi yāva'd'eva sītassa paṭighātāya uṇhassa paṭighātāya ḍaṃsa-makasa-vāt'ātapa-siriṃsapa-samphassānaṃ paṭighātāya yāva'd'eva hirikopīna-paṭicchādan'atthaṃ
 
 | Pāli | POS | Grammar | English |

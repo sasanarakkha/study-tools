@@ -4,7 +4,7 @@
 
 Ti-lakkhaṇā
 
-[Dhp 277]
+[Dhp 277](https://s.dhamma.gift/kn/dhp/index.html#dhp277)
 sabbe saṅkhārā aniccā'ti, yadā paññāya passati. 
 atha nibbindati dukkhe, esa maggo visuddhiyā.
 
@@ -32,7 +32,7 @@ atha nibbindati dukkhe, esa maggo visuddhiyā.
 **then he becomes disgusted with misery, this is the path to purity.**
 
 
-[Dhp 278]
+[Dhp 278](https://s.dhamma.gift/kn/dhp/index.html#dhp278)
 sabbe saṅkhārā dukkhā'ti, yadā paññāya passati. 
 atha nibbindati dukkhe, esa maggo visuddhiyā.
 
@@ -45,7 +45,7 @@ atha nibbindati dukkhe, esa maggo visuddhiyā.
 **all conditioned things are unsatisfactory' - when he sees it with understanding 
 then he becomes disgusted with misery, this is the path to purity.**
 
-[Dhp 279]
+[Dhp 279](https://s.dhamma.gift/kn/dhp/index.html#dhp279)
 sabbe dhammā anattā'ti, yadā paññāya passati. 
 atha nibbindati dukkhe, esa maggo visuddhiyā.
 
@@ -58,7 +58,7 @@ atha nibbindati dukkhe, esa maggo visuddhiyā.
 **everything is void of self' - when he sees it with understanding 
 then he becomes disgusted with misery, this is the path to purity**
 
-[Dhp 85]
+[Dhp 85](https://s.dhamma.gift/kn/dhp/index.html#dhp85)
 appakā te manussesu – ye janā pāra-gāmino 
 athāyaṃ itarā pajā – tīram-evānudhāvati
 
@@ -80,7 +80,7 @@ athāyaṃ itarā pajā – tīram-evānudhāvati
 
 **Few are those among people, who are going to the other shore, but the rest of the people are just running along (this) shore.**
 
-[Dhp 86]
+[Dhp 86](https://s.dhamma.gift/kn/dhp/index.html#dhp86)
 ye ca kho sammad-akkhāte – dhamme dhammānuvattino 
 te janā pāram-essanti – maccu-dheyyaṃ sud'uttaraṃ
 
@@ -101,7 +101,7 @@ te janā pāram-essanti – maccu-dheyyaṃ sud'uttaraṃ
 
 **And those who in the well-taught Dharma acting according to the Teaching, those people will go beyond the realm of Death, so difficult to cross.**
 
-[Dhp 87]
+[Dhp 87](https://s.dhamma.gift/kn/dhp/index.html#dhp87)
 kaṇhaṃ dhammaṃ vippahāya – sukkaṃ bhāvetha paṇḍito 
 okā anokam-āgamma – viveke yattha dūramaṃ
 
@@ -122,7 +122,7 @@ okā anokam-āgamma – viveke yattha dūramaṃ
 
 **Abandoning the bad states, a wise man should develop the good states. Coming from home into homelessness, into solitude, where it is difficult to (find) delight.**
 
-[Dhp 88]
+[Dhp 88](https://s.dhamma.gift/kn/dhp/index.html#dhp88)
 tatr'ābhiratim'iccheyya – hitvā kāme akiñcano
 
 | Pāli | POS | Grammar | English |

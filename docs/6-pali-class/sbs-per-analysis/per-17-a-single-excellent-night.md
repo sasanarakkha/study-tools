@@ -4,7 +4,7 @@
 
 Bhadd'eka-ratta
 
-[Mn 131]
+[Mn 131](https://s.dhamma.gift/mn/mn131/index.html)
 atītaṃ n'ānvāgameyya, nappaṭikaṅkhe anāgataṃ. yad-atītam'pahīnan'taṃ, appattañ'ca anāgataṃ.
 
 | Pāli | POS | Grammar | English |

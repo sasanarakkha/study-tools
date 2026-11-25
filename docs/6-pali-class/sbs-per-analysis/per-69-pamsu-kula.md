@@ -2,7 +2,7 @@
 
 **Paṃsu-Kūla for the Dead**
 
-[DN 16.37]
+[DN 16.37](https://s.dhamma.gift/dn/dn16/index.html#dn16.37)
 
 aniccā vata saṅkhārā
 
@@ -70,7 +70,7 @@ sabbe sattā maranti ca mariṃsu ca marissare, tath'ev'āhaṃ marissāmi, n'at
 
 **Paṃsu-Kūla for the Living**
 
-[based on DHP 41]
+[based on DHP 41](https://s.dhamma.gift/kn/dhp/index.html#dhp41)
 
 aciraṃ vat'ayaṃ kāyo, paṭhaviṃ adhisessati, chuḍḍho apeta-viññāṇo, niratthaṃ va kaliṅgaraṃ
 

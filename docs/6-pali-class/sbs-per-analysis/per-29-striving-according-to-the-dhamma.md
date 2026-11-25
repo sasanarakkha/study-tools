@@ -4,7 +4,7 @@
 
 Dhamma-pahaṃsāna
 
-[sn 12.22]
+[sn 12.22](https://s.dhamma.gift/sn/sn12/index.html#sn12.22)
 [handa mayaṃ dhamma-pahaṃsāna-pāṭham bhaṇāmase]
 evaṃ svākkhāto bhikkhave mayā dhammo
 

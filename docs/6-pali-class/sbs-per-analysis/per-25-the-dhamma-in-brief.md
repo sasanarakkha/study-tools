@@ -4,7 +4,7 @@
 
 Saṅkhitta-dhamma
 
-[AN 8.53]
+[AN 8.53](https://s.dhamma.gift/an/an8/index.html#an8.53)
 mahāpajāpatī gotamī yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavantaṃ abhivādetvā ekamantaṃ aṭṭhāsi. ekamantaṃ ṭhitā kho sā mahāpajāpatī gotamī bhagavantaṃ etadavoca
 
 | Pāli | POS | Grammar | English |

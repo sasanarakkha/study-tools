@@ -4,7 +4,7 @@
 
 Cattāro mahāpadesā
 
-[AN 4.180]
+[AN 4.180](https://s.dhamma.gift/an/an4/index.html#an4.180)
 ekaṃ samayaṃ bhagavā bhoganagare viharati ānandacetiye
 
 **On one occasion the Blessed One was dwelling at Bhoganagara near the Ānanda shrine.**

@@ -2,7 +2,7 @@
 
 **Buddha-Dhamma-Saṅgha-Guṇā**
 
-[SN 11.3]
+[SN 11.3](https://s.dhamma.gift/sn/sn11/index.html#sn11.3)
 iti'pi so bhagavā arahaṃ sammāsambuddho vijjācaraṇasampanno sugato lokavidū anuttaro purisadammasārathi satthā devamanussānaṃ buddho bhagavā'ti.
 
 | Pāli | POS | Grammar | English |

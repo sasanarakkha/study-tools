@@ -4,7 +4,7 @@
 
 Bodhipakkhiya-dhammā
 
-[DN 16.21]
+[DN 16.21](https://s.dhamma.gift/dn/dn16/index.html#dn16.21)
 bhikkhave, ye te mayā dhammā abhiññā desitā, te vo sādhukaṃ uggahetvā āsevitabbā bhāvetabbā bahulīkātabbā
 
 | Pāli | POS | Grammar | English |

@@ -1,4 +1,4 @@
-# Khandha Saṃyutta (SN 22)
+# Khandha Saṃyutta ([SN 22](https://s.dhamma.gift/sn/sn22/index.html))
 
 [SN 22.12 Aniccasutta](sn-22/22-12.md)
 

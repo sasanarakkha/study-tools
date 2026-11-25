@@ -2,7 +2,7 @@
 
 **Maṅgala-Sutta**
 
-[SNP 16]
+[SNP 16](https://s.dhamma.gift/kn/snp/index.html#snp2.4)
 evam-me sutaṃ: ekaṃ samayaṃ bhagavā, sāvatthiyaṃ viharati, jeta-vane anāthapiṇḍikassa ārāme.
 
 | Pāli | POS | Grammar | English |

@@ -4,7 +4,7 @@
 
 Buddha-paṭhama-bhāsita
 
-[Dhp 153]
+[Dhp 153](https://s.dhamma.gift/kn/dhp/index.html#dhp153)
 aneka-jāti-saṃsāraṃ – sandhāvissaṃ anibbisaṃ
 gaha-kāraṃ gavesanto – dukkhā jāti punappunaṃ
 
@@ -22,7 +22,7 @@ gaha-kāraṃ gavesanto – dukkhā jāti punappunaṃ
 
 **I ran through many cycles of rebirth, looking for the house builder and not finding (him). Painful is repeated rebirth.**
 
-[Dhp 154]
+[Dhp 154](https://s.dhamma.gift/kn/dhp/index.html#dhp154)
 gaha-kāraka diṭṭho'si – puna gehaṃ na kāhasi
 sabbā te phāsukā bhaggā – gaha-kūṭaṃ visaṅkhataṃ
 visaṅkhāra-gataṃ cittaṃ – taṇhānaṃ khayam-ajjhagā

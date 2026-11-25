@@ -16,7 +16,7 @@ handa mayaṃ tāyana-gāthāyo bhaṇāmase
 
 **Now let us chant the verse of Tāyana (protecting)**
 
-[sn 2.8]
+[sn 2.8](https://s.dhamma.gift/sn/sn2/index.html#sn2.8)
 chinda sotaṃ parakkamma, kāme panūda brāhmaṇa.
 nappahāya munī kāme, n'ekattam'upapajjati.
 

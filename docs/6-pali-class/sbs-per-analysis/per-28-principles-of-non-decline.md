@@ -4,7 +4,7 @@
 
 Aparihāniya-dhammā
 
-[AN 7.23]
+[AN 7.23](https://s.dhamma.gift/an/an7/index.html#an7.23)
 katame ca bhikkhave satta aparihāniyā dhammā?
 
 | Pāli | POS | Grammar | English |
@@ -233,7 +233,7 @@ vuddhiyeva bhikkhave bhikkhūnaṃ pāṭikaṅkhā no parihānī ti
 
 **o monks, only growth is to be expected for monks, not decline.**
 
-[AN 7.27]
+[AN 7.27](https://s.dhamma.gift/an/an7/index.html#an7.27)
 yāvakīvañ'ca, bhikkhave, bhikkhū aniccasaññaṃ bhāvessanti; anattasaññaṃ bhāvessanti; asubhasaññaṃ bhāvessanti; ādīnavasaññaṃ bhāvessanti; pahānasaññaṃ bhāvessanti; virāgasaññaṃ bhāvessanti; nirodhasaññaṃ bhāvessanti
 
 | Pāli | POS | Grammar | English |
@@ -253,7 +253,7 @@ vuddhiy'eva, bhikkhave, bhikkhūnaṃ pāṭikaṅkhā, no parihāni.
 
 **Monks, only growth is to be expected for monks, not decline.**
 
-[AN 7.25]
+[AN 7.25](https://s.dhamma.gift/an/an7/index.html#an7.25)
 yāvakīvañ'ca bhikkhave bhikkhū hirimanto bhavissanti; ottappino bhavissanti; bahussutā bhavissanti; āraddhavīriyā bhavissanti; satimanto bhavissanti; paññavanto bhavissanti;
 
 | Pāli | POS | Grammar | English |
@@ -267,7 +267,7 @@ yāvakīvañ'ca bhikkhave bhikkhū hirimanto bhavissanti; ottappino bhavissanti;
 
 **As long as the monks develop conscience, shame of wrong; learnedness; aroused energy; mindfulness and wisdom;**
 
-[AN 7.24]
+[AN 7.24](https://s.dhamma.gift/an/an7/index.html#an7.24)
 na oramattakena vises'ādhigamena antarāvosānaṃ āpajjissanti
 
 | Pāli | POS | Grammar | English |
@@ -286,7 +286,7 @@ vuddhiy'eva, bhikkhave, bhikkhūnaṃ pāṭikaṅkhā, no parihāni.
 
 **Monks, only growth is to be expected for monks, not decline.**
 
-[AN 8.79]
+[AN 8.79](https://s.dhamma.gift/an/an8/index.html#an8.79)
 ime bhikkhave dhammā sekhassa bhikkhuno aparihānāya saṃvattanti.
 
 | Pāli | POS | Grammar | English |
@@ -315,7 +315,7 @@ na kamm'ārāmatā, na bhass'ārāmatā, na nidd'ārāmatā, na saṅgaṇik'ār
 
 **not taking pleasure in work, in talk, in sleep, in company, guarding the doors of the sense faculties, moderation in eating, delight in non-association, pleasure of non-proliferation.**
 
-[AN 6.22]
+[AN 6.22](https://s.dhamma.gift/an/an6/index.html#an6.22)
 sovacassatā, kalyāṇamittatā
 
 | Pāli | POS | Grammar | English |
@@ -325,7 +325,7 @@ sovacassatā, kalyāṇamittatā
 
 **obedience and beneficial friendship**
 
-[AN 8.79]
+[AN 8.79](https://s.dhamma.gift/an/an8/index.html#an8.79)
 ime kho bhikkhave dhammā sekhassa bhikkhuno aparihānāya saṃvattantī"ti
 
 **Monks, these qualities lead to the non-decline of a monk who is a trainee.**

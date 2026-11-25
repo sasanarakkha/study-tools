@@ -1,4 +1,4 @@
-# Nidāna Saṃyutta (SN 12)
+# Nidāna Saṃyutta ([SN 12](https://s.dhamma.gift/sn/sn12/index.html))
 
 [SN 12.1 Paṭiccasamuppādasutta](#sn-121-paticcasamuppadasutta)
 
@@ -32,7 +32,7 @@ example:
 | --- | --- | --- | --- | --- | --- |
 | # | abhinimmitaṃ | pp | masc.acc.sg | created; produced | abhi + nī + √mā + ta |
 
-## SN 12.1 Paṭiccasamuppādasutta
+## [SN 12.1](https://s.dhamma.gift/sn/sn12/index.html#sn12.1) Paṭiccasamuppādasutta
 
 “paṭiccasamuppādaṃ vo, bhikkhave, desessāmi; taṃ suṇātha, sādhukaṃ manasi karotha; bhāsissāmī”ti. “evaṃ, bhante”ti kho te bhikkhū bhagavato paccassosuṃ. bhagavā etadavoca —
 
@@ -93,7 +93,7 @@ idamavoca bhagavā. attamanā te bhikkhū bhagavato bhāsitaṃ abhinandunti.
 | 13619 | idamavoca | | | | |
 
 
-## SN 12.10 Gotamasutta
+## [SN 12.10](https://s.dhamma.gift/sn/sn12/index.html#sn12.10) Gotamasutta
 
 “pubbeva me, bhikkhave, sambodhā anabhisambuddhassa bodhisattasseva sato etadahosi — ‘kicchaṃ vatāyaṃ loko āpanno jāyati ca jīyati ca mīyati ca cavati ca upapajjati ca. atha ca panimassa dukkhassa nissaraṇaṃ nappajānāti jarāmaraṇassa. kudāssu nāma imassa dukkhassa nissaraṇaṃ paññāyissati jarāmaraṇassā”ti?
 
@@ -153,7 +153,7 @@ idamavoca bhagavā. attamanā te bhikkhū bhagavato bhāsitaṃ abhinandunti.
 “iti hidaṃ avijjānirodhā saṅkhāranirodho; saṅkhāranirodhā viññāṇanirodho ... pe ... evametassa kevalassa dukkhakkhandhassa nirodho hoti. ‘nirodho, nirodhoti kho me, bhikkhave, pubbe ananussutesu dhammesu cakkhuṃ udapādi, ñāṇaṃ udapādi, paññā udapādi, vijjā udapādi, āloko udapādī”ti.
 
 
-## SN 12.12 Moḷiyaphaggunasutta
+## [SN 12.12](https://s.dhamma.gift/sn/sn12/index.html#sn12.12) Moḷiyaphaggunasutta
 
 
 
@@ -244,7 +244,7 @@ evaṃ vutte, āyasmā moḷiyaphagguno bhagavantaṃ etadavoca — “ko nu kho
 | 28245 | jātinirodho | | | | |
 
 
-## SN 12.15 Kaccānagottasutta
+## [SN 12.15](https://s.dhamma.gift/sn/sn12/index.html#sn12.15) Kaccānagottasutta
 
 atha kho āyasmā kaccānagotto yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavantaṃ abhivādetvā ekamantaṃ nisīdi. ekamantaṃ nisinno kho āyasmā kaccānagotto bhagavantaṃ etadavoca — “‘sammādiṭṭhi sammādiṭṭhīti, bhante, vuccati. kittāvatā nu kho, bhante, sammādiṭṭhi hotī”ti?
 
@@ -302,7 +302,7 @@ atha kho āyasmā kaccānagotto yena bhagavā tenupasaṅkami; upasaṅkamitvā 
 | 67723 | viññāṇanirodho | | | | |
 
 
-## SN 12.20 Paccayasutta
+## [SN 12.20](https://s.dhamma.gift/sn/sn12/index.html#sn12.20) Paccayasutta
 
 “paṭiccasamuppādañca vo, bhikkhave, desessāmi paṭiccasamuppanne ca dhamme. taṃ suṇātha, sādhukaṃ manasi karotha, bhāsissāmī”ti. “evaṃ, bhante”ti kho te bhikkhū bhagavato paccassosuṃ. bhagavā etadavoca —
 
@@ -371,7 +371,7 @@ iti kho, bhikkhave, yā tatra tathatā avitathatā anaññathatā idappaccayatā
 | ID | abhinimmitaṃ | pp | masc.acc.sg | created; produced | abhi + nī + √mā + ta |
 | --- | --- | --- | --- | --- | --- |
 
-## SN 12.22 dutiyadasabalasutta
+## [SN 12.22](https://s.dhamma.gift/sn/sn12/index.html#sn12.22) dutiyadasabalasutta
 
 dasabalasamannāgato, bhikkhave, tathāgato catūhi ca vesārajjehi samannāgato āsabhaṃ ṭhānaṃ paṭijānāti, parisāsu sīhanādaṃ nadati, brahmacakkaṃ pavatteti — iti rūpaṃ iti rūpassa samudayo iti rūpassa atthaṅgamo, iti vedanā iti vedanāya samudayo iti vedanāya atthaṅgamo, iti saññā iti saññāya samudayo iti saññāya atthaṅgamo, iti saṅkhārā iti saṅkhārānaṃ samudayo iti saṅkhārānaṃ atthaṅgamo, iti viññāṇaṃ iti viññāṇassa samudayo iti viññāṇassa atthaṅgamo.
 
@@ -470,7 +470,7 @@ attatthaṃ vā hi, bhikkhave, sampassamānena alameva appamādena sampādetuṃ
 |  |  |  |  |  |  |
 |  |  |  |  |  |  |
 
-## SN 12.41 Pañcaverabhayasutta
+## [SN 12.41](https://s.dhamma.gift/sn/sn12/index.html#sn12.41) Pañcaverabhayasutta
 
 atha kho anāthapiṇḍiko gahapati yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavantaṃ abhivādetvā ekamantaṃ nisīdi. ekamantaṃ nisinnaṃ kho anāthapiṇḍikaṃ gahapatiṃ bhagavā etadavoca
 
@@ -604,7 +604,7 @@ yato kho, gahapati, ariyasāvakassa imāni pañca bhayāni verāni vūpasantāni
 |  |  |  |  |  |  |
 |  |  |  |  |  |  |
 
-## SN 12.51 Parivīmaṃsanasutta
+## [SN 12.51](https://s.dhamma.gift/sn/sn12/index.html#sn12.51) Parivīmaṃsanasutta
 
 idha, bhikkhave, bhikkhu parivīmaṃsamāno parivīmaṃsati — yaṃ kho idaṃ anekavidhaṃ nānappakārakaṃ dukkhaṃ loke uppajjati jarāmaraṇaṃ; idaṃ nu kho dukkhaṃ kiṃnidānaṃ kiṃsamudayaṃ kiṃjātikaṃ kiṃpabhavaṃ? kismiṃ sati jarāmaraṇaṃ hoti, kismiṃ asati jarāmaraṇaṃ na hotīti?
 
@@ -730,7 +730,7 @@ sādhu sādhu, bhikkhave, evametaṃ, bhikkhave, netaṃ aññathā. saddahatha 
 | 37642 | nibbicikicchā | | | | |
 | 18047 | esevanto | | | | |
 
-## SN 12.55 Mahārukkhasutta
+## [SN 12.55](https://s.dhamma.gift/sn/sn12/index.html#sn12.55) Mahārukkhasutta
 
 upādāniyesu, bhikkhave, dhammesu assādānupassino viharato taṇhā pavaḍḍhati. taṇhāpaccayā upādānaṃ; upādānapaccayā bhavo ... pe ... evametassa kevalassa dukkhakkhandhassa samudayo hoti.
 
@@ -801,7 +801,7 @@ evameva kho, bhikkhave, upādāniyesu dhammesu ādīnavānupassino viharato ta�
 
 
 
-## SN 12.61 Assutavāsutta
+## [SN 12.61](https://s.dhamma.gift/sn/sn12/index.html#sn12.61) Assutavāsutta
 
 assutavā, bhikkhave, puthujjano imasmiṃ cātumahābhūtikasmiṃ kāyasmiṃ nibbindeyyapi virajjeyyapi vimucceyyapi. taṃ kissa hetu? dissati, bhikkhave, imassa cātumahābhūtikassa kāyassa ācayopi apacayopi ādānampi nikkhepanampi. tasmā tatrāssutavā puthujjano nibbindeyyapi virajjeyyapi vimucceyyapi.
 
@@ -863,7 +863,7 @@ evaṃ passaṃ, bhikkhave, sutavā ariyasāvako rūpasmimpi nibbindati, vedanā
 
 
 
-## SN 12.65 Nagarasutta
+## [SN 12.65](https://s.dhamma.gift/sn/sn12/index.html#sn12.65) Nagarasutta
 
 …
 
@@ -931,7 +931,7 @@ tadabhiññā ācikkhiṃ bhikkhūnaṃ bhikkhunīnaṃ upāsakānaṃ upāsikā
 |  |  |  |  |  |  |
 |  |  |  |  |  |  |
 
-## SN 12.66 Sammasasutta
+## [SN 12.66](https://s.dhamma.gift/sn/sn12/index.html#sn12.66) Sammasasutta
 
 evaṃ me sutaṃ — ekaṃ samayaṃ bhagavā kurūsu viharati kammāsadhammaṃ nāma kurūnaṃ nigamo. tatra kho bhagavā bhikkhū āmantesi — bhikkhavoti. bhadanteti te bhikkhū bhagavato paccassosuṃ. bhagavā etadavoca
 

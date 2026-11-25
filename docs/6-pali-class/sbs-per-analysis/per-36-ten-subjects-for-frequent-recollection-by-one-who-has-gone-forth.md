@@ -4,7 +4,7 @@
 
 Dasadhammā pabbajita-abhiṇha-paccavekkhaṇā
 
-[AN 10.48]
+[AN 10.48](https://s.dhamma.gift/an/an10/index.html#an10.48)
 dasa ime bhikkhave dhammā pabbajitena abhiṇhaṃ paccavekkhitabbā. katame dasa?
 
 | Pāli | POS | Grammar | English |

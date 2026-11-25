@@ -1,4 +1,4 @@
-# Maggasaṃyutta Saṃyutta (SN 45)
+# Maggasaṃyutta Saṃyutta ([SN 45](https://s.dhamma.gift/sn/sn45/index.html))
 
 [SN45.2 upaḍḍhasutta](#sn452-upaddhasutta)
 
@@ -22,7 +22,7 @@ example:
 | --- | --- | --- | --- | --- | --- |
 | # | abhinimmitaṃ | pp | masc.acc.sg | created; produced | abhi + nī + √mā + ta |
 
-## SN45.2 upaḍḍhasutta
+## [SN45.2](https://s.dhamma.gift/sn/sn45/index.html#sn45.2) upaḍḍhasutta
 
 ekaṃ samayaṃ bhagavā sakyesu viharati nagarakaṃ nāma sakyānaṃ nigamo. atha kho āyasmā ānando yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavantaṃ abhivādetvā ekamantaṃ nisīdi. ekamantaṃ nisinno kho āyasmā ānando bhagavantaṃ etadavoca , upaḍḍhamidaṃ, bhante, brahmacariyaṃ, yadidaṃ , kalyāṇamittatā kalyāṇasahāyatā kalyāṇasampavaṅkatāti.
 
@@ -57,7 +57,7 @@ tadamināpetaṃ, ānanda, pariyāyena veditabbaṃ yathā sakalamevidaṃ brahm
 |  |  |  |  |  |  |
 |  |  |  |  |  |  |
 
-## SN45.5 kimatthiyasutta
+## [SN45.5](https://s.dhamma.gift/sn/sn45/index.html#sn45.5) kimatthiyasutta
 
 atha kho sambahulā bhikkhū yena bhagavā tenupasaṅkamiṃsu ... ekamantaṃ nisīdiṃsu. ekamantaṃ nisinnā kho te bhikkhū bhagavantaṃ etadavocuṃ, idha no, bhante, aññatitthiyā paribbājakā amhe evaṃ pucchanti, kimatthiyaṃ, āvuso, samaṇe gotame brahmacariyaṃ vussatī’ti? evaṃ puṭṭhā mayaṃ, bhante, tesaṃ aññatitthiyānaṃ paribbājakānaṃ evaṃ byākaroma, dukkhassa kho, āvuso, pariññatthaṃ bhagavati brahmacariyaṃ vussatī’ti.
 
@@ -90,7 +90,7 @@ katamo ca, bhikkhave, maggo, katamā paṭipadā etassa dukkhassa pariññāyāt
 |  |  |  |  |  |  |
 |  |  |  |  |  |  |
 
-## SN45.8 vibhaṅgasutta
+## [SN45.8](https://s.dhamma.gift/sn/sn45/index.html#sn45.8) vibhaṅgasutta
 
 ariyaṃ vo, bhikkhave, aṭṭhaṅgikaṃ maggaṃ desessāmi vibhajissāmi. taṃ suṇātha, sādhukaṃ manasi karotha; bhāsissāmīti. evaṃ, bhanteti kho te bhikkhū bhagavato paccassosuṃ. bhagavā etadavoca
 
@@ -146,7 +146,7 @@ sukhassa ca pahānā dukkhassa ca pahānā pubbeva somanassadomanassānaṃ atth
 |  |  |  |  |  |  |
 |  |  |  |  |  |  |
 
-## SN45.24 dutiyapaṭipadāsutta
+## [SN45.24](https://s.dhamma.gift/sn/sn45/index.html#sn45.24) dutiyapaṭipadāsutta
 
 gihino vāhaṃ, bhikkhave, pabbajitassa vā micchāpaṭipadaṃ na vaṇṇemi. gihi vā, bhikkhave, pabbajito vā micchāpaṭipanno micchāpaṭipattādhikaraṇahetu nārādhako hoti ñāyaṃ dhammaṃ kusalaṃ.
 
@@ -177,7 +177,7 @@ katamā ca, bhikkhave, sammāpaṭipadā? seyyathidaṃ , sammādiṭṭhi ... s
 |  |  |  |  |  |  |
 |  |  |  |  |  |  |
 
-## SN45.56 kalyāṇamittasutta
+## [SN45.56](https://s.dhamma.gift/sn/sn45/index.html#sn45.56) kalyāṇamittasutta
 
 sūriyassa, bhikkhave, udayato etaṃ pubbaṅgamaṃ etaṃ pubbanimittaṃ, yadidaṃ , aruṇuggaṃ; evameva kho, bhikkhave, bhikkhuno ariyassa aṭṭhaṅgikassa maggassa uppādāya etaṃ pubbaṅgamaṃ etaṃ pubbanimittaṃ, yadidaṃ, kalyāṇamittatā. kalyāṇamittassetaṃ, bhikkhave, bhikkhuno pāṭikaṅkhaṃ , ariyaṃ aṭṭhaṅgikaṃ maggaṃ bhāvessati, ariyaṃ aṭṭhaṅgikaṃ maggaṃ bahulīkarissati.
 
@@ -199,13 +199,13 @@ kathañca, bhikkhave, bhikkhu kalyāṇamitto ariyaṃ aṭṭhaṅgikaṃ magga
 |  |  |  |  |  |  |
 |  |  |  |  |  |  |
 
-## SN45.91 paṭhamapācīnaninnasutta
+## [SN45.91](https://s.dhamma.gift/sn/sn45/index.html#sn45.91) paṭhamapācīnaninnasutta
 
 seyyathāpi, bhikkhave, gaṅgā nadī pācīnaninnā pācīnapoṇā pācīnapabbhārā; evameva kho, bhikkhave, bhikkhu ariyaṃ aṭṭhaṅgikaṃ maggaṃ bhāvento ariyaṃ aṭṭhaṅgikaṃ maggaṃ bahulīkaronto nibbānaninno hoti nibbānapoṇo nibbānapabbhāro.
 
 kathañca, bhikkhave, bhikkhu ariyaṃ aṭṭhaṅgikaṃ maggaṃ bhāvento ariyaṃ aṭṭhaṅgikaṃ maggaṃ bahulīkaronto nibbānaninno hoti nibbānapoṇo nibbānapabbhāro? idha, bhikkhave, bhikkhu sammādiṭṭhiṃ bhāveti vivekanissitaṃ virāganissitaṃ nirodhanissitaṃ vossaggapariṇāmiṃ ... sammāsamādhiṃ bhāveti vivekanissitaṃ virāganissitaṃ nirodhanissitaṃ vossaggapariṇāmiṃ. evaṃ kho, bhikkhave, bhikkhu ariyaṃ aṭṭhaṅgikaṃ maggaṃ bhāvento ariyaṃ aṭṭhaṅgikaṃ maggaṃ bahulīkaronto nibbānaninno hoti nibbānapoṇo nibbānapabbhāroti.
 
-SN45.103 paṭhamapācīnaninnasutta
+[SN45.103](https://s.dhamma.gift/sn/sn45/index.html#sn45.103) paṭhamapācīnaninnasutta
 
 kathañca, bhikkhave, bhikkhu ariyaṃ aṭṭhaṅgikaṃ maggaṃ bhāvento ariyaṃ aṭṭhaṅgikaṃ maggaṃ bahulīkaronto nibbānaninno hoti nibbānapoṇo nibbānapabbhāro? idha, bhikkhave, bhikkhu sammādiṭṭhiṃ bhāveti rāgavinayapariyosānaṃ dosavinayapariyosānaṃ mohavinayapariyosānaṃ ... sammāsamādhiṃ bhāveti rāgavinayapariyosānaṃ dosavinayapariyosānaṃ mohavinayapariyosānaṃ. evaṃ kho, bhikkhave, bhikkhu ariyaṃ aṭṭhaṅgikaṃ maggaṃ bhāvento ariyaṃ aṭṭhaṅgikaṃ maggaṃ bahulīkaronto nibbānaninno hoti nibbānapoṇo nibbānapabbhāroti.
 
@@ -222,7 +222,7 @@ kathañca, bhikkhave, bhikkhu ariyaṃ aṭṭhaṅgikaṃ maggaṃ bhāvento ar
 |  |  |  |  |  |  |
 |  |  |  |  |  |  |
 
-## SN45.160 nadīsutta
+## [SN45.160](https://s.dhamma.gift/sn/sn45/index.html#sn45.160) nadīsutta
 
 seyyathāpi, bhikkhave, gaṅgā nadī pācīnaninnā pācīnapoṇā pācīnapabbhārā. atha mahājanakāyo āgaccheyya kuddāla-piṭakaṃ ādāya , mayaṃ imaṃ gaṅgaṃ nadiṃ pacchāninnaṃ karissāma pacchāpoṇaṃ pacchāpabbhāran’ti. taṃ kiṃ maññatha, bhikkhave, api nu so mahājanakāyo gaṅgaṃ nadiṃ pacchāninnaṃ kareyya pacchāpoṇaṃ pacchāpabbhāranti?
 

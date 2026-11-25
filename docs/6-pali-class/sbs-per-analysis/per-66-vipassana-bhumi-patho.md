@@ -2,7 +2,7 @@
 
 **Vipassanā-Bhūmi-Pāṭho**
 
-[DN 33.8]
+[DN 33.8](https://s.dhamma.gift/dn/dn33/index.html#dn33.8)
 pañcakkhandhā: rūpakkhandho, vedanākkhandho, saññākkhandho, saṅkhārakkhandho,
 
 | Pāli | POS | Grammar | English |
@@ -17,7 +17,7 @@ pañcakkhandhā: rūpakkhandho, vedanākkhandho, saññākkhandho, saṅkhārakk
 
 **the five aggregates: the material form aggregate affected by clinging, the feeling aggregate affected by clinging, the perception aggregate affected by clinging, the formations aggregate affected by clinging, and the consciousness aggregate affected by clinging.**
 
-[PS / MN 148]
+[PS](https://s.dhamma.gift/kn/ps/index.html) / [MN 148](https://s.dhamma.gift/mn/mn148/index.html)
 dvādas'āyatanāni: cakkhv-āyatanaṃ, rūp'āyatanaṃ, sot'āyatanaṃ, sadd'āyatanaṃ, ghān'āyatanaṃ, gandh'āyatanaṃ, jivh'āyatanaṃ, ras'āyatanaṃ, kāy'āyatanaṃ, phoṭṭhabb'āyatanaṃ, man'āyatanaṃ, dhamm'āyatanaṃ.
 
 | Pāli | POS | Grammar | English |
@@ -39,7 +39,7 @@ dvādas'āyatanāni: cakkhv-āyatanaṃ, rūp'āyatanaṃ, sot'āyatanaṃ, sadd
 
 **12 bases: the eye-base, the form base, the ear-base, the sound-base, the nose-base, the odour-base, the tongue-base, the flavor-base, the body-base, the tangible-base, the mind-base, the mind-object base.**
 
-[MN 115]
+[MN 115](https://s.dhamma.gift/mn/mn115/index.html)
 aṭṭhārasa dhātuyo:
 cakkhu-dhātu rūpa-dhātu cakkhu-viññāṇa-dhātu,
 sota-dhātu sadda-dhātu sota-viññāṇa-dhātu,
@@ -85,7 +85,7 @@ bāvīsat'indriyāni — cakkhu'ndriyaṃ, sot'indriyaṃ, ghān'indriyaṃ, jiv
 
 **twenty-two faculties: the eye faculty, ear faculty, nose faculty, tongue faculty, body faculty, mind faculty, faculty of femininity, faculty of masculinity, life faculty, pleasure faculty, pain faculty, happiness faculty, displeasure faculty, equanimity faculty, conviction faculty, energy faculty, mindfulness faculty, concentration faculty, wisdom faculty, the I am knowing the unknown' faculty, knowledge faculty, the faculty of one with complete knowledge.**
 
-[SN 56.24]
+[SN 56.24](https://s.dhamma.gift/sn/sn56/index.html#sn56.24)
 cattāri ariya-saccāni: dukkhaṃ ariya-saccaṃ, dukkha-samudayo ariya-saccaṃ, dukkha-nirodho ariya-saccaṃ, dukkha-nirodha-gāminī paṭipadā ariya-saccaṃ.
 
 | Pāli | POS | Grammar | English |
@@ -100,7 +100,7 @@ cattāri ariya-saccāni: dukkhaṃ ariya-saccaṃ, dukkha-samudayo ariya-sacca�
 
 **the four noble truths: the noble truth of suffering, the noble truth of the origin of suffering, the noble truth of the cessation of suffering, the noble truth of the way leading to the cessation of suffering.**
 
-[SN 12.1]
+[SN 12.1](https://s.dhamma.gift/sn/sn12/index.html#sn12.1)
 avijjā-paccayā saṅkhārā; saṅkhāra-paccayā viññāṇaṃ; viññāṇa-paccayā nāmarūpaṃ; nāmarūpa-paccayā saḷāyatanaṃ; saḷāyatana-paccayā phasso; phassa-paccayā vedanā;
 
 | Pāli | POS | Grammar | English |

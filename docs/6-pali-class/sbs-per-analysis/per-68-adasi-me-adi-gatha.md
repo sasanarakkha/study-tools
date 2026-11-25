@@ -2,7 +2,7 @@
 
 **Adāsi-Me Ādi Gāthā**
 
-[KHP 7]
+[KHP 7](https://s.dhamma.gift/kn/kp/index.html#kp7)
 adāsi me akāsi me, ñātimittā sakhā ca me. petānaṃ dakkhiṇaṃ dajjā, pubbe katam'anussaraṃ.
 
 | Pāli | POS | Grammar | English |

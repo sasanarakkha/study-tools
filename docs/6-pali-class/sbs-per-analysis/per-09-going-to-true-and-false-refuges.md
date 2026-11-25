@@ -4,7 +4,7 @@
 
 Khemākhema-saraṇa-gamana
 
-[Dhp 188]
+[Dhp 188](https://s.dhamma.gift/kn/dhp/index.html#dhp188)
 bahuṃ ve saraṇaṃ yanti – pabbatāni vanāni ca
 ārāma-rukkha-cetyāni – manussā bhaya-tajjitā
 
@@ -25,7 +25,7 @@ bahuṃ ve saraṇaṃ yanti – pabbatāni vanāni ca
 
 **To many a refuge they go - to mountains and forests, to parkland and tree shrines -people startled by fear.**
 
-[Dhp 189]
+[Dhp 189](https://s.dhamma.gift/kn/dhp/index.html#dhp189)
 n'etaṃ kho saraṇaṃ khemaṃ – n'etaṃ saraṇam-uttamaṃ
 n'etaṃ saraṇam-āgamma – sabba-dukkhā pamuccati
 
@@ -46,7 +46,7 @@ n'etaṃ saraṇam-āgamma – sabba-dukkhā pamuccati
 
 **This refuge is not secure , this refuge is not supreme, arriving to this refuge one is not liberated from all suffering.**
 
-[Dhp 190]
+[Dhp 190](https://s.dhamma.gift/kn/dhp/index.html#dhp190)
 yo ca buddhañ-ca dhammañ-ca – saṅghañ-ca saraṇaṃ gato
 cattāri ariya-saccāni – sammappaññāya passati
 
@@ -66,7 +66,7 @@ cattāri ariya-saccāni – sammappaññāya passati
 
 **But whoever has gone for refuge to the Buddha, the Dhamma and the Saṅgha – he sees the four noble truths with perfect wisdom.**
 
-[Dhp 191]
+[Dhp 191](https://s.dhamma.gift/kn/dhp/index.html#dhp191)
 dukkhaṃ dukkha-samuppādaṃ – dukkhassa ca atikkamaṃ
 ariyañ-c'aṭṭh'aṅgikaṃ maggaṃ – dukkhūpasama-gāminaṃ
 
@@ -86,7 +86,7 @@ ariyañ-c'aṭṭh'aṅgikaṃ maggaṃ – dukkhūpasama-gāminaṃ
 
 **Suffering and its origin, and that which is going beyond suffering, the noble eightfold path leading to relief from suffering.**
 
-[Dhp 192]
+[Dhp 192](https://s.dhamma.gift/kn/dhp/index.html#dhp192)
 etaṃ kho saraṇaṃ khemaṃ – etaṃ saraṇam-uttamaṃ 
 etaṃ saraṇam-āgamma – sabba-dukkhā pamuccati
 

@@ -2,7 +2,7 @@
 
 **Khandha-Parittaṃ**
 
-[AN 4.67]
+[AN 4.67](https://s.dhamma.gift/an/an4/index.html#an4.67)
 virūpakkhehi me mettaṃ,
 mettaṃ erāpathehi me;
 chabyā-puttehi me mettaṃ,

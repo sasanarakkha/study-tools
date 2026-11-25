@@ -1,4 +1,4 @@
-# Asaṅkhata Saṃyutta (SN 43)
+# Asaṅkhata Saṃyutta ([SN 43](https://s.dhamma.gift/sn/sn43/index.html))
 
 [SN 43.1 asaṅkhatasutta](#sn-431-asankhatasutta)
 
@@ -12,7 +12,7 @@ example:
 | --- | --- | --- | --- | --- | --- |
 | # | abhinimmitaṃ | pp | masc.acc.sg | created; produced | abhi + nī + √mā + ta |
 
-## SN 43.1 asaṅkhatasutta
+## [SN 43.1](https://s.dhamma.gift/sn/sn43/index.html#sn43.1) asaṅkhatasutta
 
 asaṅkhatañca vo, bhikkhave, desessāmi asaṅkhatagāmiñca maggaṃ. taṃ suṇātha. katamañca, bhikkhave, asaṅkhataṃ? yo, bhikkhave, rāgakkhayo dosakkhayo mohakkhayo , idaṃ vuccati, bhikkhave, asaṅkhataṃ. katamo ca, bhikkhave, asaṅkhatagāmimaggo? kāyagatāsati. ayaṃ vuccati, bhikkhave, asaṅkhatagāmimaggo.
 
@@ -35,7 +35,7 @@ iti kho, bhikkhave, desitaṃ vo mayā asaṅkhataṃ, desito asaṅkhatagāmima
 |  |  |  |  |  |  |
 |  |  |  |  |  |  |
 
-## SN 43.14 - 43 anatasutta etc
+## [SN 43.14 - 43](https://s.dhamma.gift/sn/sn43/index.html#sn43.14) anatasutta etc
 
 anāsavañca vo, bhikkhave, desessāmi anāsavagāmiñca maggaṃ. taṃ suṇātha. katamañca, bhikkhave, anāsavaṃ ... pe ... saccañca vo, bhikkhave, desessāmi saccagāmiñca maggaṃ. taṃ suṇātha. katamañca, bhikkhave, saccaṃ ... pe ... pārañca vo, bhikkhave, desessāmi pāragāmiñca maggaṃ. taṃ suṇātha. katamañca, bhikkhave, pāraṃ ... pe ... nipuṇañca vo, bhikkhave, desessāmi nipuṇagāmiñca maggaṃ. taṃ suṇātha. katamañca, bhikkhave, nipuṇaṃ ... pe ... sududdasañca vo, bhikkhave, desessāmi sududdasagāmiñca maggaṃ. taṃ suṇātha. katamañca, bhikkhave, sududdasaṃ ... pe ... ajajjarañca vo, bhikkhave, desessāmi ajajjaragāmiñca maggaṃ. taṃ suṇātha. katamañca, bhikkhave, ajajjaraṃ ... pe ... dhuvañca vo, bhikkhave, desessāmi dhuvagāmiñca maggaṃ. taṃ suṇātha. katamañca, bhikkhave, dhuvaṃ ... pe ... apalokitañca vo, bhikkhave, desessāmi apalokitagāmiñca maggaṃ. taṃ suṇātha. katamañca, bhikkhave, apalokitaṃ ... pe ... anidassanañca vo, bhikkhave, desessāmi anidassanagāmiñca maggaṃ. taṃ suṇātha. katamañca, bhikkhave, anidassanaṃ ... pe ... nippapañcañca vo, bhikkhave, desessāmi nippapañcagāmiñca maggaṃ. taṃ suṇātha. katamañca, bhikkhave, nippapañcaṃ ... pe ...?
 
@@ -80,7 +80,7 @@ anāsavañca vo, bhikkhave, desessāmi anāsavagāmiñca maggaṃ. taṃ suṇā
 |  |  |  |  |  |  |
 |  |  |  |  |  |  |
 
-## SN 43.44 parāyanasuttaṃ
+## [SN 43.44](https://s.dhamma.gift/sn/sn43/index.html#sn43.44) parāyanasuttaṃ
 
 “parāyanañca vo, bhikkhave, desessāmi parāyanagāmiñca maggaṃ. taṃ suṇātha. katamañca, bhikkhave, parāyanaṃ? yo, bhikkhave, rāgakkhayo dosakkhayo mohakkhayo — idaṃ vuccati, bhikkhave, parāyanaṃ. katamo ca, bhikkhave, parāyanagāmī maggo? kāyagatāsati. ayaṃ vuccati, bhikkhave, parāyanagāmimaggo. iti kho, bhikkhave, desitaṃ vo mayā parāyanaṃ, desito parāyanagāmimaggo. yaṃ, bhikkhave, satthārā karaṇīyaṃ sāvakānaṃ hitesinā anukampakena anukampaṃ upādāya, kataṃ vo taṃ mayā. etāni, bhikkhave, rukkhamūlāni, etāni suññāgārāni. jhāyatha, bhikkhave, mā pamādattha; mā pacchā vippaṭisārino ahuvattha. ayaṃ vo amhākaṃ anusāsanīti.
 

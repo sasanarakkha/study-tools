@@ -24,3 +24,4 @@
 - 2026-11-16 [POSITIVE] review.md carried per-file and per-status counts, so finalize could confirm 206/205/1,137 statuses and the three Fresh look sections from three greps instead of re-running the verification suite.
 - 2026-11-16 [POSITIVE] The restyle thread recorded a dated owner sign-off in plan 5.8 during review, so finalize could archive a visual thread without re-asking, and its Files Changed list matched the tree exactly.
 - 2026-11-16 [WORKFLOW] The restyle thread added `pillow` but only described it in the Website Styling section of `kamma/tech.md`; the project's dependency list still omitted it until finalize caught it.
+- 2026-11-25 [WORKFLOW] Copying anchors from the sibling bpc_key project would have produced wrong links (TH257 pointed at thag16.1, but Pārāpariya's verses are Thag 16.10); resolve each SBS reference against the live page data instead.

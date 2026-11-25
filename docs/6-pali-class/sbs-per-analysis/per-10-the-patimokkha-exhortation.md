@@ -4,7 +4,7 @@
 
 Ovāda-pāṭimokkha-gāthā
 
-[Dhp 183]
+[Dhp 183](https://s.dhamma.gift/kn/dhp/index.html#dhp183)
 sabba-pāpassa akaraṇaṃ, kusalassūpasampadā.
 sacitta-pariyodapanaṃ, etaṃ buddhāna sāsanaṃ
 
@@ -23,7 +23,7 @@ sacitta-pariyodapanaṃ, etaṃ buddhāna sāsanaṃ
 
 **The not doing of all evil, acquiring of the good, purification of one's mind: This is the Teaching of the Buddhas.**
 
-[Dhp 184]
+[Dhp 184](https://s.dhamma.gift/kn/dhp/index.html#dhp184)
 khantī paramaṃ tapo tītikkhā, nibbānaṃ paramaṃ vadanti buddhā.
 na hi pabbajito parūpaghātī, samaṇo hoti paraṃ viheṭhayanto
 
@@ -48,7 +48,7 @@ na hi pabbajito parūpaghātī, samaṇo hoti paraṃ viheṭhayanto
 
 **Patient and forgiveness are the highest spiritual practice, the Buddhas say Nibbāna is supreme. Indeed, who harms others is not onegone forth, who troubles others is not a monk.**
 
-[Dhp 185]
+[Dhp 185](https://s.dhamma.gift/kn/dhp/index.html#dhp185)
 anūpavādo anūpaghāto, pāṭimokkhe ca saṃvaro.
 mattaññutā ca bhattasmiṃ, pantañ-ca sayan'āsanaṃ.
 adhicitte ca āyogo, etaṃ buddhāna sāsanaṃ

@@ -4,7 +4,7 @@
 
 Cha sāraṇīya-dhammā
 
-[MN 48]
+[MN 48](https://s.dhamma.gift/mn/mn48/index.html)
 ekaṃ samayaṃ bhagavā kosambiyaṃ viharati ghositārāme
 
 | Pāli | POS | Grammar | English |
@@ -143,7 +143,7 @@ bhikkhu yāyaṃ diṭṭhi ariyā niyyānikā niyyāti takkarassa sammā dukkha
 
 **Monk dwells both in public and in private possessing in common with his companions in the holy life that view that is noble and redemptive, and leads one who practises in accordance with that to the complete destruction of suffering.**
 
-[MN 104]
+[MN 104](https://s.dhamma.gift/mn/mn104/index.html)
 ime kho bhikkhave cha sāraṇīyā dhammā piyakaraṇā garukaraṇā saṅgahāya avivādāya sāmaggiyā ekībhāvāya saṃvattanti
 
 **Monks, there are these six principles of cordiality that making friendship and respect, and conduce to collaboration, to non-dispute, to concord and unity.**

@@ -4,7 +4,7 @@
 
 Pakiṇṇaka-gāthā
 
-[sn 22.43]
+[sn 22.43](https://s.dhamma.gift/sn/sn22/index.html#sn22.43)
 attadīpā, bhikkhave, viharatha attasaraṇā anaññasaraṇā,
 dhammadīpā dhammasaraṇā anaññasaraṇā.
 
@@ -20,7 +20,7 @@ dhammadīpā dhammasaraṇā anaññasaraṇā.
 
 **O Monks! You should be self-reliant, with yourselves as a refuge, not depending on others, relying on the Dhamma, not depending on anything else.**
 
-[Dhp 152]
+[Dhp 152](https://s.dhamma.gift/kn/dhp/index.html#dhp152)
 appassut'āyaṃ puriso, balibaddho'va jīrati,
 maṃsāni tassa vaḍḍhanti, paññā tassa na vaḍḍhati.
 
@@ -41,7 +41,7 @@ maṃsāni tassa vaḍḍhanti, paññā tassa na vaḍḍhati.
 
 **The man of little learning grows old like a bull. His flesh increases. His wisdom does not grow.**
 
-[Dhp 91]
+[Dhp 91](https://s.dhamma.gift/kn/dhp/index.html#dhp91)
 uyyuñjanti satīmanto, na nikete ramanti te,
 haṃsā'va pallalaṃ hitvā, okam'okaṃ jahanti te.
 
@@ -62,7 +62,7 @@ haṃsā'va pallalaṃ hitvā, okam'okaṃ jahanti te.
 
 **The mindful ones exert themselves. They do not delight in a home. Like swans that abandon the lake, they leave home after home behind.**
 
-Snp 66 [v 949]
+[Snp 66](https://s.dhamma.gift/kn/snp/index.html#snp5.12) [v 949]
 yaṃ pubbe taṃ visosehi, pacchā te m'āhu kiñcanaṃ,
 majjhe ce no gahessasi, upasanto carissasi.
 
@@ -85,7 +85,7 @@ majjhe ce no gahessasi, upasanto carissasi.
 
 **Whatever (is) in the past, that you should (let) dry up! Don't let there be anything for you in the future! If you do not grasp in the present, you will live at peace.**
 
-Snp 22 [v 333]
+[Snp 22](https://s.dhamma.gift/kn/snp/index.html#snp2.10) [v 333]
 uṭṭhahatha nisīdatha, ko attho supitena vo,
 āturānañ'hi kā niddā, sallaviddhāna ruppataṃ.
 
@@ -105,7 +105,7 @@ uṭṭhahatha nisīdatha, ko attho supitena vo,
 
 **Get up! Sit up! What benefit is there for you in sleeping? What sleep is there for the afflicted, for those pierced by an arrow, for those being oppressed?**
 
-Snp 22 [v 334]
+[Snp 22](https://s.dhamma.gift/kn/snp/index.html#snp2.10) [v 334]
 uṭṭhahatha nisīdatha, daḷhaṃ sikkhatha santiyā,
 mā vo pamatte viññāya, maccurājā amohayittha vas'ānuge.
 
@@ -126,7 +126,7 @@ mā vo pamatte viññāya, maccurājā amohayittha vas'ānuge.
 
 **Get up! Sit up! Practice firmly for the sake of peace! Don't let the King of Death, knowing you heedless, deceive you under his control.**
 
-Snp 22 [v 335]
+[Snp 22](https://s.dhamma.gift/kn/snp/index.html#snp2.10) [v 335]
 yāya devā manussā ca, sitā tiṭṭhanti atthikā,
 tarath'etaṃ visattikaṃ, khaṇo vo mā upaccagā,
 khaṇ'ātītā hi socanti, nirayamhi samappitā.
@@ -155,7 +155,7 @@ khaṇ'ātītā hi socanti, nirayamhi samappitā.
 
 **Cross over this attachment, by which deities and humans remain bound and desiring. Do not let the moment pass by you. Indeed, who has missed the chance sorrows, ended up in hell.**
 
-Snp 22 [v 336]
+[Snp 22](https://s.dhamma.gift/kn/snp/index.html#snp2.10) [v 336]
 pamādo rajo pamādo, pamād'ānupatito rajo,
 appamādena vijjāya, abbahe sallam'attano'ti.
 
@@ -175,7 +175,7 @@ appamādena vijjāya, abbahe sallam'attano'ti.
 
 **Heedlessness is (always) defilement, one with defilement immersed in heedlessness. By heedfulness and wisdom one should pull out one's own arrow.**
 
-[Dhp 212]
+[Dhp 212](https://s.dhamma.gift/kn/dhp/index.html#dhp212)
 piyato jāyatī soko, piyato jāyatī bhayaṃ,
 piyato vippamuttassa, n'atthi soko kuto bhayaṃ.
 
@@ -196,7 +196,7 @@ piyato vippamuttassa, n'atthi soko kuto bhayaṃ.
 
 **From affliction arises grief, from affliction arises fear. For one who is released from affliction there is no grief, not to mention fear.**
 
-[MN 107]
+[MN 107](https://s.dhamma.gift/mn/mn107/index.html)
 tiṭṭhat'eva nibbānaṃ, tiṭṭhati nibbānagāmī maggo, maggakkhāyī'haṃ tathāgato
 
 | Pāli | POS | Grammar | English |
@@ -213,7 +213,7 @@ tiṭṭhat'eva nibbānaṃ, tiṭṭhati nibbānagāmī maggo, maggakkhāyī'ha
 
 **Extinguishing exists, the path leading to putting out the fire exists, I am the Such Become who announces the way.**
 
-[Dhp 276]
+[Dhp 276](https://s.dhamma.gift/kn/dhp/index.html#dhp276)
 tumhehi kiccam'ātappaṃ
 
 | Pāli | POS | Grammar | English |
@@ -224,7 +224,7 @@ tumhehi kiccam'ātappaṃ
 
 **By you effort should be made.**
 
-[MN 19]
+[MN 19](https://s.dhamma.gift/mn/mn19/index.html)
 yaṃ, bhikkhave, satthārā karaṇīyaṃ sāvakānaṃ hit'esinā anukampakena anukampaṃ upādāya, kataṃ vo taṃ mayā.
 
 | Pāli | POS | Grammar | English |

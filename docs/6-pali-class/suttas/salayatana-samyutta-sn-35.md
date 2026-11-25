@@ -1,4 +1,4 @@
-# Saḷāyatana Saṃyutta (SN 35)
+# Saḷāyatana Saṃyutta ([SN 35](https://s.dhamma.gift/sn/sn35/index.html))
 
 [SN 35.24 Pahānasutta](sn-35/35-24.md)
 

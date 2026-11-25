@@ -4,7 +4,7 @@
 
 Bhārā
 
-[sn 22.22]
+[sn 22.22](https://s.dhamma.gift/sn/sn22/index.html#sn22.22)
 bhārā have pañcakkhandhā – bhārahāro ca puggalo
 bhār'ādānaṃ dukkhaṃ loke – bhāra-nikkhepanaṃ sukhaṃ
 

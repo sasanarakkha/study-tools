@@ -6,7 +6,7 @@ The Discourse on Setting in Motion the Wheel of Dhamma
 
 ***
 
-**[SN 56.11]**
+**[SN 56.11](https://s.dhamma.gift/sn/sn56/index.html#sn56.11)**
 
 ekaṃ samayaṃ bhagavā bārāṇasiyaṃ viharati isipatane migadāye.
 tatra kho bhagavā pañcavaggiye bhikkhū āmantesi:

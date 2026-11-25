@@ -1,4 +1,4 @@
-# Sacca Saṃyutta (SN 56)
+# Sacca Saṃyutta ([SN 56](https://s.dhamma.gift/sn/sn56/index.html))
 
 [SN 56.1 samādhisutta](sn-56/56-1.md)
 

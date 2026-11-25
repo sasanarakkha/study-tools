@@ -4,7 +4,7 @@
 
 Brahmavihāra
 
-[DN 13.8]
+[DN 13.8](https://s.dhamma.gift/dn/dn13/index.html)
 mettā-sahagatena cetasā ekaṃ disaṃ pharitvā viharati
 
 | Pāli | POS | Grammar | English |
