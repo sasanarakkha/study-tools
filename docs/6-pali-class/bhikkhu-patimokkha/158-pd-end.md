@@ -22,7 +22,7 @@
 | kaccittha | comp | sandhi, ind + adv (or) ind + pr | | I trust in this case, (or) I trust you all are | | | | kacci + ettha or kacci + attha | | |
 | parisuddhā | pp | masc nom pl of parisuddha, pp of parisujjhati | | pure, innocent | purified | √sudh (be pure) | | pari + √sudh + ta | | |
 
-**In that case I ask the Venerables: I hope in this (you all are) pure ? (or) I hope you all are pure ?**
+**In that case I ask the Venerables: I hope in this (you all are) pure? (or) I hope you all are pure?**
 
 ## dutiyampi pucchāmi, kaccittha parisuddhā,
 
@@ -33,7 +33,7 @@
 | kaccittha | comp | sandhi, ind + adv (or) ind + pr | | I trust in this case, (or) I trust you all are | | | | kacci + ettha or kacci + attha | | |
 | parisuddhā | pp | masc nom pl of parisuddha, pp of parisujjhati | | pure, innocent | purified | √sudh (be pure) | | pari + √sudh + ta | | |
 
-**And for the second time I ask: I hope in this (you all are) pure ?**
+**And for the second time I ask: I hope in this (you all are) pure?**
 
 ## tatiyampi pucchāmi, kaccittha parisuddhā
 
@@ -44,7 +44,7 @@
 | kaccittha | comp | sandhi, ind + adv (or) ind + pr | | I trust in this case, (or) I trust you all are | | | | kacci + ettha or kacci + attha | | |
 | parisuddhā | pp | masc nom pl of parisuddha, pp of parisujjhati | | pure, innocent | purified | √sudh (be pure) | | pari + √sudh + ta | | |
 
-**And for the third time I ask: I hope in this (you all are) pure ?**
+**And for the third time I ask: I hope in this (you all are) pure?**
 
 ## parisuddhetthāyasmanto, tasmā tuṇhī, evametaṃ dhārayāmi.
 

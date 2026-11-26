@@ -17,7 +17,7 @@
 
 | pāḷi | pos | grammar | case | meaning | meaning_lit | root | base | construction | compound_type | compound_construction |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| yesaṃ | pron | gen pl of ya | | of those | of which | | | | | |
+| yesaṃ | pron | masc gen pl of ya | | of those | of which | | | | | |
 | bhikkhu | noun | masc nom sg, from bhikkhati | | monk, monastic | beggar, mendicant | √bhikkh (beg) | | √bhikkh + u | | |
 | aññataraṃ | adj | masc acc sg of aññatara | +gen | one (of); either one (of) | more than another | | | añña + tara | | |
 | vā | ind | conj | | or, either or | | | | | | |
@@ -28,7 +28,7 @@
 | labhati | verb | pr 3rd sg | | he gets, obtains | | √labh (get) | √labh + a > labha | labha + ti | | |
 | bhikkhūhi | noun | masc instr pl of bhikkhu | | with monks | | √bhikkh (beg) | | √bhikkh + u | | |
 | saddhiṃ | ind | prep | +instr | together with | | | | | | |
-| saṃvāsaṃ | noun | masc acc of saṃvāsa, from saṃvasati | | cohabitation, living together | | √vas (live) | | saṃ + √vas + *a | | |
+| saṃvāsaṃ | noun | masc acc sg of saṃvāsa, from saṃvasati | | cohabitation, living together | | √vas (live) | | saṃ + √vas + *a | | |
 
 **a monk having committed any one of those, does not obtain the living together with monks.**
 
@@ -55,7 +55,7 @@
 | kaccittha | comp | sandhi, ind + adv (or) ind + pr | | I trust in this case, (or) I trust you all are | | | | kacci + ettha or kacci + attha | | |
 | parisuddhā | pp | masc nom pl of parisuddha, pp of parisujjhati | | pure, innocent | purified | √sudh (be pure) | | pari + √sudh + ta | | |
 
-**In that case I ask the Venerables: I hope in this (you all are) pure ? (or) I hope you all are pure ?**
+**In that case I ask the Venerables: I hope in this (you all are) pure? (or) I hope you all are pure?**
 
 ## dutiyam'pi pucchāmi, kacci'ttha parisuddhā
 
@@ -66,7 +66,7 @@
 | kaccittha | comp | sandhi, ind + adv (or) ind + pr | | I trust in this case, (or) I trust you all are | | | | kacci + ettha or kacci + attha | | |
 | parisuddhā | pp | masc nom pl of parisuddha, pp of parisujjhati | | pure, innocent | purified | √sudh (be pure) | | pari + √sudh + ta | | |
 
-**And for the second time I ask: I hope in this (you all are) pure ?**
+**And for the second time I ask: I hope in this (you all are) pure?**
 
 ## tatiyam'pi pucchāmi, kacci'ttha parisuddhā
 
@@ -77,7 +77,7 @@
 | kaccittha | comp | sandhi, ind + adv (or) ind + pr | | I trust in this case, (or) I trust you all are | | | | kacci + ettha or kacci + attha | | |
 | parisuddhā | pp | masc nom pl of parisuddha, pp of parisujjhati | | pure, innocent | purified | √sudh (be pure) | | pari + √sudh + ta | | |
 
-**And for the third time I ask: I hope in this (you all are) pure ?**
+**And for the third time I ask: I hope in this (you all are) pure?**
 
 ## parisuddh'etth'āyasmanto, tasmā tuṇhī, evam'etaṃ dhārayāmi.
 

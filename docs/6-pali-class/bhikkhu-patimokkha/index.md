@@ -2,7 +2,7 @@
 
 - [NI nidānuddeso](001-ni.md)
 - [PA pārājikuddeso](002-pa.md)
-- [PA 1 methunadhamma sikkhāpadaṃ](003-pa-1.md)
+- [PA 1 methunadhammasikkhāpadaṃ](003-pa-1.md)
 - [PA 2 adinnādānasikkhāpadaṃ](004-pa-2.md)
 - [PA 3 manussaviggahasikkhāpadaṃ](005-pa-3.md)
 - [PA 4 uttarimanussadhammasikkhāpadaṃ](006-pa-4.md)

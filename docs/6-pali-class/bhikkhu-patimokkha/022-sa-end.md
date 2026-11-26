@@ -13,7 +13,7 @@
 | nava | card | x nom pl | | nine | | | | | | |
 | paṭhamāpattikā | adj | masc nom pl of paṭhamāpattika, comp | | established on the first offence; which is an immediate offence | related to the first offence | | | paṭhama + āpatti + ka | kammadhāraya > bahubbīhi | paṭhama + āpattika |
 | - paṭhama | ordin | | | first | most forward | | | pa + tama | | |
-| - āpattikā | noun | masc nom pl of āpattika, from āpajjati | | related to offences, transgressions, wrongdoings | | √pad (go, step) | | ā + √pad + ti + ka | | |
+| - āpattikā | adj | masc nom pl of āpattika, from āpajjati | | related to offences, transgressions, wrongdoings | | √pad (go, step) | | ā + √pad + ti + ka | | |
 | cattāro | card | masc nom pl of catu | | four | | | | | | |
 | yāvatatiyakā | adj | masc nom pl of yāvatatiyaka, comp | | established after the third time; occurring after the third time | related to as many as third | | | yāva + tatiya + ka | kammadhāraya > bahubbīhi | yāva + tatiyakā |
 | - yāva | ind | prep | | as far as, up to, until | | | | | | |
@@ -25,7 +25,7 @@
 
 | pāḷi | pos | grammar | case | meaning | meaning_lit | root | base | construction | compound_type | compound_construction |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| yesaṃ | pron | gen pl of ya | | of those | of which | | | | | |
+| yesaṃ | pron | masc gen pl of ya | | of those | of which | | | | | |
 | bhikkhu | noun | masc nom sg, from bhikkhati | | monk, monastic | beggar, mendicant | √bhikkh (beg) | | √bhikkh + u | | |
 | aññataraṃ | adj | masc acc sg of aññatara | +gen | one (of); either one (of) | more than another | | | añña + tara | | |
 | vā | ind | conj | | or, either or | | | | | | |
@@ -64,13 +64,13 @@
 | - mānattāya | noun | nt dat sg of mānatta, from māna | | for deference, paying respect | | √man (think) | | √man + *a + tta | | |
 | paṭipajjitabbaṃ | ptp | nt nom sg of paṭipajjitabba, from paṭipajjati | | should be practised, should be undergone | | √pad (go, step) | √pad + ya > pajja | paṭi + pajja + itabba | | |
 
-**by a monk who has stayed on the probation, furthermore, for six-night the deference to the monastics has to be practised.**
+**by a monk who has stayed on the probation, furthermore, for six nights the deference to the monastics has to be practised.**
 
 ## ciṇṇamānatto bhikkhu yattha siyā vīsatigaṇo bhikkhusaṅgho, tattha so bhikkhu abbhetabbo.
 
 | pāḷi | pos | grammar | case | meaning | meaning_lit | root | base | construction | compound_type | compound_construction |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| ciṇṇamānatto | adj | masc nom sg of ciṇṇamānatta, comp | | who has completed probation, who has completed deference | | | | ciṇṇa + mānatta | kammadhāraya > bahubbīhi | ciṇṇa + mānatta |
+| ciṇṇamānatto | adj | masc nom sg of ciṇṇamānatta, comp | | who has completed deference | | | | ciṇṇa + mānatta | kammadhāraya > bahubbīhi | ciṇṇa + mānatta |
 | - ciṇṇa | pp | pp of carati | | completed, fulfilled | walked, acted | √car (walk, behave) | | √car + na | | |
 | - mānatto | noun | masc nom sg of mānatta, from māna | | penance | paying respect | √man (think) | | √man + *a + tta | | |
 | bhikkhu | noun | masc nom sg, from bhikkhati | | monk, monastic | beggar, mendicant | √bhikkh (beg) | | √bhikkh + u | | |
@@ -100,7 +100,7 @@
 | ūno | adj | masc nom sg of ūna | +instr | deficient (by); lacking; short (by); less than (by) | | | | | | |
 | vīsatigaṇo | adj | masc nom sg of vīsatigaṇa, comp | | which is a group of twenty | | | | vīsati + gaṇa | digu > bahubbīhi | vīsati + gaṇa |
 | bhikkhusaṅgho | noun | masc nom sg of bhikkhusaṅgha, comp | | community of monks, assembly of monastics | | | | bhikkhu + saṅgha | genitive tappurisa | bhikkhūnaṃ + saṅgha |
-| taṃ | pron | masc/fem/nt acc sg of ta | | that | | | | | | |
+| taṃ | pron | masc acc sg of ta | | that | | | | | | |
 | bhikkhuṃ | noun | masc acc sg, from bhikkhati | | monk, monastic | beggar, mendicant | √bhikkh (beg) | | √bhikkh + u | | |
 | abbheyya | verb | opt 3rd sg of abbheti | | (Saṅgha) should re-instate, readmit | call back | √vhe (call, name) | √vhe > bhe | ā + bhe + ti | | |
 | so | pron | masc nom sg of ta | | he, that | | | | | | |
@@ -111,7 +111,7 @@
 | ca | ind | conj | | and (or) but, and if | | | | | | |
 | bhikkhū | noun | masc nom pl, from bhikkhati | | monks, monastics | beggars, mendicants | √bhikkh (beg) | | √bhikkh + u | | |
 | gārayhā | ptp | masc nom pl of gārayha | | blameworthy | to be blamed | √garah (blame) | | √garah + *ya | | |
-| ayaṃ | pron | masc/fem nom sg of ima | | this | | | | | | |
+| ayaṃ | pron | fem nom sg of ima | | this | | | | | | |
 | tattha | ind | adv, from ta | | there; in that case | | | | ta + ttha | | |
 | sāmīci | noun | fem nom sg | | right thing to do, correct course, proper procedure | | | | | | |
 
@@ -134,7 +134,7 @@
 | kaccittha | comp | sandhi, ind + adv (or) ind + pr | | I trust in this case, (or) I trust you all are | | | | kacci + ettha or kacci + attha | | |
 | parisuddhā | pp | masc nom pl of parisuddha, pp of parisujjhati | | pure, innocent | purified | √sudh (be pure) | | pari + √sudh + ta | | |
 
-**In that case I ask the Venerables: I hope in this (you all are) pure ? (or) I hope you all are pure ? And for the second time I ask: I hope in this (you all are) pure ? And for the third time I ask: I hope in this (you all are) pure ?**
+**In that case I ask the Venerables: I hope in this (you all are) pure? (or) I hope you all are pure? And for the second time I ask: I hope in this (you all are) pure? And for the third time I ask: I hope in this (you all are) pure?**
 
 ## parisuddh'etth'āyasmanto, tasmā tuṇhī, evam'etaṃ dhārayāmi.
 
@@ -153,10 +153,10 @@
 | pāḷi | pos | grammar | case | meaning | meaning_lit | root | base | construction | compound_type | compound_construction |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | terasa | card | x nom pl, comp | | thirteen | | | | ti > te + dasa > rasa + *a | dvanda | ti ca dasa ca |
-| saṅghādisesā | noun | masc nom pl of saṅghādisesa | | offences requiring the involvement of the community in the beginning and the rest | with the community in the beginning and the rest | | | saṅgha + ādi + sesa | | |
-| niṭṭhitā | pp | pp of niṭṭhāti | | finished, complete | | √ṭhā (stand) | | ni + √ṭhā + ita | | |
+| saṅghādisesā | noun | masc nom pl of saṅghādisesa, comp | | offences requiring the involvement of the community in the beginning and the rest | with the community in the beginning and the rest | | | saṅgha + ādi + sesa | locative tappurisa | saṅgha + ādisese |
+| niṭṭhitā | pp | masc nom pl of niṭṭhita, pp of niṭṭhāti | | finished, complete | | √ṭhā (stand) | | ni + √ṭhā + ita | | |
 
-**The thirteen saṅghādisesā offences is finished**
+**The thirteen saṅghādisesā offences are finished**
 
 
 [← previous](021-sa-13.md) | [index](index.md) | [Feedback](https://docs.google.com/forms/d/e/1FAIpQLSdG6zKDtlwibtrX-cbKVn4WmIs8miH4VnuJvb7f94plCDKJyA/viewform?usp=pp_url&entry.1433863141=sa%E1%B9%85gh%C4%81disesuddeso) | [next →](023-an.md)

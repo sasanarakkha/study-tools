@@ -7,11 +7,11 @@
 | uddiṭṭhā | pp | masc nom pl of uddiṭṭha, pp of uddisati | | recited, chanted | pointed up | √dis (point out, explain) | | ud + √dis + ta | | |
 | kho | ind | emph | | truly, indeed, then | | | | | | |
 | āyasmanto | noun | masc voc pl of āyasmant | | venerables | having long life | | | āyas + mant | | |
-| dvenavuti | card | fem nom sg, comp | | ninety two | | | | dve + navuti | dvanda | dve ca navuti ca |
+| dvenavuti | card | fem nom sg of dvenavuti, comp | | ninety two | | | | dve + navuti | dvanda | dve ca navuti ca |
 | pācittiyā | adj | masc nom pl of pācittiya | | requiring confession, involving expiation | | | | | | |
 | dhammā | noun | masc nom pl of dhamma | | cases, laws, rules | holdings, supports | √dhar (hold) | | √dhar + ma | | |
 
-**Venerables, the ninety two cases requiring confessing have been recited.**
+**Venerables, the ninety-two cases requiring confession have been recited.**
 
 ## tatthāyasmante pucchāmi, kaccittha parisuddhā
 
@@ -22,7 +22,7 @@
 | kaccittha | comp | sandhi, ind + adv (or) ind + pr | | I trust in this case, (or) I trust you all are | | | | kacci + ettha or kacci + attha | | |
 | parisuddhā | pp | masc nom pl of parisuddha, pp of parisujjhati | | pure, innocent | purified | √sudh (be pure) | | pari + √sudh + ta | | |
 
-**In that case I ask the Venerables: I hope in this (you all are) pure ? (or) I hope you all are pure ?**
+**In that case I ask the Venerables: I hope in this (you all are) pure? (or) I hope you all are pure?**
 
 ## dutiyampi pucchāmi, kaccittha parisuddhā
 
@@ -33,7 +33,7 @@
 | kaccittha | comp | sandhi, ind + adv (or) ind + pr | | I trust in this case, (or) I trust you all are | | | | kacci + ettha or kacci + attha | | |
 | parisuddhā | pp | masc nom pl of parisuddha, pp of parisujjhati | | pure, innocent | purified | √sudh (be pure) | | pari + √sudh + ta | | |
 
-**And for the second time I ask: I hope in this (you all are) pure ?**
+**And for the second time I ask: I hope in this (you all are) pure?**
 
 ## tatiyampi pucchāmi, kaccittha parisuddhā
 
@@ -44,7 +44,7 @@
 | kaccittha | comp | sandhi, ind + adv (or) ind + pr | | I trust in this case, (or) I trust you all are | | | | kacci + ettha or kacci + attha | | |
 | parisuddhā | pp | masc nom pl of parisuddha, pp of parisujjhati | | pure, innocent | purified | √sudh (be pure) | | pari + √sudh + ta | | |
 
-**And for the third time I ask: I hope in this (you all are) pure ?**
+**And for the third time I ask: I hope in this (you all are) pure?**
 
 ## parisuddhetthāyasmanto, tasmā tuṇhī, evametaṃ dhārayāmi.
 
@@ -62,12 +62,12 @@
 
 | pāḷi | pos | grammar | case | meaning | meaning_lit | root | base | construction | compound_type | compound_construction |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| dvenavuti | card | fem nom sg, comp | | ninety two | | | | dve + navuti | dvanda | dve ca navuti ca |
+| dvenavuti | card | fem nom sg of dvenavuti, comp | | ninety two | | | | dve + navuti | dvanda | dve ca navuti ca |
 | pācittiyā | adj | masc nom pl of pācittiya | | requiring confession, involving expiation | | | | | | |
 | dhammā | noun | masc nom pl of dhamma | | cases, laws, rules | holdings, supports | √dhar (hold) | | √dhar + ma | | |
 | niṭṭhitā | pp | masc nom pl of niṭṭhita, pp of niṭṭhāti | | finished, complete | | √ṭhā (stand) | | ni + √ṭhā + ita | | |
 
-**The recitation of the ninety two cases requiring confessing is finished**
+**The recitation of the ninety-two cases requiring confession is finished**
 
 
 [← previous](151-pc-92.md) | [index](index.md) | [Feedback](https://docs.google.com/forms/d/e/1FAIpQLSdG6zKDtlwibtrX-cbKVn4WmIs8miH4VnuJvb7f94plCDKJyA/viewform?usp=pp_url&entry.1433863141=p%C4%81cittiy%C4%81) | [next →](153-pd.md)
