@@ -12,7 +12,7 @@ iriyaṃ āsi bhikkhūnaṃ, aññathā dāni dissati.
 | --- | --- | --- | --- |
 | aññathā | ind | adv | in a different manner, otherwise, differently |
 | loka-nāthamhi | noun | masc.loc.sg (abs) | when the Protector, Lord of the world (Epithet of the Buddha) |
-| tiṭṭhante | prp | masc.loc.sg (abs) | when remaining, persisting, living lit. standing |
+| tiṭṭhante | prp | masc.loc.sg (abs) | when remaining, persisting, living, lit. standing |
 | purisa-uttame | noun | masc.loc.sg (abs) | when the Greatest Man |
 
 **differently, when the Protector of the world, the Greatest Man was remaining (here),**
@@ -41,7 +41,7 @@ matt-aṭṭhiyaṃ abhuñjiṃsu, santuṭṭhā itarītare.
 | \>hirikopīna- | noun | | that which arouses shyness, private parts |
 | \>chādanaṃ | noun | nt.nom.sg | covering; clothing |
 
-**(their robs) were protection from cold and wind, and covering of the private parts**
+**(their robes) were protection from cold and wind, and covering of the private parts**
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
@@ -50,7 +50,7 @@ matt-aṭṭhiyaṃ abhuñjiṃsu, santuṭṭhā itarītare.
 | \>aṭṭhiyaṃ | adj | masc.acc.sg | desirous of; seeking for, having a purpose of |
 | abhuñjiṃsu | verb | aor.3.pl | they ate |
 | santuṭṭhā | pp | masc.nom.pl | satisfied, pleased, content |
-| itarītare | adj | masc.loc.sg | in any whatsoever, any kind of, lit: in another and another |
+| itarītare | adj | masc.loc.sg | in any whatsoever, any kind of, lit. in another and another |
 
 **they ate in moderation, were satisfied with any kind of (offerings, food)**
 
@@ -59,24 +59,23 @@ yāpan'atthaṃ abhuñjiṃsu, agiddhā n'ādhimucchitā.
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
-| paṇītaṃ | adj | nt.nom.sg | (what is) excellent; delicious |
+| paṇītaṃ | adj | nt.acc.sg | (what is) excellent; delicious |
 | yadi | ind | | if, even, even if, perhaps |
 | vā | ind | | or, either |
-| lūkhaṃ | adj | nt.nom.sg | (what is) rough, coarse, poor quality |
-| appaṃ | adj | nt.nom.sg | (what is) small; little; insignificant |
+| lūkhaṃ | adj | nt.acc.sg | (what is) rough, coarse, poor quality |
+| appaṃ | adj | nt.acc.sg | (what is) small; little; insignificant |
 | vā | ind | | or, either |
 | yadi | ind | | if, even, even if, perhaps |
 | vā | ind | | or, either |
-| bahuṃ | adj | nt.nom.sg | much; many |
+| bahuṃ | adj | nt.acc.sg | much; many |
 
 **if excellent or even poor quality, if much or only a little**
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
-| yāpanatthaṃ | | | |
 | yāpanatthaṃ | ind | adv | to sustain oneself; to keep going; lit. for the sake of sustenance |
-| \> yāpana- | noun | | nourishment, sustenance, preservation, upkeep, support (of the body), lit. cause to go |
-| \> atthaṃ | noun | masc.acc.sg | purpose, use, function |
+| \>yāpana- | noun | | nourishment, sustenance, preservation, upkeep, support (of the body), lit. cause to go |
+| \>atthaṃ | noun | masc.acc.sg | purpose, use, function |
 | abhuñjiṃsu, | verb | aor.3.pl | they ate |
 | agiddhā | adj | masc.nom.pl | without greed, without desire |
 | nādhimucchitā. | | | |
@@ -92,9 +91,9 @@ na bāḷhaṃ ussukā āsuṃ, yathā te āsavakkhaye.
 | --- | --- | --- | --- |
 | jīvitānaṃ | noun | nt.gen.pl | of life, living, livelihood |
 | parikkhāre | noun | masc.acc.pl | requisites; accessories |
-| bhesajje | noun | nt.acc.pl | medicines |
+| bhesajje | noun | nt.loc.sg | medicines |
 | atha | ind | | then, also, and so, after that |
-| paccaye | noun | nt.acc.pl | supports, requisites, necessities |
+| paccaye | noun | masc.loc.sg | supports, requisites, necessities |
 
 **requirements of life, medicines and also (other) supports**
 
@@ -106,7 +105,7 @@ na bāḷhaṃ ussukā āsuṃ, yathā te āsavakkhaye.
 | āsuṃ | verb | aor.3.pl | they were |
 | yathā | ind | | as; like; in relation to; just as |
 | te | pron | masc.nom.pl | those, they |
-| āsavakkhaye | adj | masc.acc.pl | extinction of the effluents, defilements |
+| āsavakkhaye | noun | masc.loc.sg | extinction of the effluents, defilements |
 
 **they were not overly zealously desiring, just as they (zealously desired) extinction of the effluents.**
 
@@ -116,18 +115,18 @@ vivekam'anubrūhantā, vihaṃsu tap'parāyanā.
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
 | araññe | noun | nt.loc.sg | in forest |
-| rukkhamūlesu | noun | nt.loc.pl | nearthe foots of trees |
-| kandarāsu | noun | masc.loc.pl | in grottoes, gorges |
+| rukkhamūlesu | noun | nt.loc.pl | near the foots of trees |
+| kandarāsu | noun | fem.loc.pl | in grottoes, gorges |
 | guhāsu | noun | fem.loc.pl | in caves; caverns. |
 | ca | conj | | and |
 
-**in the forest, at the foots of trees, in grottos and caves,**
+**in the forest, at the feet of trees, in grottos and caves,**
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
 | vivekam'anubrūhantā | prp | masc.nom.pl | continuously developing (mental) seclusion |
 | \>vivekaṃ- | noun | masc.acc.sg | seclusion |
-| \>anubrūhantā | prp | masc.nom.pl | continuously increasing, spreading cultivating, developing |
+| \>anubrūhantā | prp | masc.nom.pl | continuously increasing, spreading, cultivating, developing |
 | vihaṃsu | verb | aor.3.pl | they lived |
 | tap'parāyanā | adj | masc.nom.pl | having that as one's goal; focussed on that |
 | \>taṃ- | pron | masc.acc.sg | that, it |
@@ -144,7 +143,7 @@ abyāsekā amukharā, attha-cintā vas'ānugā.
 | niviṭṭhā | adj | masc.nom.pl | established in, settled in, entrenched in |
 | subharā | adj | masc.nom.pl | easy to support |
 | mudū | adj | masc.nom.pl | flexible, pliable, malleable, plastic, soft, mild |
-| atthaddhamānasā | adj | | not with arrogant mind |
+| atthaddhamānasā | adj | masc.nom.pl | not with arrogant mind |
 | \>na- | neg | | not |
 | \>thaddha- | adj | | proud, arrogant, selfish; lit. stiff, hard |
 | \>mānasā | noun | masc.ins.sg | with mind |
@@ -156,18 +155,18 @@ abyāsekā amukharā, attha-cintā vas'ānugā.
 | abyāsekā | adj | masc.nom.pl | un-defiled, untouched, unimpaired |
 | amukharā | adj | masc.nom.pl | not garrulous; not talkative |
 | atthacintā | adj | masc.nom.pl | intent on the goal; (or) thinking of the meaning |
-| attha- | | | goal, welfare, benefit |
-| cintā | noun | fem.nom.pl | "the act of thinking", thought |
+| \>attha- | noun | | goal, welfare, benefit |
+| \>cintā | noun | fem.nom.pl | "the act of thinking", thought |
 | vas'ānugā | adj | masc.nom.pl | obedient (to); subservient (to); under the control (of); subject (to) |
 
-**undefiled, not talkative, they subject to beneficial thoughts.**
+**undefiled, not talkative, they were subject to beneficial thoughts.**
 
 tato pāsādikaṃ āsi, gataṃ bhuttaṃ nisevitaṃ.
 siniddhā tela-dhārā'va, ahosi iriyāpatho.
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
-| tato | ind | adv | therefore, lit: from there |
+| tato | ind | adv | therefore, lit. from there |
 | pāsādikaṃ | adj | nt.nom.sg | inspiring confidence |
 | āsi | verb | aor.3.sg | was |
 | gataṃ | noun | nt.nom.sg | walking, moving |
@@ -210,7 +209,7 @@ satiṃ upaṭṭhapetvāna, evaṃ gāme munī care.
 | munī | noun | masc.nom.sg | sage, monk, hermit |
 | care | verb | opt.3.sg | could walk, should move |
 
-**he establishes mindfulness, in this way a monk should walk in the village**
+**having established mindfulness, in this way a monk should walk in the village**
 
 saritvā pubbake yogī, tesaṃ vattam'anussaraṃ.
 kiñcāpi pacchimo kālo, phuseyya amataṃ padaṃ.
@@ -221,7 +220,7 @@ kiñcāpi pacchimo kālo, phuseyya amataṃ padaṃ.
 | pubbake | adj | masc.acc.pl | ancient, of old, former |
 | yogī | noun | masc.acc.pl | meditators, practitioners |
 | tesaṃ | pron | masc.gen.pl | of them, their |
-| vattam- | noun | | custom, practice, way of life, behavior |
+| vattam- | noun | nt.acc.sg | custom, practice, way of life, behavior |
 | anussaraṃ | prp | masc.nom.sg | remembering, recollecting |
 
 **having remembered former meditators, recollecting their behavior**
@@ -229,9 +228,9 @@ kiñcāpi pacchimo kālo, phuseyya amataṃ padaṃ.
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
 | kiñcāpi | ind | | however much, even if, even though |
-| pacchimo | adj | masc.nom.pl | latest, last, final |
+| pacchimo | adj | masc.nom.sg | latest, last, final |
 | kālo | noun | masc.nom.sg | time, occasion |
-| phuseyya | verb | opt.3.sg | could touche; reach; attain |
+| phuseyya | verb | opt.3.sg | could touch; reach; attain |
 | amataṃ | noun | nt.acc.sg | deathless |
 | padaṃ | noun | nt.acc.sg | place, position, state |
 

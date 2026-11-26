@@ -18,13 +18,13 @@ yo so svākkhāto bhagavatā dhammo
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
-| yo | pron | masc.nom.sg | which, that … which, |
+| yo | pron | masc.nom.sg | which, that … which |
 | so | pron | masc.nom.sg | that |
 | svākkhāto | adj | masc.nom.sg | well taught, well explained |
-| bhagavatā | noun | masc.ins.sg | by Sublime One, Blessed One, fortunate one, the Buddha |
+| bhagavatā | noun | masc.ins.sg | by Sublime One, Blessed One, Fortunate One, the Buddha |
 | dhammo | noun | masc.nom.sg | the Teaching, Doctrine |
 
-**that which well explained by the Blessed One, the Teaching,**
+**that which is well explained by the Blessed One, the Teaching,**
 
 sandiṭṭhiko akāliko ehipassiko opanayiko paccattaṃ veditabbo viññūhi
 
@@ -33,7 +33,7 @@ sandiṭṭhiko akāliko ehipassiko opanayiko paccattaṃ veditabbo viññūhi
 | sandiṭṭhiko | adj | masc.nom.sg | visible, evident, presently perceivable |
 | akāliko | adj | masc.nom.sg | immediate, timeless |
 | ehipassiko | adj | masc.nom.sg | open to inspection, lit. come! see! |
-| opanayiko | adj | masc.nom.sg | applicable, relevant, practical, useful, lit leading towards (to the goal) |
+| opanayiko | adj | masc.nom.sg | applicable, relevant, practical, useful, lit. leading towards (to the goal) |
 | paccattaṃ | adv | ind | for oneself, individually, personally |
 | veditabbo | ptp | masc.nom.sg | can be known, should be understood, must be experienced |
 | viññūhi | noun | masc.ins.pl | by wise people, sages, intelligent people |

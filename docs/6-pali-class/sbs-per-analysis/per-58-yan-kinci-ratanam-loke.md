@@ -7,12 +7,12 @@ yaṅ'kiñci ratanaṃ loke vijjati vividhaṃ puthu, ratanaṃ buddha-samaṃ n
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
 | [MJR] | | | |
-| yaṃ- | pron | masc.acc.sg | which, whoever, whatever, that which |
-| kiñci | pron | masc.acc.sg | some, something, anything |
-| ratanaṃ | noun | nt.acc.sg | jewel, gem, gemstone |
+| yaṃ- | pron | nt.nom.sg | which, whoever, whatever, that which |
+| kiñci | pron | nt.nom.sg | some, something, anything |
+| ratanaṃ | noun | nt.nom.sg | jewel, gem, gemstone |
 | loke | noun | masc.loc.sg | in the world |
 | vijjati | verb | pr.3.sg | exists (in), is found (in), is present (in) |
-| vividhaṃ | adj | masc.acc.sg | various kinds of |
+| vividhaṃ | adj | nt.nom.sg | various kinds of |
 | puthu | ind | | in many ways, in different ways |
 | ratanaṃ | noun | nt.nom.sg | jewel, gem, gemstone |
 | buddha- | noun | | the Buddha, Awakened One |
@@ -47,7 +47,7 @@ sakkatvā buddha-ratanaṃ, osadhaṃ uttamaṃ varaṃ, hitaṃ deva-manussāna
 | deva-manussānaṃ | noun | masc.gen.pl | of gods and men |
 | buddha- | noun | | the Buddha, Awakened One |
 | tejena | noun | masc.ins.sg | by radiance, glory, splendour, power |
-| sotthinā | noun | masc.ins.sg | by safety, well-being |
+| sotthinā | noun | fem.ins.sg | by safety, well-being |
 | nassantu- | verb | imp.3.pl | may they perish, end, get lost, be destroyed |
 | upaddavā | noun | masc.nom.pl | accidents, misfortunes, calamities |
 | sabbe | adj | masc.nom.pl | all |
@@ -55,14 +55,14 @@ sakkatvā buddha-ratanaṃ, osadhaṃ uttamaṃ varaṃ, hitaṃ deva-manussāna
 | vūpasamentu | verb | imp.3.pl | may they settle, become calm, subside |
 | te | pron | 2.gen.sg | your |
 
-**Having revered the jewel of the Buddha, the highest, most excellent medicine, the welfare of human and deities. Through the Buddha's might and safety may all obstacles vanish, may your sufferings subside.**
+**Having revered the jewel of the Buddha, the highest, most excellent medicine, the welfare of humans and deities. Through the Buddha's might and safety may all obstacles vanish, may your sufferings subside.**
 
 sakkatvā dhamma-ratanaṃ, osadhaṃ uttamaṃ varaṃ, pariḷāh'ūpasamanaṃ. dhamma-tejena sotthinā nassant'upaddavā sabbe, bhayā vūpasamentu te.
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
 | pariḷāha- | noun | | discomfort, distress, lit. burning |
-| upasamanaṃ | adj | masc.acc.sg | quieting, calming, appeasing. |
+| upasamanaṃ | adj | nt.acc.sg | quieting, calming, appeasing. |
 | bhayā | noun | masc.nom.pl | fears, frights, terrors, dismays |
 
 **Having revered the jewel of the Dhamma, the highest, most excellent medicine, calming the distress. Through the Dhamma's might and safety may all obstacles vanish, may your fears subside.**
@@ -75,6 +75,6 @@ sakkatvā saṅgha-ratanaṃ, osadhaṃ uttamaṃ varaṃ, āhuneyyaṃ pāhuney
 | pāhuneyyaṃ | adj | masc.acc.sg | worthy of hospitality, lit. should be received as guests |
 | rogā | noun | masc.nom.pl | diseases, illnesses |
 
-**Having revered the jewel of the Saṅgha, the highest, most excellent medicine, worthy of offerings, worthy of hospitality. Through the Saṅgha's might and safety may all obstacles vanish, may your fears subside.**
+**Having revered the jewel of the Saṅgha, the highest, most excellent medicine, worthy of offerings, worthy of hospitality. Through the Saṅgha's might and safety may all obstacles vanish, may your diseases subside.**
 
 [← previous chant](per-57-buddha-dhamma-sangha-guna.md) | [index](../sbs-per-analysis.md) | [Feedback](https://docs.google.com/forms/d/1Z8Jjt0-E0HNX7ygABIzAcrChG23M3IOyoZGQ-EDRzXY/viewform?entry.957833742=Analysis%20of%20SBS%20P%C4%81%E1%B8%B7i-English%20Recitations&entry.438735500=per-58-yan-kinci-ratanam-loke.md) | [next chant →](per-59-bojjhanga-parittam.md)

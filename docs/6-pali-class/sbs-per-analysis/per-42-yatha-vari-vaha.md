@@ -9,7 +9,7 @@ yathā vāri-vahā pūrā paripūrenti sāgaraṃ
 | --- | --- | --- | --- |
 | yathā | ind | | like, as |
 | vāri- | noun | | water |
-| vahā | noun | masc.nom.pl | currents, streams, lit: carrying |
+| vahā | noun | masc.nom.pl | currents, streams, lit. carrying |
 | pūrā | adj | masc.nom.pl | full (of), filled (with) |
 | paripūrenti | verb | pr.3.pl | they entirely fill up, completely suffuse |
 | sāgaraṃ | noun | masc.acc.sg | ocean |
@@ -22,9 +22,9 @@ evam'eva ito dinnaṃ petānaṃ upakappati
 | --- | --- | --- | --- |
 | evam'eva | ind | | similarly, in the same way, so too, just so |
 | ito | ind | | from this (place), from here |
-| dinnaṃ | adj | nt.nom.sg | given, offered |
+| dinnaṃ | pp | nt.nom.sg | given, offered |
 | petānaṃ | noun | masc.dat.pl | for departed, deceased, dead |
-| upakappati | verb | pr.3.sg | is beneficial to, is serve for, is accrue |
+| upakappati | verb | pr.3.sg | is beneficial to, serves, accrues |
 
 **Likewise that which is given from here, it is beneficial to the departed.**
 
@@ -38,9 +38,9 @@ icchitaṃ patthitaṃ tumhaṃ khippam'eva samijjhatu
 | tumhaṃ | pron | 2.gen.pl | your |
 | khippaṃ- | ind | | quickly, rapidly |
 | eva | ind | | only, just, so, even |
-| samijjhatu | verb | imp.3.sg | may it achieves, succeeds, prospers |
+| samijjhatu | verb | imp.3.sg | may it achieve, succeed, prosper |
 
-**May your desires and wishes be succeeds only quickly.**
+**May your desires and wishes succeed quickly.**
 
 sabbe pūrentu saṅkappā
 
@@ -78,7 +78,7 @@ sabb'ītiyo vivajjantu
 | --- | --- | --- | --- |
 | sabba- | adj | | all |
 | ītiyo | noun | fem.nom.pl | ills, calamities, plagues, distresses |
-| vivajjantu | verb | imp.3.pl | may they be avoided, abandoned, forsaked |
+| vivajjantu | verb | imp.3.pl | may they be avoided, abandoned, forsaken |
 
 **May all misfortunes be avoided**
 
@@ -88,7 +88,7 @@ sabba-rogo vinassatu
 | --- | --- | --- | --- |
 | sabba- | adj | | all |
 | rogo | noun | masc.nom.sg | disease, illness |
-| vinassatu | verb | pr.3.sg | may disappear, vanish, perish |
+| vinassatu | verb | imp.3.sg | may disappear, vanish, perish |
 
 **May all diseases disappear.**
 
@@ -101,7 +101,7 @@ mā te bhavatv'antarāyo
 | bhavatu- | verb | imp.3.sg | may be, may exist, become |
 | antarāyo | noun | masc.nom.sg | obstacle, danger, lit. coming in-between |
 
-**May danger does not be for you.**
+**May there be no danger for you.**
 
 sukhī dīgh'āyuko bhava
 
@@ -131,11 +131,9 @@ abhivādana-sīlissa niccaṃ vuḍḍhāpacāyino cattāro dhammā vaḍḍhant
 | sukhaṃ | noun | nt.nom.sg | happiness, ease |
 | balaṃ | noun | nt.nom.sg | strength |
 
-**For one who respectful by habit, constantly honoring the elders, four qualities increase: longevity, beauty, happiness and strength**
+**For one who is respectful by habit, constantly honoring the elders, four qualities increase: longevity, beauty, happiness and strength**
 
-| Pāli | POS | Grammar | English |
-| --- | --- | --- | --- |
-| [Trad] | | | |
+[Trad]
 
 **bhavatu sabba-maṅgalaṃ rakkhantu sabba-devatā sabba-buddh'ānubhāvena sadā sotthī bhavantu te**
 
@@ -144,7 +142,7 @@ abhivādana-sīlissa niccaṃ vuḍḍhāpacāyino cattāro dhammā vaḍḍhant
 | bhavatu | verb | imp.3.sg | may it be |
 | sabba- | adj | | all; every; whole; entire |
 | maṅgalaṃ | noun | nt.nom.sg | blessing, luck, bliss |
-| rakkhantu | verb | imp.3.sg | may they protect; guard |
+| rakkhantu | verb | imp.3.pl | may they protect; guard |
 | sabba- | adj | | all; every; whole; entire |
 | devatā | noun | fem.nom.pl | deities |
 | sabba- | adj | | all; every; whole; entire |
@@ -153,7 +151,7 @@ abhivādana-sīlissa niccaṃ vuḍḍhāpacāyino cattāro dhammā vaḍḍhant
 | sadā | ind | | ever; always |
 | sotthī | noun | fem.nom.sg | well-being; safety; blessing |
 | bhavantu | verb | imp.3.pl | may they be |
-| te | pron | 1.dat.sg | for you |
+| te | pron | 2.dat.sg | for you |
 
 **May every blessing come to be! May all deities protect (you)! By the power of all Buddhas may safety always be for you!**
 

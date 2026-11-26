@@ -9,9 +9,9 @@ iti'pi so bhagavā arahaṃ sammāsambuddho vijjācaraṇasampanno sugato lokavi
 | --- | --- | --- | --- |
 | iti'pi | ind | | it is so, thus |
 | so | pron | masc.nom.sg | he |
-| bhagavā | noun | masc.nom.sg | Sublime One, Blessed One, Fortunate One the Buddha |
+| bhagavā | noun | masc.nom.sg | Sublime One, Blessed One, Fortunate One, the Buddha |
 | arahaṃ | noun | masc.nom.sg | enlightened being, 4th stage of the path, lit. worthy one |
-| sammā- | ind | | completely, thoroughly, fully, totally perfectly, rightly, correctly |
+| sammā- | ind | | completely, thoroughly, fully, totally, perfectly, rightly, correctly |
 | sambuddho | noun | masc.nom.sg | one who has thoroughly understood, being enlightened, a Buddha, fully awakened one |
 | vijjā- | noun | | knowledge, wisdom, understanding |
 | caraṇa- | noun | | behaviour, conduct |
@@ -25,7 +25,7 @@ iti'pi so bhagavā arahaṃ sammāsambuddho vijjācaraṇasampanno sugato lokavi
 | deva- | noun | | deity(s), god(s) |
 | manussānaṃ | noun | masc.gen.pl | of humans |
 | buddho | adj | masc.nom.sg | awakened, woke up, understood |
-| bhagavā'ti | adj | masc.nom.sg | fortunate, illustrious, sublime, blessed happy, glorious, auspicious |
+| bhagavā'ti | adj | masc.nom.sg | fortunate, illustrious, sublime, blessed, happy, glorious, auspicious |
 
 **thus he, who is the realised, the worthy one, perfectly awakened one, accomplished in wisdom and behaviour, well gone, knower of the world, unsurpassed driver of the trainable people, teacher of the gods and men, awakened one, the Fortunate One.**
 
@@ -39,7 +39,7 @@ svākkhāto bhagavatā dhammo sandiṭṭhiko akāliko ehipassiko opanayiko pacc
 | sandiṭṭhiko | adj | masc.nom.sg | visible, evident, presently perceivable |
 | akāliko | adj | masc.nom.sg | immediate, timeless |
 | ehipassiko | adj | masc.nom.sg | open to inspection, lit. come! see! |
-| opanayiko | adj | masc.nom.sg | applicable, relevant, practical, useful, lit leading towards (to the goal) |
+| opanayiko | adj | masc.nom.sg | applicable, relevant, practical, useful, lit. leading towards (to the goal) |
 | paccattaṃ | adv | ind | for oneself, individually, personally |
 | veditabbo | ptp | masc.nom.sg | can be known, should be understood, must be experienced |
 | viññūhi | noun | masc.ins.pl | by wise people, sages, intelligent people |
@@ -55,10 +55,10 @@ supaṭipanno bhagavato sāvakasaṅgho ujupaṭipanno bhagavato sāvakasaṅgho
 | sāvaka- | noun | | disciple, pupil, lit. hearer |
 | saṅgho | noun | masc.nom.sg | Community, assembly |
 | ujupaṭipanno | adj | masc.nom.sg | practices straightly, living uprightly |
-| ñāyapaṭipanno | adj | masc.nom.sg | following the correct method walking in the right path |
+| ñāyapaṭipanno | adj | masc.nom.sg | following the correct method, walking in the right path |
 | sāmīcipaṭipanno | adj | masc.nom.sg | following the right way, living correctly |
 | yadidaṃ | adv | ind | namely, that is, lit. which this |
-| cattāri | adj | masc.nom.pl | four (4) |
+| cattāri | adj | nt.nom.pl | four (4) |
 | purisayugāni | noun | nt.nom.pl | pairs of people |
 | aṭṭha | adj | masc.nom.pl | eight (8) |
 | purisapuggalā | noun | masc.nom.pl | individuals, individual person |
@@ -68,17 +68,17 @@ supaṭipanno bhagavato sāvakasaṅgho ujupaṭipanno bhagavato sāvakasaṅgho
 | āhuneyyo | adj | masc.nom.sg | worthy of offering, lit. should be offered to |
 | pāhuneyyo | adj | masc.nom.sg | worthy of hospitality, deserving to be a guest |
 | dakkhiṇeyyo | adj | masc.nom.sg | worthy of gifts, worthy of offerings |
-| añjali-karaṇīyo | adj | masc.nom.sg | worthy of reverence, lit. should make anjali to |
+| añjali-karaṇīyo | adj | masc.nom.sg | worthy of reverence, lit. should make añjali to |
 | anuttaraṃ | adj | nt.nom.sg | highest, unsurpassed, unexcelled, superior |
 | puññakkhettaṃ | noun | nt.nom.sg | field of merit; pts: doing good to whom brings benefit to the doer |
 | lokassa | noun | masc.dat.sg | for the world, universe, cosmos |
 
-**the Community of disciples of the Blessed One, that which practiced well, 
-the Community of disciples of the Blessed One, that living morally upright life, 
-the Community of disciples of the Blessed One, that following the correct method 
-the Community of disciples of the Blessed One, that following the right way 
-that is - four pairs of people and eight individuals 
-this is the Community of disciples of the Blessed One, 
+**the Community of disciples of the Blessed One, that which practiced well,
+the Community of disciples of the Blessed One, that living morally upright life,
+the Community of disciples of the Blessed One, that following the correct method
+the Community of disciples of the Blessed One, that following the right way
+that is - four pairs of people and eight individuals
+this is the Community of disciples of the Blessed One,
 worthy of offering, worthy of hospitality, worthy of gifts, worthy of reverence, the highest field of merit for the world**
 
 [← previous chant](per-56-khandha-parittam.md) | [index](../sbs-per-analysis.md) | [Feedback](https://docs.google.com/forms/d/1Z8Jjt0-E0HNX7ygABIzAcrChG23M3IOyoZGQ-EDRzXY/viewform?entry.957833742=Analysis%20of%20SBS%20P%C4%81%E1%B8%B7i-English%20Recitations&entry.438735500=per-57-buddha-dhamma-sangha-guna.md) | [next chant →](per-58-yan-kinci-ratanam-loke.md)

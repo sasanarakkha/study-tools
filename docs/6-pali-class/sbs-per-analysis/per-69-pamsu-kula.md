@@ -14,9 +14,10 @@ aniccā vata saṅkhārā
 
 **indeed conditioned things are impermanent**
 
+uppāda-vaya-dhammino
+
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
-| uppāda-vaya-dhammino | | | |
 | uppāda- | noun | | rising; coming into existence, appearance |
 | vaya- | noun | | disintegration, decay, disappearance |
 | dhammino | adj | masc.nom.pl | have a nature, quality, characteristic |
@@ -27,7 +28,7 @@ uppajjitvā nirujjhanti
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
-| uppajjitvā | verb | abs | having born; arisen, appears |
+| uppajjitvā | verb | abs | having arisen, having appeared |
 | nirujjhanti | verb | pr.3.pl | they cease; dissolve; vanish |
 
 **having arisen they cease**
@@ -38,7 +39,7 @@ tesaṃ vūpasamo sukho
 | --- | --- | --- | --- |
 | tesaṃ | pron | masc.gen.pl | of them, their |
 | vūpasamo | noun | masc.nom.sg | subsiding, settling, calming |
-| sukho | noun | masc.nom.sg | happiness, comfort, ease |
+| sukho | adj | masc.nom.sg | pleasant, happy, comfortable |
 
 **their settling is happiness**
 
@@ -57,7 +58,7 @@ sabbe sattā maranti ca mariṃsu ca marissare, tath'ev'āhaṃ marissāmi, n'at
 | mariṃsu | verb | aor.3.pl | they died |
 | ca | ind | | and |
 | marissare | verb | fut.refl.3.pl | they will die |
-| tatha'eva- | ind | | likewise, in the same way, lit. just like this |
+| tath'eva- | ind | | likewise, in the same way, lit. just like this |
 | ahaṃ | pron | 1.nom.sg | I |
 | marissāmi | verb | fut.1.sg | I will die |
 | n'atthi | verb | pr.3.sg | is not, it is not, there is not, there is no |
@@ -83,7 +84,7 @@ aciraṃ vat'ayaṃ kāyo, paṭhaviṃ adhisessati, chuḍḍho apeta-viññā�
 | paṭhaviṃ | noun | fem.acc.sg | the ground |
 | adhisessati | verb | fut.3.sg | it will lie |
 | chuḍḍho | pp | masc.nom.sg | thrown away, discarded, spat out |
-| apeta- | pp | | gone away; rid of; without. |
+| apeta- | pp | | gone away; rid of; without |
 | viññāṇo | noun | masc.nom.sg | consciousness |
 | niratthaṃ | adj | nt.nom.sg | useless, groundless, unproficient, vain |
 | va | ind | | like; as |

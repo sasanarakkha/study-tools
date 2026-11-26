@@ -13,13 +13,13 @@ dasa ime bhikkhave dhammā pabbajitena abhiṇhaṃ paccavekkhitabbā. katame da
 | ime | pron | masc.nom.pl | these |
 | bhikkhave | noun | masc.voc.pl | o monks! |
 | dhammā | noun | masc.nom.pl | truths, realities, principles, laws |
-| pabbajitena | noun | masc.ins.sg | by monk, a one who has gone forth |
+| pabbajitena | noun | masc.ins.sg | by a monk, one who has gone forth |
 | abhiṇhaṃ | ind | adv | often; repeatedly |
-| paccavekkhitabbaṃ | ptp | masc.acc.sg | should be reflected; contemplated |
+| paccavekkhitabbā | ptp | masc.nom.pl | should be reflected; contemplated |
 | katame | pron | masc.nom.pl | what? which (of the many)? |
-| dasa? | adj | masc.nom.pl | ten |
+| dasa | adj | masc.nom.pl | ten |
 
-**o monks, these are ten principles should often be reflected by a one who has gone forth. which ten?**
+**o monks, these ten principles should often be reflected by one who has gone forth. which ten?**
 
 vevaṇṇiy-amhi ajjhupagato'ti, pabbajitena abhiṇhaṃ paccavekkhitabbaṃ
 
@@ -27,7 +27,7 @@ vevaṇṇiy-amhi ajjhupagato'ti, pabbajitena abhiṇhaṃ paccavekkhitabbaṃ
 | --- | --- | --- | --- |
 | vevaṇṇiya- | adj | | state of having no caste, who change appearance, social order; lit. discoloured |
 | amhi | verb | pr.1.sg | I am |
-| ajjhūpagato' ti | pp | masc.nom.sg | arrived, reached |
+| ajjhupagato'ti | pp | masc.nom.sg | arrived, reached |
 
 **I have reached a state of castelessness.**
 
@@ -61,9 +61,9 @@ kacci nu kho me attā sīlato na upavadatī'ti, pabbajitena abhiṇhaṃ paccave
 | nu kho | ind | | does? is? would? |
 | me | pron | 1.acc.sg | me |
 | attā | noun | masc.nom.sg | self, myself |
-| sīlato | noun | masc.abl.sg | from (with regard to) moral practice, virtue |
+| sīlato | noun | nt.abl.sg | from (with regard to) moral practice, virtue |
 | na | ind | | not |
-| upavadatī'ti, | verb | pr.3.pl | blames, insults, criticizes, finds fault (with) |
+| upavadatī'ti | verb | pr.3.sg | blames, insults, criticizes, finds fault (with) |
 
 **I wonder, does the self not criticize me with regard to virtue?**
 
@@ -77,7 +77,7 @@ kacci nu kho maṃ anuvicca viññū sabrahmacārī sīlato na upavadantī'ti
 | anuvicca | verb | ger | investigating, finding out, learning about knowing about |
 | viññū | adj | masc.nom.pl | wise |
 | sabrahmacārī | noun | masc.nom.pl | fellow monks |
-| sīlato | noun | masc.abl.sg | from (with regard to) moral practice, virtue |
+| sīlato | noun | nt.abl.sg | from (with regard to) moral practice, virtue |
 | na | ind | | not |
 | upavadantī'ti | verb | pr.3.pl | blame, insult, criticize, find fault (with) |
 
@@ -85,7 +85,7 @@ kacci nu kho maṃ anuvicca viññū sabrahmacārī sīlato na upavadantī'ti
 
 sabbehi me piyehi manāpehi nānābhāvo vinābhāvo' ti
 
-**there is separation and parting from all that dear and pleasing to me.**
+**there is separation and parting from all that is dear and pleasing to me.**
 
 kamma-s'sako'mhi kamma-dāyādo kamma-yoni kamma-bandhu kamma-paṭisaraṇo.
 yaṃ kammaṃ karissāmi - kalyāṇaṃ vā pāpakaṃ vā - tassa dāyādo bhavissāmī'ti
@@ -99,9 +99,9 @@ kathaṃ-bhūtassa me rattin'divā vītivattantī'ti;
 | kathaṃbhūtassa | adj | masc.gen.sg | of how? of what kind? what way? lit. how become? |
 | me | pron | 1.gen.sg | my |
 | rattin'divā | noun | masc.nom.pl | nights and days |
-| vītivattantī'ti; | verb | pr.3.pl | they spend, pass |
+| vītivattantī'ti | verb | pr.3.pl | they spend, pass |
 
-**How my days and nights pass?**
+**How do my days and nights pass?**
 
 kacci nu kho'haṃ suññ'āgāre abhiramāmī'ti,
 
@@ -111,7 +111,7 @@ kacci nu kho'haṃ suññ'āgāre abhiramāmī'ti,
 | nu kho | ind | | does? is? would? |
 | ahaṃ | pron | 1.nom.sg | I |
 | suñña- | adj | | empty, uninhabited |
-| āgāre | noun | masc.loc.sg | in dwelling |
+| āgāre | noun | nt.loc.sg | in dwelling |
 | abhiramāmi iti | verb | pr.1.sg | I enjoy; find pleasure in |
 
 **I wonder, do I delight in an empty dwelling?**
@@ -135,16 +135,16 @@ atthi nu kho me uttari-manussa-dhammā alam'ariya-ñāṇa-dassana-viseso adhiga
 | ahaṃ | pron | 1.nom.sg | I |
 | pacchime | adj | masc.loc.sg | in latest, hindmost |
 | kāle | noun | masc.loc.sg | in time |
-| sabrahmacārīhi | noun | masc.ins.pl | by a fellow monks |
+| sabrahmacārīhi | noun | masc.ins.pl | by fellow monks |
 | puṭṭho | pp | masc.nom.sg | asked, questioned |
-| na | | ind | not |
+| na | ind | | not |
 | maṅku | adj | masc.nom.sg | confused; downcast; in low spirits, abashed |
-| bhavissāmī'ti, | verb | fut.1.sg | I will be |
+| bhavissāmī'ti | verb | fut.1.sg | I will be |
 
 **Is there (any) superior human states, attainment of knowledge & vision, suitable for a noble one, obtained by me? That in the last days, questioned by fellow monks, I will not be abashed.**
 
 ime kho bhikkhave dasa dhammā pabbajitena abhiṇhaṃ paccavekkhitabbā' ti
 
-**o monks, these is ten principles should often be reflected by a one who has gone forth.**
+**o monks, these ten principles should often be reflected by one who has gone forth.**
 
 [← previous chant](per-35-five-subjects-for-frequent-recollection.md) | [index](../sbs-per-analysis.md) | [Feedback](https://docs.google.com/forms/d/1Z8Jjt0-E0HNX7ygABIzAcrChG23M3IOyoZGQ-EDRzXY/viewform?entry.957833742=Analysis%20of%20SBS%20P%C4%81%E1%B8%B7i-English%20Recitations&entry.438735500=per-36-ten-subjects-for-frequent-recollection-by-one-who-has-gone-forth.md) | [next chant →](per-37-the-thirty-two-parts.md)

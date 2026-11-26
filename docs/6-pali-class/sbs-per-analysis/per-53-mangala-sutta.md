@@ -8,18 +8,18 @@ evam-me sutaṃ: ekaṃ samayaṃ bhagavā, sāvatthiyaṃ viharati, jeta-vane a
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
 | evaṃ- | ind | | thus; in this way |
-| me | pron | masc.ins.sg | by me |
-| sutaṃ: | pp | masc.acc.sg | heard |
+| me | pron | 1.ins.sg | by me |
+| sutaṃ: | pp | nt.nom.sg | heard |
 | ekaṃ | adj | masc.acc.sg | one |
 | samayaṃ | noun | masc.acc.sg | time; occasion |
 | bhagavā | noun | masc.nom.sg | Fortunate One, the Buddha |
 | sāvatthiyaṃ | noun | fem.loc.sg | in Sāvatthi |
 | viharati | verb | pr.3.sg | stays, abides, dwells, lives |
-| jeta-vane | noun | masc.loc.sg | in Jetavana (Jeta's Grove) |
-| anāthapiṇḍikassa | noun | masc.gen.sg | of Anāthapindika |
+| jeta-vane | noun | nt.loc.sg | in Jetavana (Jeta's Grove) |
+| anāthapiṇḍikassa | noun | masc.gen.sg | of Anāthapiṇḍika |
 | ārāme | noun | masc.loc.sg | in park |
 
-**thus was heard by me: on one occasion the Fortunate One staying in Sāvatthi in Jeta's Grove in Anāthapindika's park.**
+**thus was heard by me: on one occasion the Fortunate One was staying in Sāvatthi in Jeta's Grove in Anāthapiṇḍika's park.**
 
 atha kho aññatarā devatā abhikkantāya rattiyā abhikkanta-vaṇṇā kevalakappaṃ jetavanaṃ obhāsetvā, yena bhagavā ten'upasaṅkami.
 
@@ -28,19 +28,19 @@ atha kho aññatarā devatā abhikkantāya rattiyā abhikkanta-vaṇṇā kevala
 | atha kho | ind | | and then |
 | aññatarā | adj | fem.nom.sg | certain; not well-known |
 | devatā | noun | fem.nom.sg | deity |
-| abhikkantāya | adj | fem.loc.sg | when progressed, gone past, had advanced was waning |
+| abhikkantāya | adj | fem.loc.sg | when progressed, gone past, had advanced, was waning |
 | rattiyā | noun | fem.loc.sg | when the night |
 | abhikkanta- | adj | | superb, surpassing, excellent, lit. gone forward |
 | vaṇṇā | adj | fem.nom.sg | of beauty, good looks |
-| kevalakappaṃ | adj | masc.acc.sg | almost the whole |
-| jetavanaṃ | noun | masc.acc.sg | Jetavana (Jeta's Grove) |
+| kevalakappaṃ | adj | nt.acc.sg | almost the whole |
+| jetavanaṃ | noun | nt.acc.sg | Jetavana (Jeta's Grove) |
 | obhāsetvā | verb | abs | having caused to make radiant; having caused to illumine. |
 | yena | ind | | where |
 | bhagavā | noun | masc.nom.sg | Fortunate One, the Buddha |
 | tena- | ind | | there |
 | upasaṅkami | verb | aor.3.sg | approached |
 
-**and then, when the night had advanced, a certain deity of excellent beauty having caused to illumine almost the whole Jeta's grove, where the Fortunate One there approached.**
+**and then, when the night had advanced, a certain deity of excellent beauty having caused to illumine almost the whole Jeta's Grove, where the Fortunate One there approached.**
 
 upasaṅkamitvā bhagavantaṃ abhivādetvā ekam-antaṃ aṭṭhāsi. ekam-antaṃ ṭhitā kho sā devatā bhagavantaṃ gāthāya ajjhabhāsi:
 
@@ -49,9 +49,9 @@ upasaṅkamitvā bhagavantaṃ abhivādetvā ekam-antaṃ aṭṭhāsi. ekam-ant
 | upasaṅkamitvā | verb | abs | having approached |
 | bhagavantaṃ | noun | masc.acc.sg | Fortunate One, the Buddha |
 | abhivādetvā | verb | abs | having paid homage, saluted, greeted, |
-| ekaṃantaṃ | ind | | on one side; aside |
+| ekamantaṃ | ind | | on one side; aside |
 | aṭṭhāsi | verb | aor.3.sg | stood; stayed |
-| ekaṃantaṃ | ind | | on one side; aside |
+| ekamantaṃ | ind | | on one side; aside |
 | ṭhitā | pp | fem.nom.sg | stood, standing |
 | kho | ind | | indeed |
 | sā | pron | fem.nom.sg | that, she |
@@ -60,7 +60,7 @@ upasaṅkamitvā bhagavantaṃ abhivādetvā ekam-antaṃ aṭṭhāsi. ekam-ant
 | gāthāya | noun | fem.ins.sg | with verse, stanza, line of poetry |
 | ajjhabhāsi | verb | aor.3.sg | addressed; spoke |
 
-**having approached, having paid homage to the Fortunate One, she stood on one side. standing on one side, that deity addressed to the Fortunate One with verse:**
+**having approached, having paid homage to the Fortunate One, she stood on one side. standing on one side, that deity addressed the Fortunate One with verse:**
 
 bahū devā manussā ca,
 maṅgalāni acintayuṃ;
@@ -77,11 +77,11 @@ brūhi maṅgalam-uttamaṃ.
 | acintayuṃ; | verb | aor.3.pl | they thought; reflected; considered |
 | ākaṅkhamānā | prp | masc.nom.pl | wishing for; desiring, longing for |
 | sotthānaṃ | noun | nt.acc.sg | blessing, well-being |
-| brūhi | verb | imp.3.sg | you speak, may you say, you shall talk |
+| brūhi | verb | imp.2.sg | say!; tell!; speak! |
 | maṅgalaṃ- | noun | nt.acc.sg | what is auspicious, blessing, prosperity |
 | uttamaṃ | adj | nt.acc.sg | highest; best; noble; excellent. |
 
-**Many deities and human beings have reflected on blessings, longing for well-being. tall about highest blessing.”**
+**Many deities and human beings have reflected on blessings, longing for well-being. tell about the highest blessing.”**
 
 asevanā ca bālānaṃ,
 paṇḍitānañ'ca sevanā;
@@ -99,11 +99,11 @@ etaṃ maṅgalam-uttamaṃ.
 | pūjā | noun | fem.nom.sg | honor, worship, veneration |
 | ca | ind | | and |
 | pūjanīyānaṃ, | adj, ptp | masc.dat.pl | to entitled to homage; should be venerated |
-| etaṃ | pron | masc.acc.sg | this |
+| etaṃ | pron | nt.nom.sg | this |
 | maṅgalaṃ- | noun | nt.nom.sg | what is auspicious, blessing, prosperity |
 | uttamaṃ | adj | nt.nom.sg | highest; best; noble; excellent. |
 
-**not association with fools, association with the wise people, and veneration who should be venerated: this is the highest blessing.**
+**not association with fools, association with the wise people, and veneration of those who should be venerated: this is the highest blessing.**
 
 paṭirūpa-desa-vāso ca,
 pubbe ca kata-puññatā;
@@ -123,7 +123,7 @@ atta-sammā-paṇidhi ca,
 | paṇidhi | noun | masc.nom.sg | aspiration; determination, directing |
 | ca | ind | | and |
 
-**living in a suitable place, having a merit done in the past, and directing oneself rightly**
+**living in a suitable place, having done merit in the past, and directing oneself rightly**
 
 bāhu-saccañ-ca sippañ-ca,
 vinayo ca susikkhito;
@@ -138,16 +138,14 @@ subhāsitā ca yā vācā,
 | vinayo | noun | masc.nom.sg | discipline, |
 | ca | ind | | and |
 | susikkhito; | pp | masc.nom.sg | well-trained; thoroughly learnt |
-| su'bhāsitā | pp | fem.nom.sg | well said; spoken |
+| subhāsitā | pp | fem.nom.sg | well said; spoken |
 | ca | ind | | and |
 | yā | pron | fem.nom.sg | that what, whatever |
 | vācā, | noun | fem.nom.sg | word; speech; saying |
 
 **much learning, a craft, a well-trained discipline, and well-spoken whatever speech.**
 
-| Pāli | POS | Grammar | English |
-| --- | --- | --- | --- |
-| mātā-pitu-upaṭṭhānaṃ, | | | |
+mātā-pitu-upaṭṭhānaṃ,
 
 **putta-dārassa saṅgaho**
 
@@ -156,12 +154,12 @@ anākulā ca kammantā,
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
 | mātāpitu- | noun | | parents; the mother and the father |
-| upaṭṭhānaṃ, | noun | nt.nom.sg | attendance, waiting on, looking after, service care |
+| upaṭṭhānaṃ, | noun | nt.nom.sg | attendance, waiting on, looking after, service, care |
 | puttadārassa | noun | masc.gen.sg | of children and wife |
 | saṅgaho | noun | masc.nom.sg | support (of), maintenance (of), looking after lit. holding together |
-| anākulā | adj | masc.nom.pl | not beset, not crowded, not confused unembarrassed, calm, quiet |
+| anākulā | adj | masc.nom.pl | not beset, not crowded, not confused, unembarrassed, calm, quiet |
 | ca | ind | | and |
-| kammantā, | noun | masc.nom.pl | works; business es, jobs |
+| kammantā, | noun | masc.nom.pl | works; businesses, jobs |
 
 **care about parents, support of children and wife, and not confused works.**
 
@@ -226,10 +224,10 @@ kālena dhamma-sākacchā,
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
-| khantī | noun | fem.nom.sg | patience; wish; forbearance. |
+| khantī | noun | fem.nom.sg | patience; endurance; forbearance. |
 | ca | ind | | and |
-| sovacassatā, | noun | fem.nom.sg | eloquence, suavity, gentleness (in speech) obedience |
-| samaṇānaṃ- | noun | masc.gen.pl | of ascetics, renunciants, holy men, monks recluses |
+| sovacassatā, | noun | fem.nom.sg | eloquence, suavity, gentleness (in speech), obedience |
+| samaṇānaṃ- | noun | masc.gen.pl | of ascetics, renunciants, holy men, monks, recluses |
 | ca | ind | | and |
 | dassanaṃ; | noun | nt.nom.sg | seeing, looking; noticing |
 | kālena | ind | | in proper time; at the right moment |
@@ -240,9 +238,7 @@ kālena dhamma-sākacchā,
 
 tapo ca brahma-cariyañ'ca,
 
-| Pāli | POS | Grammar | English |
-| --- | --- | --- | --- |
-| ariya-saccāna-dassanaṃ; | | | |
+ariya-saccāna-dassanaṃ;
 
 **nibbāna-sacchikiriyā ca,**
 
@@ -252,7 +248,7 @@ tapo ca brahma-cariyañ'ca,
 | ca | ind | | and |
 | brahmacariyaṃ- | noun | nt.nom.sg | spiritual path, holy life, celibacy |
 | ca | ind | | and |
-| ariyasaccānaṃ- | noun | masc.gen.pl | of noble truths. |
+| ariyasaccānaṃ- | noun | nt.gen.pl | of noble truths. |
 | dassanaṃ; | noun | nt.nom.sg | seeing, looking; noticing |
 | nibbāna- | noun | | going out (of a lamp), extinguishment (of a fire), quenching, peace |
 | sacchikiriyā | noun | fem.nom.sg | realisation; experiencing. |
@@ -267,22 +263,20 @@ asokaṃ virajaṃ khemaṃ,
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
 | phuṭṭhassa | pp | masc.gen.sg | when touched by, contacted by |
-| lokadhammehi, | noun | masc.ins.pl | by worldly matters, things of the world vicissitudes of life |
+| lokadhammehi, | noun | masc.ins.pl | by worldly matters, things of the world, vicissitudes of life |
 | cittaṃ | noun | nt.nom.sg | mind |
 | yassa | pron | masc.gen.sg | of whoever, of one who, his |
 | na | ind | neg | not |
 | kampati; | verb | pr.3.sg | shake, tremble, waver |
 | asokaṃ | adj | nt.nom.sg | free from sorrow, sorrowless |
-| virajaṃ | adj | nt.nom.sg | free from defilement or passion, stainless faultless |
+| virajaṃ | adj | nt.nom.sg | free from defilement or passion, stainless, faultless |
 | khemaṃ, | adj | nt.nom.sg | full of peace, safe; tranquil, calm |
 
-**when touched by worldly matters, his mind not tremble, sorrowless, stainless, calm.**
+**when touched by worldly matters, his mind does not tremble, sorrowless, stainless, calm.**
 
 etādisāni katvāna,
 
-| Pāli | POS | Grammar | English |
-| --- | --- | --- | --- |
-| sabbattha'm-aparājitā; | | | |
+sabbattha'm-aparājitā;
 
 **sabbattha sotthiṃ gacchanti,**
 
@@ -296,7 +290,7 @@ tan-tesaṃ maṅgalam-uttaman'ti
 | aparājitā; | adj | masc.nom.pl | unconquered, undefeated, victorious, triumphant |
 | sabbattha | ind | | everywhere |
 | sotthiṃ | ind | | in safety, safely |
-| gacchanti, | noun | pr.3.pl | they go |
+| gacchanti, | verb | pr.3.pl | they go |
 | taṃ- | pron | nt.nom.sg | this |
 | tesaṃ | pron | masc.gen.pl | their |
 | maṅgalaṃ- | noun | nt.nom.sg | what is auspicious, blessing, prosperity |

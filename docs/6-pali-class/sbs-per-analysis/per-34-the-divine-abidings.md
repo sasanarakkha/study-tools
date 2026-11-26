@@ -40,7 +40,7 @@ iti uddhamadho tiriyaṃ sabbadhi sabbattatāya
 | uddhamadho | ind | adv | above and below |
 | tiriyaṃ | ind | adv | across; transversely |
 | sabbadhi | ind | adv | everywhere |
-| sabbattatāya | adj | masc.dat.sg | to all encompassing, all pervading lit. all spread out |
+| sabbattatāya | ind | adv | to all encompassing, all pervading lit. all spread out |
 
 **and so above, below, across and everywhere, and to all pervading,**
 
@@ -48,17 +48,17 @@ sabbāvantaṃ lokaṃ mettā-sahagatena cetasā vipulena mahaggatena appamāṇ
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
-| sabbāvantaṃ | | adj | m.ac.s entire, whole |
+| sabbāvantaṃ | adj | masc.acc.sg | entire, whole |
 | lokaṃ | noun | masc.acc.sg | world, universe |
-| mettāsahagatena | pp | nt.ins.sg | full of friendliness; lit. going with benevolence |
+| mettā-sahagatena | pp | nt.ins.sg | full of friendliness; lit. going with benevolence |
 | cetasā | noun | nt.ins.sg | with a mind |
 | vipulena | adj | nt.ins.sg | extensive; great; large |
 | mahaggatena | adj | nt.ins.sg | become great; lofty |
 | appamāṇena | adj | nt.ins.sg | boundless; unlimited |
 | averena | adj | nt.ins.sg | kind, free from enmity |
-| abyāpajjena | | adj | nt.ins.s without ill will, with goodwill |
+| abyāpajjhena | adj | masc.ins.sg | without ill will, with goodwill |
 | pharitvā | verb | abs | having pervaded; having suffused; having filled. |
-| viharati; | verb | pr.3.sg | he stays, lives, dwells |
+| viharati | verb | pr.3.sg | he stays, lives, dwells |
 
 **he dwells suffusing the entire universe with mind full of friendliness, great, lofty, boundless and free from enmity and ill will.**
 

@@ -20,7 +20,7 @@ yo cakkhumā moha-mal'āpakaṭṭho, sāmaṃ va buddho sugato vimutto, mārass
 | mārassa | noun | masc.gen.sg | of death, Death personified, evil one |
 | pāsā | noun | masc.abl.sg | from snare, trap, noose, sling |
 | vinimocayanto | prp | masc.nom.sg | detaching, disengaging, releasing, freed from |
-| pāpesi | verb | aor.3.sg | let to go; caused to reach or attain. |
+| pāpesi | verb | aor.3.sg | led (to); caused to reach or attain. |
 | khemaṃ | noun | masc.acc.sg | safety, security, sanctuary, peace, rest |
 | janataṃ | noun | fem.acc.sg | people |
 | vineyyaṃ | adj | fem.acc.sg | fit to be trained, tamable |
@@ -41,10 +41,10 @@ buddhaṃ varan'taṃ sirasā namāmi. lokassa nāthañ'ca vināyakañ'ca. tan't
 | vināyakañ'ca | noun | masc.acc.sg | and leader, guide, teacher, epithet of the Buddha |
 | taṃ- | pron | masc.acc.sg | that |
 | tejasā | noun | masc.ins.sg | by radiance, glory, splendor, power |
-| te | noun | masc.dat.sg | for you |
+| te | pron | 2.dat.sg | for you |
 | jaya- | noun | | victory, conquest, winning |
 | siddhi | noun | fem.nom.sg | accomplishment, success, prosperity |
-| hotu | verb | pr.3.sg | may it be |
+| hotu | verb | imp.3.sg | may it be |
 | sabba- | adj | | all, every, whole, entire, complete |
 | antarāyā | noun | masc.nom.pl | obstacle, danger, lit. coming in-between |
 | ca | ind | | and |
@@ -60,22 +60,22 @@ dhammo dhajo yo viya tassa satthu dassesi lokassa visuddhi-maggaṃ, niyyāniko 
 | dhajo | noun | masc.nom.sg | flag, banner, symbol, emblem |
 | yo | pron | masc.nom.sg | that which, whatever, whichever |
 | viya | ind | | like, as |
-| tassa | pron | masc.gen.sg | of him, his, |
+| tassa | pron | masc.gen.sg | of him, his |
 | satthu | noun | masc.gen.sg | of master, teacher |
 | dassesi | verb | aor.3.sg | showed, exhibited, revealed, lit. caused to see |
 | lokassa | noun | masc.dat.sg | for the world |
 | visuddhi- | noun | fem | purity (of), purification (of), holiness |
 | maggaṃ | noun | masc.acc.sg | road, path, track, way |
-| niyyāniko | adj | masc.nom.sg | redemptive, salvatory, leading to deliverance, lit leading out |
-| dhamma-dharassa | noun | masc.gen.sg | of those who knows the Dhamma by heart, who uphold the Dhamma, lit. Dhamma bearer, holder, upholder |
+| niyyāniko | adj | masc.nom.sg | redemptive, salvatory, leading to deliverance, lit. leading out |
+| dhamma-dharassa | noun | masc.gen.sg | of one who knows the Dhamma by heart, who uphold the Dhamma, lit. Dhamma bearer, holder, upholder |
 | dhārī | adj | masc.nom.sg | holding, wearing, keeping, upholding |
 | sāta- | noun | | pleasure, delight, comfort |
 | āvaho | adj | masc.nom.sg | bringing, conferring, causing |
 | santi- | noun | | peace, calm, tranquillity |
 | karo | adj | masc.nom.sg | doing, making, producing. |
-| suciṇṇo | noun | masc.nom.sg | well practised, made a habit of |
+| suciṇṇo | adj | masc.nom.sg | well practised, made a habit of |
 
-**The teacher's Dhamma, like a banner, shows the path of purity to the world, leading out, upholding those who uphold it. rightly practised, it brings pleasure, makes peace.**
+**The teacher's Dhamma, like a banner, shows the path of purity to the world, leading out, upholding those who uphold it. Rightly practised, it brings pleasure, makes peace.**
 
 dhammaṃ varan'taṃ sirasā namāmi. mohappadālaṃ upasanta-dāhaṃ. tan'tejasā te jaya-siddhi hotu. sabb'antarāyā ca vināsamentu
 
@@ -95,14 +95,14 @@ saddhamma-senā sugatānugo, yo lokassa pāp'ūpakilesa-jetā, santo sayaṃ san
 | saddhamma- | noun | | true Teaching, true Doctrine, true nature of things |
 | senā | noun | fem.nom.sg | army |
 | sugata- | noun | | epithet of the Buddha, lit. well gone |
-| anugo | adj | | following, followed by, going after |
+| anugo | adj | masc.nom.sg | following, followed by, going after |
 | yo | pron | masc.nom.sg | one who, whoever |
 | lokassa | noun | masc.gen.sg | of the world |
 | pāpa- | noun | | evil action, crime, sin, wrongdoing, misdeed |
 | upakilesa- | noun | | stain, soiling; blot, blemish, defilement; impurity |
-| jetā | adj | fem.nom.sg | one who conquers, a victor. |
+| jetā | adj | masc.nom.sg | one who conquers, a victor. |
 | santo | adj | masc.nom.sg | virtuous, good, wise |
-| sayaṃ | ind | | by one's own, oneself, one's own, it's own |
+| sayaṃ | ind | | by one's own, oneself, one's own, its own |
 | santi- | noun | | peace, calm, tranquillity |
 | niyojako | adj | masc.nom.sg | joining down, uniting, providing |
 | ca | ind | | and |
@@ -111,7 +111,7 @@ saddhamma-senā sugatānugo, yo lokassa pāp'ūpakilesa-jetā, santo sayaṃ san
 | viditaṃ | pp | masc.acc.sg | known, understood, experienced |
 | karoti | verb | pr.3.sg | does, makes, acts, performs, builds |
 
-**The true dhamma's army, following the one well-gone, who is victor over the evils and corruptions of the world. virtuous, uniting itself in peace, and makes the well-taught Dhamma be known.**
+**The true dhamma's army, following the one well-gone, who is victor over the evils and corruptions of the world. Virtuous, uniting itself in peace, and makes the well-taught Dhamma be known.**
 
 saṅghaṃ varan'taṃ sirasā namāmi. buddh'ānubuddhaṃ sama-sīla-diṭṭhiṃ. tan'tejasā te jaya-siddhi hotu. sabb'antarāyā ca vināsamentu
 
@@ -121,7 +121,7 @@ saṅghaṃ varan'taṃ sirasā namāmi. buddh'ānubuddhaṃ sama-sīla-diṭṭ
 | anubuddhaṃ | adj | masc.acc.sg | after the Blessed One |
 | sama- | adj | | level, even, harmonious |
 | sīla- | noun | | behaviour, conduct, integrity |
-| diṭṭhiṃ | noun | fem.acc.sg | view, belief, opinion, concept, theory, opinion attitude |
+| diṭṭhiṃ | noun | fem.acc.sg | view, belief, opinion, concept, theory, attitude |
 
 **I pay homage with my head to that excellent Saṅgha, awakened after the awakened, harmonious in virtue & view. By the power of this, may victory and success be for you, and may all dangers be destroyed.**
 

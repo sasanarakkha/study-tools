@@ -10,9 +10,9 @@ katame ca bhikkhave satta aparihāniyā dhammā?
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
 | katame | pron | masc.acc.pl | what? which (of the many)? |
-| bhikkhave | noun | masc.voc.sg | o monks! |
+| bhikkhave | noun | masc.voc.pl | o monks! |
 | satta | adj | x.nom.pl | seven |
-| aparihāniyā | adj | masc.nom.pl | not connected with loss, deterioration, decrease decline |
+| aparihāniyā | adj | masc.nom.pl | not connected with loss, deterioration, decrease, decline |
 | dhammā | noun | masc.nom.pl | principles, laws |
 
 **and what bhikkhus are the seven principles, not connected with loss?**
@@ -22,11 +22,11 @@ yāvakīvañca bhikkhave bhikkhū abhiṇhaṃ sannipātā bhavissanti sannipāt
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
 | yāvakīvañca | ind | | and as long as |
-| bhikkhave | noun | masc.voc.sg | o monks! |
+| bhikkhave | noun | masc.voc.pl | o monks! |
 | bhikkhū | noun | masc.nom.pl | monks |
 | abhiṇhaṃ | ind | | continuously, repeatedly, regularly, often |
 | sannipātā | noun | masc.nom.pl | assembly, congregation, gathering |
-| bhavissanti | verb | pr.3.pl | will be |
+| bhavissanti | verb | fut.3.pl | will be |
 | sannipāta- | noun | masc | assembly, congregation, gathering |
 | bahulā | adj | masc.nom.pl | abundant, full of, frequent |
 
@@ -49,18 +49,18 @@ yāvakīvañca bhikkhave bhikkhū samaggā sannipatissanti, samaggā vuṭṭhah
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
 | yāvakīvañca | ind | | and as long as |
-| bhikkhave | noun | masc.voc.sg | o monks! |
+| bhikkhave | noun | masc.voc.pl | o monks! |
 | bhikkhū | noun | masc.nom.pl | monks |
 | samaggā | adj | masc.nom.pl | unified, in concord, harmonious |
 | sannipatissanti, | verb | fut.3.pl | will gather together, assemble |
 | samaggā | adj | masc.nom.pl | unified, in concord, harmonious |
-| vuṭṭhahissanti, | verb | fut.3.pl | will stand above, rise above, withdraw (from) emerge (from) |
+| vuṭṭhahissanti, | verb | fut.3.pl | will stand above, rise above, withdraw (from), emerge (from) |
 | samaggā | adj | masc.nom.pl | unified, in concord, harmonious |
 | saṅgha- | noun | | Community, assembly of monks |
 | karaṇīyāni | noun | nt.acc.pl | duties, obligations, what should be done, which should have been done |
 | karissanti | verb | fut.3.pl | will make, do, perform |
 
-**o monks, and as long as monks will gather together harmoniously, will emerge (from gathering) harmoniously, will perferm duties of Community harmoniously**
+**o monks, and as long as monks will gather together harmoniously, will emerge (from gathering) harmoniously, will perform duties of Community harmoniously**
 
 vuddhiyeva pāṭikaṅkhā no parihāni
 
@@ -71,21 +71,21 @@ yāvakīvañca bhikkhave bhikkhū apaññattaṃ na paññāpessanti, paññatta
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
 | yāvakīvañca | ind | | and as long as |
-| bhikkhave | noun | masc.voc.sg | o monks! |
+| bhikkhave | noun | masc.voc.pl | o monks! |
 | bhikkhū | noun | masc.nom.pl | monks |
-| apaññattaṃ | pp | masc.acc.sg | not formulated, not prescribed, not decreed not declared |
+| apaññattaṃ | pp | masc.acc.sg | not formulated, not prescribed, not decreed, not declared |
 | na | ind | | not |
 | paññāpessanti, | verb | fut.3.pl | define as, assert, declare |
 | paññattaṃ | pp | masc.acc.sg | formulated, prescribed, decreed, declared |
 | na | ind | | not |
 | samucchindissanti, | verb | fut.3.pl | cut off completely, uproot, eradicate |
 | yathā- | ind | | like, as, according to, on account of, because of, how |
-| paññattesu | pp | masc.loc.pl | in formulated, prescribed, decreed, declared |
+| paññattesu | pp | nt.loc.pl | in formulated, prescribed, decreed, declared |
 | sikkhāpadesu | noun | nt.loc.pl | in precepts, instructions, training rules |
 | samādāya | verb | ger | accepting, undertaking, taking up |
 | vattissanti | verb | fut.3.pl | proceed, continue, go forward, practice |
 
-**o monks, and as long as monks will not assert what has not been declared, will not eradicate what has been declared, undertaking training rules as they has beed formulated will practice (them).**
+**o monks, and as long as monks will not assert what has not been declared, will not eradicate what has been declared, undertaking training rules as they have been formulated will practice (them).**
 
 vuddhiyeva pāṭikaṅkhā no parihāni
 
@@ -96,7 +96,7 @@ yāvakīvañca bhikkhave bhikkhū ye te bhikkhū therā rattaññū cirapabbajit
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
 | yāvakīvañca | ind | | and as long as |
-| bhikkhave | noun | masc.voc.sg | o monks! |
+| bhikkhave | noun | masc.voc.pl | o monks! |
 | bhikkhū | noun | masc.nom.pl | monks |
 | ye | pron | masc.nom.pl | that which, whoever |
 | te | pron | masc.nom.pl | those |
@@ -108,7 +108,7 @@ yāvakīvañca bhikkhave bhikkhū ye te bhikkhū therā rattaññū cirapabbajit
 | saṅgha-pariṇāyakā | noun | masc.nom.pl | leaders, guides, advisers of Community |
 | te | pron | masc.acc.pl | them |
 | sakkarissanti | verb | fut.3.pl | will honour, esteem, respect |
-| garuṃ karissanti | idiom | fut.3.pl | will respects; reveres. |
+| garuṃ karissanti | idiom | fut.3.pl | will respect; revere |
 | mānessanti | verb | fut.3.pl | will honour; revere; think highly. |
 | pūjessanti | verb | fut.3.pl | will honour; respect; worship, revere |
 | tesaṃ | pron | masc.gen.pl | of them |
@@ -116,7 +116,7 @@ yāvakīvañca bhikkhave bhikkhū ye te bhikkhū therā rattaññū cirapabbajit
 | sotabbaṃ | ptp | masc.acc.sg | should be heard |
 | maññissanti | verb | fut.3.pl | will consider (to be), take, regard, view (as) |
 
-**as long as the bhikkhus will honour those monks - who senior, of long standing, having long since become a monk, fathers of the Community, leaders of the Community - will make respect, revere, and will consider that what should be heard from them**
+**as long as the bhikkhus will honour those monks - who are senior, of long standing, having long since become a monk, fathers of the Community, leaders of the Community - will make respect, revere, and will consider that what should be heard from them**
 
 vuddhiyeva pāṭikaṅkhā no parihāni
 
@@ -127,16 +127,16 @@ yāvakīvañca bhikkhave bhikkhū uppannāya taṇhāya ponobhavikāya na vasa�
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
 | yāvakīvañca | ind | | and as long as |
-| bhikkhave | noun | masc.voc.sg | o monks! |
+| bhikkhave | noun | masc.voc.pl | o monks! |
 | bhikkhū | noun | masc.nom.pl | monks |
-| uppannāya | adj | fem.gen.sg | arisen, appeared, come into existence |
+| uppannāya | pp | fem.gen.sg | arisen, appeared, come into existence |
 | taṇhāya | noun | fem.gen.sg | craving (for), wanting, desire (for), lit. thirst (for) |
-| ponobhavikāya | adj | fem.gen.sg | repeated existence, leading to rebirth |
+| ponobhavikāya | adj | fem.gen.sg | leading to repeated existence, leading to rebirth |
 | na | ind | | not |
 | vasaṃ | noun | masc.acc.sg | control, authority, power, mastery |
 | gacchissanti | verb | fut.3.pl | will go, walk, move |
 
-**o monks, and as long as monks will not come under the control of arisen craving, which leading to rebirth**
+**o monks, and as long as monks will not come under the control of arisen craving, which leads to rebirth**
 
 vuddhiyeva pāṭikaṅkhā no parihāni
 
@@ -147,7 +147,7 @@ yāvakīvañca bhikkhave bhikkhū āraññakesu senāsanesu sāpekkhā bhavissan
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
 | yāvakīvañca | ind | | and as long as |
-| bhikkhave | noun | masc.voc.sg | o monks! |
+| bhikkhave | noun | masc.voc.pl | o monks! |
 | bhikkhū | noun | masc.nom.pl | monks |
 | āraññakesu | adj | nt.loc.pl | in belonging to or living in a forest. |
 | senāsanesu | noun | nt.loc.pl | in housings, living places, lodgings |
@@ -165,7 +165,7 @@ yāvakīvañca bhikkhave bhikkhū paccattaññeva satiṃ upaṭṭhāpessanti: 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
 | yāvakīvañca | ind | | and as long as |
-| bhikkhave | noun | masc.voc.sg | o monks! |
+| bhikkhave | noun | masc.voc.pl | o monks! |
 | bhikkhū | noun | masc.nom.pl | monks |
 | paccattaṃ- | ind | | for oneself, individually, personally, exclusively |
 | yeva | ind | | just, only, even, even so, yet, also |
@@ -174,14 +174,14 @@ yāvakīvañca bhikkhave bhikkhū paccattaññeva satiṃ upaṭṭhāpessanti: 
 | kinti | ind | interr | how then? in what way? |
 | anāgatā | adj | masc.nom.pl | not yet come, future |
 | ca | ind | | and |
-| pesalā | adj | masc.nom.pl | lovable, pleasant, well-behaved amiable |
+| pesalā | adj | masc.nom.pl | lovable, pleasant, well-behaved, amiable |
 | sabrahmacārī | noun | masc.nom.pl | fellow monks, spiritual companions |
 | āgaccheyyuṃ | verb | opt.3.pl | they would come |
 | āgatā | adj | masc.nom.pl | come, arrived |
 | ca | ind | | and |
-| pesalā | adj | masc.nom.pl | lovable, pleasant, well-behaved amiable |
+| pesalā | adj | masc.nom.pl | lovable, pleasant, well-behaved, amiable |
 | sabrahmacārī | noun | masc.nom.pl | fellow monks, spiritual companions |
-| phāsuṃ | noun | masc.acc.sg | ease, comfort |
+| phāsuṃ | ind | | comfortably, at ease |
 | vihareyyun'ti | verb | opt.3.pl | they would stay, live |
 
 **o monks, and as long as monks just individually will set up mindfulness: how then not yet come well-behaved fellow monks would come? And (how then) arrived well-behaved fellow monks would stay at ease?”**
@@ -195,10 +195,10 @@ yāvakīvañca bhikkhave ime satta aparihāniyā dhammā bhikkhūsu ṭhassanti
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
 | yāvakīvañca | ind | | and as long as |
-| bhikkhave | noun | masc.voc.sg | o monks! |
+| bhikkhave | noun | masc.voc.pl | o monks! |
 | ime | pron | masc.nom.pl | these |
 | satta | adj | x.nom.pl | seven |
-| aparihāniyā | adj | masc.nom.pl | not connected with loss, deterioration, decrease decline |
+| aparihāniyā | adj | masc.nom.pl | not connected with loss, deterioration, decrease, decline |
 | dhammā | noun | masc.nom.pl | principles, law |
 | bhikkhūsu | noun | masc.loc.pl | in monks, among monks |
 | ṭhassanti | verb | fut.3.pl | will last, remain, persist, lit. stand |
@@ -212,12 +212,12 @@ imesu ca sattasu aparihāniyesu dhammesu bhikkhū sandississanti
 | imesu | pron | masc.loc.pl | in these |
 | ca | ind | | and |
 | sattasu | adj | x.loc.pl | in seven |
-| aparihāniyesu | adj | masc.loc.pl | in not connected with loss, deterioration decrease, decline |
+| aparihāniyesu | adj | masc.loc.pl | in not connected with loss, deterioration, decrease, decline |
 | dhammesu | noun | masc.loc.pl | in principles, law |
 | bhikkhū | noun | masc.nom.pl | monks, among monks |
-| sandississanti | verb | fut.3.pl | will be seen together with, will be engaged in agree with, live conformably to |
+| sandississanti | verb | fut.3.pl | will be seen together with, will be engaged in, agree with, live conformably to |
 
-**and monks will live conformably in these seven seven principles, not connected with loss**
+**and monks will live conformably in these seven principles, not connected with loss**
 
 vuddhiyeva bhikkhave bhikkhūnaṃ pāṭikaṅkhā no parihānī ti
 
@@ -227,7 +227,7 @@ vuddhiyeva bhikkhave bhikkhūnaṃ pāṭikaṅkhā no parihānī ti
 | yeva | ind | | just, only, even, even so, yet, also |
 | bhikkhave | noun | masc.voc.pl | o monks |
 | bhikkhūnaṃ | noun | masc.dat.pl | for monks |
-| pāṭikaṅkhā | | adj | f.n.s to be expected (for), certain (for), should be expected, can be anticipated |
+| pāṭikaṅkhā | ptp | fem.nom.sg | to be expected (for), certain (for), should be expected, can be anticipated |
 | no | ind | | not |
 | parihāni | noun | fem.nom.sg | loss, deterioration, decrease, decline |
 
@@ -261,7 +261,7 @@ yāvakīvañ'ca bhikkhave bhikkhū hirimanto bhavissanti; ottappino bhavissanti;
 | hirimanto | adj | masc.nom.pl | has a conscience, conscientious |
 | ottappino | adj | masc.nom.pl | afraid of wrong, feeling shame |
 | bahussutā | adj | masc.nom.pl | well learned; knowledgeable |
-| āraddhavīriyā | adj | masc.nom.pl | vigorous, with energy aroused, applying energy making an effort |
+| āraddhavīriyā | adj | masc.nom.pl | vigorous, with energy aroused, applying energy, making an effort |
 | satimanto | adj | masc.nom.pl | mindful; fully present; attentive |
 | paññavanto | adj | masc.nom.pl | wise; intelligent; insightful; percipient |
 
@@ -306,12 +306,12 @@ na kamm'ārāmatā, na bhass'ārāmatā, na nidd'ārāmatā, na saṅgaṇik'ār
 | bhass'ārāmatā | noun | fem.nom.sg | pleasure of speech; enjoyment of talk |
 | nidd'ārāmatā | noun | fem.nom.sg | pleasure of sleep |
 | saṅgaṇik'ārāmatā | noun | fem.nom.sg | pleasure of company; enjoyment of society |
-| indriyesu | noun | masc.loc.pl | in senses, faculties |
+| indriyesu | noun | nt.loc.pl | in senses, faculties |
 | guttadvāratā | noun | fem.nom.sg | control over one's senses |
 | bhojane | noun | nt.loc.sg | in eating, taking food |
 | mattaññutā | noun | fem.nom.sg | moderation (in), knowing the measure or limit |
 | asaṃsagg'ārāmatā | noun | fem.nom.sg | pleasure of non-association; enjoyment of detachment |
-| nippapañc'ārāmatā | noun | fem.nom.sg | pleasure of non-proliferation, enjoyment of non- manifoldness (opinions, thoughts) |
+| nippapañc'ārāmatā | noun | fem.nom.sg | pleasure of non-proliferation, enjoyment of non-manifoldness (opinions, thoughts) |
 
 **not taking pleasure in work, in talk, in sleep, in company, guarding the doors of the sense faculties, moderation in eating, delight in non-association, pleasure of non-proliferation.**
 

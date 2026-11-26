@@ -4,7 +4,7 @@
 
 Pakiṇṇaka-gāthā
 
-[sn 22.43](https://s.dhamma.gift/sn/sn22/index.html#sn22.43)
+[SN 22.43](https://s.dhamma.gift/sn/sn22/index.html#sn22.43)
 attadīpā, bhikkhave, viharatha attasaraṇā anaññasaraṇā,
 dhammadīpā dhammasaraṇā anaññasaraṇā.
 
@@ -15,7 +15,7 @@ dhammadīpā dhammasaraṇā anaññasaraṇā.
 | attasaraṇā | adj | masc.nom.pl | one's own refuge; having oneself as a refuge |
 | anaññasaraṇā, | adj | masc.nom.pl | with no other refuge; who does not depend on another |
 | dhammadīpā | adj | masc.nom.pl | with Dhamma as one's support, with Dhamma as one's foundation, lit. with Dhamma as an island or as a lamp |
-| dhammasaraṇā | adj | masc.nom.pl | who relies on the Dhamma, who's support is the Dhamma |
+| dhammasaraṇā | adj | masc.nom.pl | who relies on the Dhamma, whose support is the Dhamma |
 | anaññasaraṇā. | adj | masc.nom.pl | with no other refuge; who does not depend on another |
 
 **O Monks! You should be self-reliant, with yourselves as a refuge, not depending on others, relying on the Dhamma, not depending on anything else.**
@@ -26,7 +26,7 @@ maṃsāni tassa vaḍḍhanti, paññā tassa na vaḍḍhati.
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
-| appassuta- | adj | | ignorant, uneducated, unlearned, lit. heard little |
+| appassuta- | adj | masc.nom.sg | ignorant, uneducated, unlearned, lit. heard little |
 | ayaṃ | pron | masc.nom.sg | this, this person |
 | puriso | noun | masc.nom.sg | man, person |
 | balibaddho'va | noun | masc.nom.sg | like an ox, bull |
@@ -34,7 +34,7 @@ maṃsāni tassa vaḍḍhanti, paññā tassa na vaḍḍhati.
 | maṃsāni | noun | nt.nom.pl | meat, flesh |
 | tassa | pron | masc.gen.sg | his |
 | vaḍḍhanti | verb | pr.3.pl | increase, grow, develop |
-| paññā | noun | fem.nom.sg | wisdom, knowledge, intelligence, intellect understanding, insight |
+| paññā | noun | fem.nom.sg | wisdom, knowledge, intelligence, intellect, understanding, insight |
 | tassa | pron | masc.gen.sg | his |
 | na | ind | | not |
 | vaḍḍhati | verb | pr.3.sg | increases, grows, develops |
@@ -48,7 +48,7 @@ haṃsā'va pallalaṃ hitvā, okam'okaṃ jahanti te.
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
 | uyyuñjanti | verb | pr.3.pl | they strive, make effort |
-| satīmanto | adj as noun | masc.nom.sg | mindful, fully present, attentive |
+| satīmanto | adj as noun | masc.nom.pl | mindful, fully present, attentive |
 | na | ind | | not |
 | nikete | noun | nt.loc.sg | in a home, house |
 | ramanti | verb | pr.3.pl | they enjoy, find pleasure (in), take delight (in), like |
@@ -68,10 +68,10 @@ majjhe ce no gahessasi, upasanto carissasi.
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
-| yaṃ | pron | masc.acc.sg | whatever, that which |
+| yaṃ | pron | nt.acc.sg | whatever, that which |
 | pubbe | ind | adv | before, previously, formerly, in the past, in a previous life |
-| taṃ | pron | masc.acc.sg | that |
-| visosehi | verb | imp.2.sg | you should dry up, desiccate, make wither evaporate |
+| taṃ | pron | nt.acc.sg | that |
+| visosehi | verb | imp.2.sg | you should dry up, desiccate, make wither, evaporate |
 | pacchā | ind | | afterwards, later, in the future |
 | te | pron | 2.dat.sg | for you, to you |
 | m'āhu | ind+verb | aor.3.sg | may there not be, don't let there be |
@@ -115,14 +115,14 @@ mā vo pamatte viññāya, maccurājā amohayittha vas'ānuge.
 | nisīdatha | verb | imp.2.pl | sit! |
 | daḷhaṃ | ind | adv | firmly, strongly, unwaveringly |
 | sikkhatha | verb | imp.2.pl | train! (for the purpose of), practice! (for the sake of) |
-| santiyā; | verb | fem.dat.sg | for peace, calm, tranquility |
+| santiyā; | noun | fem.dat.sg | for peace, calm, tranquility |
 | mā | ind | | do not, may one not, don't let |
 | vo | pron | 2.acc.pl | you all |
 | pamatte | pp as adj | masc.acc.pl | careless, heedless, negligent, inattentive |
 | viññāya | verb | ger | knowing, understanding, being conscious (of) |
 | maccurājā | noun | masc.nom.sg | King of Death |
 | amohayittha | verb | aor.2.pl | confused, misled, misguided, deceived |
-| vasānuge | adj | masc.acc.pl | obedient to, subservient to, under the control of subject to |
+| vasānuge | adj | masc.acc.pl | obedient to, subservient to, under the control of, subject to |
 
 **Get up! Sit up! Practice firmly for the sake of peace! Don't let the King of Death, knowing you heedless, deceive you under his control.**
 
@@ -141,17 +141,17 @@ khaṇ'ātītā hi socanti, nirayamhi samappitā.
 | tiṭṭhanti | verb | pr.3.pl | they last, remain, persist, lit. stand |
 | atthikā; | adj | masc.nom.pl | wanting, needing, desiring, seeking |
 | taratha- | verb | imp.2.pl | cross over! go through! |
-| etaṃ | pron | fem.acc.sg | this, this thing (subject) |
+| etaṃ | pron | fem.acc.sg | this, this thing (object) |
 | visattikaṃ | noun | fem.acc.sg | attachment, entanglement, ensnarement |
 | khaṇo | noun | masc.nom.sg | moment, instant, point in time |
 | vo | pron | 2.dat.pl | to you all, for you all |
 | mā | ind | | do not, may one not, don't let |
-| upaccagā | verb | imp.3.sg | it passed by, it escaped |
+| upaccagā | verb | imperf.3.sg | it passed by, it escaped |
 | khaṇ'ātītā | adj | masc.nom.pl | who has missed the chance, who lost the opportunity, lit. moment passed by |
 | hi | ind | | indeed |
-| socanti | verb | pr.3.pl | they sorrow, grief, mourn |
+| socanti | verb | pr.3.pl | they sorrow, grieve, mourn |
 | nirayamhi | noun | masc.loc.sg | in hell, lit. gone down |
-| samappitā | pp | masc.nom.pl | ended up (in), consigned (to), delivered (to) committed (to) |
+| samappitā | pp | masc.nom.pl | ended up (in), consigned (to), delivered (to), committed (to) |
 
 **Cross over this attachment, by which deities and humans remain bound and desiring. Do not let the moment pass by you. Indeed, who has missed the chance sorrows, ended up in hell.**
 
@@ -165,12 +165,12 @@ appamādena vijjāya, abbahe sallam'attano'ti.
 | rajo | noun | masc.nom.sg | (mental) impurity, defilement, lit: dust |
 | pamādo | noun | masc.nom.sg | carelessness, negligence, heedlessness |
 | pamāda- | noun | | carelessness, negligence, heedlessness |
-| anupatito | pp | masc.nom.sg | fallen (into), immersed (in), afflicted (with) stricken (by) |
+| anupatito | pp | masc.nom.sg | fallen (into), immersed (in), afflicted (with), stricken (by) |
 | rajo | adj | masc.nom.sg | one with impurity, defiled |
 | appamādena | noun | masc.ins.sg | by carefulness, caution, vigilance, diligence, conscientiousness, heedfulness, lit. not heedless |
 | vijjāya | noun | fem.ins.sg | by knowledge, wisdom, understanding |
 | abbahe | verb | opt.3.sg | should pull out, should pluck out, should extract |
-| sallaṃ- | noun | masc.acc.sg | (any sharp pointed object which causes pain) arrow,spike, dagger, dart, barb |
+| sallaṃ- | noun | masc.acc.sg | (any sharp pointed object which causes pain) arrow, spike, dagger, dart, barb |
 | attano'ti | noun | masc.gen.sg | of self, of oneself, one's own, my own |
 
 **Heedlessness is (always) defilement, one with defilement immersed in heedlessness. By heedfulness and wisdom one should pull out one's own arrow.**
@@ -181,20 +181,20 @@ piyato vippamuttassa, n'atthi soko kuto bhayaṃ.
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
-| piyato | noun | masc.abl.sg | from love, affliction |
+| piyato | noun | masc.abl.sg | from what is dear, from love |
 | jāyatī | verb | pr.3.sg | arises, is produced |
 | soko | noun | masc.nom.sg | grief, sorrow, sadness |
-| piyato | noun | masc.abl.sg | from love, affliction |
+| piyato | noun | masc.abl.sg | from what is dear, from love |
 | jāyatī | verb | pr.3.sg | arises, is produced |
 | bhayaṃ | noun | nt.nom.sg | fear, fright, terror, dismay |
-| piyato | noun | masc.abl.sg | from love, affliction |
+| piyato | noun | masc.abl.sg | from what is dear, from love |
 | vippamuttassa | pp | masc.dat.sg | for freed (from), released (from), saved (from) |
 | natthi | verb | pr.3.sg | is not, it is not, there is not, there is no |
 | soko | noun | masc.nom.sg | grief, sorrow, sadness |
 | kuto | ind | | let alone, not to mention, what to say of |
 | bhayaṃ | noun | nt.nom.sg | fear, fright, terror, dismay |
 
-**From affliction arises grief, from affliction arises fear. For one who is released from affliction there is no grief, not to mention fear.**
+**From what is dear arises grief, from what is dear arises fear. For one who is released from what is dear there is no grief, not to mention fear.**
 
 [MN 107](https://s.dhamma.gift/mn/mn107/index.html)
 tiṭṭhat'eva nibbānaṃ, tiṭṭhati nibbānagāmī maggo, maggakkhāyī'haṃ tathāgato
@@ -203,7 +203,7 @@ tiṭṭhat'eva nibbānaṃ, tiṭṭhati nibbānagāmī maggo, maggakkhāyī'ha
 | --- | --- | --- | --- |
 | tiṭṭhati- | verb | pr.3.sg | lasts, remains, persists, exists, lit. stand |
 | eva | ind | emph | only, just, so, even |
-| nibbānaṃ | noun | nt.nom.sg | going out (of a lamp), extinguishing (of a fire) quenching |
+| nibbānaṃ | noun | nt.nom.sg | going out (of a lamp), extinguishing (of a fire), quenching |
 | tiṭṭhati | verb | pr.3.sg | lasts, remains, persists, exists, lit. stand |
 | nibbānagāmī | adj | masc.nom.sg | leading to putting out the fire, conducive to Nibbāna |
 | maggo | noun | masc.nom.sg | road, path, track, way |
@@ -218,7 +218,7 @@ tumhehi kiccam'ātappaṃ
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
-| tumhehi | pron | masc.ins.pl | by you (all) |
+| tumhehi | pron | 2.ins.pl | by you (all) |
 | kiccam- | ptp | nt.nom.sg | should be made, ought to be done |
 | ātappaṃ | noun | nt.nom.sg | effort, exertion |
 
@@ -229,17 +229,17 @@ yaṃ, bhikkhave, satthārā karaṇīyaṃ sāvakānaṃ hit'esinā anukampaken
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
-| yaṃ | pron | masc.acc.sg | whatever |
+| yaṃ | pron | nt.nom.sg | whatever |
 | satthārā | noun | masc.ins.sg | by the teacher, with the master |
-| karaṇīyaṃ | ptp | masc.acc.sg | should be done, must be done, ought to be made |
+| karaṇīyaṃ | ptp | nt.nom.sg | should be done, must be done, ought to be made |
 | sāvakānaṃ | noun | masc.dat.pl | for disciples, pupils, lit. hearers |
 | hit'esinā | adj | masc.ins.sg | by benevolent; who wishes one well; who wants the best for; lit. seeking benefit |
 | anukampakena | adj | masc.ins.sg | by compassionate, kind |
 | anukampaṃ | noun | fem.acc.sg | compassion, pity |
 | upādāya | ind | adv (from ger) | referring (to), on account (of), because (of), out of |
-| kataṃ | pp | masc.acc.sg | done |
+| kataṃ | pp | nt.nom.sg | done |
 | vo | pron | 2.dat.pl | to you all, for you all |
-| taṃ | pron | masc.acc.sg | that |
+| taṃ | pron | nt.nom.sg | that |
 | mayā | pron | 1.ins.sg | by me |
 
 **Whatever should be done by a well wishing kind teacher out of compassion for (his) disciples, that was done for you by me.**
@@ -258,7 +258,7 @@ etāni, bhikkhave, rukkhamūlāni, etāni suññāgārāni. jhāyatha, bhikkhave
 | pacchā | ind | | afterwards, later, in the future |
 | vippaṭisārino | adj | masc.nom.pl | remorseful, regretful, sorry |
 | ahuvattha | verb | aor.2.pl | you all were |
-| ayaṃ | noun | fem.nom.sg | this |
+| ayaṃ | pron | fem.nom.sg | this |
 | vo | pron | 2.dat.pl | to you all, for you all |
 | amhākaṃ | pron | 1.gen.pl | our, of us (royal plural) |
 | anusāsanī'ti | noun | fem.nom.sg | advice, instruction, teaching |

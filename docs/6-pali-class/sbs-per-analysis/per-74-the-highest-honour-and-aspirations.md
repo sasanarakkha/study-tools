@@ -47,18 +47,18 @@ iminā puñña-kammena mā me bāla-samāgamo. sataṃ samāgamo hotu, yāva nib
 | bāla- | adj | | ignorant; foolish |
 | samāgamo | noun | masc.nom.sg | assembly, meeting |
 
-**by this righteous action, may I not have a foolish assembly**
+**By this righteous action, may I not have a foolish assembly.**
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
-| sataṃ | adj | masc.acc.sg | virtuous, good, true |
+| sataṃ | noun | masc.gen.pl | virtuous, good, true |
 | samāgamo | noun | masc.nom.sg | assembly, meeting |
 | hotu | verb | imp.3.sg | may it be |
 | yāva | ind | | as long as, as far as, up to |
 | nibbāna- | noun | | extinction, calmness, free from desire (āsava) |
-| pattiyā | noun | fem.dat.sg | to reaching, attainment, |
+| pattiyā | noun | fem.dat.sg | to reaching, attainment |
 
-**may I have a assembly with virtuous people, up to reaching freedom from desire.**
+**may I have an assembly with virtuous people, up to reaching freedom from desire.**
 
 [DN 16.27](https://s.dhamma.gift/dn/dn16/index.html#16.27)
 yo kho bhikkhu vā bhikkhunī vā upāsako vā upāsikā vā dhamm'ānudhamma-ppaṭipanno viharati sāmīcippaṭipanno anudhammacārī,
@@ -80,7 +80,7 @@ yo kho bhikkhu vā bhikkhunī vā upāsako vā upāsikā vā dhamm'ānudhamma-pp
 | paṭipanno | pp | masc.nom.sg | practicing (for), lit. following the way |
 | viharati | verb | pr.3.sg | lives, stays, remains, continues |
 | sāmīcippaṭipanno | adj | masc.nom.sg | following the right way |
-| anudhammacārī, | adj | masc.nom.sg | living according to the Dhamma, following the Dhamma, practicing according to the Dhamma |
+| anudhammacārī | adj | masc.nom.sg | living according to the Dhamma, following the Dhamma, practicing according to the Dhamma |
 
 **Whoever indeed monk or nun or lay devotee or female disciple remains practising in line with Dhamma, following the right way and living according to the Dhamma.**
 
@@ -94,7 +94,7 @@ so tathāgataṃ sakkaroti garuṃ karoti māneti pūjeti apacayati, paramāya p
 | garuṃ karoti | verb | pr.3.sg | respects, reveres |
 | māneti | verb | pr.3.sg | honours, reveres, thinks highly |
 | pūjeti | verb | pr.3.sg | worships, honours, offers (to) |
-| apaciyati = apacayati, | verb | pr.3.sg | honour respect, pay reverence |
+| apaciyati = apacayati, | verb | pr.3.sg | honour, respect, pay reverence |
 | paramāya | adj | fem.ins.sg | very highest, ultimate, superior, sublime, most extreme, lit. furthest |
 | pūjāya | noun | fem.ins.sg | with veneration, homage, religious offering |
 
@@ -109,7 +109,7 @@ imāya dhamm'ānudhamma-paṭipattiyā buddhaṃ pūjemi paramāya pūjāya
 | dhamm'ānudhamma- | adj | | according to Teaching, in line with the Dhamma |
 | paṭipattiyā | noun | fem.ins.sg | by practice, way, method |
 | buddhaṃ | noun | masc.acc.sg | the Buddha, Awakened One |
-| pūjemi | verb | pr.1.sg | I worship, offers (to), honour |
+| pūjemi | verb | pr.1.sg | I worship, offer (to), honour |
 | paramāya | adj | fem.ins.sg | with very highest, ultimate, superior, sublime |
 | pūjāya | noun | fem.ins.sg | with veneration, homage, honour |
 
@@ -137,8 +137,8 @@ idaṃ me puññaṃ āsavakkhayā-vahaṃ hotu
 | idaṃ | pron | nt.nom.sg | this |
 | me | pron | 1.gen.sg | my |
 | puññaṃ | noun | nt.nom.sg | merit, good deed, lit. (mental) purity |
-| āsavakkhayā- | noun | masc | extinction of the effluents |
-| vahaṃ | adj | nt.nom.sg | carrying, leading |
+| āsavakkhaya- | noun | masc | extinction of the effluents |
+| āvahaṃ | adj | nt.nom.sg | carrying, leading |
 | hotu | verb | imp.3.sg | may it be! |
 
 **May this my merit be leading to extinction of the effluents.**
@@ -147,9 +147,9 @@ idaṃ me puññaṃ nibbānassa paccayo hotu
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
-| nibbānassa | noun | nt.dat.sg | for going out (of a lamp), extinguishing (of a fire) quenching |
+| nibbānassa | noun | nt.dat.sg | for going out (of a lamp), extinguishing (of a fire), quenching |
 | paccayo | noun | masc.nom.sg | cause (for), supporting condition (for), precondition (for), prerequisite (for), requirement (for) |
 
-**May this my merit be supporting condition for extinguishing.**
+**May this my merit be a supporting condition for extinguishing.**
 
 [← previous chant](per-73-sharing-of-merits-with-the-devas.md) | [index](../sbs-per-analysis.md) | [Feedback](https://docs.google.com/forms/d/1Z8Jjt0-E0HNX7ygABIzAcrChG23M3IOyoZGQ-EDRzXY/viewform?entry.957833742=Analysis%20of%20SBS%20P%C4%81%E1%B8%B7i-English%20Recitations&entry.438735500=per-74-the-highest-honour-and-aspirations.md) | [next chant →](post-patimokkha.md)

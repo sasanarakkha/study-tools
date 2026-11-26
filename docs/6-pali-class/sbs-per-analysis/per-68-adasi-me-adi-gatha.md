@@ -19,7 +19,7 @@ adāsi me akāsi me, ñātimittā sakhā ca me. petānaṃ dakkhiṇaṃ dajjā,
 | dakkhiṇaṃ | noun | fem.acc.sg | gift, donation |
 | dajjā | verb | opt.3.sg | one would give, one should give |
 | pubbe | ind | | before, previously, formerly, in the past |
-| katam- | pp | masc.acc.sg | done |
+| katam- | pp | nt.acc.sg | done |
 | anussaraṃ | prp | masc.nom.sg | remembering, recollecting, keeping in mind |
 
 **He gave to me, he made for me, (he was) my relative, my friend, my companion”. 
@@ -41,14 +41,14 @@ na hi ruṇṇaṃ vā soko vā, yā v'aññā paridevanā. na taṃ petānam'at
 | aññā | adj | fem.nom.sg | another, other, different, someone else, not oneself |
 | paridevanā | noun | fem.nom.sg | mourning, lament, wail, cry |
 | na | ind | | not |
-| taṃ | pron | masc.acc.sg | that |
-| petānam- | | adj | m.gen.pl of departed, deceased, dead |
+| taṃ | pron | nt.nom.sg | that |
+| petānam- | adj | masc.gen.pl | of departed, deceased, dead |
 | atthāya | noun | masc.dat.sg | for the purpose (of), for the sake (of), for the good |
 | evaṃ | ind | | thus, this, like this, just as, such |
 | tiṭṭhanti | verb | pr.3.pl | last, remain, persist, lit. stand |
 | ñātayo | noun | masc.nom.pl | family, relatives, kinsmen |
 
-**Indeed no weeping, or grief, or any other lamentations. That is not for the good of departed just as relatives persist in that way.**
+**Indeed no weeping, or grief, or any other lamentations. That is not for the good of the departed just as relatives persist in that way.**
 
 ayañ'ca kho dakkhiṇā dinnā, saṅghamhi suppatiṭṭhitā. dīgharattaṃ hitāy'assa, ṭhānaso upakappati.
 
@@ -56,24 +56,24 @@ ayañ'ca kho dakkhiṇā dinnā, saṅghamhi suppatiṭṭhitā. dīgharattaṃ 
 | --- | --- | --- | --- |
 | ayañ'ca | pron | fem.nom.sg | but this |
 | kho | ind | | indeed, surely, certainly, truly |
-| dakkhinā | noun | fem.nom.sg | gift, donation |
+| dakkhiṇā | noun | fem.nom.sg | gift, donation |
 | dinnā | pp | fem.nom.sg | given, offered |
 | saṅghamhi | noun | masc.loc.sg | in the Community |
-| supatiṭṭhitā | pp | fem.nom.sg | well placed, well established |
+| suppatiṭṭhitā | pp | fem.nom.sg | well placed, well established |
 | dīgharattaṃ | ind | | for a long time |
-| hitāya- | noun | masc.dat.sg | for the welfare, good, benefit, blessing |
+| hitāya- | noun | nt.dat.sg | for the welfare, good, benefit, blessing |
 | assa | verb | opt.3.sg | may be, could be, should be |
 | ṭhānaso | ind | | on the spot, right there, immediately |
-| upakappati | verb | pr.3.sg | is benefits, is serve, is accrue |
+| upakappati | verb | pr.3.sg | is beneficial, is good (for), serves |
 
-**But indeed this gift that has been given, and well placed in the Sangha, could be for the welfare for a long time, it is benefits immediately**
+**But indeed this gift that has been given, and well placed in the Sangha, could be for the welfare for a long time, it benefits immediately**
 
 so ñātidhammo ca ayaṃ nidassito, petāna'pūjā ca katā uḷārā. balañ'ca bhikkhūnam'anuppadinnaṃ, tumhehi puññaṃ pasutaṃ anappakan'ti.
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
 | so | pron | masc.nom.sg | he, that |
-| ñāti-dhammo | noun | masc.nom.sg | the duty of relatives. |
+| ñāti-dhammo | noun | masc.nom.sg | the duty of relatives |
 | ca | ind | | and |
 | ayaṃ | pron | masc.nom.sg | this |
 | nidassito | pp | masc.nom.sg | pointed out, defined as, termed, shown |
@@ -84,12 +84,12 @@ so ñātidhammo ca ayaṃ nidassito, petāna'pūjā ca katā uḷārā. balañ'c
 | uḷārā | adj | fem.nom.sg | excellent, lofty, vast, extensive |
 | balañ'ca | noun | nt.nom.sg | and strength, power, might |
 | bhikkhūnaṃ- | noun | masc.dat.pl | for monks |
-| anuppadinnaṃ | pp | nt.acc.sg | given; handed over. |
+| anuppadinnaṃ | pp | nt.nom.sg | given; handed over |
 | tumhehi | pron | 2.ins.pl | by you all |
 | puññaṃ | noun | nt.nom.sg | merit, good deed, lit. (mental) purity |
-| pasutaṃ | adj | nt.nom.sg | engaged (in), pursuing, doing, pursuing |
+| pasutaṃ | adj | nt.nom.sg | collected, accumulated |
 | anappakan'ti | adj | nt.nom.sg | great, considerable, not insignificant |
 
-**In this way the duty to relatives has been shown, great honor has been done to the departed, and strength have been given to monks. The merit made by you is not insignificant.**
+**In this way the duty to relatives has been shown, great honor has been done to the departed, and strength has been given to monks. The merit made by you is not insignificant.**
 
 [← previous chant](per-67-patthana-matika-patho.md) | [index](../sbs-per-analysis.md) | [Feedback](https://docs.google.com/forms/d/1Z8Jjt0-E0HNX7ygABIzAcrChG23M3IOyoZGQ-EDRzXY/viewform?entry.957833742=Analysis%20of%20SBS%20P%C4%81%E1%B8%B7i-English%20Recitations&entry.438735500=per-68-adasi-me-adi-gatha.md) | [next chant →](per-69-pamsu-kula.md)

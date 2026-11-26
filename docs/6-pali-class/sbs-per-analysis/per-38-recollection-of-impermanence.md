@@ -60,7 +60,7 @@ avassaṃ mayā maritabbaṃ
 | mayā | pron | 1.ins.sg | by me, with me |
 | maritabbaṃ | ptp | nt.nom.sg | should be died, can die, to be dead |
 
-**inevitable by me to be dead**
+**inevitably I have to die**
 
 maraṇa-pariyosānaṃ me jīvitaṃ
 
@@ -69,7 +69,7 @@ maraṇa-pariyosānaṃ me jīvitaṃ
 | maraṇa- | noun | | death |
 | pariyosānaṃ | noun | nt.nom.sg | end, finish, conclusion, culmination |
 | me | pron | 1.gen.sg | my, of me |
-| jīvitaṃ | noun | nt.acc.sg | life; span of life |
+| jīvitaṃ | noun | nt.nom.sg | life; span of life |
 
 **death is the culmination of my life**
 
@@ -110,7 +110,7 @@ vata ayaṃ kāyo aciraṃ apeta-viññāṇo chuḍḍho adhisessati paṭhavi�
 | iva | ind | | like; as |
 | niratthaṃ | adj | nt.nom.sg | useless, groundless, unproficient, vain |
 
-**indeed this body soon, it will lie on the the ground, thrown away, without consciousness, useless like a rotten piece of wood.**
+**indeed this body soon, it will lie on the ground, thrown away, without consciousness, useless like a rotten piece of wood.**
 
 [DN 16.37](https://s.dhamma.gift/dn/dn16/index.html#16.37)
 aniccā vata saṅkhārā
@@ -136,7 +136,7 @@ uppajjitvā nirujjhanti
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
-| uppajjitvā | verb | abs | having born; arisen, appears |
+| uppajjitvā | verb | abs | having been born; having arisen; having appeared |
 | nirujjhanti | verb | pr.3.pl | they cease; dissolve; vanish |
 
 **having arisen they cease**
@@ -147,7 +147,7 @@ tesaṃ vūpasamo sukho
 | --- | --- | --- | --- |
 | tesaṃ | pron | masc.gen.pl | of them, their |
 | vūpasamo | noun | masc.nom.sg | subsiding, settling, calming |
-| sukho | noun | masc.nom.sg | happiness, comfort, ease |
+| sukho | adj | masc.nom.sg | happiness, comfort, ease |
 
 **their settling is happiness**
 

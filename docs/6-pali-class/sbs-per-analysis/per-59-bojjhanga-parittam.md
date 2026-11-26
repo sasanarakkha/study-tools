@@ -11,15 +11,15 @@ bojjh'aṅgo sati-saṅkhāto dhammānaṃ vicayo tathā viriyam'pīti-passaddhi
 | sati- | noun | | memory, mindfulness, presence, awareness |
 | saṅkhāto | adj | masc.nom.sg | reckoned, so called, named |
 | dhammānaṃ | noun | masc.gen.pl | of the qualities, of Teachings, of Dhammas |
-| vicayo | noun | masc.nom.sg | investigation, examination, probing, analysis discrimination |
+| vicayo | noun | masc.nom.sg | investigation, examination, probing, analysis, discrimination |
 | tathā | ind | | so, thus, in such a way, likewise, similarly |
 | viriyaṃ- | noun | | effort, energy, might, power |
 | pīti- | noun | | delight, joy, rapture, bliss |
-| passaddhi | noun | masc.nom.sg | calmness, tranquillity, peace, stillness, serenity |
+| passaddhi | noun | fem.nom.sg | calmness, tranquillity, peace, stillness, serenity |
 | bojjh'aṅgā | noun | masc.nom.pl | elements of awakening, factors of enlightenment |
 | ca | ind | | and |
 | tathā- | ind | | so, thus, in such a way, likewise, similarly |
-| apare | adj | | another, after, further, next |
+| apare | adj | masc.nom.pl | another, after, further, next |
 | samādhi- | noun | | perfect peace of mind, stability of mind, stillness of mind |
 | upekkha- | noun | | mental poise, mental balance, equanimity |
 | bojjh'aṅgā | noun | masc.nom.pl | elements of awakening, factors of enlightenment |
@@ -41,11 +41,11 @@ satt'ete sabba-dassinā muninā sammad-akkhātā bhāvitā bahulī-katā saṃva
 | bahulī-katā | adj | masc.nom.pl | practised often, devoted oneself to, made much of |
 | saṃvattanti | verb | pr.3.pl | they lead (to) |
 | abhiññāya | noun | fem.dat.sg | to the direct knowledge, higher understanding |
-| nibbānāya | noun | nt.dat.sg | to going out (of a lamp), extinguishing (of a fire) quenching |
+| nibbānāya | noun | nt.dat.sg | to going out (of a lamp), extinguishing (of a fire), quenching |
 | ca | ind | | and |
 | bodhiyā | noun | fem.dat.sg | to enlightenment, awakening |
 
-**These seven, which has been thoroughly told by the sage who understand, when developed and practised often lead to higher knowledge, to extinguishing and to awakening.**
+**These seven, which have been thoroughly told by the sage who understands, when developed and practised often lead to higher knowledge, to extinguishing and to awakening.**
 
 etena sacca-vajjena sotthi te hotu sabbadā
 
@@ -53,9 +53,9 @@ etena sacca-vajjena sotthi te hotu sabbadā
 | --- | --- | --- | --- |
 | etena | pron | masc.ins.sg | by this |
 | sacca- | noun | | truth |
-| vajjena | adj | masc.ins.sg | by speaking, to be said” |
+| vajjena | ptp | nt.ins.sg | by speaking, to be said” |
 | sotthi | noun | fem.nom.sg | safety, well-being |
-| te | pron | masc.dat.sg | for you |
+| te | pron | 2.dat.sg | for you |
 | hotu | verb | imp.3.sg | may it be |
 | sabbadā | ind | | always, at all times |
 
@@ -79,12 +79,12 @@ ekasmiṃ samaye nātho moggallānañ'ca kassapaṃ gilāne dukkhite disvā, boj
 | te | pron | masc.nom.pl | they |
 | ca | ind | | and |
 | taṃ | pron | masc.acc.sg | that |
-| abhinanditvā | verb | abs | having approved (of), having applauded having been pleased (with) |
+| abhinanditvā | verb | abs | having approved (of), having applauded, having been pleased (with) |
 | rogā | noun | masc.abl.sg | from disease, illness |
 | mucciṃsu | verb | aor.3.pl | they became free |
 | taṅ'khaṇe | ind | | at that moment, immediately |
 
-**At one time, the Protector having seen that Moggallana and Kassapa were sick and suffering, taught them the seven factors for awakening. They, having been pleased with that, were instantly freed from illness.**
+**At one time, the Protector having seen that Moggallāna and Kassapa were sick and suffering, taught them the seven factors for awakening. They, having been pleased with that, were instantly freed from illness.**
 
 etena sacca-vajjena sotthi te hotu sabbadā
 
@@ -120,7 +120,7 @@ pahīnā te ca ābādhā tiṇṇannam'pi mahesinaṃ, magg'āhata-kilesā va pa
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
-| pahīnā | pp | masc.nom.pl | abandoned, dispelled, eliminated, removed given up |
+| pahīnā | pp | masc.nom.pl | abandoned, dispelled, eliminated, removed, given up |
 | te | pron | masc.nom.pl | they, those |
 | ca | ind | | and |
 | ābādhā | noun | masc.nom.pl | disease, sickness, illness, affliction |

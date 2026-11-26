@@ -3,11 +3,10 @@
 **Vipassanā-Bhūmi-Pāṭho**
 
 [DN 33.8](https://s.dhamma.gift/dn/dn33/index.html#33.8)
-pañcakkhandhā: rūpakkhandho, vedanākkhandho, saññākkhandho, saṅkhārakkhandho,
+pañcakkhandhā: rūpakkhandho, vedanākkhandho, saññākkhandho, saṅkhārakkhandho, viññāṇakkhandho.
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
-| viññāṇakkhandho. | | | |
 | pañcakkhandhā: | noun | masc.nom.pl | five aggregates |
 | rūpakkhandho, | noun | masc.nom.sg | aggregate of form, combination of matter |
 | vedanākkhandho | noun | masc.nom.sg | aggregate of sensations, combination of feelings |
@@ -54,8 +53,7 @@ mano-dhātu dhamma-dhātu mano-viññāṇa-dhātu
 | dhātuyo | noun | fem.nom.pl | elements, states, conditions, principles |
 | dhātu | noun | fem.nom.sg | element, state, condition, principle |
 
-**eighteen elements: the eye element, the form element, the eye-consciousness 
-element; the ear element, the sound element, the ear-consciousness element; the nose element, the odour element, the nose-consciousness element; the tongue element, the flavour element, the tongue-consciousness element; the body element, the tangible element, the body-consciousness element; the mind element, the mind-object element, the mind-consciousness element.**
+**eighteen elements: the eye element, the form element, the eye-consciousness element; the ear element, the sound element, the ear-consciousness element; the nose element, the odour element, the nose-consciousness element; the tongue element, the flavour element, the tongue-consciousness element; the body element, the tangible element, the body-consciousness element; the mind element, the mind-object element, the mind-consciousness element.**
 
 
 [VIBH 5.1]
@@ -70,7 +68,7 @@ bāvīsat'indriyāni — cakkhu'ndriyaṃ, sot'indriyaṃ, ghān'indriyaṃ, jiv
 | jīvita- | noun | | life, life span |
 | sukha- | noun | | ease, comfort, happiness, pleasure |
 | dukkha- | noun | | discomfort, suffering, pain, unease, something unsatisfactory, problem, trouble |
-| somanassa | noun | | (mental) pleasure, happiness |
+| somanassa- | noun | | (mental) pleasure, happiness |
 | domanassa- | noun | | (mental) suffering, distress, dissatisfaction |
 | upekkhā- | noun | | mental poise, mental balance, equanimity, composure |
 | saddhā- | noun | | faith, confidence |
@@ -83,7 +81,7 @@ bāvīsat'indriyāni — cakkhu'ndriyaṃ, sot'indriyaṃ, ghān'indriyaṃ, jiv
 | aññā- | noun | | gnosis, spiritual insight, enlightenment |
 | aññātāvī- | noun | | one who knows or has insight |
 
-**twenty-two faculties: the eye faculty, ear faculty, nose faculty, tongue faculty, body faculty, mind faculty, faculty of femininity, faculty of masculinity, life faculty, pleasure faculty, pain faculty, happiness faculty, displeasure faculty, equanimity faculty, conviction faculty, energy faculty, mindfulness faculty, concentration faculty, wisdom faculty, the I am knowing the unknown' faculty, knowledge faculty, the faculty of one with complete knowledge.**
+**twenty-two faculties: the eye faculty, ear faculty, nose faculty, tongue faculty, body faculty, mind faculty, faculty of femininity, faculty of masculinity, life faculty, pleasure faculty, pain faculty, happiness faculty, displeasure faculty, equanimity faculty, conviction faculty, energy faculty, mindfulness faculty, concentration faculty, wisdom faculty, the 'I am knowing the unknown' faculty, knowledge faculty, the faculty of one with complete knowledge.**
 
 [SN 56.24](https://s.dhamma.gift/sn/sn56/index.html#sn56.24)
 cattāri ariya-saccāni: dukkhaṃ ariya-saccaṃ, dukkha-samudayo ariya-saccaṃ, dukkha-nirodho ariya-saccaṃ, dukkha-nirodha-gāminī paṭipadā ariya-saccaṃ.
@@ -91,11 +89,11 @@ cattāri ariya-saccāni: dukkhaṃ ariya-saccaṃ, dukkha-samudayo ariya-sacca�
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
 | cattāri | adj | nt.nom.pl | four (4) |
-| dukkhaṃ | | noun | nt.ac.s discomfort, suffering, pain, unease, something unsatisfactory, problem, trouble |
+| dukkhaṃ | noun | nt.nom.sg | discomfort, suffering, pain, unease, something unsatisfactory, problem, trouble |
 | ariyasaccaṃ | noun | nt.nom.sg | truth of the Buddha, noble truth |
 | dukkhasamudayo | noun | masc.nom.sg | arising of suffering, source of suffering |
-| dukkhanirodho | | noun | m.n.s cessation of suffering, disappearance of suffering |
-| dukkhanirodhagāminī | noun | fem.nom.sg | leading to the extinction of suffering |
+| dukkhanirodho | noun | masc.nom.sg | cessation of suffering, disappearance of suffering |
+| dukkhanirodhagāminī | adj | fem.nom.sg | leading to the extinction of suffering |
 | paṭipadā | noun | fem.nom.sg | path, way, method |
 
 **the four noble truths: the noble truth of suffering, the noble truth of the origin of suffering, the noble truth of the cessation of suffering, the noble truth of the way leading to the cessation of suffering.**
@@ -130,7 +128,7 @@ vedanā-paccayā taṇhā; taṇhā-paccayā upādānaṃ; upādāna-paccayā bh
 | taṇhā | noun | fem.nom.sg | craving, desire; lit: thirst |
 | taṇhāpaccayā | noun | masc.abl.sg | from craving as condition |
 | upādānaṃ | noun | nt.nom.sg | grasping, clinging |
-| upādānapaccayā | | | from grasping as condition |
+| upādānapaccayā | noun | masc.abl.sg | from grasping as condition |
 | bhavo | noun | masc.nom.sg | becoming, being, existence |
 | bhavapaccayā | noun | masc.abl.sg | from becoming as condition |
 | jāti | noun | fem.nom.sg | birth |
@@ -138,11 +136,11 @@ vedanā-paccayā taṇhā; taṇhā-paccayā upādānaṃ; upādāna-paccayā bh
 | jarāmaraṇaṃ | noun | nt.nom.sg | aging and death |
 | soka- | noun | | grief, sorrow, sadness |
 | parideva- | noun | | mourning, lament, wail, cry |
-| dukkhadomanass- | noun | | pain and stress, physical pain and mental suffering |
+| dukkhadomanassa- | noun | | pain and stress, physical pain and mental suffering |
 | upāyāsā | noun | masc.nom.pl | afflictions, agitations, troubles |
 | sambhavanti | verb | pr.3.pl | are produced, come together, arise together |
 
-**From felt experience as condition craving arises, from craving as condition clinging arises, from clinging as condition becoming arise, from becoming as condition birth arise, from birth as condition – aging and death, sorrows, laments, pains, stress and troubles arise.**
+**From felt experience as condition craving arises, from craving as condition clinging arises, from clinging as condition becoming arises, from becoming as condition birth arises, from birth as condition – aging and death, sorrows, laments, pains, stress and troubles arise.**
 
 evam'etassa kevalassa dukkhakkhandhassa samudayo hoti.
 
@@ -155,10 +153,9 @@ evam'etassa kevalassa dukkhakkhandhassa samudayo hoti.
 | samudayo | noun | masc.nom.sg | arising, appearance |
 | hoti | verb | pr.3.sg | there is |
 
-**such is arising of this whole heap of suffering.**
+**such is the arising of this whole heap of suffering.**
 
-avijjāya tv'eva asesa-virāga-nirodhā, saṅkhāra-nirodho, saṅkhāra-nirodhā, viññāṇa-nirodho, viññāṇa-nirodhā, nāma-rūpa-nirodho, nāma-rūpa-nirodhā, saḷ-āyatana-nirodho, 
-saḷ-āyatana-nirodhā, phassa-nirodho, phassa-nirodhā, vedanā-nirodho, vedanā-nirodhā, taṇhā-nirodho, taṇhā-nirodhā, upādāna-nirodho, upādāna-nirodhā, bhava-nirodho, bhava-nirodhā, jāti-nirodho, jāti-nirodhā, jarā-maraṇaṃ soka-parideva-dukkha-domanass'upāyāsā nirujjhanti.
+avijjāya tv'eva asesa-virāga-nirodhā, saṅkhāra-nirodho, saṅkhāra-nirodhā, viññāṇa-nirodho, viññāṇa-nirodhā, nāma-rūpa-nirodho, nāma-rūpa-nirodhā, saḷ-āyatana-nirodho, saḷ-āyatana-nirodhā, phassa-nirodho, phassa-nirodhā, vedanā-nirodho, vedanā-nirodhā, taṇhā-nirodho, taṇhā-nirodhā, upādāna-nirodho, upādāna-nirodhā, bhava-nirodho, bhava-nirodhā, jāti-nirodho, jāti-nirodhā, jarā-maraṇaṃ soka-parideva-dukkha-domanass'upāyāsā nirujjhanti.
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
@@ -168,10 +165,9 @@ saḷ-āyatana-nirodhā, phassa-nirodho, phassa-nirodhā, vedanā-nirodho, vedan
 | nirodho | noun | masc.nom.sg | ending, termination, cessation, finishing |
 | nirujjhanti | verb | pr.3.pl | they finish, stop, cease, vanish, dissolve |
 
-**but with the complete fading away and cessation of ignorance comes cessation of volitional formations; with the cessation of volitional formations, cessation of consciousness; with the cessation of consciousness, cessation of name-and-form; 
-with the cessation of name-and-form, cessation of the six sense bases; with the cessation of the six sense bases, cessation of contact; with the cessation of contact, cessation of feeling; with the cessation of feeling, cessation of craving; with the cessation of craving, cessation of clinging; with the cessation of clinging, cessation of existence; with the cessation of existence, cessation of birth; with the cessation of birth, aging-and-death, sorrow, lamentation, pain, displeasure, and despair cease.**
+**but with the complete fading away and cessation of ignorance comes cessation of volitional formations; with the cessation of volitional formations, cessation of consciousness; with the cessation of consciousness, cessation of name-and-form; with the cessation of name-and-form, cessation of the six sense bases; with the cessation of the six sense bases, cessation of contact; with the cessation of contact, cessation of feeling; with the cessation of feeling, cessation of craving; with the cessation of craving, cessation of clinging; with the cessation of clinging, cessation of existence; with the cessation of existence, cessation of birth; with the cessation of birth, aging-and-death, sorrow, lamentation, pain, displeasure, and despair cease.**
 
-evam'etassa kevalassa dukkha-kkhandhassa nirodho hoti.
+evam'etassa kevalassa dukkhakkhandhassa nirodho hoti.
 
 **such is the cessation of this whole mass of suffering.**
 

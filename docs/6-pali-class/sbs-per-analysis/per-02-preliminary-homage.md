@@ -10,15 +10,15 @@ handa mayaṃ buddhassa bhagavato pubbabhāga-namakāraṃ karomase
 | mayaṃ | pron | 1.nom.pl | we |
 | buddhassa | noun | masc.dat.sg | to the Buddha, awakened one |
 | bhagavato | noun | masc.dat.sg | to Sublime One, Blessed One, Fortunate One |
-| pubbabhāga- | adj | | former part, preliminary |
+| pubbabhāga- | noun | | former part, preliminary |
 | \>pubba- | adj | | previous, earlier, before, former |
 | \>bhāga | noun | | part, portion, share |
-| namakāraṃ | noun | nt.acc.sg | action of homage, act of veneration, homage- paying |
+| namakāraṃ | noun | masc.acc.sg | action of homage, act of veneration, homage-paying |
 | \>nama | noun | | homage, veneration |
-| \>kāraṃ | noun | nt.acc.sg | deed, action, service |
+| \>kāraṃ | noun | masc.acc.sg | deed, action, service |
 | karomase | verb | imp.refl.1.pl | we should do, let us make, act, perform |
 
-**now let us make preliminary act of veneration to the Buddha, the Blessed One**
+**now let us make a preliminary act of veneration to the Buddha, the Blessed One**
 
 namo tassa bhagavato arahato sammāsambuddhassa
 

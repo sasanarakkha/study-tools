@@ -12,7 +12,7 @@ siyā kho tumhākaṃ evam'assa
 | siyā | verb | opt.3rd.sg | could be; may be |
 | kho | ind | | indeed |
 | tumhākaṃ | pron | 2nd.dat.pl | for you |
-| evaṃ'assa | idiom | | this would occur to |
+| evam'assa | idiom | | this would occur to |
 
 **It could be this would occur to you:**
 
@@ -22,7 +22,7 @@ atītasatthukaṃ pāvacanaṃ, n'atthi no satthā’ti.
 | --- | --- | --- | --- |
 | atītasatthukaṃ | adj | nt.nom.sg | with a dead teacher; whose teacher has passed away |
 | (or) | | | |
-| atīta- | | | has passed |
+| atīta- | pp | | passed, gone by |
 | satthukaṃ | adj | nt.nom.sg | of the master; coming from the teacher |
 | pāvacanaṃ, | noun | nt.nom.sg | scripture; word |
 | n'atthi | verb | pr.3.sg | there is no |
@@ -64,18 +64,18 @@ ayaṃ tathāgatassa pacchimā vācā
 | --- | --- | --- | --- |
 | handa | ind | | come on! come now! |
 | dāni | ind | | now, immediately |
-| bhikkhave | noun | voc.pl | o monks! |
-| āmantayāmi | verb | pr.1.sg | I addresse, speak (to), tell, inform |
+| bhikkhave | noun | masc.voc.pl | o monks! |
+| āmantayāmi | verb | pr.1.sg | I address, speak (to), tell, inform |
 | vo | pron | 2.acc.pl | you all |
 | vayadhammā | adj | masc.nom.pl | naturally disappearing, liable to disintegrate |
 | saṅkhārā | noun | masc.nom.pl | condition, construction, fabrication |
-| appamādena | noun | masc.ins.sg | with carefulness, caution, vigilance diligence, conscientiousness, heedfulness |
-| sampādetha | verb | imp.2.pl | you presse on, cause to accomplish, strive to achieve, trie to accomplish one's purpose |
+| appamādena | noun | masc.ins.sg | with carefulness, caution, vigilance, diligence, conscientiousness, heedfulness |
+| sampādetha | verb | imp.2.pl | you press on, cause to accomplish, strive to achieve, try to accomplish one's purpose |
 | ayaṃ | pron | masc.nom.sg | this |
 | tathāgatassa | noun | masc.gen.sg | of Such Become, thus gone |
 | pacchimā | adj | fem.nom.sg | last, final |
 | vācā | noun | fem.nom.sg | speech, words, statement |
 
-**come now, o monks! I declare to you: condition phenomena are of the liable to disintegrate, strive for a goal with heedfulness”. This is final statement of the Tathāgata.**
+**come now, o monks! I declare to you: conditioned phenomena are liable to disintegrate, strive for a goal with heedfulness”. This is the final statement of the Tathāgata.**
 
 [← previous chant](per-29-striving-according-to-the-dhamma.md) | [index](../sbs-per-analysis.md) | [Feedback](https://docs.google.com/forms/d/1Z8Jjt0-E0HNX7ygABIzAcrChG23M3IOyoZGQ-EDRzXY/viewform?entry.957833742=Analysis%20of%20SBS%20P%C4%81%E1%B8%B7i-English%20Recitations&entry.438735500=per-30-the-buddhas-final-instruction.md) | [next chant →](per-31-the-four-requisites.md)

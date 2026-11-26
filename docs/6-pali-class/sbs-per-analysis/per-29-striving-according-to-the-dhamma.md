@@ -4,7 +4,7 @@
 
 Dhamma-pahaṃsāna
 
-[sn 12.22](https://s.dhamma.gift/sn/sn12/index.html#sn12.22)
+[SN 12.22](https://s.dhamma.gift/sn/sn12/index.html#sn12.22)
 [handa mayaṃ dhamma-pahaṃsāna-pāṭham bhaṇāmase]
 evaṃ svākkhāto bhikkhave mayā dhammo
 
@@ -16,7 +16,7 @@ evaṃ svākkhāto bhikkhave mayā dhammo
 | mayā | pron | 1.ins.sg | by me |
 | dhammo | noun | masc.nom.sg | Teaching |
 
-**o monks, the Teaching thus been well preached by me**
+**o monks, the Teaching has thus been well preached by me**
 
 uttāno vivaṭo pakāsito chinnapilotiko.
 
@@ -26,7 +26,7 @@ uttāno vivaṭo pakāsito chinnapilotiko.
 | vivaṭo | adj | masc.nom.sg | uncovered, open |
 | pakāsito | pp | masc.nom.sg | explained, manifested, made known |
 | chinna- | pp | | cut; destroyed, stripped |
-| pilotiko | noun | masc.nom.sg | a small piece of cloth, a rag a bandage, patchwork |
+| pilotiko | noun | masc.nom.sg | a small piece of cloth, a rag, a bandage, patchwork |
 
 **PTS: with torn rags, or without rags**
 
@@ -38,13 +38,13 @@ alam-eva saddhā-pabbajitena kula-puttena vīriyaṃ ārabhituṃ
 | --- | --- | --- | --- |
 | alam- | ind | | enough |
 | eva | ind | | just, only |
-| saddhā- | adj | | faithful; with confidence |
+| saddhā- | noun | | faith, confidence |
 | pabbajitena | pp | masc.ins.sg | has gone forth |
 | kulaputtena | noun | masc.ins.sg | by young man of a good family. |
 | vīriyaṃ | noun | nt.acc.sg | energy; effort; strength |
-| ārabhituṃ | verb | inf | to arose, to begin, start |
+| ārabhituṃ | verb | inf | to arouse, to begin, start |
 
-**just this is enough to arose energy by the young man of a good family, who has gone forth from confidence.**
+**just this is enough to arouse energy by the young man of a good family, who has gone forth from confidence.**
 
 kāmaṃ taco ca nahāru ca aṭṭhi ca avasissatu
 
@@ -57,7 +57,7 @@ kāmaṃ taco ca nahāru ca aṭṭhi ca avasissatu
 | ca | ind | | and |
 | aṭṭhi | noun | nt.nom.sg | bone |
 | ca | ind | | and |
-| avasissatu | verb | imp.3.sg | let left over; may remain over |
+| avasissatu | verb | imp.3.sg | let be left over; may remain over |
 
 **willingly let skin sinews and bones remain**
 
@@ -87,18 +87,18 @@ yaṃ taṃ purisa-thāmena purisa-vīriyena purisa-parakkamena pattabbaṃ na t
 | pattabbaṃ | ptp | masc.acc.sg | what should be gained, attained or reached |
 | na | ind | | not |
 | taṃ | pron | masc.acc.sg | that |
-| a'pāpuṇitvā | verb | abs | having not reached; having not attained; having not arrived at. |
+| apāpuṇitvā | verb | abs | having not reached; having not attained; having not arrived at. |
 | vīriyassa | noun | nt.gen.sg | of vigour; energy; effort; strength. |
 | saṇṭhānaṃ | noun | nt.acc.sg | ending, stopping, cessation, stilling |
 | bhavissatī-ti | verb | fut.3.sg | will be |
 
-**whatever by human strength, by human effort, by human endeavour can be attained, that having not reached, will be not stilling of effort.**
+**whatever by human strength, by human effort, by human endeavour can be attained, that having not reached, there will be no stilling of effort.**
 
 dukkhaṃ bhikkhave kusīto viharati
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
-| dukkhaṃ | noun | nt.acc.sg | discomfort, suffering, pain, unease unsatisfaction, problem, trouble |
+| dukkhaṃ | noun | nt.acc.sg | discomfort, suffering, pain, unease, unsatisfaction, problem, trouble |
 | bhikkhave | noun | masc.voc.pl | o monks! |
 | kusīto | adj | masc.nom.sg | lazy, slack, inactive, apathetic |
 | viharati | verb | pr.3.sg | lives; abides; dwells |
@@ -109,7 +109,7 @@ vokiṇṇo pāpakehi akusalehi dhammehi
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
-| vokiṇṇo | pp | masc.nom.sg | covered with, drenched (with); mixed up full of, soiled |
+| vokiṇṇo | pp | masc.nom.sg | covered with, drenched (with); mixed up, full of, soiled |
 | pāpakehi | adj | masc.ins.pl | by bad, wicked, worthless |
 | akusalehi | adj | masc.ins.pl | by unbeneficial, useless, unskilful |
 | dhammehi | noun | masc.ins.pl | by states of mind |
@@ -131,12 +131,12 @@ mahantañ-ca sadatthaṃ parihāpeti
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
-| āraddhavīriyo | adj | masc.nom.sg | with energy aroused, applying energy making an effort |
-| ca | | ind | but |
+| āraddhavīriyo | adj | masc.nom.sg | with energy aroused, applying energy, making an effort |
+| ca | ind | | but |
 | kho | ind | | indeed |
 | bhikkhave | noun | masc.voc.pl | o monks! |
 | sukhaṃ | ind | | easily, comfortably, without difficulty |
-| viharati | verb | pr.3.sg | lives; abides; dwells; |
+| viharati | verb | pr.3.sg | lives; abides; dwells |
 
 **but one with energy aroused dwells comfortably**
 
@@ -236,14 +236,14 @@ anadhigatassa adhigamāya
 | anadhigatassa | pp | masc.gen.sg | of not attained, what has not been attained |
 | adhigamāya | noun | masc.dat.sg | for arrival (at), attainment (of), reaching (of) |
 
-**for the achievement of unachieved**
+**for the achievement of the unachieved**
 
 asacchikatassa sacchikiriyāya
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
 | asacchikatassa | adj | masc.gen.sg | of not experienced for oneself |
-| sacchikiriyāya | noun | masc.dat.sg | for personal experience, personal realization |
+| sacchikiriyāya | noun | fem.dat.sg | for personal experience, personal realization |
 
 **for the personal realization of not experienced**
 
@@ -253,14 +253,14 @@ evaṃ no ayaṃ amhākaṃ pabbajjā avaṅkatā avaññā bhavissati saphalā 
 | --- | --- | --- | --- |
 | evaṃ | ind | | so in this way; in such a way; like this |
 | no | ind | | then, now, indeed |
-| ayaṃ | pron | masc.nom.sg | this |
-| amhākaṃ | pron | 1.gen.sg | our |
-| pabbajjā | noun | fem.nom.sg | ordination, renunciation, becoming a monastic, going forth' |
+| ayaṃ | pron | fem.nom.sg | this |
+| amhākaṃ | pron | 1.gen.pl | our |
+| pabbajjā | noun | fem.nom.sg | ordination, renunciation, becoming a monastic, going forth |
 | avaṅkatā | adj | fem.nom.sg | not crooked, non-dishonest |
 | avañjhā | adj | fem.nom.sg | not barren, not sterile |
 | bhavissati | verb | fut.3.sg | will be |
 | saphalā | adj | fem.nom.sg | fruitful, productive, efficacious |
-| saudrayā | adj | fem.nom.sg | advantageous, profitable, lit. with result with coming forth |
+| saudrayā | adj | fem.nom.sg | advantageous, profitable, lit. with result, with coming forth |
 
 **indeed in such a way our renunciation will be not-dishonest, not barren, (it will be) fruitful and profitable.**
 
@@ -273,20 +273,20 @@ yesaṃ mayaṃ paribhuñjāma cīvara-piṇḍapāta-senāsana-gilānappaccaya-
 | paribhuñjāma | verb | pr.1.pl | we eat; use; enjoy |
 | cīvara- | noun | | robe of a Buddhist monk |
 | piṇḍapāta- | noun | | alms food, alms round, lit. lump dropping |
-| senāsana- | noun | | housing, living place, lodging lit. bed and chair |
+| senāsana- | noun | | housing, living place, lodging, lit. bed and chair |
 | gilāna- | adj | | sick; unwell |
 | paccaya- | noun | | support, requisite |
 | bhesajja- | noun | | medicament, medicine |
 | parikkhāraṃ | noun | nt.acc.sg | requisite; accessory; equipment; utensil |
-| tesaṃ | pron | masc.gen.pl | of theṃ |
+| tesaṃ | pron | masc.gen.pl | of them |
 | te | pron | masc.nom.pl | those |
 | kārā | noun | masc.nom.pl | actions, deeds, services |
-| amhesu | pron | masc.loc.sg | in us |
+| amhesu | pron | 1.loc.pl | in us |
 | mahapphalā | adj | masc.nom.pl | rich in result, great result |
 | bhavissanti | verb | fut.3.pl | will be |
 | mahānisaṃsā | adj | masc.nom.pl | rich in profit; merit; good result |
 
-**of those, whose robes, alms-food, lodging, supports for the sick and medicinal requisites we use, those actions to us will bring them grate result and grate merit**
+**of those, whose robes, alms-food, lodging, supports for the sick and medicinal requisites we use, those actions to us will bring them great result and great merit**
 
 evaṃ hi vo bhikkhave sikkhitabbaṃ. attatthaṃ vā hi bhikkhave sampassamānena alam-eva appamādena sampādetuṃ
 
@@ -295,22 +295,22 @@ evaṃ hi vo bhikkhave sikkhitabbaṃ. attatthaṃ vā hi bhikkhave sampassamān
 | evaṃ | ind | | thus, this, like this, just as, such |
 | hi | ind | | indeed, certainly, truly, definitely |
 | vo | pron | 2.ins.pl | by you all |
-| bhikkhave | noun | voc.pl | o monks! |
-| sikkhitabbaṃ | ptp | nt.nom.sg | should be learned, should be practised should be trained |
+| bhikkhave | noun | masc.voc.pl | o monks! |
+| sikkhitabbaṃ | ptp | nt.nom.sg | should be learned, should be practised, should be trained |
 
 **like this indeed, o monks, should be practised by you all.**
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
-| attatthaṃ | noun | masc.acc.sg | one's own welfare, personal benefit personal profit |
+| attatthaṃ | noun | masc.acc.sg | one's own welfare, personal benefit, personal profit |
 | vā | ind | | or |
 | hi | ind | | indeed, certainly, truly, definitely |
-| bhikkhave | noun | voc.pl | o monks! |
+| bhikkhave | noun | masc.voc.pl | o monks! |
 | sampassamānena | prp | masc.ins.sg | with seeing, considering |
 | alam- | ind | | enough |
 | eva | ind | | only, just, so, even |
-| appamādena | noun | masc.ins.sg | with carefulness, caution, vigilance diligence, conscientiousness, heedfulness |
-| sampādetuṃ | verb | inf | to presse on, cause to accomplish, strive to achieve, trie to accomplish one's purpose |
+| appamādena | noun | masc.ins.sg | with carefulness, caution, vigilance, diligence, conscientiousness, heedfulness |
+| sampādetuṃ | verb | inf | to press on, cause to accomplish, strive to achieve, try to accomplish one's purpose |
 
 **indeed or considering personal benefit, it is just enough to strive with heedfulness.**
 
@@ -326,7 +326,7 @@ ubhaya'tthaṃ vā hi bhikkhave sampassamānena alam-eva appamādena sampādetun
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
-| ubhaya- | pron | | both, referring to two things |
+| ubhaya- | adj | | both, referring to two things |
 | atthaṃ | noun | masc.acc.sg | benefit, profit, good, welfare, goal |
 
 **indeed or considering benefit of both, it is just enough to strive with heedfulness.**

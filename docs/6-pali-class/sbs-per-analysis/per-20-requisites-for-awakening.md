@@ -21,7 +21,7 @@ bhikkhave, ye te mayā dhammā abhiññā desitā, te vo sādhukaṃ uggahetvā 
 | uggahetvā | verb | abs | having learned, having grasped |
 | āsevitabbā | ptp | masc.nom.pl | should be practiced, should be pursued |
 | bhāvetabbā | ptp | masc.nom.pl | should be cultivated, should be developed |
-| bahulīkātabbā, | ptp | masc.nom.pl | should be practiced often, should be developed |
+| bahulīkātabbā | ptp | masc.nom.pl | should be practiced often, should be developed |
 
 **O monks, there are those Teachings, that were explained by me, after understanding experientially. Having thoroughly learned them, you should practice them, you should cultivate them and you should develop them.**
 
@@ -29,7 +29,7 @@ yatha'y-idaṃ brahmacariyaṃ addhaniyaṃ assa ciraṭṭhitikaṃ, tadassa ba
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
-| yathayidaṃ | pron | nt.nom.sg | such as this |
+| yathayidaṃ | sandhi | | such as this |
 | brahmacariyaṃ | noun | nt.nom.sg | spiritual path, holy life |
 | addhaniyaṃ | adj | nt.nom.sg | lasting a long period, lasting, enduring |
 | assa | verb | opt.3.sg | it may be, it could be, it should be |
@@ -45,7 +45,7 @@ yatha'y-idaṃ brahmacariyaṃ addhaniyaṃ assa ciraṭṭhitikaṃ, tadassa ba
 | sukhāya | noun | nt.dat.sg | for ease, comfort, happiness, pleasure |
 | devamanussānaṃ | noun | masc.gen.pl | of gods and humans |
 
-**Such as this holy life may be enduring and long lasting, that would be for the benefit of mass of people, for the happiness of many people, out of compassion for the world, for the good, for the benefit, for the happiness of gods and humans.**
+**Such as this holy life may be enduring and long lasting, that would be for the benefit of the mass of people, for the happiness of many people, out of compassion for the world, for the good, for the benefit, for the happiness of gods and humans.**
 
 katame ca te, bhikkhave, dhammā mayā abhiññā desitā,
 
@@ -57,9 +57,9 @@ seyyath'īdaṃ — cattāro satipaṭṭhānā cattāro sammappadhānā cattār
 | --- | --- | --- | --- |
 | seyyathīdaṃ | ind | | i.e., as follows, lit. (like) that like this |
 | cattāro | adj | masc.nom.pl | four |
-| satipaṭṭhānā | noun | masc.nom.pl | establishing mindfulness, setting up attention foundations of mindfulness |
+| satipaṭṭhānā | noun | masc.nom.pl | establishing mindfulness, setting up attention, foundations of mindfulness |
 | cattāro | adj | masc.nom.pl | four |
-| sammappadhānā | noun | nt.nom.pl | correct applications of effort |
+| sammappadhānā | noun | masc.nom.pl | correct applications of effort |
 | cattāro | adj | masc.nom.pl | four |
 | iddhipādā | noun | masc.nom.pl | bases for psychic power, lit. bases for success |
 | pañc'indriyāni | noun | nt.nom.pl | five faculties |
@@ -68,9 +68,9 @@ seyyath'īdaṃ — cattāro satipaṭṭhānā cattāro sammappadhānā cattār
 | satta | adj | x.nom.pl | seven (7) |
 | bojjh'aṅgā | noun | masc.nom.pl | elements of awakening, factors of enlightenment |
 | ariyo | adj | masc.nom.sg | noble, distinguished |
-| aṭṭh'aṅgiko | adj | masc.nom.sg | with eight parts; eight-limbed, eight-fold having eight constituents |
+| aṭṭh'aṅgiko | adj | masc.nom.sg | with eight parts; eight-limbed, eight-fold, having eight constituents |
 | maggo | noun | masc.nom.sg | road, path, way |
 
-**They are as follows: four foundations of mindfulness, four correct applications of effort, four basis for psychic power, five faculties, five powers, seven factors of enlightenment and noble eight-fold path.**
+**They are as follows: four foundations of mindfulness, four correct applications of effort, four bases for psychic power, five faculties, five powers, seven factors of enlightenment and noble eight-fold path.**
 
 [← previous chant](per-19-anupubba-sikkha.md) | [index](../sbs-per-analysis.md) | [Feedback](https://docs.google.com/forms/d/1Z8Jjt0-E0HNX7ygABIzAcrChG23M3IOyoZGQ-EDRzXY/viewform?entry.957833742=Analysis%20of%20SBS%20P%C4%81%E1%B8%B7i-English%20Recitations&entry.438735500=per-20-requisites-for-awakening.md) | [next chant →](per-21-the-seven-factors-of-awakening.md)

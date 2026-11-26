@@ -9,7 +9,7 @@ kāle dadanti sappaññā, vadaññū vītamaccharā. kālena dinnaṃ ariyesu, 
 | --- | --- | --- | --- |
 | kāle | ind | | at the right time, at the proper time |
 | dadanti | verb | pr.3.pl | they give, offer, donate |
-| sapaññā | adj | masc.nom.pl | wise, intelligent, lit. with wisdom |
+| sappaññā | adj | masc.nom.pl | wise, intelligent, lit. with wisdom |
 | vadaññū | adj | masc.nom.pl | generous, giving, liberal |
 | vīta-maccharā | adj | masc.nom.pl | selfless, not selfish |
 | kālena | ind | adv | timely, at the right moment, at a suitable time, at the proper time |
@@ -54,8 +54,8 @@ tasmā dade appaṭivāna-citto, yattha dinnaṃ mahapphalaṃ. puññāni paral
 | appaṭivāna- | adj | | with confidence, without regret, lit. not shrinking back |
 | citto | adj | masc.nom.sg | with mind |
 | yattha | ind | | wherever, where |
-| dinnaṃ | pp | masc.acc.sg | given, offered |
-| mahapphalaṃ | adj | masc.acc.sg | of great fruit, yielding good results |
+| dinnaṃ | pp | nt.nom.sg | given, offered |
+| mahapphalaṃ | adj | nt.nom.sg | of great fruit, yielding good results |
 | puññāni | noun | nt.nom.pl | merits, good deeds, lit. (mental) purity |
 | para-lokasmiṃ | noun | masc.loc.sg | in other world, next world, afterlife |
 | patiṭṭhā | noun | fem.nom.pl | supports, foundations, helps |

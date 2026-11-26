@@ -18,7 +18,7 @@ avijjā-paccayā saṅkhārā; saṅkhāra-paccayā viññāṇaṃ; viññāṇ
 | viññāṇapaccayā | noun | masc.abl.sg | from consciousness as condition |
 | nāmarūpaṃ | noun | nt.nom.sg | name and form, mind and body |
 | nāmarūpapaccayā | noun | masc.abl.sg | from mind and body as condition |
-| saḷāyatanaṃ | noun | nt.nom.sg | six (internal) fields, six (internal sense) bases six sense organs |
+| saḷāyatanaṃ | noun | nt.nom.sg | six (internal) fields, six (internal sense) bases, six sense organs |
 | saḷāyatanapaccayā | noun | masc.abl.sg | from six (internal) fields as condition |
 | phasso | noun | masc.nom.sg | contact, touch |
 | phassapaccayā | noun | masc.abl.sg | from contact as condition |
@@ -31,10 +31,10 @@ vedanā-paccayā taṇhā; taṇhā-paccayā upādānaṃ; upādāna-paccayā bh
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
 | vedanāpaccayā | noun | masc.abl.sg | from felt experience as condition |
-| taṇhā | noun | fem.nom.sg | craving, desire; lit: thirst |
+| taṇhā | noun | fem.nom.sg | craving, desire, lit. thirst |
 | taṇhāpaccayā | noun | masc.abl.sg | from craving as condition |
 | upādānaṃ | noun | nt.nom.sg | grasping, clinging |
-| upādānapaccayā | | | from grasping as condition |
+| upādānapaccayā | noun | masc.abl.sg | from grasping as condition |
 | bhavo | noun | masc.nom.sg | becoming, being, existence |
 | bhavapaccayā | noun | masc.abl.sg | from becoming as condition |
 | jāti | noun | fem.nom.sg | birth |
@@ -46,7 +46,7 @@ vedanā-paccayā taṇhā; taṇhā-paccayā upādānaṃ; upādāna-paccayā bh
 | upāyāsā | noun | masc.nom.pl | afflictions, agitations, troubles |
 | sambhavanti | verb | pr.3.pl | are produced, come together, arise together |
 
-**From felt experience as condition craving arises, from craving as condition clinging arises, from clinging as condition becoming arise, from becoming as condition birth arise, from birth as condition – aging and death, sorrows, laments, pains, stress and troubles arise.**
+**From felt experience as condition craving arises, from craving as condition clinging arises, from clinging as condition becoming arises, from becoming as condition birth arises, from birth as condition – aging and death, sorrows, laments, pains, stress and troubles arise.**
 
 evametassa kevalassa dukkhakkhandhassa samudayo hoti.
 
@@ -75,7 +75,7 @@ dukkhe aññāṇaṃ, dukkhasamudaye aññāṇaṃ, dukkhanirodhe aññāṇa�
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
-| dukkhe | noun | nt.loc.sg | in discomfort, suffering, pain, unease something unsatisfactory, problem, trouble |
+| dukkhe | noun | nt.loc.sg | in discomfort, suffering, pain, unease, something unsatisfactory, problem, trouble |
 | aññāṇaṃ | noun | nt.nom.sg | ignorance (of), lack of understanding (of), not knowing (about) |
 | dukkhasamudaye | noun | masc.loc.sg | in origin of suffering, source of unsatisfactory |
 | aññāṇaṃ | noun | nt.nom.sg | ignorance (of), lack of understanding (of), not knowing (about) |
@@ -119,7 +119,7 @@ puññ'ābhisaṅkhāro, apuññ'ābhisaṅkhāro, āneñj'ābhisaṅkhāro; kā
 
 tattha katamo puññābhisaṅkhāro?
 
-**what is wholesome practice' in that regard?**
+**what is wholesome formation' in that regard?**
 
 kusalā cetanā kāmāvacarā, rūpāvacarā; dānamayā, sīlamayā, bhāvanāmayā.
 
@@ -128,7 +128,7 @@ kusalā cetanā kāmāvacarā, rūpāvacarā; dānamayā, sīlamayā, bhāvanām
 | kusalā | adj | fem.nom.pl | beneficial, skillful, good, wholesome |
 | cetanā | noun | fem.nom.pl | intentions, will |
 | kāmāvacarā | adj | fem.nom.pl | belonging to the sphere of sensual experience |
-| rūpāvacarā; | adj | fem.nom.pl | belonging to the world of (subtle material) form. |
+| rūpāvacarā; | adj | fem.nom.pl | belonging to the world of (subtle material) form |
 | dānamayā | adj | fem.nom.pl | made by giving, produced by charity |
 | sīlamayā | adj | fem.nom.pl | made by morality, produced by behaviour |
 | bhāvanāmayā | adj | fem.nom.pl | made by cultivation, produced by meditation |
@@ -137,23 +137,23 @@ kusalā cetanā kāmāvacarā, rūpāvacarā; dānamayā, sīlamayā, bhāvanām
 
 ayaṃ vuccati puññābhisaṅkhāro.
 
-**this is called wholesome practice'.**
+**this is called wholesome formation'.**
 
 tattha katamo apuññābhisaṅkhāro?
 
-**what is unwholesome practice' in that regard?**
+**what is unwholesome formation' in that regard?**
 
 akusalā cetanā kāmāvacarā.
 
-**unskillful intentions belonging to the sphere of sensual experience**
+**unskillful intentions belonging to the sphere of sensual experience.**
 
 ayaṃ vuccati apuññābhisaṅkhāro.
 
-**this is called unwholesome practice'.**
+**this is called unwholesome formation'.**
 
 tattha katamo āneñjābhisaṅkhāro?
 
-**what is practice of imperturbability' in that regard?**
+**what is imperturbable formation' in that regard?**
 
 kusalā cetanā arūpāvacarā.
 
@@ -161,11 +161,11 @@ kusalā cetanā arūpāvacarā.
 | --- | --- | --- | --- |
 | arūpāvacarā | adj | fem.nom.pl | belonging to the sphere of the formless |
 
-**skillful intentions belonging to the sphere of the sphere of the formless.**
+**skillful intentions belonging to the sphere of the formless.**
 
 ayaṃ vuccati āneñjābhisaṅkhāro.
 
-**this is called practice of imperturbability'.**
+**this is called imperturbable formation'.**
 
 tattha katamo kāyasaṅkhāro?
 
@@ -192,11 +192,11 @@ cakkhuviññāṇaṃ, sotaviññāṇaṃ, ghānaviññāṇaṃ, jivhāviññ�
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
 | cakkhuviññāṇaṃ, | noun | nt.nom.sg | eye consciousness, visual awareness, seeing |
-| sotaviññāṇaṃ | noun | nt.nom.sg | ear consciousness, auditory awareness hearing |
-| ghānaviññāṇaṃ, | noun | nt.nom.sg | nose consciousness, olfactory awareness smelling |
-| jivhāviññāṇaṃ, | noun | nt.nom.sg | tongue consciousness, gustatory awareness tasting |
+| sotaviññāṇaṃ | noun | nt.nom.sg | ear consciousness, auditory awareness, hearing |
+| ghānaviññāṇaṃ, | noun | nt.nom.sg | nose consciousness, olfactory awareness, smelling |
+| jivhāviññāṇaṃ, | noun | nt.nom.sg | tongue consciousness, gustatory awareness, tasting |
 | kāyaviññāṇaṃ | noun | nt.nom.sg | body consciousness, tactile awareness, touching |
-| manoviññāṇaṃ. | noun | nt.nom.sg | mind consciousness, mental awareness thinking |
+| manoviññāṇaṃ. | noun | nt.nom.sg | mind consciousness, mental awareness, thinking |
 
 **eye-consciousness, ear-consciousness, nose-consciousness, tongue-consciousness, body-consciousness, mind-consciousness.**
 
@@ -231,7 +231,7 @@ vedanā saññā cetanā phasso manasikāro
 | saññā | noun | fem.nom.sg | perception; conception; recognition |
 | cetanā | noun | fem.nom.sg | intention; will |
 | phasso | noun | masc.nom.sg | touch; contact; sense impingement |
-| manasikāro | noun | masc.nom.sg | attention; mental application; |
+| manasikāro | noun | masc.nom.sg | attention; mental application |
 
 **the feeling, perceptions, intention, contact and attention.**
 
@@ -248,11 +248,11 @@ cattāro mahābhūtā, catunnañ'ca mahābhūtānaṃ upādāya rūpaṃ.
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
 | cattāro | adj | masc.nom.pl | four (4) |
-| mahābhūtā | noun | masc.nom.pl | primary elements, earth water fire wind, lit great element |
+| mahābhūtā | noun | masc.nom.pl | primary elements, earth water fire wind, lit. great element |
 | catunnañ'ca | adj | masc.gen.pl | of four (4) |
-| mahābhūtānaṃ | noun | masc.gen.pl | of primary elements, earth water fire wind lit. great element |
-| upādāya | verb | ger | derived (from), dependent (on) lit. grasping (onto) |
-| rūpaṃ | noun | nt.acc.sg | body, physical body, bodily form |
+| mahābhūtānaṃ | noun | masc.gen.pl | of primary elements, earth water fire wind, lit. great element |
+| upādāya | verb | ger | derived (from), dependent (on), lit. grasping (onto) |
+| rūpaṃ | noun | nt.nom.sg | body, physical body, bodily form |
 
 **the four great elements and the body dependent on the four great elements.**
 
@@ -312,14 +312,14 @@ ayaṃ vuccati saḷāyatana-paccayā phasso.
 
 tattha katamā phassa-paccayā vedanā?
 
-**what is 'feeling',with contact as a condition, in that regard?**
+**what is 'feeling', with contact as a condition, in that regard?**
 
 cakkhusamphassajā vedanā, sotasamphassajā vedanā, ghānasamphassajā vedanā, jivhāsamphassajā vedanā, kāyasamphassajā vedanā, manosamphassajā vedanā.
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
 | cakkhu-samphassa-jā | adj | fem.nom.sg | caused by eye contact, produced by visual impression |
-| sotasamphassajā | adj | fem.nom.sg | caused by contact with the ear, produced by from auditory impression |
+| sotasamphassajā | adj | fem.nom.sg | caused by contact with the ear, produced by auditory impression |
 | ghānasamphassajā | adj | fem.nom.sg | caused by contact with the nose, produced by olfactory impression |
 | jivhāsamphassajā | adj | fem.nom.sg | produced by contact with the tongue, born from taste impression |
 | kāyasamphassajā | adj | fem.nom.sg | caused by physical contact, produced by somatic impression |
@@ -354,7 +354,7 @@ ayaṃ vuccati vedanā-paccayā taṇhā.
 
 tattha katamaṃ taṇhā-paccayā upādānaṃ?
 
-**what is 'clinging', with craving as a condition?**
+**what is 'clinging', with craving as a condition, in that regard?**
 
 kāmupādānaṃ, diṭṭhupādānaṃ, sīlabbatupādānaṃ, attavādupādānaṃ.
 
@@ -363,9 +363,9 @@ kāmupādānaṃ, diṭṭhupādānaṃ, sīlabbatupādānaṃ, attavādupādān
 | kāmupādānaṃ | noun | nt.nom.sg | grasping sensual pleasures, clinging to objects of sensual delight |
 | diṭṭhupādānaṃ | noun | nt.nom.sg | grasping views, clinging to beliefs |
 | sīlabbatupādānaṃ | noun | nt.nom.sg | grasping precepts and practices, clinging to ethics and observances, addiction to rites and rituals |
-| attavādupādānaṃ | noun | nt.nom.sg | grasping a theory of self, clinging to a self- concept, attachment to a soul theory |
+| attavādupādānaṃ | noun | nt.nom.sg | grasping a theory of self, clinging to a self-concept, attachment to a soul theory |
 
-**clinging to objects of sensual delight, clinging to views, clinging to rites and rituals, clinging to a self-concept**
+**clinging to objects of sensual delight, clinging to views, clinging to rites and rituals, clinging to a self-concept.**
 
 idaṃ vuccati taṇhā-paccayā upādānaṃ.
 
@@ -405,7 +405,7 @@ puññābhisaṅkhāro, apuññābhisaṅkhāro, āneñjābhisaṅkhāro.
 | āneñja- | adj | | immovable, imperturbable |
 | abhisaṅkhāro; | noun | masc.nom.sg | construction, fabrication, formation |
 
-**wholesome formation, unwholesome formation, imperturbable formation**
+**wholesome formation, unwholesome formation, imperturbable formation.**
 
 ayaṃ vuccati kammabhavo.
 
@@ -434,7 +434,7 @@ nevasaññānāsaññābhavo; ekavokārabhavo, catuvokārabhavo, pañcavokārabh
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
-| kāmabhavo | noun | masc.nom.sg | becoming in the realm of sense desire sensual sphere becoming |
+| kāmabhavo | noun | masc.nom.sg | becoming in the realm of sense desire, sensual sphere becoming |
 | rūpabhavo | noun | masc.nom.sg | becoming in the realm of (subtle material) form, (subtle material) form sphere becoming |
 | arūpabhavo | noun | masc.nom.sg | becoming in the immaterial realm, formless sphere becoming |
 | saññā- | noun | | perception, conception, recognition |
@@ -453,7 +453,7 @@ nevasaññānāsaññābhavo; ekavokārabhavo, catuvokārabhavo, pañcavokārabh
 | vokāra- | noun | | detail, constituent, factor, component |
 | bhavo | noun | masc.nom.sg | becoming, being, existence |
 
-**existence in the realm of sense desire, existence in the realm of form, existence in the formless realm, becoming with perception, becoming with non-perseption, becoming with neither-perception-nor-non-perception; becoming with one-component, becoming with four-components, becoming with five-components.**
+**existence in the realm of sense desire, existence in the realm of form, existence in the formless realm, becoming with perception, becoming with non-perception, becoming with neither-perception-nor-non-perception; becoming with one-component, becoming with four-components, becoming with five-components.**
 
 ayaṃ vuccati upapattibhavo.
 
@@ -484,12 +484,12 @@ yā tesaṃ tesaṃ sattānaṃ tamhi tamhi sattanikāye jāti; sañjāti, okkan
 | satta-nikāye | noun | masc.loc.sg | in group of living beings |
 | jāti | noun | fem.nom.sg | birth, rebirth, conception |
 | sañjāti | noun | fem.nom.sg | birth, origin, arising |
-| okkanti | noun | fem.nom.sg | conception, coming down (into a womb) lit. descent |
+| okkanti | noun | fem.nom.sg | conception, coming down (into a womb), lit. descent |
 | abhinibbatti | noun | fem.nom.sg | birth, becoming, production |
 | khandhānaṃ | noun | masc.gen.pl | of aggregates, combinations, conglomerations |
 | pātubhāvo | noun | masc.nom.sg | appearance (of), manifestation (of) |
-| āyatanānaṃ | noun | masc.gen.pl | of sense organs, sense fields |
-| paṭilābho | noun | masc.nom.sg | personal acquisition (of), obtaining (of) gaining (of) |
+| āyatanānaṃ | noun | nt.gen.pl | of sense organs, sense fields |
+| paṭilābho | noun | masc.nom.sg | personal acquisition (of), obtaining (of), gaining (of) |
 
 **whatever birth, arising, conception, production, appearance of the aggregates, obtaining of the sense fields for various beings among the various classes of beings.**
 
@@ -514,16 +514,16 @@ yā tesaṃ tesaṃ sattānaṃ tamhi tamhi sattanikāye jarā jīraṇatā kha�
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
 | jarā | noun | fem.nom.sg | decay; old age, aging |
-| jīraṇatā | noun | fem.nom.sg | (state of) old age, decrepitude, deterioriation |
+| jīraṇatā | noun | fem.nom.sg | (state of) old age, decrepitude, deterioration |
 | khaṇḍiccaṃ | noun | nt.nom.sg | breaking apart, broken teeth |
 | pāliccaṃ | noun | nt.nom.sg | hoariness, gray hair |
 | valittacatā | noun | fem.nom.sg | (state of) wrinkled skin, wrinkles, wrinkliness |
-| āyuno | noun | masc.gen.sg | of life force, life energy |
+| āyuno | noun | nt.gen.sg | of life force, life energy |
 | saṃhāni | noun | fem.nom.sg | shrinking, decrease, dwindling away |
-| indriyānaṃ | noun | masc.gen.pl | of faculties; senses |
+| indriyānaṃ | noun | nt.gen.pl | of faculties; senses |
 | paripāko; | noun | masc.nom.sg | decay, deterioration, lit. over-ripeness |
 
-**Whatever aging, decrepitude, breaking apart, hoariness, wrinkliness, dwindling away of life-force, deterioration of faculties for various beings among the various classes of beings.**
+**Whatever aging, decrepitude, breaking apart, hoariness, wrinkliness, dwindling away of life-force, deterioration of faculties for various beings among the various classes of beings. This is called aging.**
 
 tattha katamaṃ maraṇaṃ?
 
@@ -544,11 +544,11 @@ yā tesaṃ tesaṃ sattānaṃ tamhā tamhā sattanikāyā cuti cavanatā bhedo
 | khandhānaṃ | noun | masc.gen.pl | of aggregates, combinations, conglomerations |
 | bhedo | noun | masc.nom.sg | breaking-up (of), breaking apart |
 | kaḷevarassa | noun | masc.gen.sg | of dead body, corpse |
-| nikkhepo | noun | masc.nom.sg | discarding (of), dropping (of), putting down throwing away (of) |
+| nikkhepo | noun | masc.nom.sg | discarding (of), dropping (of), putting down, throwing away (of) |
 | jīvitindriyassa- | noun | nt.gen.sg | of life faculty, life force, power of life |
-| upacchedo | noun | masc.nom.sg | severing (of), cutting off, breaking off complete stopping (of) |
+| upacchedo | noun | masc.nom.sg | severing (of), cutting off, breaking off, complete stopping (of) |
 
-**Whatever falling away, passing away, breaking apart, disappearance, dying, death, completion of time, breaking of the aggregates, discarding of the body, complete stopping of the power of life of for various beings from the various classes of beings.**
+**Whatever falling away, passing away, breaking apart, disappearance, dying, death, completion of time, breaking of the aggregates, discarding of the body, complete stopping of the power of life for various beings from the various classes of beings. This is called death.**
 
 iti ayañ'ca jarā, idañ'ca maraṇaṃ.
 
@@ -567,34 +567,34 @@ tattha katamo soko?
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
 | ñāti- | noun | | family, relative, kinsman |
-| byasanena | noun | masc.ins.sg | by misfortune, disaster, calamity, loss |
+| byasanena | noun | nt.ins.sg | by misfortune, disaster, calamity, loss |
 | vā | ind | | or |
-| phuṭṭhassa | pp | masc.gen.sg | of afflicted (with), suffering (from), lit touched (by) |
+| phuṭṭhassa | pp | masc.gen.sg | of afflicted (with), suffering (from), lit. touched (by) |
 | bhoga- | noun | | wealth, possessions, property, riches |
-| byasanena | noun | masc.ins.sg | by misfortune, disaster, calamity, loss |
+| byasanena | noun | nt.ins.sg | by misfortune, disaster, calamity, loss |
 | roga- | noun | | disease, illness |
-| byasanena | noun | masc.ins.sg | by misfortune, disaster, calamity, loss |
+| byasanena | noun | nt.ins.sg | by misfortune, disaster, calamity, loss |
 | sīla- | noun | | behaviour, conduct, integrity |
-| byasanena | noun | masc.ins.sg | by misfortune, disaster, calamity, loss |
+| byasanena | noun | nt.ins.sg | by misfortune, disaster, calamity, loss |
 | diṭṭhi- | noun | | view, belief, opinion, concept, theory, opinion, attitude |
-| byasanena | noun | masc.ins.sg | by misfortune, disaster, calamity, loss |
+| byasanena | noun | nt.ins.sg | by misfortune, disaster, calamity, loss |
 | aññataraññatarena | adj | masc.ins.sg | by one or other; all kinds |
-| byasanena | noun | masc.ins.sg | by misfortune, disaster, calamity, loss |
+| byasanena | noun | nt.ins.sg | by misfortune, disaster, calamity, loss |
 | samannāgatassa, | adj | masc.gen.sg | of possessing, endowed (with), having lit. going together (with) |
 | aññataraññatarena | adj | masc.ins.sg | by one or other; all kinds |
-| dukkhadhammena | noun | nt.ins.sg | by misfortune, painful experience state of suffering |
-| phuṭṭhassa | pp | masc.gen.sg | of afflicted (with), suffering (from), lit touched (by) |
+| dukkhadhammena | noun | nt.ins.sg | by misfortune, painful experience, state of suffering |
+| phuṭṭhassa | pp | masc.gen.sg | of afflicted (with), suffering (from), lit. touched (by) |
 | soko | noun | masc.nom.sg | grief, sorrow, sadness |
 | socanā, | noun | fem.nom.sg | grief, sorrow, sadness |
-| socitattaṃ; | noun | nt.nom.sg | bereavement, state of grief, state of sorrow state of sadness, sorrowfulness |
+| socitattaṃ; | noun | nt.nom.sg | bereavement, state of grief, state of sorrow, state of sadness, sorrowfulness |
 | antosoko | noun | masc.nom.sg | internal grief, personal sadness, heartache |
-| antoparisoko | noun | masc.nom.sg | severe internal grief, severe personal sadness severe heartache |
+| antoparisoko | noun | masc.nom.sg | severe internal grief, severe personal sadness, severe heartache |
 | cetaso | noun | masc.gen.sg | of mind |
-| parijjhāyanā, | noun | masc.nom.sg | thorough burning |
+| parijjhāyanā, | noun | fem.nom.sg | thorough burning |
 | domanassaṃ | noun | nt.nom.sg | (mental) suffering, distress, dissatisfaction |
 | sokasallaṃ | noun | nt.nom.sg | the dart of sorrow |
 
-**grief, sadness, sorrowfulness, heartache, severe internal grief, the mind's thorough burning, displeasure, the dart of sorrow; of one affected by the loss of relatives, or loss of wealth, or misfortune of sickness, or loss of virtue, or misfortune on account of beliefs; of one who endowed with all kinds of calamity, of one affected by all kinds of painful experience.**
+**grief, sadness, sorrowfulness, heartache, severe internal grief, the mind's thorough burning, displeasure, the dart of sorrow; of one affected by the loss of relatives, or loss of wealth, or misfortune of sickness, or loss of virtue, or misfortune on account of beliefs; of one who is endowed with all kinds of calamity, of one affected by all kinds of painful experience.**
 
 ayaṃ vuccati soko.
 
@@ -612,16 +612,16 @@ tattha katamo paridevo?
 | paridevo | noun | masc.nom.sg | mourning, lament, wail, cry |
 | ādevanā | noun | fem.nom.sg | mourning, lamenting, wailing, crying |
 | paridevanā | noun | fem.nom.sg | mourning, lament, wail, cry |
-| ādevitattaṃ | noun | nt.nom.sg | (state of) mourning, lamenting, wailing crying, bewailing |
-| paridevitattaṃ; | noun | nt.nom.sg | state of mourning, lamentation, wailing crying etc |
+| ādevitattaṃ | noun | nt.nom.sg | (state of) mourning, lamenting, wailing, crying, bewailing |
+| paridevitattaṃ; | noun | nt.nom.sg | state of mourning, lamentation, wailing, crying etc |
 | vācā, | noun | fem.nom.sg | speech, words, statement |
 | palāpo, | noun | masc.nom.sg | chattering, gossip |
 | vippalāpo; | noun | masc.nom.sg | confused talk, wailing |
 | lālappo, | noun | masc.nom.sg | murmur |
-| lālappanā, | noun | fem.nom.sg | murmuring, |
-| lālappitattaṃ | noun | nt.nom.sg | murmuration. |
+| lālappanā, | noun | fem.nom.sg | murmuring |
+| lālappitattaṃ | noun | nt.nom.sg | murmuration |
 
-**lament, mourning, wailing, crying, bewailing, lamentation; (sorrowful) speech, chattering, confused talk, murmur, murmuring, murmuration; of one affected by the loss of relatives, or loss of wealth, or misfortune of sickness, or loss of virtue, or misfortune on account of beliefs; of one who endowed with all kinds of calamity, of one affected by all kinds of painful experience.**
+**lament, mourning, wailing, crying, bewailing, lamentation; (sorrowful) speech, chattering, confused talk, murmur, murmuring, murmuration; of one affected by the loss of relatives, or loss of wealth, or misfortune of sickness, or loss of virtue, or misfortune on account of beliefs; of one who is endowed with all kinds of calamity, of one affected by all kinds of painful experience.**
 
 ayaṃ vuccati paridevo.
 
@@ -635,15 +635,15 @@ yaṃ kāyikaṃ asātaṃ, kāyikaṃ dukkhaṃ; kāyasamphassajaṃ asātaṃ 
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
-| yaṃ | noun | nt.nom.sg | whatever, that which |
+| yaṃ | pron | nt.nom.sg | whatever, that which |
 | kāyikaṃ | adj | nt.nom.sg | bodily, physical, in relation to the body |
 | asātaṃ | noun | nt.nom.sg | pain, suffering, unpleasantness |
 | kāyikaṃ | adj | nt.nom.sg | bodily, physical, in relation to the body |
-| dukkhaṃ; | noun | nt.nom.sg | discomfort, suffering, pain, unease something unsatisfactory, problem, trouble |
+| dukkhaṃ; | noun | nt.nom.sg | discomfort, suffering, pain, unease, something unsatisfactory, problem, trouble |
 | kāyasamphassajaṃ | adj | nt.nom.sg | caused by physical contact, produced by somatic experience |
 | asātaṃ | adj | nt.nom.sg | disagreeable, unpleasant, unappealing |
 | dukkhaṃ | adj | nt.nom.sg | uncomfortable, painful, unpleasant |
-| vedayitaṃ; | noun | nt.nom.sg | feeling, experience, impression lit. sensed, felt |
+| vedayitaṃ; | noun | nt.nom.sg | feeling, experience, impression, lit. sensed, felt |
 | kāyasamphassajā | adj | fem.nom.sg | caused by physical contact, produced by somatic experience |
 | asātā | adj | fem.nom.sg | disagreeable, unpleasant, unappealing |
 | dukkhā | adj | fem.nom.sg | uncomfortable, painful, unpleasant |
@@ -663,11 +663,11 @@ yaṃ cetasikaṃ asātaṃ, cetasikaṃ dukkhaṃ; cetosamphassajaṃ asātaṃ
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
-| yaṃ | noun | nt.nom.sg | whatever, that which |
+| yaṃ | pron | nt.nom.sg | whatever, that which |
 | cetasikaṃ | adj | nt.nom.sg | mental, related to mind |
 | asātaṃ | noun | nt.nom.sg | pain, suffering, unpleasantness |
 | cetasikaṃ | adj | nt.nom.sg | mental, related to mind |
-| dukkhaṃ; | noun | nt.nom.sg | discomfort, suffering, pain, unease something unsatisfactory, problem, trouble |
+| dukkhaṃ; | noun | nt.nom.sg | discomfort, suffering, pain, unease, something unsatisfactory, problem, trouble |
 | cetosamphassajaṃ | adj | nt.nom.sg | caused by mental contact, produced by mental experience |
 | asātaṃ | adj | nt.nom.sg | disagreeable, unpleasant, unappealing |
 | dukkhaṃ | adj | nt.nom.sg | uncomfortable, painful, unpleasant |
@@ -696,7 +696,7 @@ tattha katamo upāyāso?
 | āyāsitattaṃ | noun | nt.nom.sg | (state of) affliction, adversity |
 | upāyāsitattaṃ | noun | nt.nom.sg | (state of) affliction, adversity |
 
-**trouble, agitation, state of affliction and state of adversity; for affected by the loss of relatives, or loss of wealth, or misfortune of sickness, or loss of virtue, or misfortune on account of beliefs; for endowed all kinds of calamity, for affected by all kinds of painful experience.**
+**trouble, agitation, state of affliction and state of adversity; for one affected by the loss of relatives, or loss of wealth, or misfortune of sickness, or loss of virtue, or misfortune on account of beliefs; for one endowed with all kinds of calamity, for one affected by all kinds of painful experience.**
 
 ayaṃ vuccati upāyāso.
 
@@ -712,7 +712,7 @@ evametassa kevalassa dukkhakkhandhassa saṅgati hoti, samāgamo hoti, samodhān
 | --- | --- | --- | --- |
 | saṅgati | noun | fem.nom.sg | union, coming together, meeting |
 | samāgamo | noun | masc.nom.sg | assembly, meeting, gathering |
-| samodhānaṃ | noun | nt.nom.sg | combining, fitting togethe lit. putting down together |
+| samodhānaṃ | noun | nt.nom.sg | combining, fitting together, lit. putting down together |
 | pātubhāvo | noun | masc.nom.sg | appearance (of), manifestation (of) |
 
 **such is the combination, composition, collocation, manifestation of this whole mass of suffering.**

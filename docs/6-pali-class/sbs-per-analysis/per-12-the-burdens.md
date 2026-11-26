@@ -16,7 +16,7 @@ bhār'ādānaṃ dukkhaṃ loke – bhāra-nikkhepanaṃ sukhaṃ
 | bhāra-hāro | noun | masc.nom.sg | load-bearer, carrier of the burden |
 | ca | ind | | and |
 | puggalo | noun | masc.nom.sg | person, individual |
-| bhār'ādānaṃ | noun | nt.nom.sg | picking up (of)the burden, taking up the weight |
+| bhār'ādānaṃ | noun | nt.nom.sg | picking up (of) the burden, taking up the weight |
 | dukkhaṃ | noun | nt.nom.sg | discomfort, suffering, pain, unease, problem, trouble |
 | loke | noun | masc.loc.sg | in the world |
 | bhāra- | noun | | burden, load, weight |
@@ -40,7 +40,7 @@ samūlaṃ taṇhaṃ abbuyha – nicchāto parinibbuto
 | taṇhaṃ | noun | fem.acc.sg | craving, thirst |
 | abbuyha | verb | ger | pulling up, pulling out, tearing up, uprooting |
 | nicchāto | adj | masc.nom.sg | satiated, satisfied, lit. not hungry |
-| parinibbuto | adj | masc.nom.sg | who is extinguished, who's fire is out |
+| parinibbuto | pp | masc.nom.sg | who is extinguished, whose fire is out |
 
 **A heavy burden cast away, not taking on another load, pulling up craving with the root, one is satisfied and extinguished.**
 

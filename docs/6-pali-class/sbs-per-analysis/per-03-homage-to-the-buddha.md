@@ -10,9 +10,9 @@ handa mayaṃ buddhābhitthutiṃ karomase
 | mayaṃ | pron | 1.nom.pl | we |
 | buddha- | noun | | the Buddha |
 | abhitthutiṃ | noun | fem.acc.sg | high praise |
-| karomase | verb | imp.refl.1.pl | we do, make, act, perform |
+| karomase | verb | imp.refl.1.pl | let us make; let us act; we must perform |
 
-**now we make high praise to the Buddha**
+**now let us make high praise to the Buddha**
 
 yo so tathāgato arahaṃ sammāsambuddho
 
@@ -66,13 +66,13 @@ sassamaṇa-brāhmaṇiṃ pajaṃ sadeva-manussaṃ sayaṃ abhiññā sacchika
 | --- | --- | --- | --- |
 | sassamaṇabrāhmaṇiṃ | adj | fem.acc.sg | with recluse(s) and priest(s) |
 | pajaṃ | noun | fem.acc.sg | people, population, generation, mankind |
-| sadevamanussaṃ | adj | masc.acc.sg | with kings and commoners, with gods and men |
+| sadevamanussaṃ | adj | fem.acc.sg | with kings and commoners, with gods and men |
 | sayaṃ | ind | adv | by oneself |
 | abhiññā | verb | ger | directly knowing, understanding experientially |
 | sacchikatvā | verb | abs | having personally experienced, having realized for oneself |
 | pavedesi | verb | aor.3.sg | taught, made known, proclaimed |
 
-**with it(s) population of recluses and priests, with kings and commoners, having realized it himself  higher understanding, proclaimed**
+**with it(s) population of recluses and priests, with kings and commoners, having realized it himself higher understanding, proclaimed**
 
 yo dhammaṃ desesi ādi-kalyāṇaṃ majjhe-kalyāṇaṃ pariyosāṇa-kalyāṇaṃ
 
@@ -91,11 +91,11 @@ sātthaṃ sabyañjaṇaṃ kevala-paripuṇṇaṃ parisuddhaṃ brahmacariya�
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
-| sātthaṃ | adj | masc.acc.sg | in meaning, in spirit; with meaning, meaningful |
-| sabyañjanaṃ | adj | masc.acc.sg | in letter; well phrased |
-| kevala- | adj | | whole, altogether, totally, completly |
-| paripuṇṇaṃ | pp | masc.acc.sg | completed, perfected, fulfilled, accomplished |
-| parisuddhaṃ | adj | masc.acc.sg | clean, pure, bright |
+| sātthaṃ | adj | nt.acc.sg | in meaning, in spirit; with meaning, meaningful |
+| sabyañjanaṃ | adj | nt.acc.sg | in letter; well phrased |
+| kevala- | adj | | whole, altogether, totally, completely |
+| paripuṇṇaṃ | pp | nt.acc.sg | completed, perfected, fulfilled, accomplished |
+| parisuddhaṃ | adj | nt.acc.sg | clean, pure, bright |
 | brahmacariyaṃ | noun | nt.acc.sg | spiritual path, holy life, celibacy |
 | pakāsesi | verb | aor.3.sg | made known, showed, illustrated, illuminated |
 
@@ -116,6 +116,6 @@ tam-ahaṃ bhagavantaṃ sirasā namāmi
 | sirasā | noun | masc.ins.sg | with the head |
 | namāmi | verb | pr.1.sg | I bend, bow down |
 
-**I highly worship the Blessed One, I bow down with my head  to the Blessed One.**
+**I highly worship the Blessed One, I bow down with my head to the Blessed One.**
 
 [← previous chant](per-02-preliminary-homage.md) | [index](../sbs-per-analysis.md) | [Feedback](https://docs.google.com/forms/d/1Z8Jjt0-E0HNX7ygABIzAcrChG23M3IOyoZGQ-EDRzXY/viewform?entry.957833742=Analysis%20of%20SBS%20P%C4%81%E1%B8%B7i-English%20Recitations&entry.438735500=per-03-homage-to-the-buddha.md) | [next chant →](per-04-homage-to-the-dhamma.md)

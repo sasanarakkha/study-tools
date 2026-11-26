@@ -25,7 +25,7 @@ buddha-ratanaṃ dhamma-ratanaṃ saṅgha-ratanaṃtiṇṇaṃ ratanānaṃ ā
 | ratanaṃ | noun | nt.nom.sg | jewel, gem, gemstone |
 | saṅgha- | noun | | the Community |
 | ratanaṃ | noun | nt.nom.sg | jewel, gem, gemstone |
-| tiṇṇaṃ | adj | masc.gen.pl | of three |
+| tiṇṇaṃ | adj | nt.gen.pl | of three |
 | ratanānaṃ | noun | nt.gen.pl | of jewels, gems, gemstone |
 | ānubhāvena | noun | masc.ins.sg | by splendor, majesty, magnificence, power |
 
@@ -44,7 +44,7 @@ catur'āsīti-sahassa-dhammakkhandh'ānubhāvena piṭakattay'ānubhavena jina-s
 | jina-sāvaka- | noun | | disciples of the Victor |
 | ānubhāvena | noun | masc.ins.sg | by splendour, majesty, magnificence, power |
 
-**by the power of eighty four thousands groups of Dhammas, by the power of three Piṭakas, ny the power of disciples of the Victor.**
+**by the power of eighty-four thousand groups of Dhammas, by the power of three Piṭakas, by the power of disciples of the Victor.**
 
 sabbe te rogā, sabbe te bhayā, sabbe te antarāyā, sabbe te upaddavā, sabbe te dunnimittā, sabbe te avamaṅgalā vinassantu
 
@@ -85,8 +85,8 @@ dukkha-roga-bhayā verā sokā sattu c'upaddavā anekā antarāyā pi vinassantu
 | --- | --- | --- | --- |
 | dukkha- | noun | | discomfort, suffering, pain, unease, something unsatisfactory, problem, trouble |
 | roga- | noun | | disease, illness |
-| bhayā- | noun | nt.nom.pl | fear, fright, terror, dismay |
-| verā | noun | masc.nom.pl | hatred, ill-will |
+| bhayā | noun | nt.nom.pl | fear, fright, terror, dismay |
+| verā | noun | nt.nom.pl | hatred, ill-will |
 | sokā | noun | masc.nom.pl | grief, sorrow, sadness |
 | sattu | noun | | enemy, enmity |
 | c'upaddavā | noun | masc.nom.pl | and accidents, misfortunes, calamities |
@@ -97,7 +97,7 @@ dukkha-roga-bhayā verā sokā sattu c'upaddavā anekā antarāyā pi vinassantu
 | ca | ind | | and |
 | tejasā | noun | masc.ins.sg | by radiance, glory, splendor, power |
 
-**By the power (of three jewels) may completely disappear various sufferings, diseases, fears, hatreds, sorrows, enmity, accidents and obstacles.**
+**By the power (of three jewels) may disappear various sufferings, diseases, fears, hatreds, sorrows, enmity, accidents and obstacles.**
 
 jaya-siddhi dhanaṃ lābhaṃ sotthi bhāgyaṃ sukhaṃ balaṃ siri āyu ca vaṇṇo ca bhogaṃ vuḍḍhī ca yasavā sata-vassā ca āyū ca jīva-siddhī bhavantu te
 
@@ -130,7 +130,6 @@ jaya-siddhi dhanaṃ lābhaṃ sotthi bhāgyaṃ sukhaṃ balaṃ siri āyu ca v
 | bhavantu | verb | imp.3.pl | may they be |
 | te | pron | 2.dat.sg | for you |
 
-**May be f or you: victory, success, wealth, gain, safety, luck, happiness, strength, 
-glory, long life, beauty, riches, growth, renown, a lifespan of 100 years, and accomplishment in life.**
+**May there be for you: victory, success, wealth, gain, safety, luck, happiness, strength, glory, long life, beauty, riches, growth, renown, a lifespan of 100 years, and accomplishment in life.**
 
 [← previous chant](per-44-bhojana-dananumodana.md) | [index](../sbs-per-analysis.md) | [Feedback](https://docs.google.com/forms/d/1Z8Jjt0-E0HNX7ygABIzAcrChG23M3IOyoZGQ-EDRzXY/viewform?entry.957833742=Analysis%20of%20SBS%20P%C4%81%E1%B8%B7i-English%20Recitations&entry.438735500=per-45-culla-mangala-cakka-vala.md) | [next chant →](per-46-aggappasada-sutta-gatha.md)

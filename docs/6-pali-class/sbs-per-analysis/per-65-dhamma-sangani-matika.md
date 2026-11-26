@@ -23,7 +23,7 @@ sukhāya vedanāya sampayuttā dhammā. dukkhāya vedanāya sampayuttā dhammā.
 | sampayuttā | adj | masc.nom.pl | associated with, connected |
 | dhammā | noun | masc.nom.pl | dhammas |
 | dukkhāya | adj | fem.ins.sg | with uncomfortable, painful, unpleasant |
-| adukkhamasukhāya | adj | fem.ins.sg | with neutral, neither unpleasant nor pleasant neither comfortable nor uncomfortable |
+| adukkhamasukhāya | adj | fem.ins.sg | with neutral, neither unpleasant nor pleasant, neither comfortable nor uncomfortable |
 
 **Dhammas associated with pleasant feeling, dhammas associated with unpleasant feeling, dhammas associated with neutral feeling.**
 
@@ -59,7 +59,7 @@ saṅkiliṭṭha-saṅkilesikā dhammā. asaṅkiliṭṭha-saṅkilesikā dham
 | asaṅkiliṭṭha- | adj | | not stained, not impure, not corrupt, not foul |
 | asaṅkilesikā | adj | masc.nom.pl | not baneful, not sinful, not subject to defilements |
 
-**dhammas defiled and subject to defilements, dhammas undefiled but subject to defilements, dhammas neither defiled and subject to defilements.**
+**dhammas defiled and subject to defilements, dhammas undefiled but subject to defilements, dhammas neither defiled nor subject to defilements.**
 
 savitakka-savicārā dhammā. avitakka-vicāra-mattā dhammā. avitakk'āvicārā dhammā.
 
@@ -69,10 +69,10 @@ savitakka-savicārā dhammā. avitakka-vicāra-mattā dhammā. avitakk'āvicār�
 | savicārā | adj | masc.nom.pl | with investigation, with consideration |
 | avitakka- | adj | | free from thinking, free from reflection |
 | vicāra- | noun | | investigation, planning, examination |
-| mattā | adj | masc.nom.pl | measured |
+| mattā | adj | masc.nom.pl | only, mere |
 | avicārā | adj | masc.nom.pl | free from planning, investigation, examination |
 
-**dhammas with thought and examination, dhammas free from thought but measured examination, dhammas free from thought and free from examination.**
+**dhammas with thought and examination, dhammas free from thought, with examination only, dhammas free from thought and free from examination.**
 
 pīti-sahagatā dhammā. sukha-sahagatā dhammā. upekkhā-sahagatā dhammā. dassanena pahātabbā dhammā. bhāvanāya pahātabbā dhammā. n'eva dassanena na bhāvanāya pahātabbā dhammā.
 
@@ -81,11 +81,11 @@ pīti-sahagatā dhammā. sukha-sahagatā dhammā. upekkhā-sahagatā dhammā. da
 | pīti-sahagatā | adj | masc.nom.pl | accompanied by joy |
 | sukha-sahagatā | adj | masc.nom.pl | accompanied by happiness |
 | upekkhā-sahagatā | adj | masc.nom.pl | accompanied by equanimity |
-| dassanena | noun | masc.ins.sg | by seeing |
+| dassanena | noun | nt.ins.sg | by seeing |
 | pahātabbā | ptp | masc.nom.pl | should be given up, should be abandoned |
 | bhāvanāya | noun | fem.ins.sg | by development, cultivation, meditation |
 
-**Dhammas accompanied by joy, dhammas accompanied by happiness. Dhammas accompanied by equanimity. Dhammas what should be abandoned by seeing. Dhammas what should be abandoned by development. Dhammas what should be abandoned by neither seeing nor development.**
+**Dhammas accompanied by joy, dhammas accompanied by happiness. Dhammas accompanied by equanimity. Dhammas that should be abandoned by seeing. Dhammas that should be abandoned by development. Dhammas that should be abandoned by neither seeing nor development.**
 
 dassanena pahātabba-hetukā dhammā. bhāvanāya pahātabba-hetukā dhammā. n'eva dassanena na bhāvanāya pahātabba-hetukā dhammā
 
@@ -123,7 +123,7 @@ parittā dhammā. mahaggatā dhammā. appamāṇā dhammā
 | mahaggatā | adj | masc.nom.pl | exalted, lofty, lit. become great |
 | appamāṇā | adj | masc.nom.pl | immeasurable, unlimited, limitless, boundless |
 
-**limited dhammas. exhalted dhammas. immeasurable dhammas**
+**limited dhammas. exalted dhammas. immeasurable dhammas**
 
 paritt'ārammaṇā dhammā. mahaggat'ārammaṇā dhammā. appamāṇ'ārammaṇā dhammā
 
@@ -131,7 +131,7 @@ paritt'ārammaṇā dhammā. mahaggat'ārammaṇā dhammā. appamāṇ'āramma�
 | --- | --- | --- | --- |
 | ārammaṇā | noun | masc.nom.pl | sense-objects, objects |
 
-**dhammas from limited sense-objects. dhammas from exhalted sense-objects. dhammas from immeasurable sense-objects.**
+**dhammas with limited sense-objects. dhammas with exalted sense-objects. dhammas with immeasurable sense-objects.**
 
 hīnā dhammā. majjhimā dhammā. paṇītā dhammā.
 
@@ -148,7 +148,7 @@ micchatta-niyatā dhammā. sammatta-niyatā dhammā. aniyatā dhammā
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
 | micchatta- | noun | | badness, wrongness, imperfection |
-| niyatā | adj | masc.nom.pl | determined, fixed. certain, specified |
+| niyatā | adj | masc.nom.pl | determined, fixed, certain, specified |
 | sammatta- | noun | | goodness, correctness, rightness, perfection |
 | aniyatā | adj | masc.nom.pl | not settled, uncertain, doubtful |
 
@@ -197,7 +197,7 @@ ajjhattā dhammā. bahiddhā dhammā. ajjhatta-bahiddhā dhammā.
 | bahiddhā | adj | masc.nom.pl | external, outward |
 | ajjhatta-bahiddhā | adj | masc.nom.pl | internal and external |
 
-**internal dhammas. external dhammas. internal and external dhamams**
+**internal dhammas. external dhammas. internal and external dhammas**
 
 ajjhatt'ārammaṇā dhammā. bahiddh'ārammaṇā dhammā. ajjhatta-bahiddh'ārammaṇā dhammā.
 
@@ -209,7 +209,7 @@ sanidassana-sappaṭighā dhammā. anidassana-sappaṭighā dhammā. anidassan'�
 | --- | --- | --- | --- |
 | sanidassana- | adj | | visible |
 | sappaṭighā | adj | masc.nom.pl | producing reaction, reacting |
-| anidassana | adj | | non-visible |
+| anidassana- | adj | | non-visible |
 | appaṭighā | adj | masc.nom.pl | not forming an obstacle, not injuring unobstructive |
 
 **visible and reactive dhammas. non-visible and reactive dhammas. non-visible and unobstructive dhammas.**

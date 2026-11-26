@@ -14,7 +14,7 @@ iminā puñña-kammena upajjhāyā guṇ'uttarā,
 | iminā | pron | nt.ins.sg | by this |
 | puñña-kammena | noun | nt.ins.sg | by meritorious action, good deed |
 | upajjhāyā | noun | masc.nom.pl | preceptors, spiritual teachers |
-| guṇa' | noun | | quality, virtue, characteristic |
+| guṇa- | noun | | quality, virtue, characteristic |
 | uttarā | adj | masc.nom.pl | higher, superior |
 
 **By this meritorious action, (my) preceptors of higher virtue,**
@@ -26,7 +26,7 @@ iminā puñña-kammena upajjhāyā guṇ'uttarā,
 | ācariya- | noun | | teacher |
 | upakārā | adj | masc.nom.pl | helpful, useful, beneficial, supportive |
 | ca | ind | | and |
-| mātā-pitā | noun | masc.nom.sg | mother and father, parents |
+| mātā-pitā | noun | masc.nom.pl | mother and father, parents |
 | ca | ind | | and |
 | ñātakā | noun | masc.nom.pl | kins, kinsmen, relatives, relations, family members, lit. known ones |
 
@@ -53,13 +53,13 @@ brahma-mārā ca indā ca loka-pālā ca devatā,
 | brahmā- | noun | masc.nom.pl | Gods, Brahmās |
 | mārā | noun | masc.nom.pl | Maras, evil ones |
 | ca | ind | | and |
-| indā | noun | masc.nom.pl | Indras , kings of devas |
+| indā | noun | masc.nom.pl | Indras, kings of devas |
 | ca | ind | | and |
 | loka-pālā | noun | masc.nom.pl | world-protectors, guardians of the world |
 | ca | ind | | and |
 | devatā | noun | fem.nom.pl | deities, gods |
 
-**Brahmās, Maras, Indras and guardians deities of the world,**
+**Brahmās, Maras, Indras and guardian deities of the world,**
 
 yamo, mittā manussā ca majjhattā verikā'pi ca,
 
@@ -86,21 +86,21 @@ sabbe sattā sukhī hontu. puññāni pakatāni me
 | hontu | verb | imp.3.pl | may they be! they must be! |
 | puññāni | noun | nt.nom.pl | merits, good deeds, lit. (mental) purity |
 | pakatāni | adj | nt.nom.pl | done, made, created |
-| me | pron | masc.ins.sg | by me |
+| me | pron | 1.ins.sg | by me |
 
-**May all living being be at ease! These merits done by me...**
+**May all living beings be at ease! These merits done by me...**
 
 sukhañ'ca tividhaṃ dentu. khippaṃ pāpetha vo'mataṃ.
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
 | sukhañ'ca | noun | nt.acc.sg | and ease, comfort, happiness, pleasure |
-| tividhaṃ | ind | adv | in three ways; in a threefold way. |
-| dentu | verb | pr.3.pl | may they give! make a gift |
+| tividhaṃ | ind | adv | in three ways; in a threefold way |
+| dentu | verb | imp.3.pl | may they give! make a gift |
 | khippaṃ | ind | adv | quickly, rapidly |
 | pāpetha | verb | opt.refl.3.sg | it could help (to), bring (to), lead (to), lit. causes to go (to) |
 | vo- | pron | 2.acc.pl | you all |
-| amataṃ | noun | nt.nom.sg | deathlessness, immortality |
+| amataṃ | noun | nt.acc.sg | deathlessness, immortality |
 
 **...may they give happiness in three ways. It should lead you all to the deathlessness!**
 
@@ -126,7 +126,7 @@ khipp'āhaṃ sulabhe c'eva taṇh'ūpādāna-chedanaṃ.
 | c'eva | ind | | and even, as well as |
 | taṇhā- | noun | | craving (for), wanting, desire (for), lit. thirst (for) |
 | upādāna- | noun | | acquisition, grasping, clinging |
-| chedanaṃ | noun | nt.acc.sg | cutting; severing; destruction. |
+| chedanaṃ | noun | nt.acc.sg | cutting; severing; destruction |
 
 **May I quickly and easily get for myself destruction of grasping and craving.**
 
@@ -140,7 +140,7 @@ ye santāne hīnā dhammā, yāva nibbānato mamaṃ
 | dhammā | noun | masc.nom.pl | states of mind |
 | yāva | ind | | as long as, as far as, up to, until, from ... to |
 | nibbānato | noun | nt.abl.sg | Nibbāna |
-| mamaṃ | noun | 1.dat.sg | to me |
+| mamaṃ | pron | 1.dat.sg | to me |
 
 **Whatever low states in continuum of (my) mind, until I attain Nibbāna...**
 
@@ -154,7 +154,7 @@ nassantu sabbadā yeva. yattha jāto bhave bhave
 | yattha | ind | | wherever, where |
 | jāto | pp | masc.nom.sg | born, born (in), born (from) |
 | bhave | noun | masc.loc.sg | in being, becoming, existence |
-| bhave | verb | imp.reflx.1.sg | may I be, may I become |
+| bhave | verb | opt.1.sg | may I be, may I become |
 
 **… may they always be destroyed. Wherever in existence I will be born, may I be...**
 
@@ -182,9 +182,9 @@ mārā labhantu n'okāsaṃ kātuñ'ca viriyesu me.
 | okāsaṃ | noun | masc.acc.sg | opportunity, chance |
 | kātuñ'ca | verb | inf | and to do, to make |
 | viriyesu | noun | nt.loc.pl | in efforts, energy, might, powers |
-| me | pron | masc.gen.sg | my |
+| me | pron | 1.gen.sg | my |
 
-**And may Maras do not get a chance to harm my energy.**
+**And may Māras not get a chance to harm my energy.**
 
 buddh'ādhipa-varo nātho, dhammo nātho var'uttamo.
 
@@ -227,6 +227,6 @@ tes'ottam'ānubhāvena mār'okāsaṃ labhantu mā.
 | labhantu | verb | imp.3.pl | may they get, receive, obtain |
 | mā | ind | | do not, may one not, don't let |
 
-**By their supreme power may Maras do not get a chance (to obstruct me)!**
+**By their supreme power may Māras not get a chance (to obstruct me)!**
 
 [← previous chant](per-69-pamsu-kula.md) | [index](../sbs-per-analysis.md) | [Feedback](https://docs.google.com/forms/d/1Z8Jjt0-E0HNX7ygABIzAcrChG23M3IOyoZGQ-EDRzXY/viewform?entry.957833742=Analysis%20of%20SBS%20P%C4%81%E1%B8%B7i-English%20Recitations&entry.438735500=per-70-sharing-and-aspirations.md) | [next chant →](per-71-sharing-of-all-merits.md)

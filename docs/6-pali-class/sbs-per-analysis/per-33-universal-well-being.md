@@ -17,7 +17,7 @@ ahaṃ sukhito homi niddukkho homi avero homi abyāpajjho homi anīgho homi sukh
 | homi | verb | imp.1.sg | may I be |
 | abyāpajjho | adj | masc.nom.sg | free from oppressive pain, relief or free from ill will, not malicious |
 | homi | verb | imp.1.sg | may I be |
-| anīgho | adj | masc.nom.sg | untroubled, undisturbed, calṃ lit. not trembling |
+| anīgho | adj | masc.nom.sg | untroubled, undisturbed, calm, lit. not trembling |
 | homi | verb | imp.1.sg | may I be |
 | sukhī | noun | masc.nom.sg | who is happy, at ease |
 | attānaṃ | noun | masc.acc.sg | oneself, myself |
@@ -43,7 +43,7 @@ sabbe sattā sukhitā hontu sabbe sattā averā hontu sabbe sattā abyāpajjhā 
 | hontu | verb | imp.3.pl | may they be |
 | sabbe | adj | masc.nom.pl | all |
 | sattā | noun | masc.nom.pl | living beings |
-| anīghā | adj | masc.nom.pl | untroubled, undisturbed, calṃ lit. not trembling |
+| anīghā | adj | masc.nom.pl | untroubled, undisturbed, calm, lit. not trembling |
 | hontu | verb | imp.3.pl | may they be |
 | sabbe | adj | masc.nom.pl | all |
 | sattā | noun | masc.nom.pl | living beings |
@@ -68,7 +68,7 @@ sabbe sattā sabbadukkhā pamuccantu sabbe sattā laddha-sampattito mā vigaccha
 | mā | ind | | do not |
 | vigacchantu | verb | imp.3.pl | may they disappear, lost, go to waste |
 
-**may all beings be freed from all suffering, may all beings do not lost gained fortune.**
+**may all beings be freed from all suffering, may all beings not lose their gained fortune.**
 
 sabbe sattā kammassakā kammadāyādā kammayonī kammabandhū kammapaṭisaraṇā yaṃ kammaṃ karissanti kalyāṇaṃ vā pāpakaṃ vā tassa dāyādā bhavissanti
 
@@ -77,7 +77,7 @@ sabbe sattā kammassakā kammadāyādā kammayonī kammabandhū kammapaṭisara�
 | sabbe | adj | masc.nom.pl | all |
 | sattā | noun | masc.nom.pl | living beings |
 | kamma- | noun | | action, deed, work |
-| sakā- | noun | masc.nom.pl | one's own (property, possessions, etc) |
+| sakā | adj | masc.nom.pl | one's own (property, possessions, etc) |
 | kamma- | noun | | action, deed, work |
 | dāyādā | noun | masc.nom.pl | heir, inheritor, lit. receiver of what is given |
 | kamma- | noun | | action, deed, work |
@@ -85,7 +85,7 @@ sabbe sattā kammassakā kammadāyādā kammayonī kammabandhū kammapaṭisara�
 | kamma- | noun | | action, deed, work |
 | bandhū | noun | masc.nom.pl | relative, relation, lit. tied to |
 | kamma- | noun | | action, deed, work |
-| paṭisaraṇoā | noun | masc.nom.pl | protection, shelter, refuge |
+| paṭisaraṇā | noun | masc.nom.pl | protection, shelter, refuge |
 | yaṃ | pron | nt.acc.sg | whatever |
 | kammaṃ | noun | nt.acc.sg | action, deed, work |
 | karissanti | verb | fut.3.pl | they will do |
@@ -93,7 +93,7 @@ sabbe sattā kammassakā kammadāyādā kammayonī kammabandhū kammapaṭisara�
 | vā | ind | | or |
 | pāpakaṃ | adj | nt.acc.sg | evil, criminal, wrong, bad, vicious |
 | vā | ind | | or |
-| tassa | pron | masc.gen.sg | of that |
+| tassa | pron | nt.gen.sg | of that |
 | dāyādā | noun | masc.nom.pl | heir, inheritor, lit. receiver of what is given |
 | bhavissanti | verb | fut.3.pl | they will be |
 

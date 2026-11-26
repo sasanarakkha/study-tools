@@ -11,7 +11,7 @@ atha nibbindati dukkhe, esa maggo visuddhiyā.
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
 | sabbe | adj | masc.nom.pl | all; every; whole; entire |
-| saṅkhārā | noun | masc.nom.pl | conditioned things, constructions, fabrications formations |
+| saṅkhārā | noun | masc.nom.pl | conditioned things, constructions, fabrications, formations |
 | aniccā | adj | masc.nom.pl | not stable; impermanent |
 | iti | ind | | thus, ” |
 | yadā | ind | adv | whenever; when |
@@ -22,7 +22,7 @@ atha nibbindati dukkhe, esa maggo visuddhiyā.
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
-| atha | ind | adv | then; and also |
+| atha | ind | | then; and also |
 | nibbindati | verb | pr.3.sg | gets wearied of; is disgusted with |
 | dukkhe | noun | nt.loc.sg | in (regard to) suffering; pain; misery |
 | esa | pron | masc.nom.sg | that, he |
@@ -39,8 +39,8 @@ atha nibbindati dukkhe, esa maggo visuddhiyā.
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
 | sabbe | adj | masc.nom.pl | all; every; whole; entire |
-| saṅkhārā | noun | masc.nom.pl | conditioned things, constructions, fabrications formations |
-| dukkhā | adj | masc.nom.pl | uncomfortable, painful, unpleasant causing misery, unsatisfactory |
+| saṅkhārā | noun | masc.nom.pl | conditioned things, constructions, fabrications, formations |
+| dukkhā | adj | masc.nom.pl | uncomfortable, painful, unpleasant, causing misery, unsatisfactory |
 
 **all conditioned things are unsatisfactory' - when he sees it with understanding 
 then he becomes disgusted with misery, this is the path to purity.**
@@ -53,10 +53,10 @@ atha nibbindati dukkhe, esa maggo visuddhiyā.
 | --- | --- | --- | --- |
 | sabbe | adj | masc.nom.pl | all; every; whole; entire |
 | dhammā | noun | masc.nom.pl | things, mental phenomena |
-| anattā | adj | masc.nom.sg | impersonal; not oneself; non-subjective; not suitable to identify with; coreless; essenceless |
+| anattā | adj | masc.nom.pl | impersonal; not oneself; non-subjective; not suitable to identify with; coreless; essenceless |
 
 **everything is void of self' - when he sees it with understanding 
-then he becomes disgusted with misery, this is the path to purity**
+then he becomes disgusted with misery, this is the path to purity.**
 
 [Dhp 85](https://s.dhamma.gift/kn/dhp/index.html#dhp85)
 appakā te manussesu – ye janā pāra-gāmino 
@@ -64,17 +64,17 @@ athāyaṃ itarā pajā – tīram-evānudhāvati
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
-| appakā | noun | masc.nom.pl | few things, few people, small amount |
+| appakā | adj | masc.nom.pl | few things, few people, small amount |
 | te | pron | masc.nom.pl | they, those |
 | manussesu | noun | masc.loc.pl | in (among) people |
 | ye | pron | masc.nom.pl | those who |
 | janā | noun | masc.nom.pl | the people |
-| pāragāmino | noun | masc.nom.pl | who going beyond, cross over, to the other shore |
+| pāragāmino | noun | masc.nom.pl | who go beyond, cross over, to the other shore |
 | atha- | ind | | then; and also, but |
 | ayaṃ | pron | fem.nom.sg | this, the |
 | itarā | pron | fem.nom.sg | rest, common, ordinary |
 | pajā | noun | fem.nom.sg | people, population, generation, mankind |
-| tīram- | noun | nt | shore, bank |
+| tīram- | noun | nt.acc.sg | shore, bank |
 | eva- | ind | | only, even, just |
 | anudhāvati | verb | pr.3.sg | run along, run up and down, run back and forth |
 
@@ -89,17 +89,17 @@ te janā pāram-essanti – maccu-dheyyaṃ sud'uttaraṃ
 | ye | pron | masc.nom.pl | those who, whoever |
 | ca | ind | | and |
 | kho | ind | | indeed; really; surely |
-| sammadakkhāte | adj | masc.loc.sg | in well preached , well-taught |
+| sammadakkhāte | adj | masc.loc.sg | in well preached, well-taught |
 | dhamme | noun | masc.loc.sg | in Dhamma, |
 | dhammānuvattino | noun | masc.nom.pl | following the Dhamma, acting according to the teaching |
 | te | pron | masc.nom.pl | those |
 | janā | noun | masc.nom.pl | men, people, population |
 | pāram- | ind | | beyond, on the other side (of) |
 | essanti | verb | fut.3.pl | they will go (to), will come (to), will reach |
-| maccudheyyaṃ | noun | masc.acc.sg | realm of death, sphere of death, power of death |
-| sud'uttaraṃ | adj | masc.acc.sg | extremely difficult to cross, very hard to escape |
+| maccudheyyaṃ | noun | nt.acc.sg | realm of death, sphere of death, power of death |
+| sud'uttaraṃ | adj | nt.acc.sg | extremely difficult to cross, very hard to escape |
 
-**And those who in the well-taught Dharma acting according to the Teaching, those people will go beyond the realm of Death, so difficult to cross.**
+**And those who in the well-taught Dhamma acting according to the Teaching, those people will go beyond the realm of Death, so difficult to cross.**
 
 [Dhp 87](https://s.dhamma.gift/kn/dhp/index.html#dhp87)
 kaṇhaṃ dhammaṃ vippahāya – sukkaṃ bhāvetha paṇḍito 
@@ -132,7 +132,7 @@ tatr'ābhiratim'iccheyya – hitvā kāme akiñcano
 | iccheyya | verb | opt.3.sg | should wish, want, desire |
 | hitvā | verb | abs | having left, having left behind, having abandoned |
 | kāme | noun | masc.acc.pl | pleasures, sensual pleasures |
-| akiñcano | adj | masc.nom.sg | with nothing, is nothing, having no, possession- less |
+| akiñcano | adj | masc.nom.sg | with nothing, is nothing, having no, possessionless |
 
 **One who has nothing should wish for delight there, having abandoned sensual pleasures.**
 

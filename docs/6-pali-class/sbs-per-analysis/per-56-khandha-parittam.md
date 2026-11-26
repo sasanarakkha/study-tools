@@ -21,10 +21,10 @@ mettaṃ kaṇhā-gotamakehi ca;
 | mettaṃ, | noun | nt.nom.sg | kindness, amity, sympathy, friendliness |
 | mettaṃ | noun | nt.nom.sg | kindness, amity, sympathy, friendliness |
 | kaṇhā- | adj | | dark, black |
-| gotamakehi | noun | masc.ins.pl | with Gotamaka snakes – family of snakes |
+| gotamakehi | noun | masc.ins.pl | with Gotamaka snakes - family of snakes |
 | ca; | ind | | and |
 
-**My friendliness with the Virūpakkha snakes, my friendliness with the Erapatha snakes, my friendliness with the Chabyaputta snakes, and my friendliness with the black Gotamaka snakes.**
+**My friendliness with the Virūpakkha snakes, my friendliness with the Erāpatha snakes, my friendliness with the Chabyāputta snakes, and my friendliness with the black Gotamaka snakes.**
 
 apādakehi me mettaṃ,
 mettaṃ dipādakehi me;
@@ -95,7 +95,7 @@ mā kiñci pāpam-āgamā.
 | mā | ind | | may not |
 | kiñci | pron | nt.nom.sg | some, something, anything |
 | pāpaṃ- | adj | nt.nom.sg | evil, bad |
-| agamā | verb | imperf.3.sg | came (to), arrived (at), went |
+| āgamā | verb | imperf.3.sg | came (to), arrived (at), went |
 
 **all creatures, all breathing things, entire beings; may all find fortune; may they not come to any evil.**
 
@@ -121,9 +121,9 @@ uṇṇānābhī sarabhū mūsikā
 | satapadī | noun | masc.nom.pl | centipedes |
 | uṇṇānābhī | noun | masc.nom.pl | spiders |
 | sarabhū | noun | masc.nom.pl | house lizards |
-| mūsikā | noun | fem.nom.pl | rats; mouses |
+| mūsikā | noun | fem.nom.pl | rats; mice |
 
-**the Buddha is immeasurable, the Dhamma is immeasurable, the Saṅgha is immeasurable. measured are creeping things: snakes, scorpions, centipedes, spiders, lizards and rats.**
+**the Buddha is immeasurable, the Dhamma is immeasurable, the Saṅgha is immeasurable. Measured are creeping things: snakes, scorpions, centipedes, spiders, lizards and rats.**
 
 katā me rakkhā, katā me parittā,
 paṭikkamantu bhūtāni.
@@ -147,7 +147,7 @@ namo sattannaṃ sammā-sambuddhānaṃ.
 | namo | noun | masc.nom.sg | homage, veneration |
 | sattannaṃ | adj | masc.dat.pl | to seven |
 | sammā- | ind | | properly; rightly; thoroughly |
-| sambuddhānaṃ | noun | masc.dat.pl | to those who has thoroughly understood, fully enlightened, Buddhas |
+| sambuddhānaṃ | noun | masc.dat.pl | to those who have thoroughly understood, fully enlightened, Buddhas |
 
 **Protection done by me; safeguard done by me. May the beings step backwards. I pay homage to the Blessed One, homage to the seven rightly self-awakened ones.**
 

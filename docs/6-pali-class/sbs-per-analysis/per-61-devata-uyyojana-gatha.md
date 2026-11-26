@@ -21,7 +21,7 @@ dukkhappattā ca niddukkhā, bhayappattā ca nibbhayā, sokappattā ca nissokā,
 | pi | ind | | also, and also |
 | pāṇino | noun | masc.nom.pl | living beings, lit. breather |
 
-**May all living beings who afflicted with suffering be free from pain, may all living beings who afflicted with terror be free from fear, May all living beings who afflicted with sorrow be free from grief.**
+**May all living beings who are afflicted with suffering be free from pain, may all living beings who are afflicted with terror be free from fear, may all living beings who are afflicted with sorrow be free from grief.**
 
 ettāvatā ca amhehi sambhataṃ puñña-sampadaṃ sabbe devā anumodantu sabba-sampatti-siddhiyā.
 
@@ -34,10 +34,10 @@ ettāvatā ca amhehi sambhataṃ puñña-sampadaṃ sabbe devā anumodantu sabba
 | puñña- | noun | | meritorious, good, wholesome, lit. (mental) pure |
 | sampadaṃ | noun | fem.acc.sg | attainment, achievement |
 | sabbe | adj | masc.nom.pl | all |
-| devā- | noun | masc.nom.pl | deities |
+| devā | noun | masc.nom.pl | deities |
 | anumodantu | verb | imp.3.pl | may they rejoice in |
-| sabba | adj | masc.nom.pl | all |
-| sampatti | noun | fem.nom.sg | success, attainment; happiness, bliss, fortune |
+| sabba- | adj | | all |
+| sampatti- | noun | | success, attainment; happiness, bliss, fortune |
 | siddhiyā | noun | fem.dat.sg | for accomplishment, success, prosperity |
 
 **May all deities rejoice in meritorious achievement so far acquired by us, for the prosperity of all fortune.**
@@ -69,12 +69,12 @@ sabbe buddhā balappattā, paccekānañ'ca yaṃ balaṃ, arahantānañ'ca tejen
 | buddhā | noun | masc.nom.pl | the Buddhas, Awakened Ones |
 | balappattā | adj | masc.nom.pl | come into power; grown strong. |
 | paccekānañ'ca | adj | masc.gen.pl | of individual, separate, each |
-| yaṃ | pron | masc.acc.sg | that which, whatever |
+| yaṃ | pron | nt.acc.sg | that which, whatever |
 | balaṃ | noun | nt | strength, power, might |
 | arahantānañ'ca | noun | masc.gen.pl | of enlightened beings, lit. worthy ones |
 | tejena | noun | masc.ins.sg | by radiance, glory, splendour, power |
 | rakkhaṃ | noun | fem.acc.sg | shelter, protection, care |
-| bandhāmi | verb | pr.1.sg | may I bind, tie up |
+| bandhāmi | verb | pr.1.sg | I bind, tie up |
 | sabbaso | ind | | in every way, completely, altogether |
 
 **By all Buddhas attained the power, and the power of the solitary ones, and by the might of the worthy ones, may I bind in every way for protection.**

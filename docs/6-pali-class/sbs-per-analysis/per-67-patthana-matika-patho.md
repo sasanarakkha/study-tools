@@ -29,7 +29,7 @@ hetu-paccayo, ārammaṇa-paccayo, adhipati-paccayo, anantara-paccayo, samananta
 | sampayutta- | adj | | associated with, connected |
 | vippayutta- | adj | | separated |
 | atthi- | verb | pr.3.sg | there is, there exists |
-| n'atthi- | verb | pr.3.sg | there is not , there not exists |
+| n'atthi- | verb | pr.3.sg | there is not, there does not exist |
 | vigata- | adj | | gone, departed, stopped, ceased, disappeared |
 | avigata- | adj | | non-gone, non-departed, non-stopped, non-ceased, non-disappeared |
 

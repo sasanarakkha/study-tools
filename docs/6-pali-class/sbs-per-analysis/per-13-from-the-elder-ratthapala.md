@@ -2,7 +2,7 @@
 
 **From the Elder Raṭṭhapāla**
 
-R aṭṭhapāla-thera-gāthā
+Raṭṭhapāla-thera-gāthā
 
 [TH 251](https://s.dhamma.gift/kn/thag/index.html#thag16.4) / [MN 82](https://s.dhamma.gift/mn/mn82/index.html)
 passa cittakataṃ bimbaṃ – arukāyaṃ samussitaṃ
@@ -11,7 +11,7 @@ passa cittakataṃ bimbaṃ – arukāyaṃ samussitaṃ
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
 | passa | verb | imp.2.sg | see! look (at)! |
-| cittakataṃ | adj | masc.acc.sg | made by the mind (or) adorned; painted;<br>decorated |
+| cittakataṃ | adj | nt.acc.sg | made by the mind (or) adorned; painted;<br>decorated |
 | bimbaṃ | noun | nt.acc.sg | form, image, doll, puppet, i.e. body |
 | arukāyaṃ | noun | masc.acc.sg | collection of wounds, mass of sores |
 | samussitaṃ | pp | masc.acc.sg | elevated, propped up, lit. supported up together |
@@ -20,9 +20,9 @@ passa cittakataṃ bimbaṃ – arukāyaṃ samussitaṃ
 | yassa | pron | masc.dat.sg | for that, for whoever |
 | n'atthi | verb | pr.3.sg | is not, it is not, there is not, there is no, there is nothing |
 | dhuvaṃ | ind | | permanently, continuously, constantly, always, at all |
-| ṭhiti | noun | fem.nom.sg | stability, constancy, endurance, long lasting lit. standing |
+| ṭhiti | noun | fem.nom.sg | stability, constancy, endurance, long lasting, lit. standing |
 
-**Look at this mind-created image (adorned, painted puppet), a collection of wounds, propped up, diseased, . There is no stability for that at all.**
+**Look at this mind-created image (adorned, painted puppet), a collection of wounds, propped up, diseased. There is no stability for that at all.**
 
 passa cittakataṃ rūpaṃ – maṇinā kuṇḍalena ca
 aṭṭhiṃ tacena onaddhaṃ – saha vatthehi sobhati
@@ -30,7 +30,7 @@ aṭṭhiṃ tacena onaddhaṃ – saha vatthehi sobhati
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
 | passa | verb | imp.2.sg | see! look (at)! |
-| cittakataṃ | adj | masc.acc.sg | adorned; painted; decorated |
+| cittakataṃ | adj | nt.acc.sg | adorned; painted; decorated |
 | rūpaṃ | noun | nt.acc.sg | body, physical body, bodily form |
 | maṇinā | noun | masc.ins.sg | by gem; jewel |
 | kuṇḍalena | noun | nt.ins.sg | by ring, earring |
@@ -39,10 +39,10 @@ aṭṭhiṃ tacena onaddhaṃ – saha vatthehi sobhati
 | tacena | noun | masc.ins.sg | with skin |
 | onaddhaṃ | pp | nt.nom.sg | enveloped (with), covered (with), wrapped |
 | saha | ind | | with, together (with), accompanied (by) |
-| vatthehi | noun | nt.ins.sg | because of cloth, clothes, robe |
+| vatthehi | noun | nt.ins.pl | because of cloth, clothes, robe |
 | sobhati | verb | pr.3.sg | shines, radiates, looks beautiful |
 
-**Look at this body adorned with gems and earrings. bone wrapped in skin looks beautiful (only) because of clothes.**
+**Look at this body adorned with gems and earrings. Bone wrapped in skin looks beautiful (only) because of clothes.**
 
 alattakakatā pādā – mukhaṃ cuṇṇakamakkhitaṃ
 alaṃ bālassa mohāya – no ca pāragavesino
@@ -62,7 +62,7 @@ alaṃ bālassa mohāya – no ca pāragavesino
 | ca | ind | | but |
 | pāragavesino | noun | masc.gen.sg | of who is looking for salvation, seeking the beyond, lit. seeking the far shore |
 
-**Feet adorned with henna dye, face smeared with powder. It is enough for the illusion of a fool, but not fora seeker of the far shore.**
+**Feet adorned with henna dye, face smeared with powder. It is enough for the illusion of a fool, but not for a seeker of the far shore.**
 
 aṭṭha-pada-katā kesā – nettā añjana-makkhitā
 alaṃ bālassa mohāya – no ca pāragavesino
@@ -77,7 +77,7 @@ alaṃ bālassa mohāya – no ca pāragavesino
 | añjana- | noun | | eyeliner, cosmetic for the eyes, made of antimony |
 | makkhitā | pp | nt.nom.pl | smeared, stained |
 
-**Hair arranged in eight ways, eyes smeared with eyeliner. It is enough for the illusion of a fool, but not fora seeker ofthe far shore.**
+**Hair arranged in eight ways, eyes smeared with eyeliner. It is enough for the illusion of a fool, but not for a seeker of the far shore.**
 
 añjanīva navā cittā – pūtikāyo alaṅkato
 alaṃ bālassa mohāya – no ca pāragavesino
@@ -104,9 +104,9 @@ bhiyyova kāme abhipatthayanti
 | sadhane | adj | masc.acc.pl | rich, wealthy, lit. with wealth |
 | manusse | noun | masc.acc.pl | people |
 | laddhāna | verb | abs | having got, having obtained |
-| vittaṃ | noun | masc.acc.sg | wealth, property, power |
-| na dadanti | verb | pr.3.pl | they not give, offer, donate |
-| mohā | noun | nt.abl.sg | from/out of illusion, delusion, confusion |
+| vittaṃ | noun | nt.acc.sg | wealth, property, power |
+| na dadanti | verb | pr.3.pl | they do not give, offer, donate |
+| mohā | noun | masc.abl.sg | from/out of illusion, delusion, confusion |
 | luddhā | adj | masc.nom.pl | who is greedy, who wants |
 | dhanaṃ | noun | nt.acc.sg | wealth, riches, treasure |
 | sannicayaṃ | noun | masc.acc.sg | hoard, pile, cache, stash, accumulation |
@@ -130,7 +130,7 @@ kāmehi lokamhi na hatthi titti
 | ca | ind | | and |
 | bahū | adj | masc.nom.pl | many |
 | manussā | noun | masc.nom.pl | human beings, men, people |
-| avītataṇhā | adj | masc.nom.pl | not free from desire , not free from passion, not without craving |
+| avītataṇhā | adj | masc.nom.pl | not free from desire, not free from passion, not without craving |
 | maraṇaṃ | noun | nt.acc.sg | death |
 | upenti | verb | pr.3.pl | they go to, approach, enter |
 | ūnā-eva | adj | masc.nom.pl | still wanting, lacking |
@@ -159,15 +159,15 @@ asassataṃ vippariṇāma-dhammaṃ
 | dhanena | noun | nt.ins.sg | by wealth, riches, treasure |
 | na | ind | | not |
 | cāpi | ind | | or even, and even, as well as |
-| vittena | noun | masc.ins.sg | by wealth, property, power |
-| jaraṃ | noun | masc.acc.sg | old age, growing old, decay |
+| vittena | noun | nt.ins.sg | by wealth, property, power |
+| jaraṃ | noun | fem.acc.sg | old age, growing old, decay |
 | vihanti | verb | pr.3.sg | strikes, wards off, banish |
 | appaṃ | adj | nt.acc.sg | short, small, insignificant |
 | h'idaṃ | pron | nt.acc.sg | this indeed |
 | jīvitam- | noun | nt.acc.sg | life, life span |
-| āhu | verb | perf.3.pl | they said |
+| āhu | verb | perf.3.pl | they say |
 | dhīrā | noun | masc.nom.pl | wise man, sage |
-| asassataṃ | adj | nt.acc.sg | not eternal, endless, perpetual |
+| asassataṃ | adj | nt.acc.sg | not eternal, not endless, not perpetual |
 | vippariṇāma-dhammaṃ | adj | nt.acc.sg | changing nature, changing character, subject to change |
 
 **One can not gain long life by riches, can not even ward off decay by wealth. Indeed this life span is short, the wise say, it is not eternal and subject to change.**
@@ -183,10 +183,10 @@ pāpāni kammāni karoti mohā
 | hi | ind | | indeed, certainly, truly, definitely |
 | paññā- | noun | fem.nom.sg | wisdom, knowledge, intelligence, intellect understanding, insight |
 | eva | ind | | only, just, so, even |
-| dhanena | noun | masc.ins.sg | with/than wealth, riches, treasure |
+| dhanena | noun | nt.ins.sg | with/than wealth, riches, treasure |
 | seyyā | adj | fem.nom.sg | better, better than, preferable |
 | yāya | pron | fem.ins.sg | by whichever, with which (woman) |
-| vosānaṃ- | noun | | (relative) achievement, perfection, accomplishment |
+| vosānaṃ- | noun | nt.acc.sg | (relative) achievement, perfection, accomplishment |
 | idha- | ind | | here, now, in this world |
 | adhigacchati | verb | pr.3.sg | gets, finds, obtains, attains |
 | abyositattā | noun | nt.abl.sg | from (state) not perfected, not accomplished (comm) - not attained perfection |
@@ -212,7 +212,7 @@ tasmā ahaṃ pabbajitomhi rāja
 | madhurā | adj | masc.nom.pl | sweet, lovely |
 | manoramā | adj | masc.nom.pl | delightful, attractive, lit. mind pleasing |
 | virūparūpena | ind | adv | in different ways, in various ways, differently |
-| mathenti | verb | pr.3.pl | they agitate, shakes about, harass, upset |
+| mathenti | verb | pr.3.pl | they agitate, shake about, harass, upset |
 | cittaṃ | noun | nt.acc.sg | mind |
 | ādīnavaṃ | noun | masc.acc.sg | danger (in), disadvantage (of), risk (of), peril (in) |
 | kāmaguṇesu | noun | masc.loc.pl | in objects of sensual pleasure, sensual stimulation, lit. sensual strings |

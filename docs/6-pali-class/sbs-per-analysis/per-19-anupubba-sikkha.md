@@ -19,10 +19,10 @@ taṃ dhammaṃ suṇāti gahapati vā gahapatiputto vā aññatarasmiṃ vā ku
 | vā | ind | | or |
 | aññatarasmiṃ | pron | masc.loc.sg | in a certain, a |
 | vā | ind | | or |
-| kule | noun | masc.loc.sg | in family, house, household |
+| kule | noun | nt.loc.sg | in family, house, household |
 | paccājāto | pp | masc.nom.sg | reborn, came to a new existence |
 
-**ouseholder or householder's son, or one who came to a new existence in a certain family hears that Teaching.**
+**Householder or householder's son, or one who came to a new existence in a certain family hears that Teaching.**
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
@@ -41,7 +41,7 @@ taṃ dhammaṃ suṇāti gahapati vā gahapatiputto vā aññatarasmiṃ vā ku
 | so | pron | masc.nom.sg | he |
 | tena | pron | masc.ins.sg | with that, by that |
 | saddhā- | noun | | faith, confidence |
-| paṭilābhena | noun | masc.ins.sg | with personal acquisition (of), obtaining (of) gaining (of) |
+| paṭilābhena | noun | masc.ins.sg | with personal acquisition (of), obtaining (of), gaining (of) |
 | samannāgato | adj | masc.nom.sg | possessing, endowed (with), having |
 | iti | ind | | thus, this is, and so |
 | paṭisañcikkhati | verb | pr.3.sg | reflects, considers |
@@ -52,9 +52,9 @@ sambādho gharāvāso rajopatho abbhokāso pabbajjā. nayidaṃ sukaraṃ agāra
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
-| sambādho | adj | masc.nom.sg | oppressive, crowded, inconvenient. |
-| gharāvāso | noun | masc.nom.sg | living in a household; household life; family life. |
-| rajo-patho | | masc.nom.sg | dusty, dirty , lit: condition of dust, state of dirt |
+| sambādho | adj | masc.nom.sg | oppressive, crowded, inconvenient |
+| gharāvāso | noun | masc.nom.sg | living in a household; household life; family life |
+| rajo-patho | noun | masc.nom.sg | dusty, dirty, lit: condition of dust, state of dirt |
 | abbhokāso | noun | masc.nom.sg | open space, open air |
 | pabbajjā | noun | fem.nom.sg | ordination, renunciation |
 | na-y-idaṃ | pron | nt.nom.sg | this is not |
@@ -69,7 +69,7 @@ sambādho gharāvāso rajopatho abbhokāso pabbajjā. nayidaṃ sukaraṃ agāra
 | brahmacariyaṃ | noun | nt.acc.sg | spiritual path, holy life, celibacy |
 | carituṃ | verb | inf | to act, to behave, to live |
 
-**Household life is crowded and dusty, renunciation is an open air. It is not easy, by living in the house, to lead the holy life absolutely perfect, completely pure and polished like mother-of-pearl.**
+**Household life is crowded and dusty, renunciation is the open air. It is not easy, by living in the house, to lead the holy life absolutely perfect, completely pure and polished like mother-of-pearl.**
 
 yan'nūn'āhaṃ kesamassuṃ ohāretvā kāsāyāni vatthāni acchādetvā agārasmā anagāriyaṃ pabbajeyyan'ti.
 
@@ -80,7 +80,7 @@ yan'nūn'āhaṃ kesamassuṃ ohāretvā kāsāyāni vatthāni acchādetvā agā
 | ohāretvā | verb | abs | having shaved, lit. having caused to take down |
 | kāsāyāni | adj | nt.acc.pl | brownish, colour of Buddhist monks' robes |
 | vatthāni | noun | nt.acc.pl | clothes, robes |
-| acchādetvā | verb | abs | having dressed (in), having clothed oneself (in) having put on |
+| acchādetvā | verb | abs | having dressed (in), having clothed oneself (in), having put on |
 | agārasmā | noun | nt.abl.sg | from household life, domestic life |
 | anagāriyaṃ | noun | nt.acc.sg | homelessness |
 | pabbajeyyaṃ | verb | opt.refl.1.sg | would ordain as monk, could renounce the household life, go forth |
@@ -103,20 +103,20 @@ so aparena samayena appaṃ vā bhogakkhandhaṃ pahāya mahantaṃ vā bhogakkh
 | pahāya | verb | ger | leaving behind, giving up, abandoning |
 | appaṃ | adj | masc.acc.sg | short, small, insignificant |
 | vā | ind | | or |
-| ñātiparivaṭṭaṃ | noun | masc.acc.sg | the circle of relations. |
+| ñātiparivaṭṭaṃ | noun | masc.acc.sg | the circle of relations |
 | pahāya | verb | ger | leaving behind, giving up, abandoning |
 | mahantaṃ | adj | masc.acc.sg | great, large, powerful, grand, mighty, vast |
 | vā | ind | | or |
-| ñātiparivaṭṭaṃ | noun | masc.acc.sg | the circle of relations. |
+| ñātiparivaṭṭaṃ | noun | masc.acc.sg | the circle of relations |
 | pahāya | verb | ger | leaving behind, giving up, abandoning |
 | kesamassuṃ | noun | nt.acc.sg | hair and beard |
 | ohāretvā | verb | abs | having shaved, lit. having caused to take down |
 | kāsāyāni | adj | nt.acc.pl | brownish, colour of Buddhist monks' robes |
 | vatthāni | noun | nt.acc.pl | clothes, robes |
-| acchādetvā | verb | abs | having dressed (in), having clothed oneself (in) having put on |
+| acchādetvā | verb | abs | having dressed (in), having clothed oneself (in), having put on |
 | agārasmā | noun | nt.abl.sg | from household life, domestic life |
 | anagāriyaṃ | noun | nt.acc.sg | homelessness |
-| pabbajati | verb | pr.3.sg | ordains as monk, renounces the household life goes forth |
+| pabbajati | verb | pr.3.sg | ordains as monk, renounces the household life, goes forth |
 
 **Later leaving behind small or large mass of wealth, leaving behind small or large circle of relations, shaving hair and beard, putting on brownish robes, he goes forth from household life to the homelessness.**
 
@@ -128,14 +128,14 @@ sakkā nu kho bho gotama imasmim'pi dhammavinaye evam'eva anupubbasikkhā anupub
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
 | sakkā | ind | adv | it is possible |
-| nu kho | ind | | ? (integation) |
+| nu kho | ind | | ? (interrogation) |
 | bho gotama | noun | masc.voc.sg | master Gotama |
 | imasmiṃ api | pron | masc.loc.sg | in this also |
 | dhamma-vinaye | noun | masc.loc.sg | in Teaching and Discipline |
 | evaṃ eva | ind | | similarly, just like this |
-| anupubba-sikkhā | noun | fem.acc.pl | gradual training |
-| anupubba-kiriyā | noun | fem.acc.pl | gradual activity |
-| anupubba-paṭipadā | noun | fem.acc.pl | gradual practice |
+| anupubba-sikkhā | noun | fem.nom.sg | gradual training |
+| anupubba-kiriyā | noun | fem.nom.sg | gradual activity |
+| anupubba-paṭipadā | noun | fem.nom.sg | gradual practice |
 | paññapetuṃ iti? | verb | inf | to define; to declare; to describe; lit. to make known |
 
 **Is it possible, master Gotama, just like this, to define gradual training, gradual activity, gradual practice in this Teaching and Discipline?**
@@ -150,9 +150,9 @@ sakkā nu kho bho gotama imasmim'pi dhammavinaye evam'eva anupubbasikkhā anupub
 | anupubba-sikkhā | noun | fem.nom.sg | gradual training |
 | anupubba-kiriyā | noun | fem.nom.sg | gradual action |
 | anupubba-paṭipadā | noun | fem.nom.sg | gradual practice |
-| paññapetuṃ | verb | inf | to regulates or make a rule; makes known; declares; prepares, define |
+| paññapetuṃ | verb | inf | to regulate or make a rule; to make known; to declare; to prepare; to define |
 
-**Is it possible to define gradual training, gradual doing, gradual practice in this Teaching and Discipline.**
+**It is possible to define gradual training, gradual doing, gradual practice in this Teaching and Discipline.**
 
 tathāgato purisadammaṃ labhitvā paṭhamaṃ evaṃ vineti.
 
@@ -160,12 +160,12 @@ tathāgato purisadammaṃ labhitvā paṭhamaṃ evaṃ vineti.
 | --- | --- | --- | --- |
 | tathāgato | noun | masc.nom.sg | the Tathagata |
 | purisadammaṃ | noun | masc.acc.sg | a person to be trained or converted |
-| labhitvā | verb | abs | having got; having obtained; having attained. |
+| labhitvā | verb | abs | having got; having obtained; having attained |
 | paṭhamaṃ | ind | adv | at first; for the first time |
 | evaṃ | ind | | like this |
 | vineti | verb | pr.3.sg | trains, instructs, disciplines |
 
-**The Tathagata, having taken on a man to be tamed, first of all disciplines him like this**
+**The Tathagata, having taken on a man to be tamed, first of all disciplines him like this:**
 
 ehi tvaṃ bhikkhu sīlavā hohi pātimokkhasaṃvarasaṃvuto viharāhi ācāragocarasampanno aṇumattesu vajjesu bhayadassāvī samādāya sikkhassu sikkhāpadesū'ti.
 
@@ -173,7 +173,7 @@ ehi tvaṃ bhikkhu sīlavā hohi pātimokkhasaṃvarasaṃvuto viharāhi ācāra
 | --- | --- | --- | --- |
 | ehi tvaṃ | verb | imp.2.sg | come you! |
 | bhikkhu | noun | masc.voc.sg | o monk! |
-| sīlavā | noun | masc.nom.sg | virtuous; observing the moral practices |
+| sīlavā | adj | masc.nom.sg | virtuous; observing the moral practices |
 | hohi | verb | imp.2.sg | you must be |
 | pātimokkha- | noun | | a collection of precepts contained in the Vinaya |
 | saṃvara- | noun | | restraint |
@@ -183,13 +183,13 @@ ehi tvaṃ bhikkhu sīlavā hohi pātimokkhasaṃvarasaṃvuto viharāhi ācāra
 | gocara- | noun | | field of work, suitable place |
 | sampanno | pp | masc.nom.sg | accomplished, fulfilled, completed, become endowed with |
 | aṇumattesu | adj | masc.loc.pl | in very small size; tiny |
-| vajjesu | noun | masc.loc.pl | in faults |
+| vajjesu | noun | nt.loc.pl | in faults |
 | bhayadassāvī | noun | masc.nom.sg | one, realising the danger |
-| samādāya | verb | abs | having accepted |
+| samādāya | verb | ger | having accepted |
 | sikkhassu | verb | imp.refl.2.sg | you must train yourself |
 | sikkhāpadesū'”ti | noun | nt.loc.pl | in precepts; religious rules |
 
-**Come you, monk, be of moral habit, you must live restrained and controlled by the precepts, you should be accomplished in behaviour and pasture, realising the danger in the slightest fault and, having accepted rules, train yourself in according to them.**
+**Come you, monk, be of moral habit, you must live restrained and controlled by the precepts, you should be accomplished in behaviour and pasture, realising the danger in the slightest fault and, having accepted rules, train yourself according to them.**
 
 
 **[MN 51](https://s.dhamma.gift/mn/mn51/index.html)**
@@ -212,7 +212,7 @@ so evaṃ pabbajito samāno bhikkhūnaṃ sikkhāsājīvasamāpanno pāṇātip�
 | paṭivirato | pp | masc.nom.sg | abstained (from), desisted (from) |
 | hoti | verb | pr.3.sg | he is |
 
-**Having thus gone forth and undertaken the monks' training and way of life, abandoning the killing of living beings, he abstains from killing living beings**
+**Having thus gone forth and undertaken the monks' training and way of life, abandoning the killing of living beings, he abstains from killing living beings.**
 
 nihitadaṇḍo nihitasattho, lajjī dayāpanno sabbapāṇabhūtahitānukampī viharati.
 
@@ -221,7 +221,7 @@ nihitadaṇḍo nihitasattho, lajjī dayāpanno sabbapāṇabhūtahitānukampī 
 | nihitadaṇḍo | adj | masc.nom.sg | put down a stick |
 | nihitasattho | adj | masc.nom.sg | put down a weapon |
 | lajjī | adj | masc.nom.sg | who has conscience, sensitive |
-| dayāpanno | adj | masc.nom.sg | compassionate, sympathetic, full of kindness lit. accomplished in kindness |
+| dayāpanno | adj | masc.nom.sg | compassionate, sympathetic, full of kindness, lit. accomplished in kindness |
 | sabba- | adj | | all |
 | pāṇabhūta- | noun | | living beings, lit. breathing beings |
 | hitānukampī | adj | masc.nom.sg | compassionate for the welfare of, concerned for the good of |
@@ -238,8 +238,8 @@ adinnādānaṃ pahāya adinnādānā paṭivirato hoti dinnādāyī dinnapāṭ
 | adinnādānā | noun | nt.abl.sg | from theft, stealing, lit. taking what is not given |
 | paṭivirato | pp | masc.nom.sg | abstained (from), desisted (from) |
 | hoti | verb | pr.3.sg | he is |
-| dinnādāyī | adj | masc.nom.sg | taking (only) what is given. |
-| dinnapāṭikaṅkhī | adj | masc.nom.sg | wishing for only what is given. |
+| dinnādāyī | adj | masc.nom.sg | taking (only) what is given |
+| dinnapāṭikaṅkhī | adj | masc.nom.sg | wishing for only what is given |
 | athenena | adj | masc.ins.sg | by not stealing |
 | suci-bhūtena | adj | masc.ins.sg | by being clean, becoming pure |
 | attanā | noun | masc.ins.sg | with oneself, by oneself |
@@ -251,7 +251,7 @@ abrahmacariyaṃ pahāya brahmacārī hoti ārācārī virato methunā gāmadham
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
-| abrahmacariyaṃ | noun | nt.acc.sg | unchasity, uncelibacy |
+| abrahmacariyaṃ | noun | nt.acc.sg | unchastity, uncelibacy |
 | pahāya | verb | ger | leaving behind, giving up, abandoning |
 | brahmacārī | noun | masc.nom.sg | celibate person, one living the holy life |
 | hoti | verb | pr.3.sg | he is |
@@ -268,7 +268,7 @@ musāvādaṃ pahāya musāvādā paṭivirato hoti saccavādī saccasandho thet
 | --- | --- | --- | --- |
 | musāvādaṃ | noun | masc.acc.sg | lying, false speech, lit. speaking falsely |
 | pahāya | verb | ger | leaving behind, giving up, abandoning |
-| musāvādā | noun | masc.abl.sg | from lying, false speech , lit. speaking falsely |
+| musāvādā | noun | masc.abl.sg | from lying, false speech, lit. speaking falsely |
 | paṭivirato | pp | masc.nom.sg | abstained (from), desisted (from) |
 | hoti | verb | pr.3.sg | he is |
 | saccavādī | adj | masc.nom.sg | one who speaks the truth |
@@ -287,7 +287,7 @@ pisuṇaṃ vācaṃ pahāya pisuṇāya vācāya paṭivirato hoti, ito sutvā 
 | pisuṇaṃ | adj | fem.acc.sg | divisive, defamatory, slanderous, backbiting |
 | vācaṃ | noun | fem.acc.sg | speech, words, statement |
 | pahāya | verb | ger | leaving behind, giving up, abandoning |
-| pisuṇāya | adj | fem.abl.sg | from divisive, defamatory, slanderous backbiting |
+| pisuṇāya | adj | fem.abl.sg | from divisive, defamatory, slanderous, backbiting |
 | vācāya | noun | fem.abl.sg | from speech, words, statement |
 | paṭivirato | pp | masc.nom.sg | abstained (from), desisted (from) |
 | hoti | verb | pr.3.sg | he is |
@@ -307,7 +307,7 @@ pisuṇaṃ vācaṃ pahāya pisuṇāya vācāya paṭivirato hoti, ito sutvā 
 | amūsaṃ | pron | masc.gen.pl | for those, so and so |
 | bhedāya | noun | masc.dat.sg | for breaking-up (of), breaking apart (of) |
 
-**Abandoning backbiting speech, he abstains from backbiting speech; he does not repeat elsewhere what he has heard here in order to divide those people, nor does he repeat to these people what he has heard elsewhere in order to divide those people**
+**Abandoning backbiting speech, he abstains from backbiting speech; he does not repeat elsewhere what he has heard here in order to divide these people, nor does he repeat to these people what he has heard elsewhere in order to divide those people**
 
 iti bhinnānaṃ vā sandhātā sahitānaṃ vā anuppadātā samaggārāmo samaggarato samagganandī samaggakaraṇiṃ vācaṃ bhāsitā hoti.
 
@@ -321,14 +321,14 @@ iti bhinnānaṃ vā sandhātā sahitānaṃ vā anuppadātā samaggārāmo sama
 | vā | ind | | or |
 | anuppadātā | noun | masc.nom.sg | who increases, who gives more |
 | samaggārāmo | adj | masc.nom.sg | delighting in concord, enjoying peace |
-| samaggarato | adj | masc.nom.sg | who enjoys unity, who is fond of concord who likes harmony |
+| samaggarato | adj | masc.nom.sg | who enjoys unity, who is fond of concord, who likes harmony |
 | samagganandī | adj | masc.nom.sg | who enjoys concord, who delights in peace |
 | samaggakaraṇiṃ | adj | fem.acc.sg | peace-making |
 | vācaṃ | noun | fem.acc.sg | speech, words, statement |
 | bhāsitā | noun | masc.nom.sg | speaker |
 | hoti | verb | pr.3.sg | he is |
 
-**Thus he is reconciler those who are divided, a promoter of friendships, who enjoys concord, rejoices in concord, delights in concord, a speaker of peace-making words.**
+**Thus he is a reconciler of those who are divided, a promoter of friendships, who enjoys concord, rejoices in concord, delights in concord, a speaker of peace-making words.**
 
 pharusaṃ vācaṃ pahāya pharusāya vācāya paṭivirato hoti, yā sā vācā nelā kaṇṇasukhā pemanīyā hadayaṅgamā porī bahujanakantā bahujanamanāpā tathārūpiṃ vācaṃ bhāsitā hoti.
 
@@ -356,7 +356,7 @@ pharusaṃ vācaṃ pahāya pharusāya vācāya paṭivirato hoti, yā sā vāc�
 | bhāsitā | noun | masc.nom.sg | speaker |
 | hoti | verb | pr.3.sg | he is |
 
-**Abandoning harsh speech, he abstains from harsh speech; he is speaker of such words as are gentle, pleasing to the ear, and lovable, as go to the heart, are courteous, desired by many and agreeable to many.**
+**Abandoning harsh speech, he abstains from harsh speech; he is a speaker of such words as are gentle, pleasing to the ear, and lovable, as go to the heart, are courteous, desired by many and agreeable to many.**
 
 samphappalāpaṃ pahāya samphappalāpā paṭivirato hoti kālavādī bhūtavādī atthavādī dhammavādī vinayavādī, nidhānavatiṃ vācaṃ bhāsitā kālena sāpadesaṃ pariyantavatiṃ atthasaṃhitaṃ.
 
@@ -367,11 +367,11 @@ samphappalāpaṃ pahāya samphappalāpā paṭivirato hoti kālavādī bhūtav�
 | samphappalāpā | noun | masc.abl.sg | from frivolous talk, idle chatter, useless talk |
 | paṭivirato | pp | masc.nom.sg | abstained (from), desisted (from) |
 | hoti | verb | pr.3.sg | he is |
-| kālavādī | noun | masc.nom.sg | who speaks at the proper time |
-| bhūtavādī | noun | masc.nom.sg | who speaks what is true |
-| atthavādī | noun | masc.nom.sg | who speaks what is beneficial |
-| dhammavādī | noun | masc.nom.sg | who speaks about reality, who speaks according to the Teaching |
-| vinayavādī | noun | masc.nom.sg | who speaks about the discipline, who speaks in accordance with the training |
+| kālavādī | adj | masc.nom.sg | who speaks at the proper time |
+| bhūtavādī | adj | masc.nom.sg | who speaks what is true |
+| atthavādī | adj | masc.nom.sg | who speaks what is beneficial |
+| dhammavādī | adj | masc.nom.sg | who speaks about reality, who speaks according to the Teaching |
+| vinayavādī | adj | masc.nom.sg | who speaks about the discipline, who speaks in accordance with the training |
 | nidhānavatiṃ | adj | fem.acc.sg | worth treasuring, worth recording |
 | vācaṃ | noun | fem.acc.sg | speech, words, statement |
 | bhāsitā | noun | masc.nom.sg | speaker |
@@ -380,7 +380,7 @@ samphappalāpaṃ pahāya samphappalāpā paṭivirato hoti kālavādī bhūtav�
 | pariyantavatiṃ | adj | fem.acc.sg | restricted, within limits, with defined purpose |
 | atthasaṃhitaṃ | adj | fem.acc.sg | profitable, meaningful, beneficial, lit. connected with good |
 
-**Abandoning idle chatter, he abstains from idle chatter; he speaks at the right time, speaks what is true, speaks what is beneficial, who speaks according to the Teaching and the Discipline; at the right time he speaks such words as are worth recording, reasonable, moderate, and beneficial.**
+**Abandoning idle chatter, he abstains from idle chatter; he speaks at the right time, speaks what is true, speaks what is beneficial, speaks according to the Teaching and the Discipline; at the right time he speaks such words as are worth recording, reasonable, moderate, and beneficial.**
 
 so bījagāmabhūtagāmasamārambhā paṭivirato hoti, ekabhattiko hoti rattūparato virato vikālabhojanā
 
@@ -479,7 +479,7 @@ dāsidāsapaṭiggahaṇā paṭivirato hoti
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
-| dāsi- | noun | | female slave. |
+| dāsi- | noun | | female slave |
 | dāsa- | noun | | slave, servant |
 | paṭiggahaṇā | noun | nt.abl.sg | from accepting, receiving |
 
@@ -585,7 +585,7 @@ so santuṭṭho hoti kāyaparihārikena cīvarena kucchiparihārikena piṇḍa
 | santuṭṭho | pp | masc.nom.sg | satisfied, pleased, content |
 | hoti | verb | pr.3.sg | he is |
 | kāyaparihārikena | adj | masc.ins.sg | with tending the body, looking after the body |
-| cīvarena | | noun | m.ins.s with robe |
+| cīvarena | noun | nt.ins.sg | with robe |
 | kucchiparihārikena | adj | masc.ins.sg | with keeping up the belly, serving (only) to sustain the belly |
 | piṇḍapātena | noun | masc.ins.sg | with collection of alms |
 | so | pron | masc.nom.sg | he |
@@ -620,7 +620,7 @@ evameva bhikkhu santuṭṭho hoti kāyaparihārikena cīvarena kucchiparihārik
 | santuṭṭho | pp | masc.nom.sg | satisfied, pleased, content |
 | hoti | verb | pr.3.sg | he is |
 | kāyaparihārikena | adj | masc.ins.sg | with tending the body, looking after the body |
-| cīvarena | | noun | m.ins.s with robe |
+| cīvarena | noun | nt.ins.sg | with robe |
 | kucchiparihārikena | adj | masc.ins.sg | with keeping up the belly, serving (only) to sustain the belly |
 | piṇḍapātena | noun | masc.ins.sg | with collection of alms |
 
@@ -672,27 +672,27 @@ ehi tvaṃ bhikkhu indriyesu guttadvāro hohi cakkhunā rūpaṃ disvā mā nimi
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
 | ehi tvaṃ | verb | imp.2.sg | come you! |
-| indriyesu | noun | masc.loc.pl | in senses, faculties |
+| indriyesu | noun | nt.loc.pl | in senses, faculties |
 | guttadvāro | adj | masc.nom.sg | with well-guarded senses. |
 | hohi | verb | imp.2.sg | you must be |
 | cakkhunā | noun | nt.ins.sg | by the eye |
-| rūpaṃ | noun | masc.acc.sg | form |
+| rūpaṃ | noun | nt.acc.sg | form |
 | disvā | verb | abs | having seen |
 | mā | ind | | do not! |
 | nimitta-ggāhī | adj | masc.nom.sg | enticed by appearances, lit. grasping signs |
 | hohi | verb | imp.2.sg | you must be |
 | mā- | ind | | do not! |
-| anubyañjana-ggāhī. | adj | masc.nom.sg | enticed by the details, grasping the secondary characteristics |
+| anubyañjana-ggāhī | adj | masc.nom.sg | enticed by the details, grasping the secondary characteristics |
 
-**Come, monk! You should be with well-guarded senses. When you see a sight with your eyes, don't be enticed by appearances or details**
+**Come, monk! You should be with well-guarded senses. When you see a sight with your eyes, don't be enticed by appearances or details.**
 
 yatvādhikaraṇamenaṃ cakkhundriyaṃ asaṃvutaṃ viharantaṃ abhijjhādomanassā pāpakā akusalā dhammā anvāssaveyyuṃ tassa saṃvarāya paṭipajjāhi
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
 | yatvādhikaraṇamenaṃ | ind | | on account of which, lit. from which reason |
-| cakkhu-indriyaṃ | noun | masc.acc.sg | faculty of eye, sight |
-| asaṃvutaṃ | pp | masc.acc.sg | not closed; unrestricted. |
+| cakkhu-indriyaṃ | noun | nt.acc.sg | faculty of eye, sight |
+| asaṃvutaṃ | pp | nt.acc.sg | not closed; unrestricted. |
 | viharantaṃ | prp | masc.acc.sg | living ; abiding; dwelling; sojourning. |
 | abhijjhā-domanassā | noun | masc.nom.pl | covetousness and displeasure |
 | pāpakā | adj | masc.nom.pl | wicked; sinful, bad |
@@ -701,19 +701,19 @@ yatvādhikaraṇamenaṃ cakkhundriyaṃ asaṃvutaṃ viharantaṃ abhijjhādom
 | anvāssaveyyuṃ | verb | opt.3.pl | could attack, befall, overwhelm |
 | tassa | pron | masc.gen.sg | of that |
 | saṃvarāya | noun | masc.dat.sg | for restraint |
-| paṭipajjāhi; | verb | imp.2.sg | you should practice, follow a course of action follow a method |
+| paṭipajjāhi | verb | imp.2.sg | you should practice, follow a course of action, follow a method |
 
-**If the faculty of sight were left unrestrained, bad unskillful states of desire and aversion could overwhelm (you). You should practice restraint of that**
+**If the faculty of sight were left unrestrained, bad unskillful states of desire and aversion could overwhelm (you). You should practice restraint of that.**
 
 rakkhāhi cakkhundriyaṃ, cakkhundriye saṃvaraṃ āpajjāhi.
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
-| rakkhāhi | verb | imp.2.sg | protects; guards; observes; preserves |
-| cakkhundriyaṃ | noun | masc.acc.sg | faculty of eye |
-| cakkhundriye | noun | masc.loc.sg | in faculty of eye |
+| rakkhāhi | verb | imp.2.sg | protect!; guard!; observe!; preserve! |
+| cakkhundriyaṃ | noun | nt.acc.sg | faculty of eye |
+| cakkhundriye | noun | nt.loc.sg | in faculty of eye |
 | saṃvaraṃ | noun | masc.acc.sg | restraint |
-| āpajjāhi | verb | imp.2.sg | you should arouse, exhibit, produce, brings into being, make happened, undertake |
+| āpajjāhi | verb | imp.2.sg | you should arouse, exhibit, produce, bring into being, make happen, undertake |
 
 **Guard the faculty of eye, undertake the restraint of the faculty of eye.**
 
@@ -721,17 +721,17 @@ sotena saddaṃ sutvā. ghānena gandhaṃ ghāyitvā. jivhāya rasaṃ sāyitv�
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
-| sotena | noun | masc.ins.sg | with ear |
+| sotena | noun | nt.ins.sg | with ear |
 | saddaṃ | noun | masc.acc.sg | sound |
 | sutvā | verb | abs | having heard |
-| ghānena | noun | masc.ins.sg | with nose |
+| ghānena | noun | nt.ins.sg | with nose |
 | gandhaṃ | noun | masc.acc.sg | smell, odor |
 | ghāyitvā | verb | abs | having smelled |
 | jivhāya | noun | fem.ins.sg | with tongue |
 | rasaṃ | noun | masc.acc.sg | taste, flavor |
 | sāyitvā | verb | abs | having tasted |
 | kāyena | noun | masc.ins.sg | with body |
-| phoṭṭhabbaṃ | noun | masc.acc.sg | touch, tangible |
+| phoṭṭhabbaṃ | noun | nt.acc.sg | touch, tangible |
 | phusitvā | verb | abs | having touched |
 
 **Having heard a sound with the ear. Having smelt an odor with the nose. Having tasted a flavor with the tongue. Having touched a tangible with the body.**
@@ -747,17 +747,17 @@ manasā dhammaṃ viññāya mā nimittaggāhī hohi mānubyañjanaggāhī.
 | nimitta-ggāhī | adj | masc.nom.sg | enticed by appearances, lit. grasping signs |
 | hohi | verb | imp.2.sg | you must be |
 | mā- | ind | | do not! |
-| anubyañjana-ggāhī. | adj | masc.nom.sg | enticed by the details, grasping the secondary characteristics |
+| anubyañjana-ggāhī | adj | masc.nom.sg | enticed by the details, grasping the secondary characteristics |
 
-**Knowing by mind mental phenomena, don't be enticed by appearances or details**
+**Knowing by mind mental phenomena, don't be enticed by appearances or details.**
 
 yatvādhikaraṇamenaṃ man'indriyaṃ asaṃvutaṃ viharantaṃ abhijjhādomanassā pāpakā akusalā dhammā anvāssaveyyuṃ tassa saṃvarāya paṭipajjāhi
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
-| mano-indriyaṃ | noun | masc.acc.sg | faculty of mind, intellect |
+| mano-indriyaṃ | noun | nt.acc.sg | faculty of mind, intellect |
 
-**If the faculty of mind were left unrestrained, bad unskillful states of desire and aversion could overwhelm (you). You should practice restraint of that**
+**If the faculty of mind were left unrestrained, bad unskillful states of desire and aversion could overwhelm (you). You should practice restraint of that.**
 
 rakkhāhi man'indriyaṃ man'indriye saṃvaraṃ āpajjāhī'ti.
 
@@ -780,7 +780,7 @@ ehi tvaṃ bhikkhu bhojane mattaññū hohi. paṭisankhā yoniso āhāraṃ āh
 | āhāraṃ | noun | masc.acc.sg | food; nutriment |
 | āhāreyyāsi | verb | opt.2.sg | you should take (food) |
 
-**Come you, monk, you have to be moderate in eating, reflecting wisely, you should take a food**
+**Come you, monk, you have to be moderate in eating, reflecting wisely, you should take food.**
 
 neva davāya na madāya na maṇḍanāya na vibhūsanāya yāva'd'eva imassa kāyassa ṭhitiyā yāpanāya vihiṃsūparatiyā brahmacariyānuggahāya—iti purāṇañca vedanaṃ paṭihankhāmi navañca vedanaṃ na uppādessāmi yātrā ca me bhavissati anavajjatā ca phāsuvihāro cā'ti.
 
@@ -789,32 +789,32 @@ neva davāya na madāya na maṇḍanāya na vibhūsanāya yāva'd'eva imassa k�
 | neva | ind | | neither |
 | davāya | noun | masc.dat.sg | for fun, play |
 | na madāya | noun | masc.dat.sg | nor for intoxication, pleasure |
-| na maṇḍanāya | noun | nt.dat.sg | nor for adornment; decoration beautification, appearance |
+| na maṇḍanāya | noun | nt.dat.sg | nor for adornment; decoration, beautification, appearance |
 | na vibhūsanāya | noun | nt.dat.sg | nor for ornament; decoration, attractiveness |
-| yāva'd'eva | | ind | just up to; as far as |
+| yāva'd'eva | ind | | just up to; as far as |
 | imassa | pron | masc.gen.sg | of this |
 | kāyassa | noun | masc.gen.sg | of body |
 | ṭhitiyā | noun | fem.dat.sg | for persistence, keeping up |
 | yāpanāya | noun | nt.dat.sg | for sustenance; nourishment; keeping up of the body, feeding |
 | vihiṃsa- | noun | fem | hurting, harm, injury |
 | uparatiyā | noun | fem.dat.sg | for abstaining, stopping |
-| brahmacariya- | noun | nt | holy live |
+| brahmacariya- | noun | nt | holy life |
 | anuggahāya | noun | nt.dat.sg | for help; assistance |
 | iti | ind | | thus, therefore |
 | purāṇañ'ca | adj | fem.acc.sg | old; former and |
 | vedanaṃ | noun | fem.acc.sg | painful sensation, suffering, pain |
-| paṭihaṅkhāmi | verb | fut.1.sg | I will destroy, will put an end to will terminate |
+| paṭihaṅkhāmi | verb | fut.1.sg | I will destroy, will put an end to, will terminate |
 | navañ'ca | adj | fem.acc.sg | new, fresh and |
 | vedanaṃ | noun | fem.acc.sg | painful sensation, suffering, pain |
 | na-uppādessāmi | verb | fut.caus.1.sg | I will not produce; cause to arise |
-| yātrā | noun | fem.nom.sg | going on, livelihood, support of life way of going on, vehicle, carry on |
+| yātrā | noun | fem.nom.sg | going on, livelihood, support of life, way of going on, vehicle, carry on |
 | ca | ind | | and |
 | me | pron | 1.dat.sg | for me |
 | bhavissati | verb | fut.3.sg | it will be |
 | anavajjatā ca | noun | fem.nom.sg | blamelessness, faultlessness and |
 | phāsuvihāro cā'ti | noun | masc.nom.sg | living in ease, comfortable mode of life |
 
-**Neither for fun, nor for intoxication, nor for adornment or decoration, just up to keeping up sustenance of this body, for avoiding harm, for assistance of holy live. thus (should think) : I will put an end of former (painful) sensations, and I will not produce a new (painful) sensations, it will be support of life, blamelessness and easy dwelling for me**
+**Neither for fun, nor for intoxication, nor for adornment or decoration, just up to keeping up sustenance of this body, for avoiding harm, for assistance of the holy life. Thus (should think): I will put an end to former (painful) sensations, and I will not produce new (painful) sensations, it will be support of life, blamelessness and easy dwelling for me.**
 
 tamenaṃ tathāgato uttariṃ vineti:
 
@@ -826,7 +826,7 @@ ehi tvaṃ bhikkhu jāgariyaṃ anuyutto viharāhi,
 | --- | --- | --- | --- |
 | ehi tvaṃ | verb | imp.2.sg | come you! |
 | jāgariyaṃ | noun | fem.acc.sg | keeping awake, watchfulness, vigilance |
-| anuyutto | pp | masc.nom.sg | applying oneself to, dealing with, practising given to, intent upon |
+| anuyutto | pp | masc.nom.sg | applying oneself to, dealing with, practising, given to, intent upon |
 | viharāhi | verb | imp.2.sg | you must stay |
 
 **Come you, monk, dwell intent on vigilance!**
@@ -840,10 +840,10 @@ divasaṃ cankamena nisajjāya āvaraṇīyehi dhammehi cittaṃ parisodhehi,
 | nisajjāya | noun | fem.ins.sg | by sitting down |
 | āvaraṇīyehi | adj | masc.abl.pl | from obstructive, impeding, hindering |
 | dhammehi | noun | masc.abl.pl | from mental states |
-| cittaṃ | noun | masc.acc.sg | mind |
-| parisodhehi, | verb | imp.2.sg | you must clean |
+| cittaṃ | noun | nt.acc.sg | mind |
+| parisodhehi | verb | imp.2.sg | you must clean |
 
-**During the day while walking up and down, while sitting down, you must clean the mind from obstructive mental states**
+**During the day while walking up and down, while sitting down, you must clean the mind from obstructive mental states.**
 
 rattiyā paṭhamaṃ yāmaṃ cankamena nisajjāya āvaraṇīyehi dhammehi cittaṃ parisodhehi
 
@@ -856,10 +856,10 @@ rattiyā paṭhamaṃ yāmaṃ cankamena nisajjāya āvaraṇīyehi dhammehi cit
 | nisajjāya | noun | fem.ins.sg | by sitting down |
 | āvaraṇīyehi | adj | masc.abl.pl | from obstructive, impeding, hindering |
 | dhammehi | noun | masc.abl.pl | from mental states |
-| cittaṃ | noun | masc.acc.sg | mind |
-| parisodhehi, | verb | imp.2.sg | you must clean |
+| cittaṃ | noun | nt.acc.sg | mind |
+| parisodhehi | verb | imp.2.sg | you must clean |
 
-**During the first watch of the night while walking up and down, while sitting down, you must clean the mind from obstructive mental states**
+**During the first watch of the night while walking up and down, while sitting down, you must clean the mind from obstructive mental states.**
 
 rattiyā majjhimaṃ yāmaṃ dakkhiṇena passena sīhaseyyaṃ kappeyyāsi pāde pādaṃ accādhāya sato sampajāno uṭṭhānasaññaṃ manasikaritvā
 
@@ -868,19 +868,19 @@ rattiyā majjhimaṃ yāmaṃ dakkhiṇena passena sīhaseyyaṃ kappeyyāsi pā
 | rattiyā | noun | fem.gen.sg | of night |
 | majjhimaṃ | adj | masc.acc.sg | medium, middle |
 | yāmaṃ | noun | masc.acc.sg | a watch of the night; 1/3 of a night |
-| dakkhiṇena | adj | masc.ins.sg | by right (hand side) |
-| passena | noun | masc.ins.sg | by side of the body |
+| dakkhiṇena | adj | nt.ins.sg | by right (hand side) |
+| passena | noun | nt.ins.sg | by side of the body |
 | sīhaseyyaṃ | noun | fem.acc.sg | sleeping posture of a lion, lit. sleeping lion |
 | kappeyyāsi | verb | opt.2.sg | could prepare; trim; make |
 | pāde | noun | masc.loc.sg | on foot |
-| pādaṃ | | noun | m.ac.s foot |
+| pādaṃ | noun | masc.acc.sg | foot |
 | accādhāya | verb | abs | having placed one (leg) upon the other |
 | sato | pp | masc.nom.sg | mindful |
-| sampajāno | pp | masc.nom.sg | fully aware |
+| sampajāno | adj | masc.nom.sg | fully aware |
 | uṭṭhānasaññaṃ | noun | fem.acc.sg | perception of getting up; rising |
 | manasi karitvā | verb | abs | having made in mind |
 
-**During the middle watch of the night, lie down on the right side in the lion posture, foot resting on foot, mindful, clearly conscious, reflecting on the thought of getting up**
+**During the middle watch of the night, lie down on the right side in the lion posture, foot resting on foot, mindful, clearly conscious, reflecting on the thought of getting up.**
 
 rattiyā pacchimaṃ yāmaṃ paccuṭṭhāya cankamena nisajjāya āvaraṇīyehi dhammehi cittaṃ parisodhehī'ti.
 
@@ -894,10 +894,10 @@ rattiyā pacchimaṃ yāmaṃ paccuṭṭhāya cankamena nisajjāya āvaraṇīy
 | nisajjāya | noun | fem.ins.sg | by sitting down |
 | āvaraṇīyehi | adj | masc.abl.pl | from obstructive, impeding, hindering |
 | dhammehi | noun | masc.abl.pl | from mental states |
-| cittaṃ | noun | masc.acc.sg | mind |
+| cittaṃ | noun | nt.acc.sg | mind |
 | parisodhehi, | verb | imp.2.sg | you must clean |
 
-**During the last watch of the night, after getting up, while walking up and down, while sitting down, you must clean the mind from obstructive mental states**
+**During the last watch of the night, after getting up, while walking up and down, while sitting down, you must clean the mind from obstructive mental states.**
 
 tamenaṃ tathāgato uttariṃ vineti:
 
@@ -908,7 +908,7 @@ ehi tvaṃ bhikkhu satisampajaññena samannāgato hohi abhikkante paṭikkante 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
 | ehi tvaṃ | verb | imp.2.sg | come you! |
-| satisampajaññena | noun | masc.ins.sg | with mindfulness and clear knowing |
+| satisampajaññena | noun | nt.ins.sg | with mindfulness and clear knowing |
 | samannāgato | adj | masc.nom.sg | endowed with; possessed of. |
 | hohi | verb | imp.2.sg | you must be |
 | abhikkante | noun | nt.loc.sg | in going forward |
@@ -924,7 +924,7 @@ ehi tvaṃ bhikkhu satisampajaññena samannāgato hohi abhikkante paṭikkante 
 | dhāraṇe | noun | nt.loc.sg | in wearing, carrying |
 | sampajānakārī | adj | masc.nom.sg | attentive (to); alert (to); mindful (of); cultivating attention (with regard to); lit. making awareness (in) |
 
-**Come you, monk, be possessed of mindfulness and clear awareness, cultivating attention in going forward or going back, in looking forward or looking round, in bending or stretching (the limbs), in carrying the outer robe, the bowl or robe**
+**Come you, monk, be possessed of mindfulness and clear awareness, cultivating attention in going forward or going back, in looking forward or looking round, in bending or stretching (the limbs), in carrying the outer robe, the bowl or robe.**
 
 asite pīte khāyite sāyite sampajānakārī uccārapassāvakamme sampajānakārī gate ṭhite nisinne sutte jāgarite bhāsite tuṇhībhāve sampajānakārī'ti.
 
@@ -941,7 +941,7 @@ asite pīte khāyite sāyite sampajānakārī uccārapassāvakamme sampajānakā
 | sampajānakārī | adj | masc.nom.sg | attentive (to); alert (to); mindful (of); cultivating attention (with regard to); lit. making awareness (in) |
 | gate | noun | nt.loc.sg | in moving; walking |
 | ṭhite | noun | nt.loc.sg | in standing |
-| nisinne | noun | nt.loc.sg | in seating |
+| nisinne | noun | nt.loc.sg | in sitting |
 | sutte | noun | nt.loc.sg | in lying down |
 | jāgarite | noun | nt.loc.sg | in being awake |
 | bhāsite | noun | nt.loc.sg | in speaking |
@@ -961,7 +961,7 @@ kandaraṃ giriguhaṃ susānaṃ vanapatthaṃ abbhokāsaṃ palālapuñjan'ti.
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
-| vivittaṃ | adj | masc.acc.sg | separated, secluded, solitary, aloof |
+| vivittaṃ | adj | nt.acc.sg | separated, secluded, solitary, aloof |
 | senāsanaṃ | noun | nt.acc.sg | housing, living place, lodging, lit. bed and chair |
 | bhajāhi | verb | imp.2.sg | you should go (to), resort (to), retire (to) lit. associates (with) |
 | araññaṃ | noun | nt.acc.sg | forest, wood, wilds |
@@ -972,7 +972,7 @@ kandaraṃ giriguhaṃ susānaṃ vanapatthaṃ abbhokāsaṃ palālapuñjan'ti.
 | susānaṃ | noun | nt.acc.sg | cemetery, charnel ground |
 | vanapatthaṃ | noun | nt.acc.sg | forest wilderness, jungle |
 | abbhokāsaṃ | noun | nt.acc.sg | open space, open air |
-| palālapuñjan'ti | noun | nt.acc.sg | heap of straw |
+| palālapuñjan'ti | noun | masc.acc.sg | heap of straw |
 
 **You should resort to secluded lodging, or a forest, or a foot of a tree, or a mountain, or a grotto, or a mountain cave, or a cemetery, or a forest wilderness, or an open space or a heap of straw.**
 
@@ -991,9 +991,9 @@ so pacchābhattaṃ piṇḍapātapaṭikkanto nisīdati pallankaṃ ābhujitvā
 | paṇidhāya | verb | abs | guiding, directing, determining |
 | parimukhaṃ | ind | adv | as first priority, to the fore, in front |
 | satiṃ | noun | fem.acc.sg | mindfulness |
-| upaṭṭhapetvā | verb | abs.caus | having caused to attend, having set up having made sure is present |
+| upaṭṭhapetvā | verb | abs.caus | having caused to attend, having set up, having made sure is present |
 
-**Afternoon, he returned from collection of alms, sat down, folded cross-legged sitting position, directing body straightly, and established mindfulness to the fore**
+**In the afternoon, he returned from collection of alms, sat down, folded cross-legged sitting position, directing body straightly, and established mindfulness to the fore.**
 
 so abhijjhaṃ loke pahāya vigatābhijjhena cetasā viharati, abhijjhāya cittaṃ parisodheti;
 
@@ -1010,7 +1010,7 @@ so abhijjhaṃ loke pahāya vigatābhijjhena cetasā viharati, abhijjhāya citta
 | cittaṃ | noun | nt.acc.sg | mind |
 | parisodheti | verb | pr.3.sg | cleanses; purifies |
 
-**Giving up greed for the world, he dwells with a mind free from greed, cleansing the mind from greed**
+**Giving up greed for the world, he dwells with a mind free from greed, cleansing the mind from greed.**
 
 byāpāda-padosaṃ pahāya abyāpannacitto viharati sabbapāṇabhūta-hitānukampī byāpādapadosā cittaṃ parisodheti
 
@@ -1022,7 +1022,7 @@ byāpāda-padosaṃ pahāya abyāpannacitto viharati sabbapāṇabhūta-hitānuk
 | pāṇabhūta- | noun | | living beings, lit. breathing beings |
 | hitānukampī | adj | masc.nom.sg | compassionate for the welfare of, concerned for the good of |
 
-**Giving up ill will and malevolence, he dwells with a mind free from ill will, compassionate for the welfare of all living beings, cleansing the mind from ill will and anger**
+**Giving up ill will and malevolence, he dwells with a mind free from ill will, compassionate for the welfare of all living beings, cleansing the mind from ill will and anger.**
 
 thina-middhaṃ pahāya vigatathinamiddho viharati ālokasaññī sato sampajāno thinamiddhā cittaṃ parisodheti
 
@@ -1031,10 +1031,10 @@ thina-middhaṃ pahāya vigatathinamiddho viharati ālokasaññī sato sampajān
 | thinamiddhaṃ | noun | nt.acc.sg | dullness and drowsiness, sloth and torpor |
 | vigata-thinamiddho | adj | masc.nom.sg | free from dullness and drowsiness |
 | ālokasaññī | adj | masc.nom.sg | perceptive of light, conscious of brightness |
-| sato | adj | masc.nom.sg | mindful |
+| sato | pp | masc.nom.sg | mindful |
 | sampajāno | adj | masc.nom.sg | fully attentive |
 
-**Giving up dullness and drowsiness, he dwells with a mind free from dullness and drowsiness, perceiving light, mindful and fully attentive, cleansing the mind from dullness and drowsiness**
+**Giving up dullness and drowsiness, he dwells with a mind free from dullness and drowsiness, perceiving light, mindful and fully attentive, cleansing the mind from dullness and drowsiness.**
 
 uddhacca-kukkuccaṃ pahāya anuddhato viharati ajjhattaṃ vūpasanta-citto uddhaccakukkuccā cittaṃ parisodheti
 
@@ -1045,7 +1045,7 @@ uddhacca-kukkuccaṃ pahāya anuddhato viharati ajjhattaṃ vūpasanta-citto udd
 | ajjhattaṃ | ind | adv | inwardly |
 | vūpasantacitto | adj | masc.nom.sg | with calmed mind, settled mind |
 
-**Giving up restlessness and worry, he dwells calm, with settled mind inwardly, cleansing the mind from restlessness and remorse**
+**Giving up restlessness and worry, he dwells calm, with settled mind inwardly, cleansing the mind from restlessness and remorse.**
 
 vicikicchaṃ pahāya tiṇṇavicikiccho viharati akathaṃkathī kusalesu dhammesu vicikicchāya cittaṃ parisodheti.
 
@@ -1054,15 +1054,15 @@ vicikicchaṃ pahāya tiṇṇavicikiccho viharati akathaṃkathī kusalesu dham
 | vicikicchaṃ | noun | fem.acc.sg | doubt |
 | tiṇṇa-vicikiccho | adj | masc.nom.sg | who has crossed beyond doubt, who has overcome doubt |
 | akathaṃkathī | adj | masc.nom.sg | not confused, without doubt, lit. not asking how |
-| kusalesu | adj | masc.loc.sg | in skillful |
-| dhammesu | noun | masc.loc.sg | qualities |
+| kusalesu | adj | masc.loc.pl | in skillful |
+| dhammesu | noun | masc.loc.pl | qualities |
 
-**Giving up doubt, he dwells crossed beyond doubt, not confused about skillful qualities, cleansing the mind from doubt**
+**Giving up doubt, he dwells crossed beyond doubt, not confused about skillful qualities, cleansing the mind from doubt.**
 
 
 **[MN 39](https://s.dhamma.gift/mn/mn39/index.html)**
 
-bhikkhu yathā iṇaṃ yathā rogaṃ yathā bandhanāgāraṃ yathā dāsabyaṃ yathā kantāraddhānamaggaṃ, ime pañca nīvaraṇe appahīne attani
+bhikkhu yathā iṇaṃ yathā rogaṃ yathā bandhanāgāraṃ yathā dāsabyaṃ yathā kantāraddhānamaggaṃ, ime pañca nīvaraṇe appahīne attani samanupassati.
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
@@ -1084,7 +1084,7 @@ bhikkhu yathā iṇaṃ yathā rogaṃ yathā bandhanāgāraṃ yathā dāsabya�
 | attani | noun | masc.loc.sg | in oneself, for oneself |
 | samanupassati | verb | pr.3.sg | regards, considers, sees as |
 
-**Monk considers these not-removed in himself five hindrances as a debt, a disease, a prison, slavery, and a long journey on a desert road**
+**Monk considers these not-removed in himself five hindrances as a debt, a disease, a prison, slavery, and a long journey on a desert road.**
 
 seyyathāpi, bhikkhave, āṇaṇyaṃ yathā ārogyaṃ yathā bandhanāmokkhaṃ yathā bhujissaṃ yathā khemantabhūmiṃ; evameva bhikkhu ime pañca nīvaraṇe pahīne attani samanupassati.
 
@@ -1098,7 +1098,7 @@ seyyathāpi, bhikkhave, āṇaṇyaṃ yathā ārogyaṃ yathā bandhanāmokkha�
 | bhujissaṃ | noun | masc.acc.sg | freed slave, free man |
 | khemantabhūmiṃ | noun | fem.acc.sg | place of safety; a peaceful, secure region |
 | evameva | ind | | similarly, in the same way, so too, just so |
-| pahīne | pp | masc.acc.pl | abandoned, dispelled, eliminated, removed given up |
+| pahīne | pp | masc.acc.pl | abandoned, dispelled, eliminated, removed, given up |
 
 **Monks, just like freedom from debt, freedom from disease, release from imprisonment, freedom from slavery and place of safety; in the same way monk considers these removed in himself five hindrances.**
 
@@ -1120,12 +1120,12 @@ so ime pañca nīvaraṇe pahāya cetaso upakkilese paññāya dubbalīkaraṇe 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
 | so | pron | masc.nom.sg | he |
-| ime | pron | masc.acc.pl | these, theṃ |
+| ime | pron | masc.acc.pl | these, them |
 | pañca | adj | x.acc.pl | five (5) |
 | nīvaraṇe | noun | masc.acc.pl | obstacles, obstructions, barriers, hindrances |
 | pahāya | verb | ger | leaving behind; giving up; abandoning |
 | cetaso | noun | masc.gen.sg | of mind |
-| upakkilese | noun | masc.acc.pl | impurities; defilements; |
+| upakkilese | noun | masc.acc.pl | impurities; defilements |
 | paññāya | noun | fem.gen.sg | of understanding, wisdom |
 | dubbalīkaraṇe | adj | masc.acc.pl | which weaken, lit. weak making |
 | paṭhamaṃ | adj | nt.acc.sg | the first |
@@ -1137,9 +1137,9 @@ so ime pañca nīvaraṇe pahāya cetaso upakkilese paññāya dubbalīkaraṇe 
 | catutthaṃ | adj | nt.acc.sg | the fourth |
 | jhānaṃ | noun | nt.acc.sg | state of meditation |
 | upasampajja | verb | ger | reaching, attaining, arriving at |
-| viharati | verb | pr.3.sg | lives; abides; dwells; |
+| viharati | verb | pr.3.sg | lives; abides; dwells |
 
-**Giving up these five hindrances, corruptions of the mind which weaken wisdom, he reaching and dwells in the first state of meditation, …, the second state of meditation, …, the third state of meditation, …, the fourth state of meditation.**
+**Giving up these five hindrances, corruptions of the mind which weaken wisdom, he reaches and dwells in the first state of meditation, …, the second state of meditation, …, the third state of meditation, …, the fourth state of meditation.**
 
 so evaṃ samāhite citte parisuddhe pariyodāte anangaṇe vigatūpakkilese mudubhūte kammaniye ṭhite āneñjappatte pubbe-nivāsānussati-ñāṇāya sattānaṃ cutūpapāta-ñāṇāya
 āsavānaṃ khaya-ñāṇāya cittaṃ abhininnāmeti.
@@ -1149,14 +1149,14 @@ so evaṃ samāhite citte parisuddhe pariyodāte anangaṇe vigatūpakkilese mud
 | so | pron | masc.nom.sg | he, this |
 | evaṃ | ind | | thus; in this way |
 | samāhite | pp | nt.loc.sg | when settled; composed |
-| citte | noun | nt.loc.sg | when mind, when mind |
+| citte | noun | nt.loc.sg | when mind |
 | parisuddhe | pp | nt.loc.sg | when become clean; purified |
 | pariyodāte | pp | nt.loc.sg | when very clean; pure, cleansed |
 | anaṅgaṇe | adj | nt.loc.sg | when passionless; blameless, flawless |
 | vigatūpakkilese | pp | nt.loc.sg | when being without impurity; defilement |
 | mudubhūte | adj | nt.loc.sg | when supple; malleable, pliable |
 | kammaniye | adj | nt.loc.sg | when ready, workable, suitable for use |
-| ṭhite | pp | nt.loc.sg | when stood; stayed; stationary; immovable steadfast |
+| ṭhite | pp | nt.loc.sg | when stood; stayed; stationary; immovable, steadfast |
 | āneñja-ppatte | pp | nt.loc.sg | attained imperturbable |
 | pubbenivāsa- | noun | | previous life, former existence |
 | anussati- | noun | | memory (of), recollection (of) |
@@ -1168,11 +1168,11 @@ so evaṃ samāhite citte parisuddhe pariyodāte anangaṇe vigatūpakkilese mud
 | khaya- | noun | | exhaustion (of), extinction (of), depletion (of), annihilation (of), destruction (of) |
 | ñāṇāya | noun | nt.dat.sg | to knowledge of destruction |
 | cittaṃ | noun | nt.acc.sg | mind |
-| abhininnāmeti | verb | aor.3.sg | he turned or directed |
+| abhininnāmeti | verb | pr.3.sg | he turned or directed |
 
-**When mind had become composed like this, purified, cleansed, flawless, rid of corruptions, pliable, workable, steady, and imperturbable, he directed mind to the knowledge of recollection of former existence, knowledge of death and rebirth of the living beings, knowledge of the destruction of impurities**
+**When mind had become composed like this, purified, cleansed, flawless, rid of corruptions, pliable, workable, steady, and imperturbable, he directed mind to the knowledge of recollection of former existence, knowledge of death and rebirth of the living beings, knowledge of the destruction of impurities.**
 
-so idaṃ dukkhan'ti yathābhūtaṃ pajānāti ayaṃ dukkha- samudayo'ti yathābhūtaṃ pajānāti ayaṃ dukkhanirodho'ti yathābhūtaṃ pajānāti ayaṃ dukkhanirodhagāminī paṭipadā'ti yathābhūtaṃ pajānāti.
+so idaṃ dukkhan'ti yathābhūtaṃ pajānāti ayaṃ dukkhasamudayo'ti yathābhūtaṃ pajānāti ayaṃ dukkhanirodho'ti yathābhūtaṃ pajānāti ayaṃ dukkhanirodhagāminī paṭipadā'ti yathābhūtaṃ pajānāti.
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
@@ -1185,7 +1185,7 @@ so idaṃ dukkhan'ti yathābhūtaṃ pajānāti ayaṃ dukkha- samudayo'ti yath�
 | ayaṃ | pron | masc.nom.sg | this |
 | dukkhanirodho'ti | noun | masc.nom.sg | cessation of suffering, disappearance of suffering |
 | ayaṃ | pron | masc.nom.sg | this |
-| dukkhanirodhagāminī | noun | fem.nom.sg | leading to the extinction of suffering |
+| dukkhanirodhagāminī | adj | fem.nom.sg | leading to the extinction of suffering |
 | paṭipadā'ti | noun | fem.nom.sg | path, way, method |
 
 **He understands as it truly is: This is suffering' … This is the origin of suffering' … This is the cessation of suffering' … This is the path that leads to the cessation of suffering'**
@@ -1198,9 +1198,9 @@ ime āsavā'ti yathābhūtaṃ pajānāti ayaṃ āsavasamudayo'ti yathābhūta�
 | āsavā'ti | noun | masc.nom.pl | impurities, effluents |
 | āsavasamudayo | noun | masc.nom.sg | source of the effluents |
 | āsavanirodho | noun | masc.nom.sg | cessation of the effluents |
-| āsavanirodha-gāminī | adj | masc.nom.sg | leading to the cessation of the effluents |
+| āsavanirodha-gāminī | adj | fem.nom.sg | leading to the cessation of the effluents |
 
-**He understands as it truly is: This is effluents' … This is the origin of effluents' … This is the cessation of effluents' … This is the path that leads to the cessation of effluents'**
+**He understands as it truly is: These are the effluents' … This is the origin of effluents' … This is the cessation of effluents' … This is the path that leads to the cessation of effluents'**
 
 tassa evaṃ jānato evaṃ passato kāmāsavāpi cittaṃ vimuccati bhavāsavāpi cittaṃ vimuccati avijjāsavāpi cittaṃ vimuccati.
 
@@ -1223,7 +1223,7 @@ tassa evaṃ jānato evaṃ passato kāmāsavāpi cittaṃ vimuccati bhavāsavā
 
 **When he knows and sees thus, mind becomes free from effluent of sensual pleasure, from effluent of becoming and from effluent of ignorance.**
 
-vimuttasmiṃ vimuttamiti ñāṇaṃ hoti: khīṇā jāti vusitaṃ brahmacariyaṃ kataṃ karaṇīyaṃ nāparaṃ itthattāyā'ti pajānātī ti.
+vimuttasmiṃ vimuttamiti ñāṇaṃ hoti: khīṇā jāti vusitaṃ brahmacariyaṃ kataṃ karaṇīyaṃ nāparaṃ itthattāyā'ti pajānātī'ti.
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
@@ -1235,7 +1235,7 @@ vimuttasmiṃ vimuttamiti ñāṇaṃ hoti: khīṇā jāti vusitaṃ brahmacari
 | khīṇā | pp | fem.nom.sg | exhausted; wasted |
 | jāti | noun | fem.nom.sg | birth |
 | vusitaṃ | pp | nt.nom.sg | fulfilled, accomplished; lit. lived |
-| brahmacariyaṃ, | noun | nt.nom.sg | spiritual path; spiritual practice; holy life |
+| brahmacariyaṃ | noun | nt.nom.sg | spiritual path; spiritual practice; holy life |
 | kataṃ | pp | nt.nom.sg | done, worked, made |
 | karaṇīyaṃ | noun | nt.nom.sg | duty, obligation, something to be done |
 | n'āparaṃ | adj | nt.nom.sg | nothing more; nothing further; not more than that; lit. no another |
@@ -1246,7 +1246,8 @@ vimuttasmiṃ vimuttamiti ñāṇaṃ hoti: khīṇā jāti vusitaṃ brahmacari
 (or) 'There is nothing (to do more) for such a (liberated) state'**
 
 
-[MN 107](https://s.dhamma.gift/mn/mn107/index.html)
+**[MN 107](https://s.dhamma.gift/mn/mn107/index.html)**
+
 ye kho te bhikkhū sekkhā apattamānasā anuttaraṃ yogakkhemaṃ patthayamānā viharanti, tesu me ayaṃ evarūpī anusāsanī hoti.
 
 | Pāli | POS | Grammar | English |

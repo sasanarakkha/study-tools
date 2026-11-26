@@ -16,10 +16,10 @@ tatra kho bhagavā pañcavaggiye bhikkhū āmantesi:
 | ekaṃ | adj | masc.acc.sg | one |
 | samayaṃ | noun | masc.acc.sg | time; occasion |
 | bhagavā | noun | masc.nom.sg | Fortunate One, the Buddha |
-| bārāṇasiyaṃ | noun | fem.loc.sg | in |
+| bārāṇasiyaṃ | noun | fem.loc.sg | near Bārāṇasī |
 | viharati | verb | pr.3.sg | stays, abides, dwells, lives |
-| isipatane | noun | masc.loc.sg | |
-| migadāye | noun | masc.gen.sg | |
+| isipatane | noun | nt.loc.sg | in Isipatana |
+| migadāye | noun | masc.loc.sg | in the Deer Park |
 
 **Thus was heard by me: on one occasion the Fortunate One staying in**
 
@@ -28,12 +28,12 @@ tatra kho bhagavā pañcavaggiye bhikkhū āmantesi:
 | tatra | ind | | there, in that place |
 | kho | ind | | indeed |
 | bhagavā | noun | masc.nom.sg | the Sublime One, Blessed One, Fortunate One Buddha |
-| pañca | adj | | five (5) |
+| pañca- | adj | | five (5) |
 | vaggiye | adj | masc.acc.pl | part of a group, belonging to a collection |
 | bhikkhū | noun | masc.acc.pl | monks, mendicants, lit. beggars |
 | āmantesi | verb | aor.3.sg | addressed, said (to) |
 
-**There the Blessed One addressed group of five monks:**
+**There the Blessed One addressed the group of five monks:**
 
 
 [Dhammacakkappavattana](https://docs.google.com/document/d/1hfC4NyprTtz5cUzTEpSTYIal9ISo865T1J6UFqndRHM/) in the chapter “Teaching”
@@ -45,7 +45,7 @@ idam'avoca bhagavā. attamanā te bhikkhū bhagavato bhāsitaṃ abhinanduṃ
 | idamavoca | verb | aor.3.sg | he said this |
 | bhagavā | noun | masc.nom.sg | Sublime One, Blessed One, Fortunate One the Buddha |
 | attamanā | adj | masc.nom.pl | pleased, happy, delighted, satisfied |
-| te | | pron | m.n.pl those |
+| te | pron | masc.nom.pl | those |
 | bhikkhū | noun | masc.nom.pl | monks |
 | bhagavato | noun | masc.gen.sg | of the Buddha |
 | bhāsitaṃ | noun | nt.acc.sg | saying, speech, statement, utterance, talk, words lit. what was said |
@@ -58,7 +58,7 @@ koṇḍaññassa virajaṃ vītamalaṃ dhammacakkhuṃ udapādi
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
-| imasmiñ'ca | pron | | while this |
+| imasmiñ'ca | pron | nt.loc.sg | while this |
 | pana | ind | | moreover, and now, but |
 | veyyākaraṇasmiṃ | noun | nt.loc.sg | while answer, explanation, exposition |
 | bhaññamāne | prp | nt.loc.sg | while being chanted, being preached, being recited |
@@ -100,13 +100,13 @@ cātummahārājikānaṃ devānaṃ saddaṃ sutvā tāvatiṃsā devā saddam�
 | --- | --- | --- | --- |
 | yāmā | | | |
 
-**yāmānaṃ devānaṃ saddaṃ sutvā tusitā devā saddam’anussāvesuṃ..**
+**yāmānaṃ devānaṃ saddaṃ sutvā tusitā devā saddam’anussāvesuṃ...**
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
 | tusitā | | | |
 
-**tusitānaṃ devānaṃ saddaṃ sutvā nimmānaratī devā saddamanussavesum...**
+**tusitānaṃ devānaṃ saddaṃ sutvā nimmānaratī devā saddam’anussāvesuṃ...**
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |

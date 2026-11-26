@@ -1,6 +1,6 @@
 # Protective Recitations
 
-**Devā-ārādhanāi**
+**Devā-ārādhanā**
 
 pharitvāna mettaṃ samettā bhadantā avikkhitta-cittā parittaṃ bhaṇantu
 
@@ -11,9 +11,9 @@ pharitvāna mettaṃ samettā bhadantā avikkhitta-cittā parittaṃ bhaṇantu
 | mettaṃ | noun | fem.acc.sg | goodwill, friendliness, benevolence |
 | samettā | adj | masc.nom.pl | friendly, benevolent, kind |
 | bhadantā | noun | masc.nom.pl | venerables, reverends |
-| avikkhitta- | pp | | not scattered, confused |
+| avikkhitta- | pp | | not scattered, not confused |
 | cittā | adj | masc.nom.pl | with mind |
-| parittaṃ | noun | fem.acc.sg | protection, safeguard; protective chant |
+| parittaṃ | noun | nt.acc.sg | protection, safeguard; protective chant |
 | bhaṇantu | verb | imp.3.pl | may they speak, tell, proclaim |
 
 **Having suffused with friendliness, kind venerable sirs with not scattered mind may proclaim protective chant.**
@@ -39,7 +39,7 @@ sagge kāme ca rūpe, giri-sikhara-taṭe c'antalikkhe vimāne, dīpe raṭṭhe
 | vana- | noun | | wood, forest, jungle |
 | gahane | noun | nt.loc.sg | in tangle, thicket, impenetrable jungle, dense forest |
 | geha- | noun | | house, dwelling |
-| vatthumhi | noun | masc.loc.sg | in land, property, ground |
+| vatthumhi | noun | nt.loc.sg | in land, property, ground |
 | khette | noun | nt.loc.sg | in field, plot of land |
 
 **In the heaven related to sensuality and related to subtle material form, on peaks and mountain precipices, in palaces floating in the sky, in islands, countries and villages, in groves of trees and thickets, in house areas and fields.**
@@ -59,7 +59,7 @@ bhummā c'āyantu devā jala-thala-visame yakkha-gandhabba-nāgā tiṭṭhantā
 | nāgā | noun | masc.nom.pl | snakes, serpents, dragons, Nāga demons |
 | tiṭṭhantā | prp | masc.nom.pl | standing, lasting, remaining, persisting |
 | santike | ind | | to, in the presence (of), near (to), nearby, close (to), on the verge (of) |
-| yaṃ | pron | masc.acc.sg | whoever, whatever, that which |
+| yaṃ | pron | nt.acc.sg | whoever, whatever, that which |
 | muni- | noun | | monk, sage, seer, hermit, silent sage |
 | vara- | adj | | excellent, best, lit. select |
 | vacanaṃ | noun | nt.acc.sg | word, utterance, talk, statement |
@@ -77,11 +77,11 @@ buddha-dassana-kālo ayam'bhadantā, dhammassavana-kālo ayam'bhadantā, saṅgh
 | dassana- | noun | | seeing, watching |
 | kālo | noun | masc.nom.sg | time |
 | ayaṃ- | pron | masc.nom.sg | this |
-| bhadantā | noun | masc.voc.sg | o venerables!, reverends! |
+| bhadantā | noun | masc.voc.pl | o venerables!, reverends! |
 | dhammassavana- | noun | | hearing the Teaching, hearing a sermon, listening to the Dhamma |
 | saṅgha- | noun | | Community, assembly of monks |
 | payirupāsana- | noun | | associating closely (with), attending (to) |
 
-**This is the time to see to the Buddha, venerable sirs. This is the time to listen to the Dhamma, venerable sirs. This is the time to attend to the Saṅgha, venerable sirs**
+**This is the time to see the Buddha, venerable sirs. This is the time to listen to the Dhamma, venerable sirs. This is the time to attend to the Saṅgha, venerable sirs.**
 
 [← previous chant](per-48-so-attha-laddho.md) | [index](../sbs-per-analysis.md) | [Feedback](https://docs.google.com/forms/d/1Z8Jjt0-E0HNX7ygABIzAcrChG23M3IOyoZGQ-EDRzXY/viewform?entry.957833742=Analysis%20of%20SBS%20P%C4%81%E1%B8%B7i-English%20Recitations&entry.438735500=per-49-deva-aradhanai.md) | [next chant →](per-50-sarana-gamana-patho.md)

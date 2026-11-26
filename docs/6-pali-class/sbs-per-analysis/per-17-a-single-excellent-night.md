@@ -4,7 +4,7 @@
 
 Bhadd'eka-ratta
 
-[Mn 131](https://s.dhamma.gift/mn/mn131/index.html)
+[MN 131](https://s.dhamma.gift/mn/mn131/index.html)
 atītaṃ n'ānvāgameyya, nappaṭikaṅkhe anāgataṃ. yad-atītam'pahīnan'taṃ, appattañ'ca anāgataṃ.
 
 | Pāli | POS | Grammar | English |
@@ -15,7 +15,7 @@ atītaṃ n'ānvāgameyya, nappaṭikaṅkhe anāgataṃ. yad-atītam'pahīnan't
 | anāgataṃ | noun | nt.acc.sg | future, lit. not come |
 | yad | pron | nt.nom.sg | whichever, whatever, that which (object) |
 | atītaṃ- | noun | nt.nom.sg | (what is) past, the past |
-| pahīnaṃ | pp | nt.nom.sg | abandoned, dispelled, eliminated, removed given up |
+| pahīnaṃ | pp | nt.nom.sg | abandoned, dispelled, eliminated, removed, given up |
 | taṃ | pron | nt.nom.sg | that |
 | appattaṃ- | pp | nt.nom.sg | not attained, not reached, not gained, not found |
 | ca | ind | | and |
@@ -87,7 +87,7 @@ evaṃ vihārim'ātāpiṃ, ahorattam'atanditaṃ. taṃ ve bhadd'eka-ratto'ti, 
 | bhadda- | adj | | good, lucky, auspicious |
 | eka- | adj | | one |
 | ratto- | noun | | night |
-| ti – | ind | | ” |
+| ti | ind | | (end of direct speech) |
 | santo | adj | masc.nom.sg | still, calm, at peace, tranquil |
 | ācikkhate | verb | reflex.opt.3.sg | would tell by himself, describes, points out, teaches |
 | muni | noun | masc.nom.sg | monk, sage, seer, hermit, silent sage |

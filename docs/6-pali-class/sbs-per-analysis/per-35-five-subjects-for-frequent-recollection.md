@@ -13,7 +13,7 @@ jarā-dhammo'mhi jaraṃ anatīto
 | dhammo- | noun | masc.nom.sg | nature |
 | amhi | verb | pr.1.sg | I am |
 | jaraṃ | noun | fem.acc.sg | decay; old age |
-| anatīto | pp | masc.nom.sg | not pasted, not free from, unavoidable |
+| anatīto | pp | masc.nom.sg | not passed, not free from, unavoidable |
 
 **I am of the nature to age, I am not free from ageing.**
 
@@ -24,10 +24,10 @@ byādhi-dhammo'mhi byādhiṃ anatīto
 | byādhi- | noun | nt | sickness, disease |
 | dhammo- | noun | masc.nom.sg | nature |
 | amhi | verb | pr.1.sg | I am |
-| byādhiṃ | noun | nt.acc.sg | sickness, disease |
-| anatīto | pp | masc.nom.sg | not pasted, not free from, unavoidable |
+| byādhiṃ | noun | masc.acc.sg | sickness, disease |
+| anatīto | pp | masc.nom.sg | not passed, not free from, unavoidable |
 
-**I am of the nature to sick, I am not free from sickness**
+**I am of the nature to sicken, I am not free from sickness**
 
 maraṇa-dhammo'mhi maraṇaṃ anatīto
 
@@ -37,7 +37,7 @@ maraṇa-dhammo'mhi maraṇaṃ anatīto
 | dhammo- | noun | masc.nom.sg | nature |
 | amhi | verb | pr.1.sg | I am |
 | maraṇaṃ | noun | nt.acc.sg | death |
-| anatīto | pp | masc.nom.sg | not pasted, not free from, unavoidable |
+| anatīto | pp | masc.nom.sg | not passed, not free from, unavoidable |
 
 **I am of the nature to die, I am not free from dying**
 
@@ -52,7 +52,7 @@ sabbehi me piyehi manāpehi nānābhāvo vinābhāvo
 | nānābhāvo | noun | masc.nom.sg | separation, parting, differentiation lit. become different |
 | vinābhāvo | noun | masc.nom.sg | separation, loss, lit. state of being without |
 
-**there is separation and parting from all that dear and pleasing to me.**
+**there is separation and parting from all that is dear and pleasing to me.**
 
 kamma-s'sako'mhi kamma-dāyādo kamma-yoni kamma-bandhu kamma-paṭisaraṇo.
 yaṃ kammaṃ karissāmi - kalyāṇaṃ vā pāpakaṃ vā - tassa dāyādo bhavissāmi.
@@ -60,7 +60,7 @@ yaṃ kammaṃ karissāmi - kalyāṇaṃ vā pāpakaṃ vā - tassa dāyādo bh
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
 | kamma- | noun | | action, deed, work |
-| sako- | noun | masc.nom.sg | one's own (property, possessions, etc) |
+| sako- | adj | masc.nom.sg | one's own (property, possessions, etc) |
 | amhi | verb | pr.1.sg | I am |
 | kamma- | noun | | action, deed, work |
 | dāyādo | noun | masc.nom.sg | heir, inheritor, lit. receiver of what is given |
@@ -77,7 +77,7 @@ yaṃ kammaṃ karissāmi - kalyāṇaṃ vā pāpakaṃ vā - tassa dāyādo bh
 | vā | ind | | or |
 | pāpakaṃ | adj | nt.acc.sg | evil, criminal, wrong, bad, vicious |
 | vā | ind | | or |
-| tassa | pron | masc.gen.sg | of that |
+| tassa | pron | nt.gen.sg | of that |
 | dāyādo | noun | masc.nom.sg | heir, inheritor, lit. receiver of what is given |
 | bhavissāmi | verb | fut.1.sg | I will be |
 

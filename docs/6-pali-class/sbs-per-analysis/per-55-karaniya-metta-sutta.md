@@ -65,7 +65,7 @@ appagabbho kulesu ananugiddho.
 | ca, | ind | | and |
 | appagabbho | adj | masc.nom.sg | not cheeky, modest, respectful, courteous, not proud or impudent |
 | kulesu | noun | nt.loc.pl | in supporters; supporting families, lit. family |
-| an-anugiddho | pp | masc.nom.sg | not covetous; greedy |
+| an-anugiddho | pp | masc.nom.sg | not covetous; not greedy |
 
 **with calm faculties, prudent, not impudent, and without greed for supporters.**
 
@@ -78,9 +78,9 @@ sabbe sattā bhavantu sukhit-attā
 | --- | --- | --- | --- |
 | na | ind | neg | not |
 | ca | ind | | and; as well as, but |
-| khuddaṃ | adj | masc.acc.sg | small; insignificant, slight |
+| khuddaṃ | adj | nt.acc.sg | small; insignificant, slight |
 | samācare | verb | opt.3.sg | he should behave, act, conduct oneself |
-| kiñci | pron | masc.acc.sg | some, something, anything |
+| kiñci | pron | nt.acc.sg | some, something, anything |
 
 **he should not do anything (even) slight,**
 
@@ -107,7 +107,7 @@ sabbe sattā bhavantu sukhit-attā
 | sabbe | pron | masc.nom.pl | all, every |
 | sattā | noun | masc.nom.pl | a living being, creature |
 | bhavantu | verb | imp.3.pl | may they be |
-| sukhita-attā | adj | nt.nom.pl | happy; easygoing; (comm) with pleased mind; lit. pleased self |
+| sukhita-attā | adj | masc.nom.pl | happy; easygoing; (comm) with pleased mind; lit. pleased self |
 
 **may all beings be easygoing**
 
@@ -129,9 +129,9 @@ majjhimā rassak-āṇuka-thūlā.
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
 | tasā | adj | masc.nom.pl | movable or trembling |
-| vā | | ind | or |
+| vā | ind | | or |
 | thāvarā | adj | masc.nom.pl | immobile or firm, strong |
-| vā | | ind | or |
+| vā | ind | | or |
 | anavasesā, | adj | masc.nom.pl | without exception, without remainder |
 
 **whether movable or immobile (trembling or strong), without exception,**
@@ -139,8 +139,8 @@ majjhimā rassak-āṇuka-thūlā.
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
 | dīghā | adj | masc.nom.pl | long, tall |
-| vā | | ind | or |
-| ye | pron | masc.nom.pl | what which, that are, whatever |
+| vā | ind | | or |
+| ye | pron | masc.nom.pl | that which, that are, whatever |
 | mahantā | adj | masc.nom.pl | great, extensive, big |
 | vā | ind | | or |
 
@@ -156,7 +156,7 @@ majjhimā rassak-āṇuka-thūlā.
 **middling, short, tiny, or gross**
 
 diṭṭhā vā ye ca adiṭṭhā,
-ye сa dūre vasanti avidūre
+ye ca dūre vasanti avidūre
 bhūtā vā sambhavesī vā,
 sabbe sattā bhavantu sukhit-attā.
 
@@ -171,8 +171,8 @@ sabbe sattā bhavantu sukhit-attā.
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
-| ye | pron | masc.nom.pl | whatever, whoever , that which |
-| сa | ind | | and |
+| ye | pron | masc.nom.pl | whatever, whoever, that which |
+| ca | ind | | and |
 | dūre | ind | | far distant, remote, far away |
 | vasanti | verb | pr.3.pl | they live, dwell |
 | avidūre | ind | | not far, near |
@@ -182,15 +182,15 @@ sabbe sattā bhavantu sukhit-attā.
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
 | bhūtā | pp | masc.nom.pl | become; born, produced; existed |
-| vā | | ind | or |
+| vā | ind | | or |
 | sambhavesī | adj | masc.nom.pl | seeking birth |
 | vā, | ind | | or |
 
-**whether they born or seeking birth**
+**whether they are born or seeking birth**
 
 sabbe sattā bhavantu sukhitattā
 
-**may all beings be easygoing 
+**may all beings be easygoing
 whether they are seen or unseen, whether they dwell far or near, whether they have come to be or will come to be, may all beings be easygoing!**
 
 
@@ -204,7 +204,7 @@ nāññam-aññassa dukkham-iccheyya.
 | na | ind | | not |
 | paro | noun | masc.nom.sg | other, another (person) |
 | paraṃ | noun | masc.acc.sg | other, another (person) |
-| nikubbetha | verb | opt.refl.3.sg | should cheat; should deceive; should defrauds; lit. should make down |
+| nikubbetha | verb | opt.refl.3.sg | should cheat; should deceive; should defraud; lit. should make down |
 
 **one another should not deceive**
 
@@ -212,7 +212,7 @@ nāññam-aññassa dukkham-iccheyya.
 | --- | --- | --- | --- |
 | na-atimaññetha | verb | opt.refl.3.sg | should not despise, scorn, look down (on), have contempt (for), condescending (about); lit. should not think too much |
 | katthaci | adv | | somewhere, anywhere |
-| naṃ | pron | masc.acc.sg | that, hiṃ |
+| naṃ | pron | masc.acc.sg | that, him |
 | kañci | pron | masc.acc.sg | someone, anyone |
 
 **one should not look down on anyone anywhere**
@@ -223,16 +223,16 @@ nāññam-aññassa dukkham-iccheyya.
 | paṭigha- | noun | | anger; repulsion; collision, conflict |
 | saññā, | noun | fem.nom.sg | label, concept, idea, notion, perception |
 
-**(throught) causing anger (or) idea of repulsion**
+**(through) causing anger (or) idea of repulsion**
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
 | na- | ind | | not |
 | aññaṃ-aññassa | adj | masc.dat.sg | lit. one to another |
 | dukkhaṃ- | noun | | discomfort, suffering, pain, unease, problem, trouble |
-| iccheyya | verb | opt.3.sg | could wishes; should desires |
+| iccheyya | verb | opt.3.sg | could wish; should desire |
 
-**one to anothershould not wish suffering**
+**one to another should not wish suffering**
 
 mātā yathā niyaṃ puttaṃ
 āyusā eka-puttam-anurakkhe,
@@ -257,7 +257,7 @@ mānasam-bhāvaye aparimāṇaṃ.
 | evam- | ind | | thus, this, like this, just as, such |
 | pi | ind | | even, just so, also |
 | sabba- | adj | | all |
-| bhūtesu | pp | masc.loc.sg | in born; nature as the result of becoming living beings |
+| bhūtesu | pp | masc.loc.pl | in born; nature as the result of becoming living beings |
 
 **just like this toward all living beings**
 
@@ -291,7 +291,7 @@ asambādhaṃ, averaṃ, asapattaṃ.
 | adho | ind | adv | below, under |
 | ca | ind | | and |
 | tiriyaṃ- | ind | adv | across; transversely |
-| ca | | ind | and |
+| ca | ind | | and |
 
 **above, below, and across**
 
@@ -299,7 +299,7 @@ asambādhaṃ, averaṃ, asapattaṃ.
 | --- | --- | --- | --- |
 | asambādhaṃ, | adj | nt.nom.sg | unobstructed, unhindered, unconfined |
 | averaṃ | adj | nt.nom.sg | peaceable, mild, friendly, without enmity |
-| asapattaṃ | adj | nt.nom.sg | without enmity, peaceful, without hostility without adversary |
+| asapattaṃ | adj | nt.nom.sg | without enmity, peaceful, without hostility, without adversary |
 
 **unconfined, without enmity, without hostility**
 
@@ -317,7 +317,7 @@ brahmam'etaṃ vihāraṃ idha'm'āhu.
 | sayāno | prp | masc.nom.sg | lying down |
 | vā | ind | | or |
 | yāvatā- | ind | | as long as, as far as, of all, to the extent that |
-| assa | pron | masc.dat.sg | to hiṃ |
+| assa | verb | opt.3.sg | he would be |
 | vigata-middho | adj | masc.nom.sg | without drowsiness |
 
 **standing, walking, seated or lying down as long as he is without drowsiness**
@@ -325,7 +325,7 @@ brahmam'etaṃ vihāraṃ idha'm'āhu.
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
 | etaṃ | pron | fem.acc.sg | this |
-| satiṃ | noun | fem.acc.sg | memory, mindfulness, presence, recollection awareness |
+| satiṃ | noun | fem.acc.sg | memory, mindfulness, presence, recollection, awareness |
 | adhiṭṭheyya, | verb | opt.3.sg | could stand firmly; would determine, resolve |
 
 **one should resolve on this mindfulness:**
@@ -352,7 +352,7 @@ na hi jātu gabbha-seyyaṃ punar-etī'ti.
 | anupaggamma, | verb | abs | avoiding, not going near, lit. not approaching |
 | sīlavā | adj | masc.nom.sg | virtuous; observing the moral practices |
 | dassanena | noun | nt.ins.sg | with vision, seeing, looking; sight of |
-| sampanno, | adj | masc.nom.sg | accomplished, fulfilled; successful, completed perfected, endowed |
+| sampanno, | adj | masc.nom.sg | accomplished, fulfilled; successful, completed, perfected, endowed |
 
 **avoiding (clinging to) view, possessing good behavior, endowed with vision,**
 

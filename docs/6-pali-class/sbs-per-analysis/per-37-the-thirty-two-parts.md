@@ -4,7 +4,7 @@
 
 Dvattiṃs'ākāra-paccavekkhaṇa
 
-[dn 22.5](https://s.dhamma.gift/dn/dn22/index.html)
+[DN 22.5](https://s.dhamma.gift/dn/dn22/index.html)
 ayaṃ kho me kāyo uddhaṃ pādatalā adho kesa-matthakā taca-pariyanto pūro nānappakārassa asucino
 
 | Pāli | POS | Grammar | English |
@@ -13,13 +13,13 @@ ayaṃ kho me kāyo uddhaṃ pādatalā adho kesa-matthakā taca-pariyanto pūro
 | kho | ind | | indeed |
 | me | pron | 1.gen.sg | my |
 | kāyo | noun | masc.nom.sg | body |
-| uddhaṃ | ind | prep | upwards (+ abl. ) |
-| pādatalā, | noun | nt.abl.sg | from the sole of the foot |
-| adho | ind | prep | downwards (+ abl. ) |
+| uddhaṃ | ind | prep | upwards (+ abl.) |
+| pādatalā | noun | nt.abl.sg | from the sole of the foot |
+| adho | ind | prep | downwards (+ abl.) |
 | kesa- | noun | | hair on head |
-| matthakā, | noun | masc.abl.sg | from the top, head, crown |
+| matthakā | noun | masc.abl.sg | from the top, head, crown |
 | taca- | noun | | skin |
-| pariyantaṃ | adj | masc.acc.sg | enclosed with, surrounded by, encircled by |
+| pariyanto | adj | masc.nom.sg | enclosed with, surrounded by, encircled by |
 | pūro | adj | masc.nom.sg | full; full of |
 | nānappakārassa | adj | masc.gen.sg | of various, many different, manifold |
 | asucino | noun | masc.gen.sg | impurity |
@@ -36,7 +36,7 @@ atthi imasmiṃ kāye kesā lomā nakhā dantā taco, maṃsaṃ nhāru aṭṭh
 | kesā | noun | masc.nom.pl | hairs of the head |
 | lomā | noun | masc.nom.pl | hairs of the body |
 | nakhā | noun | masc.nom.pl | nails |
-| dantā | noun | nt.nom.pl | teeth |
+| dantā | noun | masc.nom.pl | teeth |
 | taco | noun | masc.nom.sg | skin |
 | maṃsaṃ | noun | nt.nom.sg | flesh |
 | nhāru | noun | masc.nom.sg | sinew |
@@ -54,7 +54,7 @@ atthi imasmiṃ kāye kesā lomā nakhā dantā taco, maṃsaṃ nhāru aṭṭh
 | karīsaṃ | noun | nt.nom.sg | excrement |
 | matthaluṅgaṃ | noun | nt.nom.sg | the brain |
 | pittaṃ | noun | nt.nom.sg | bile |
-| semhaṃ | noun | nt.nom.sg | phlegṃ |
+| semhaṃ | noun | nt.nom.sg | phlegm |
 | pubbo | noun | masc.nom.sg | pus; matter |
 | lohitaṃ | noun | nt.nom.sg | blood |
 | sedo | noun | masc.nom.sg | sweat |
@@ -63,7 +63,7 @@ atthi imasmiṃ kāye kesā lomā nakhā dantā taco, maṃsaṃ nhāru aṭṭh
 | vasā | noun | fem.nom.sg | the fat; grease |
 | kheḷo | noun | masc.nom.sg | saliva |
 | siṅghāṇikā | noun | fem.nom.sg | mucus of the nose |
-| lasikā | noun | fem.nom.sg | synovic fluid |
+| lasikā | noun | fem.nom.sg | synovial fluid |
 | muttaṃ | noun | nt.nom.sg | the urine |
 | matthaluṅgaṃ | noun | nt.nom.sg | brain |
 

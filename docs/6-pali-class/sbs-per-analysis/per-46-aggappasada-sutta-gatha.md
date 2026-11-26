@@ -12,12 +12,12 @@ aggato ve pasannānaṃ, aggaṃ dhammaṃ vijānataṃ. agge buddhe pasannāna�
 | pasannānaṃ | noun | masc.dat.pl | for those who have faith, who have confidence |
 | aggaṃ | adj | masc.acc.sg | highest, topmost, foremost |
 | dhammaṃ | noun | masc.acc.sg | the Teaching |
-| vijānataṃ | prp | masc.dat.pl | for those who knowing, understanding comprehending |
+| vijānataṃ | prp | masc.dat.pl | for those who know, understand, comprehend |
 | agge | adj | masc.loc.sg | in highest, topmost, foremost |
 | buddhe | noun | masc.loc.sg | in Buddha |
 | pasannānaṃ | noun | masc.dat.pl | for those who have faith, who have confidence |
 | dakkhiṇeyye | adj | masc.loc.sg | worthy of gifts, worthy of offerings |
-| anuttare | adj | masc.loc.sg | highest (of), unsurpassed (by), incomparable (to) superior (to) |
+| anuttare | adj | masc.loc.sg | highest (of), unsurpassed (by), incomparable (to), superior (to) |
 
 **For those who have confidence on account of highest, for those who have understanding of the highest Teaching, for those who have confidence in the highest Buddha, the one unsurpassed and worthy of offerings.**
 
@@ -30,12 +30,12 @@ agge dhamme pasannānaṃ, virāg'ūpasame sukhe. agge saṅghe pasannānaṃ, p
 | pasannānaṃ | noun | masc.dat.pl | for those who have faith, who have confidence |
 | virāga- | noun | | dispassion, detachment, indifference |
 | upasame | noun | masc.loc.sg | in calmness, peace |
-| sukhe | noun | masc.loc.sg | in ease, comfort, pleasant, good |
+| sukhe | adj | masc.loc.sg | in pleasant, happy, good |
 | agge | adj | masc.loc.sg | in highest, topmost, foremost |
 | saṅghe | noun | masc.loc.sg | in Community |
 | pasannānaṃ | noun | masc.dat.pl | for those who have faith, who have confidence |
 | puññakkhette | noun | masc.loc.sg | in field of merit |
-| anuttare | adj | masc.loc.sg | highest (of), unsurpassed (by), incomparable (to) superior (to) |
+| anuttare | adj | masc.loc.sg | highest (of), unsurpassed (by), incomparable (to), superior (to) |
 
 **For those who have confidence in the highest Teaching, which is pleasant, dispassion and peace. For those who have confidence in the highest Saṅgha, which is incomparable field of merit.**
 

@@ -61,7 +61,7 @@ vandāmi buddhaṃ aham-ādarena taṃ
 | vandāmi | verb | pr.1.sg | I pay respect, honour |
 | buddhaṃ | noun | masc.acc.sg | to the Buddha |
 | ahaṃ- | pron | 1.nom.sg | I |
-| ādarena | noun | masc.ins.sg | with consideration of, esteem, regard, respect reverence, honour |
+| ādarena | noun | masc.ins.sg | with consideration of, esteem, regard, respect, reverence, honour |
 | taṃ | pron | masc.acc.sg | to that, to him |
 
 **I pay respect with reverence to the Buddha**
@@ -82,7 +82,7 @@ yo maggapākāmata-bheda-bhinnako
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
-| yo | pron | masc.nom.sg | which, that which, |
+| yo | pron | masc.nom.sg | which, that which |
 | magga- | noun | | way, means, method, road, path |
 | pāka- | noun | | effect, result; lit: ripening |
 | amata- | noun | | deathless state |
@@ -96,7 +96,7 @@ lokuttaro yo ca tadattha-dīpano
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
 | lokuttaro | adj | masc.nom.sg | supra-mundane, transcendental, lit. beyond the world |
-| yo | pron | masc.nom.sg | which, that which, |
+| yo | pron | masc.nom.sg | which, that which |
 | ca | ind | | and, but |
 | tadattha- | noun | | that meaning; meaning of that |
 | dīpano | adj | masc.nom.sg | illustrating, explaining |
@@ -110,7 +110,7 @@ vandāmi dhammaṃ aham-ādarena taṃ
 | vandāmi | verb | pr.1.sg | I pay respect, honour |
 | dhammaṃ | noun | masc.acc.sg | the Teaching |
 | ahaṃ- | pron | 1.nom.sg | I |
-| ādarena | noun | masc.ins.sg | with consideration of, esteem, regard, respect reverence, honour |
+| ādarena | noun | masc.ins.sg | with consideration of, esteem, regard, respect, reverence, honour |
 | taṃ | pron | masc.acc.sg | that, him |
 
 **I pay respect with reverence to the Teaching**
@@ -123,7 +123,7 @@ saṅgho sukhettābhyatikhetta-saññito
 | sukhetta- | noun | | a good soil, fertile land, field |
 | abhyatikhetta- | noun | | supreme field of merit |
 | khetta- | noun | | field, plot of land |
-| saññito | adj | masc.nom.sg | so-called, named, so-to-speak, known perceived |
+| saññito | adj | masc.nom.sg | so-called, named, so-to-speak, known, perceived |
 
 **the Community is known as the best field, supreme field of merit**
 
@@ -137,14 +137,14 @@ yo diṭṭhasanto sugatānubodhako
 | sugata- | noun | | epithet of the Buddha, who has reached the destination; lit. well gone |
 | anubodhako | adj | masc.nom.sg | realized after (someone); who has understood in succession |
 
-**those who seen the peace, realized after the Buddha**
+**those who have seen the peace, realized after the Buddha**
 
 lolappahīno ariyo sumedhaso
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
 | lola- | adj | | restless, hyperactive, agitated, (or)<br>longing, eager, greedy |
-| pahīno | pp | masc.nom.sg | abandoned, dispelled, eliminated, removed given up |
+| pahīno | pp | masc.nom.sg | abandoned, dispelled, eliminated, removed, given up |
 | ariyo | adj | masc.nom.sg | noble, distinguished |
 | sumedhaso | adj | masc.nom.sg | wise |
 
@@ -155,9 +155,9 @@ vandāmi saṅghaṃ aham-ādarena taṃ
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
 | vandāmi | verb | pr.1.sg | I pay respect, honour |
-| saṅghaṃ | | noun | m.ac.s Community, assembly |
+| saṅghaṃ | noun | masc.acc.sg | Community, assembly |
 | ahaṃ- | pron | 1.nom.sg | I |
-| ādarena | noun | masc.ins.sg | with consideration of, esteem, regard, respect reverence, honour |
+| ādarena | noun | masc.ins.sg | with consideration of, esteem, regard, respect, reverence, honour |
 | taṃ | pron | masc.acc.sg | that, him |
 
 **I pay respect with reverence to the Community**
@@ -174,7 +174,7 @@ vandāmi saṅghaṃ aham-ādarena taṃ
 | evaṃ- | ind | | thus, this, like this, just as, such |
 | ekanta- | adj | | absolute, total, perfect, complete<br>(or)<br>only; merely; just |
 | abhipūjaneyyakaṃ | adj | nt.acc.sg | to be highly worshiped, strongly venerated |
-| vatthu-ttayaṃ | noun | masc.acc.sg | Triple Gem (the Buddha, the Dhamma and the Saṅgha); lit. three things |
+| vatthu-ttayaṃ | noun | nt.acc.sg | Triple Gem (the Buddha, the Dhamma and the Saṅgha); lit. three things |
 | vandayatā | prp | masc.ins.sg | by respected; revered; honoured |
 
 **by venerating thus this perfect Triple Gem, which should be strongly venerated
@@ -183,7 +183,7 @@ this Triple Gem, the only thing that should be highly worshiped**
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
-| abhisaṅkhataṃ | pp | masc.acc.sg | created, prepared, fixed, made up, arranged done, accumulated |
+| abhisaṅkhataṃ | pp | nt.acc.sg | created, prepared, fixed, made up, arranged, done, accumulated |
 
 **puññaṃ mayā yaṃ mama sabbupaddavā**
 
@@ -214,11 +214,11 @@ idha tathāgato loke uppanno arahaṃ sammāsambuddho
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
 | idha | ind | adv | here, now, in this world |
-| tathāgato | noun | masc.nom.sg | such become, realised, being in such a state such gone or such came |
+| tathāgato | noun | masc.nom.sg | such become, realised, being in such a state, such gone or such came |
 | loke | noun | masc.loc.sg | in the world |
 | uppanno | pp | masc.nom.sg | arisen, appeared, come into existence |
 | arahaṃ | noun | masc.nom.sg | enlightened being, 4th stage of the path, lit. worthy one |
-| sammā- | ind | | completely, thoroughly, fully, totally perfectly, rightly, correctly |
+| sammā- | ind | | completely, thoroughly, fully, totally, perfectly, rightly, correctly |
 | sambuddho | noun | masc.nom.sg | one who has thoroughly understood, being enlightened, a Buddha, fully awakened one |
 
 **here, in this world, tathāgata, come into existence, the worthy one, perfectly awakened one**
@@ -230,9 +230,9 @@ dhammo ca desito niyyāniko upasamiko parinibbāniko sambodhagāmī sugatappaved
 | dhammo | noun | masc.nom.sg | the Teaching |
 | ca | ind | | and |
 | desito | pp | masc.nom.sg | preached, taught, explained, instructed |
-| niyyāniko | adj | masc.nom.sg | leading out (of Saṃsāra), leading to salvation salutary, sanctifying, saving profitable |
+| niyyāniko | adj | masc.nom.sg | leading out (of Saṃsāra), leading to salvation, salutary, sanctifying, saving, profitable |
 | upasamiko | adj | masc.nom.sg | calming, bringing peace, tranquilizing |
-| parinibbāniko | adj | masc.nom.sg | that which leads to complete extinction liberation |
+| parinibbāniko | adj | masc.nom.sg | that which leads to complete extinction, liberation |
 | sambodhagāmī | adj | masc.nom.sg | leading to enlightenment, full awakening |
 | sugatappavedito | pp | masc.nom.sg | explained, made known by the well gone |
 
@@ -247,11 +247,11 @@ mayantaṃ dhammaṃ sutvā evaṃ jānāma
 | dhammaṃ | noun | masc.acc.sg | the Teaching |
 | sutvā | verb | abs | having heard, having listened to |
 | evaṃ | ind | | thus, this, like this, just as, such |
-| jānāma | verb | pr.3.pl | we know, understand |
+| jānāma | verb | pr.1.pl | we know, understand |
 
 **having heard that teaching we understand this**
 
-jātipi dukkhā, jarāpi dukkhā, maraṇampi dukkhaṃ, soka-parideva-dukkha-domanassupāyāsāpi dukkha
+jātipi dukkhā, jarāpi dukkhā, maraṇampi dukkhaṃ, soka-parideva-dukkha-domanassupāyāsāpi dukkhā
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
@@ -270,7 +270,7 @@ jātipi dukkhā, jarāpi dukkhā, maraṇampi dukkhaṃ, soka-parideva-dukkha-do
 | domanassa- | noun | | (mental) suffering, distress, dissatisfaction |
 | upāyāsā | noun | masc.nom.pl | irritation, mental disturbance, mental affliction |
 | pi | ind | | also, and also, even so |
-| dukkhā | adj | fem.nom.sg | uncomfortable, painful, unpleasant; unsatisfactory |
+| dukkhā | adj | masc.nom.pl | uncomfortable, painful, unpleasant; unsatisfactory |
 
 **birth is unpleasant, ageing is unpleasant, death is painful, grief, mourning, pain, distress, mental affliction is unpleasant.**
 
@@ -279,7 +279,7 @@ appiyehi sampayogo dukkho,
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
 | appiyehi | adj | masc.ins.pl | with not dear, unloved, disliked |
-| sampayogo | noun | masc.nom.sg | connection, contact with, association affiliation, interaction |
+| sampayogo | noun | masc.nom.sg | connection, contact with, association, affiliation, interaction |
 | dukkho | adj | masc.nom.sg | uncomfortable, painful, unpleasant, causing misery; unsatisfactory |
 
 **association with the disliked is uncomfortable**
@@ -303,12 +303,12 @@ yampicchaṃ na labhati tampi dukkhaṃ
 | \>icchaṃ | prp | masc.acc.sg | wishing for, desiring, wanting |
 | na | ind | | not |
 | labhati | verb | pr.3.sg | gets, receives, obtains |
-| tam'pi | pron | masc.acc.sg | that too, even that, just that, that very thing |
-| dukkhaṃ | adj | nt.nom.sg | uncomfortable, painful, unpleasant unsatisfactory |
+| tam'pi | pron | nt.nom.sg | that too, even that, just that, that very thing |
+| dukkhaṃ | adj | nt.nom.sg | uncomfortable, painful, unpleasant, unsatisfactory |
 
-**not getting what is desiring is also uncomfortable**
+**not getting what one desires is also uncomfortable**
 
-saṅkhittena pañcupādānakkhandhā dukkha
+saṅkhittena pañcupādānakkhandhā dukkhā
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
@@ -316,7 +316,7 @@ saṅkhittena pañcupādānakkhandhā dukkha
 | pañca- | adj | | five (5) |
 | upādāna- | noun | | acquisition, grasping, clinging; fuel (for fire) |
 | khandhā | noun | masc.nom.pl | aggregates, combinations, conglomerations |
-| dukkhā | adj | fem.nom.sg | uncomfortable, painful, unpleasant unsatisfactory |
+| dukkhā | adj | masc.nom.pl | uncomfortable, painful, unpleasant, unsatisfactory |
 
 **in brief the five aggregates of clinging are unsatisfactory**
 
@@ -324,16 +324,16 @@ seyyathīdaṃ rūpūpādānakkhandho vedanūpādānakkhandho saññūpādānakk
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
-| seyyathidaṃ | ind | adv | i.e., as follows, lit. (like) that like this |
-| rūpa- | | | form, matter, material thing, materiality |
+| seyyathīdaṃ | ind | adv | i.e., as follows, lit. (like) that like this |
+| rūpa- | noun | | form, matter, material thing, materiality |
 | upādānakkhandho | noun | masc.nom.sg | aggregate of clinging |
-| vedan- | | | experience, feeling, sensation |
+| vedanā- | noun | | experience, feeling, sensation |
 | upādānakkhandho | noun | masc.nom.sg | aggregate of clinging |
-| saññā- | | | perception, conception, recognition |
+| saññā- | noun | | perception, conception, recognition |
 | upādānakkhandho | noun | masc.nom.sg | aggregate of clinging |
-| saṅkhāra- | | | intention, volitional formation |
+| saṅkhāra- | noun | | intention, volitional formation |
 | upādānakkhandho | noun | masc.nom.sg | aggregate of clinging |
-| viññāṇa- | | | consciousness, awareness, sentience, knowing |
+| viññāṇa- | noun | | consciousness, awareness, sentience, knowing |
 | upādānakkhandho | noun | masc.nom.sg | aggregate of clinging |
 
 **they are: form aggregate of clinging, feeling aggregate of clinging, perception aggregate of clinging, volitional formation aggregate of clinging, consciousness aggregate of clinging.**
@@ -342,7 +342,7 @@ yesaṃ pariññāya dharamāno so bhagavā evaṃ bahulaṃ sāvake vineti
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
-| yesaṃ | pron | masc.gen.pl | of which, |
+| yesaṃ | pron | masc.gen.pl | of which |
 | pariññāya | noun | fem.dat.sg | for complete comprehension, full understanding |
 | dharamāno | prp | masc.nom.sg | lasting; continuing; living |
 | so | pron | masc.nom.sg | he |
@@ -352,7 +352,7 @@ yesaṃ pariññāya dharamāno so bhagavā evaṃ bahulaṃ sāvake vineti
 | sāvake | noun | masc.acc.pl | disciples, pupils, lit. hearers |
 | vineti | verb | pr.3.sg | instructs |
 
-**for complete comprehension of that, the Blessed One during his live often instructed (his) disciples in this way**
+**for complete comprehension of that, the Blessed One during his life often instructed (his) disciples in this way**
 
 evaṃ-bhāgā ca panassa bhagavato sāvakesu anusāsanī bahulā pavattati
 
@@ -363,7 +363,7 @@ evaṃ-bhāgā ca panassa bhagavato sāvakesu anusāsanī bahulā pavattati
 | pana- | ind | | moreover, and now, but |
 | assa | pron | masc.gen.sg | his, of him, of this |
 | bhagavato | noun | masc.gen.sg | of the Sublime One, Blessed One, fortunate one, Buddha |
-| sāvakesu | | noun | m.loc.pl among disciples, pupils, lit. hearers |
+| sāvakesu | noun | masc.loc.pl | among disciples, pupils, lit. hearers |
 | anusāsanī | noun | fem.nom.sg | advice, instruction, teaching |
 | bahulā | adj | fem.nom.sg | general; usual; frequent |
 | pavattati | verb | pr.3.sg | happens; exists; takes place; occurs |
@@ -381,8 +381,8 @@ rūpaṃ aniccaṃ vedanā aniccā saññā aniccā saṅkhārā aniccā viññ�
 | saññā | noun | fem.nom.sg | perception, conception, recognition |
 | aniccā | adj | fem.nom.sg | impermanent, unstable, unreliable |
 | saṅkhārā | noun | masc.nom.pl | intentions, volitional formations |
-| aniccā | adj | fem.nom.sg | impermanent, unstable, unreliable |
-| viññāṇaṃ | noun | nt.nom.sg | consciousness, awareness, sentience knowing |
+| aniccā | adj | masc.nom.pl | impermanent, unstable, unreliable |
+| viññāṇaṃ | noun | nt.nom.sg | consciousness, awareness, sentience, knowing |
 | aniccaṃ | adj | nt.nom.sg | impermanent, unstable, unreliable |
 
 **the form is impermanent, feeling is impermanent, perception is impermanent, volitional formations are impermanent, consciousness is impermanent**
@@ -391,7 +391,7 @@ rūpaṃ anattā vedanā anattā saññā anattā saṅkhārā anattā viññā�
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
-| anattā | noun | masc.nom.pl | which is impersonal; non-self; not subject to identification |
+| anattā | noun | masc.nom.sg | which is impersonal; non-self; not subject to identification |
 
 **the form is impersonal, feeling is impersonal, perception is impersonal, volitional formations are impersonal, consciousness is impersonal.**
 
@@ -400,7 +400,7 @@ sabbe saṅkhārā aniccā
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
 | sabbe | adj | masc.nom.pl | all, every, whole, entire, complete |
-| saṅkhārā | noun | masc.nom.pl | conditions, constructions, fabrications conditional phenomena |
+| saṅkhārā | noun | masc.nom.pl | conditions, constructions, fabrications, conditional phenomena |
 | aniccā | adj | masc.nom.pl | impermanent, unstable, unreliable |
 
 **all conditional phenomena are impermanent**
@@ -411,7 +411,7 @@ sabbe dhammā anattā'ti
 | --- | --- | --- | --- |
 | sabbe | adj | masc.nom.pl | all, every, whole, entire, complete |
 | dhammā | noun | masc.nom.pl | things, phenomena |
-| anattā'ti | adj | masc.nom.sg | impersonal, without a self, non-subjective without a soul |
+| anattā'ti | adj | masc.nom.sg | impersonal, without a self, non-subjective, without a soul |
 
 **all things are impersonal**
 
@@ -434,8 +434,8 @@ sokehi paridevehi dukkhehi domanassehi upāyāsehi
 | --- | --- | --- | --- |
 | sokehi | noun | masc.ins.pl | by griefs, sorrows, sadness |
 | paridevehi | noun | masc.ins.pl | by mournings, laments, wails, cries |
-| dukkhehi | noun | nt.ins.pl | by discomforts, sufferings, pains, unease something unsatisfactory, problems, troubles |
-| domanassehi | noun | nt.ins.pl | by (mental) sufferings, distresses dissatisfaction |
+| dukkhehi | noun | nt.ins.pl | by discomforts, sufferings, pains, unease, something unsatisfactory, problems, troubles |
+| domanassehi | noun | nt.ins.pl | by (mental) sufferings, distresses, dissatisfaction |
 | upāyāsehi | noun | masc.ins.pl | by irritations, mental disturbances, mental afflictions |
 
 **by griefs, mournings, pains, distresses, mental afflictions**
@@ -444,7 +444,7 @@ dukkhotiṇṇā dukkhaparetā
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
-| dukkhotiṇṇā | adj | masc.nom.pl | affected by suffering, victim of unsatisfactory struck by misery |
+| dukkhotiṇṇā | adj | masc.nom.pl | affected by suffering, victim of unsatisfactory, struck by misery |
 | dukkhaparetā | adj | masc.nom.pl | afflicted with suffering, overcome by the unsatisfactory, attacked by misery, overwhelmed by dukkha |
 
 **affected by suffering and afflicted by the unsatisfactory**
@@ -453,7 +453,7 @@ appevanāmimassa kevalassa dukkhakkhandhassa antakiriyā paññāyethā'ti
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
-| app”eva'nāma- | ind | | it would be good if, perhaps, hopefully, if only |
+| app'eva'nāma- | ind | | it would be good if, perhaps, hopefully, if only |
 | imassa | pron | masc.gen.sg | of this |
 | kevalassa | adj | masc.gen.sg | of whole, total |
 | dukkhakkhandhassa | noun | masc.gen.sg | of heap of suffering, mass of suffering |
@@ -467,10 +467,10 @@ ciraparinibbutampi taṃ bhagavantaṃ uddissa arahantaṃ sammāsambuddhaṃ
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
 | cira- | adj | | having long since |
-| parinibbutam'pi | pp | masc.acc.sg | who is completely extinguished, who's fire is out; gone out, attained liberation |
-| taṃ | noun | masc.acc.sg | that, he |
+| parinibbutam'pi | pp | masc.acc.sg | who is completely extinguished, whose fire is out; gone out, attained liberation |
+| taṃ | pron | masc.acc.sg | that, him |
 | bhagavantaṃ | noun | masc.acc.sg | the Sublime One, Blessed One, fortunate one, the Buddha |
-| uddissa | ger | ind | with reference to, on account of, for |
+| uddissa | ind | adv | with reference to, on account of, for |
 | arahantaṃ | noun | masc.acc.sg | enlightened being, lit. worthy one |
 | sammāsambuddhaṃ | noun | masc.acc.sg | perfectly awakened one, fully enlightened being |
 
@@ -493,10 +493,10 @@ tasmiṃ bhagavati brahma-cariyaṃ carāma
 | --- | --- | --- | --- |
 | tasmiṃ | pron | masc.loc.sg | in that, close to that, under that |
 | bhagavati | noun | masc.loc.sg | in, close to, under the Blessed One |
-| brahmacariyaṃ | noun | masc.acc.sg | spiritual path, holy life, celibacy |
+| brahmacariyaṃ | noun | nt.acc.sg | spiritual path, holy life, celibacy |
 | carāma | verb | pr.1.pl | we live, lead (our life), conduct |
 
-**we live the holy life, under  the Blessed One**
+**we live the holy life, under the Blessed One**
 
 bhikkhūnaṃ sikkhāsājīva-samāpannā
 

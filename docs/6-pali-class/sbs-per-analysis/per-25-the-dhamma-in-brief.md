@@ -16,8 +16,8 @@ mahāpajāpatī gotamī yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavan
 | ten'upasaṅkami | idiom | aor.3.sg | approached there, went to that place |
 | upasaṅkamitvā | verb | abs | having approached |
 | bhagavantaṃ | noun | masc.acc.sg | Fortunate One, the Buddha |
-| abhivādetvā | verb | abs | having paid homage, saluted, greeted, |
-| ekaṃantaṃ | ind | | on one side; aside |
+| abhivādetvā | verb | abs | having paid homage, saluted, greeted |
+| ekamantaṃ | ind | | on one side; aside |
 | aṭṭhāsi | verb | aor.3.sg | stood; stayed |
 | ekamantaṃ | ind | | on one side; aside |
 | ṭhitā | pp | fem.nom.sg | stood, standing |
@@ -27,7 +27,7 @@ mahāpajāpatī gotamī yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavan
 | bhagavantaṃ | noun | masc.acc.sg | Fortunate One, the Buddha |
 | etadavoca | idiom | aor.3.sg | said this |
 
-**Mahāpajāpatī gotamī where the Bhessed One there approached. Having approached, having paid homage to the Bhessed One, she stood on one side. Standing on one side, that Mahāpajāpatī Gotamī said this to the Bhessed One.**
+**Mahāpajāpatī Gotamī where the Blessed One there approached. Having approached, having paid homage to the Blessed One, she stood on one side. Standing on one side, that Mahāpajāpatī Gotamī said this to the Blessed One.**
 
 sādhu me, bhante, bhagavā saṃkhittena dhammaṃ desetu, yamahaṃ bhagavato dhammaṃ sutvā ekā vūpakaṭṭhā appamattā ātāpinī pahitattā vihareyyan”ti.
 
@@ -40,7 +40,7 @@ sādhu me, bhante, bhagavā saṃkhittena dhammaṃ desetu, yamahaṃ bhagavato 
 | saṃkhittena | ind | adv | in brief |
 | dhammaṃ | noun | masc.acc.sg | the Teaching |
 | desetu | verb | imp.3.sg | he would teach |
-| yaṃ- | pron | masc.acc.sg | whatever , that which |
+| yaṃ- | pron | masc.acc.sg | whatever, that which |
 | ahaṃ | pron | 1.nom.sg | I |
 | bhagavato | noun | masc.gen.sg | of the Buddha, Blessed One |
 | dhammaṃ | noun | masc.acc.sg | the Teaching |
@@ -53,7 +53,7 @@ sādhu me, bhante, bhagavā saṃkhittena dhammaṃ desetu, yamahaṃ bhagavato 
 | vihareyyaṃ- | verb | opt.refl.1.sg | I could stay, I might dwell |
 | iti | ind | | ” |
 
-**Venerable Sir, It would be good if the Blessed One would teach me the Dhamma in brief, whatever having heard the Teaching of the Blessed One, I might dwell alone, secluded, vigilant, ardent and resolute**
+**Venerable Sir, it would be good if the Blessed One would teach me the Dhamma in brief, whatever having heard the Teaching of the Blessed One, I might dwell alone, secluded, vigilant, ardent and resolute**
 
 ye ca kho tvaṃ, gotamī, dhamme jāneyyāsi
 
@@ -76,7 +76,7 @@ ime dhammā virāgāya saṃvattanti, no sarāgāya
 | ime | pron | masc.nom.pl | these, they |
 | dhammā | noun | masc.nom.pl | qualities |
 | virāgāya | noun | masc.dat.sg | to dispassion; absence of desire |
-| saṃvattanti | verb | pr.3.pl | they are lead (to) |
+| saṃvattanti | verb | pr.3.pl | they lead (to) |
 | no | ind | neg | no |
 | sarāgāya; | noun | masc.dat.sg | to lust, passion |
 
@@ -87,7 +87,7 @@ visaṃyogāya saṃvattanti, no saṃyogāya
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
 | visaṃyogāya | noun | masc.dat.sg | to detachment, separation, unconstraint |
-| saṃvattanti | verb | pr.3.pl | they are lead (to) |
+| saṃvattanti | verb | pr.3.pl | they lead (to) |
 | no | ind | neg | no |
 | saṃyogāya; | noun | masc.dat.sg | to attachment, association |
 
@@ -98,7 +98,7 @@ apacayāya saṃvattanti, no ācayāya
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
 | apacayāya | noun | masc.dat.sg | to decrease, reduction, dismantling |
-| saṃvattanti | verb | pr.3.pl | they are lead (to) |
+| saṃvattanti | verb | pr.3.pl | they lead (to) |
 | no | ind | neg | no |
 | ācayāya; | noun | masc.dat.sg | to accumulation, increase, building up |
 
@@ -109,7 +109,7 @@ appicchatāya saṃvattanti, no mahicchatāya
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
 | appicchatāya | noun | fem.dat.sg | to contentment, being satisfied with little; lit. fewness of desires |
-| saṃvattanti | verb | pr.3.pl | they are lead (to) |
+| saṃvattanti | verb | pr.3.pl | they lead (to) |
 | no | ind | neg | no |
 | mahicchatāya; | noun | fem.dat.sg | to greediness, lit.: having many wishes or strong desires |
 
@@ -120,7 +120,7 @@ santuṭṭhiyā saṃvattanti, no asantuṭṭhiyā
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
 | santuṭṭhiyā | noun | fem.dat.sg | to satisfaction, contentment |
-| saṃvattanti | verb | pr.3.pl | are lead (to) |
+| saṃvattanti | verb | pr.3.pl | they lead (to) |
 | no | ind | neg | no |
 | asantuṭṭhiyā; | noun | fem.dat.sg | to discontentment, displeasure |
 
@@ -131,7 +131,7 @@ pavivekāya saṃvattanti, no saṅgaṇikāya
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
 | pavivekāya | noun | masc.dat.sg | to retirement, solitude, seclusion |
-| saṃvattanti | verb | pr.3.pl | are lead (to) |
+| saṃvattanti | verb | pr.3.pl | they lead (to) |
 | no | ind | neg | no |
 | saṅgaṇikāya; | noun | fem.dat.sg | to association, company, socializing |
 
@@ -142,7 +142,7 @@ vīriyārambhāya saṃvattanti, no kosajjāya
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
 | vīriyārambhāya | noun | masc.dat.sg | to arousing of energy, making an effort |
-| saṃvattanti | verb | pr.3.pl | are lead (to) |
+| saṃvattanti | verb | pr.3.pl | they lead (to) |
 | no | ind | neg | no |
 | kosajjāya; | noun | nt.dat.sg | to idleness; indolence, sloth |
 
@@ -152,10 +152,10 @@ subharatāya saṃvattanti, no dubbharatāyā'ti
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
-| subharatāya | noun | masc.dat.sg | to being easy to support |
-| saṃvattanti | verb | pr.3.pl | are lead (to) |
+| subharatāya | noun | fem.dat.sg | to being easy to support |
+| saṃvattanti | verb | pr.3.pl | they lead (to) |
 | no | ind | neg | no |
-| dubbharatāya | noun | masc.dat.sg | to being difficult to support |
+| dubbharatāya | noun | fem.dat.sg | to being difficult to support |
 | ti, | ind | | '' |
 
 **lead to being easy to support, not to being difficult to support**
@@ -165,14 +165,14 @@ ekaṃsena, gotami, dhāreyyāsi — eso dhammo, eso vinayo, etaṃ satthusāsan
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
 | ekaṃsena, | ind | | certainly, absolutely, definitely |
-| gotami | noun | masc.voc.sg | o Gotami |
-| dhāreyyāsi | verb | opt.2.sg | you should bear in mind, could keep in mind remember |
-| eso | noun | masc.nom.sg | this |
+| gotami | noun | fem.voc.sg | o Gotami |
+| dhāreyyāsi | verb | opt.2.sg | you should bear in mind, could keep in mind, remember |
+| eso | pron | masc.nom.sg | this |
 | dhammo, | noun | masc.nom.sg | Teaching |
-| eso | noun | masc.nom.sg | this |
+| eso | pron | masc.nom.sg | this |
 | vinayo | noun | masc.nom.sg | Discipline |
-| etaṃ | noun | nt.nom.sg | this |
-| satthusāsanan'ti | noun | nt.nom.sg | Teacher's instruction, Teacher's message Teacher's Doctrine |
+| etaṃ | pron | nt.nom.sg | this |
+| satthusāsanan'ti | noun | nt.nom.sg | Teacher's instruction, Teacher's message, Teacher's doctrine |
 
 **Gotami, you should definitely remember: this is the Teaching, this is the Discipline, this is the Teacher's instruction.**
 

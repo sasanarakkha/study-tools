@@ -9,7 +9,7 @@ namo arahato sammā-sambuddhassa mahesino, namo uttama-dhammassa svākkhātass'e
 | [thai] | | | |
 | namo | ind | | reverence (to), veneration (of), homage (to) |
 | arahato | noun | masc.dat.sg | to enlightened being, lit. worthy one |
-| sammā- | ind | | completely, thoroughly, fully, totally perfectly, rightly, correctly |
+| sammā- | ind | | completely, thoroughly, fully, totally, perfectly, rightly, correctly |
 | sambuddhassa | noun | masc.dat.sg | to one who has thoroughly understood, being enlightened, a Buddha, fully awakened one |
 | mahesino | noun | masc.dat.sg | to great sage |
 | namo | ind | | reverence (to), veneration (of), homage (to) |
@@ -30,15 +30,15 @@ namo mahā-saṅghass'āpi visuddha-sīla-diṭṭhino, namo omāty'āraddhassa 
 | saṅghass'āpi | noun | masc.dat.sg | and to the Community |
 | visuddha- | pp | | cleansed, purified, refined |
 | sīla- | noun | | behaviour, conduct, integrity |
-| diṭṭhino | adj | masc.dat.sg | view, belief, opinion, concept, theory, opinion attitude |
+| diṭṭhino | adj | masc.dat.sg | with a view, having a belief |
 | namo | ind | | reverence (to), veneration (of), homage (to) |
 | omāty'āraddhassa | adj | masc.dat.sg | which is able of success<br>(or)<br>which (help one become) able of success |
 | omāti- | verb | pr.3rd.sg | measures up to; is able, is capable (of) |
-| āraddhassa | noun | masc.dat.sg | accomplishment, achievement; success |
-| ratanattayassa | noun | masc.dat.sg | to the triple gem |
+| āraddhassa | pp | masc.dat.sg | won; accomplished; succeeded |
+| ratanattayassa | noun | nt.dat.sg | to the triple gem |
 | sādhukaṃ | ind | | well, thoroughly, fully |
 
-**And homage to the great Saṅgha, purified in virtue and view. Homage to the Tiple Gem, which thoroughly help one being able to succseed.**
+**And homage to the great Saṅgha, purified in virtue and view. Homage to the Triple Gem, which thoroughly help one being able to succeed.**
 
 namo omak'ātītassa tassa vatthuttayassa'pi. namo-kāra-ppabhāvena vigacchantu upaddavā.
 
@@ -47,7 +47,7 @@ namo omak'ātītassa tassa vatthuttayassa'pi. namo-kāra-ppabhāvena vigacchantu
 | namo | ind | | reverence (to), veneration (of), homage (to) |
 | omaka-atītassa | adj | masc.dat.sg | to gone past useless (things) |
 | tassa | pron | masc.dat.sg | to him, for him, to that, for that |
-| vatthu-ttayassa'pi | noun | masc.dat.sg | to triad of objects, three things (triple gem) |
+| vatthu-ttayassa'pi | noun | nt.dat.sg | to triad of objects, three things (triple gem) |
 | namo- | ind | | reverence (to), veneration (of), homage (to) |
 | kāra- | noun | | deed, action, service |
 | pabhāvena | noun | masc.ins.sg | by might, power, strength, majesty |
@@ -63,7 +63,7 @@ namo-kār'ānubhāvena suvatthi hotu sabbadā. namo-kārassa tejena vidhimhi hom
 | namo- | ind | | reverence (to), veneration (of), homage (to) |
 | kāra- | noun | | deed, action, service |
 | ānubhāvena | noun | masc.ins.sg | by splendour, majesty, magnificence, power |
-| suvatthi | noun | masc.nom.sg | well-being, safety |
+| suvatthi | noun | fem.nom.sg | well-being, safety |
 | hotu | verb | imp.3.sg | may it be |
 | sabbadā | ind | | always, at all times |
 | namo- | ind | | reverence (to), veneration (of), homage (to) |
@@ -73,6 +73,6 @@ namo-kār'ānubhāvena suvatthi hotu sabbadā. namo-kārassa tejena vidhimhi hom
 | homi | verb | imp.1.sg | may I be |
 | tejavā | adj | masc.nom.sg | splendid, powerful, majestic, glorious |
 
-**By the power of this act of veneration, may there always be well-being. By the splendour this homage, may I be powerful in this performance.**
+**By the power of this act of veneration, may there always be well-being. By the splendour of this homage, may I be powerful in this performance.**
 
 [← previous chant](per-51-nama-kara-siddhi-gatha.md) | [index](../sbs-per-analysis.md) | [Feedback](https://docs.google.com/forms/d/1Z8Jjt0-E0HNX7ygABIzAcrChG23M3IOyoZGQ-EDRzXY/viewform?entry.957833742=Analysis%20of%20SBS%20P%C4%81%E1%B8%B7i-English%20Recitations&entry.438735500=per-52-namo-kara-atthaka.md) | [next chant →](per-53-mangala-sutta.md)

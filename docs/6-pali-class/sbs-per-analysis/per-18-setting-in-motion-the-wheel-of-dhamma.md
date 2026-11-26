@@ -4,7 +4,7 @@
 
 Dhamma-cakkappavattana
 
-[sn 56.11](https://s.dhamma.gift/sn/sn56/index.html#sn56.11)
+[SN 56.11](https://s.dhamma.gift/sn/sn56/index.html#sn56.11)
 dve'me bhikkhave antā pabbajitena na sevitabbā
 
 | Pāli | POS | Grammar | English |
@@ -14,9 +14,9 @@ dve'me bhikkhave antā pabbajitena na sevitabbā
 | antā | noun | masc.nom.pl | ends, sides, extremes |
 | pabbajitena | noun | masc.ins.sg | by monk, one who has gone forth |
 | na | ind | | not |
-| sevitabbā | pp | masc.nom.pl | should be associated with, affiliated, pursued with |
+| sevitabbā | ptp | masc.nom.pl | should be associated with, affiliated, pursued with |
 
-**Monks there are these two extremes that should not be pursued by one who has gone forth**
+**Monks, there are these two extremes that should not be pursued by one who has gone forth.**
 
 yo c'āyaṃ kāmesu kāma-sukh'allik'ānuyogo hīno gammo pothujjaniko anariyo anattha-sañhito,
 
@@ -98,10 +98,10 @@ ayam'eva ariyo aṭṭh'aṅgiko maggo seyyath'īdaṃ – sammā-diṭṭhi sam
 | sammākammanto | noun | masc.nom.sg | correct behaviour, right actions |
 | sammāājīvo | noun | masc.nom.sg | correct livelihood |
 | sammāvāyāmo | noun | masc.nom.sg | correct effort |
-| sammāsati | noun | masc.nom.sg | correct remembrance, right mindfulness |
+| sammāsati | noun | fem.nom.sg | correct remembrance, right mindfulness |
 | sammāsamādhi | noun | masc.nom.sg | correct composure, right stability of mind |
 
-**this is the noble eight-fold path, as follows: right view, right intention, right speech, right actions, right livelihood, right effort, right mindfulness, right stability of mind.**
+**This is the noble eight-fold path, as follows: right view, right intention, right speech, right actions, right livelihood, right effort, right mindfulness, right stability of mind.**
 
 ayaṃ kho sā bhikkhave majjhimā paṭipadā tathāgatena abhisambuddhā
 
@@ -119,7 +119,7 @@ jātipi dukkhā, jarāpi dukkhā, byādhipi dukkho, maraṇampi dukkhaṃ, soka-
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
-| jāti | | noun | f.n.s birth, rebirth, conception |
+| jāti | noun | fem.nom.sg | birth, rebirth, conception |
 | pi | ind | | also, and also, even so |
 | dukkhā | adj | fem.nom.sg | uncomfortable, painful, unpleasant, causing misery |
 | jarā | noun | fem.nom.sg | old age, growing old, decay, aging |
@@ -139,17 +139,17 @@ jātipi dukkhā, jarāpi dukkhā, byādhipi dukkho, maraṇampi dukkhaṃ, soka-
 | pi | ind | | also, and also, even so |
 | dukkhā | adj | masc.nom.pl | uncomfortable, painful, unpleasant; unsatisfactory |
 
-**birth is suffering, ageing is suffering, sickness is suffering, death is suffering, grief, mourning, pain, distress, mental affliction is/are suffering.**
+**Birth is suffering, ageing is suffering, sickness is suffering, death is suffering, grief, mourning, pain, distress, mental affliction is/are suffering.**
 
 appiyehi sampayogo dukkho,
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
 | appiyehi | adj | masc.ins.pl | with not dear, unloved, disliked |
-| sampayogo | noun | masc.nom.sg | connection, contact with, association affiliation, interaction |
+| sampayogo | noun | masc.nom.sg | connection, contact with, association, affiliation, interaction |
 | dukkho | adj | masc.nom.sg | uncomfortable, painful, unpleasant, causing misery; unsatisfactory |
 
-**association with the disliked is suffering**
+**Association with the disliked is suffering.**
 
 piyehi vippayogo dukkho
 
@@ -159,7 +159,7 @@ piyehi vippayogo dukkho
 | vippayogo | noun | masc.nom.sg | separation, detachment, breakup (of a relationship) |
 | dukkho | adj | masc.nom.sg | uncomfortable, painful, unpleasant, causing misery; unsatisfactory |
 
-**separation from dears is suffering**
+**Separation from the dear is suffering.**
 
 yampicchaṃ na labhati tampi dukkhaṃ
 
@@ -170,7 +170,7 @@ yampicchaṃ na labhati tampi dukkhaṃ
 | \>icchaṃ | adj | masc.acc.sg | wishing for, desiring, wanting |
 | na | ind | neg | not |
 | labhati | verb | pr.3.sg | gets, receives, obtains |
-| tam'pi | pron | masc.acc.sg | that too, even that, just that, that very thing |
+| tam'pi | pron | nt.nom.sg | that too, even that, just that, that very thing |
 | dukkhaṃ | adj | nt.nom.sg | uncomfortable, painful, unpleasant unsatisfactory |
 
 **Not getting what (one) is desiring is also suffering**
@@ -183,9 +183,9 @@ saṅkhittena pañcupādānakkhandhā dukkhā
 | pañca- | adj | | five (5) |
 | upādāna- | noun | | acquisition, grasping, clinging; fuel (for fire) |
 | khandhā | noun | masc.nom.pl | aggregates, combinations, conglomerations |
-| dukkhā | adj | fem.nom.sg | uncomfortable, painful, unpleasant unsatisfactory |
+| dukkhā | adj | masc.nom.pl | uncomfortable, painful, unpleasant unsatisfactory |
 
-**In brief the five aggregates of clinging are suffering**
+**In brief, the five aggregates of clinging are suffering.**
 
 idaṃ kho pana bhikkhave dukkha-samudayo ariya-saccaṃ
 
@@ -202,7 +202,7 @@ yā'yaṃ taṇhā ponobbhavikā nandi-rāga-sahagatā tatra-tatrābhinandinī s
 | nandi-rāga- | noun | | delight and desire |
 | sahagatā | adj | fem.nom.sg | connected (with), associated (with), lit. going (with) |
 | tatra-tatra- | ind | | here and there, everywhere |
-| abhinandinī | adj | fem.nom.sg | taking delight (in), getting pleasure (from) thoroughly enjoying, relishing |
+| abhinandinī | adj | fem.nom.sg | taking delight (in), getting pleasure (from), thoroughly enjoying, relishing |
 | seyyathīdaṃ | ind | | i.e., as follows, lit. (like) that like this |
 | kāmataṇhā | noun | fem.nom.sg | craving for sensual pleasure(s) |
 | bhavataṇhā | noun | fem.nom.sg | craving for becoming, craving for existence |
@@ -235,7 +235,7 @@ idaṃ kho pana bhikkhave dukkha-nirodha-gāminī-paṭipadā ariya-saccaṃ
 
 ayam-eva ariyo aṭṭh'aṅgiko maggo seyyathīdaṃ sammā-diṭṭhi sammā-saṅkappo sammā-vācā sammā-kammanto sammā-ājīvo sammā-vāyāmo sammā-sati sammā-samādhi
 
-**just this noble eightfold path, as follows: right view, right intention, right speech, right actions, right livelihood, right effort, right mindfulness, right stability of mind.**
+**Just this noble eightfold path, as follows: right view, right intention, right speech, right actions, right livelihood, right effort, right mindfulness, right stability of mind.**
 
 idaṃ dukkhaṃ ariya-saccan-ti me bhikkhave pubbe ananussutesu dhammesu cakkhuṃ udapādi ñāṇaṃ udapādi paññā udapādi vijjā udapādi āloko udapādi
 
@@ -244,7 +244,7 @@ idaṃ dukkhaṃ ariya-saccan-ti me bhikkhave pubbe ananussutesu dhammesu cakkhu
 | idaṃ | pron | nt.nom.sg | this |
 | dukkhaṃ | | noun | nt.ac.s discomfort, suffering, pain, unease, something unsatisfactory, problem, trouble |
 | ariyasaccaṃ'ti | noun | nt.nom.sg | truth of the Buddha, noble truth |
-| me | | pron | 1.dat.s to me, for me |
+| me | pron | 1.dat.sg | to me, for me |
 | pubbe | ind | adv (from loc.sg) | before, previously, formerly, in the past |
 | ananussutesu | adj | masc.loc.pl | with regard to not heard |
 | dhammesu | noun | masc.loc.pl | with regard to things |
@@ -252,7 +252,7 @@ idaṃ dukkhaṃ ariya-saccan-ti me bhikkhave pubbe ananussutesu dhammesu cakkhu
 | udapādi | verb | aor.3.sg | arose, sprung up |
 | ñāṇaṃ | noun | nt.nom.sg | knowledge, understanding, insight |
 | udapādi | verb | aor.3.sg | arose, sprung up |
-| paññā | noun | fem.nom.sg | wisdom, knowledge, intelligence, intellect understanding, insight |
+| paññā | noun | fem.nom.sg | wisdom, knowledge, intelligence, intellect, understanding, insight |
 | udapādi | verb | aor.3.sg | arose, sprung up |
 | vijjā | noun | fem.nom.sg | knowledge, wisdom, understanding |
 | udapādi | verb | aor.3.sg | arose, sprung up |
@@ -269,7 +269,7 @@ taṃ kho pan'idaṃ dukkhaṃ ariya-saccaṃ pariññeyyan-ti
 | kho | ind | | indeed, surely, certainly, truly |
 | pana- | ind | | moreover, and now, but |
 | idaṃ | pron | nt.nom.sg | this |
-| dukkhaṃ | noun | nt.acc.sg | discomfort, suffering, pain, unease, something unsatisfactory, problem, trouble |
+| dukkhaṃ | noun | nt.nom.sg | discomfort, suffering, pain, unease, something unsatisfactory, problem, trouble |
 | ariya-saccaṃ | noun | nt.nom.sg | truth of the Buddha, noble truth |
 | pariññeyyan'ti | ptp | nt.nom.sg | should be completely comprehended, should be fully understood |
 
@@ -283,7 +283,7 @@ taṃ kho pan'idaṃ dukkhaṃ ariya-saccaṃ pariññātan-ti
 | kho | ind | | indeed, surely, certainly, truly |
 | pana- | ind | | moreover, and now, but |
 | idaṃ | pron | nt.nom.sg | this |
-| dukkhaṃ | noun | nt.acc.sg | discomfort, suffering, pain, unease, something unsatisfactory, problem, trouble |
+| dukkhaṃ | noun | nt.nom.sg | discomfort, suffering, pain, unease, something unsatisfactory, problem, trouble |
 | ariya-saccaṃ | noun | nt.nom.sg | truth of the Buddha, noble truth |
 | pariññātan'ti | pp | nt.nom.sg | completely comprehended, fully understood |
 
@@ -328,11 +328,11 @@ taṃ kho pan'idaṃ dukkha-nirodho ariya-saccaṃ sacchikatan-ti
 | --- | --- | --- | --- |
 | sacchikatan'ti | pp | nt.nom.sg | personally experienced, personally realized |
 
-**Indeed now this noble truth of the origin of suffering has been personally experienced.**
+**Indeed now this noble truth of the cessation of suffering has been personally experienced.**
 
 idaṃ dukkha-nirodha-gāminī-paṭipadā ariya-saccan-ti me bhikkhave pubbe ananussutesu dhammesu cakkhuṃ udapādi ñāṇaṃ udapādi paññā udapādi vijjā udapādi āloko udapādi.
 
-**This is the noble truth of the the way leading to the cessation of suffering.” Monks, in regard to things unheard of before vision arose, insight arose, wisdom arose, knowledge arose, light arose to me.**
+**This is the noble truth of the way leading to the cessation of suffering.” Monks, in regard to things unheard of before vision arose, insight arose, wisdom arose, knowledge arose, light arose to me.**
 
 taṃ kho pan'idaṃ dukkha-nirodha-gāminī-paṭipadā ariya-saccaṃ bhāvetabban-ti
 
@@ -340,7 +340,7 @@ taṃ kho pan'idaṃ dukkha-nirodha-gāminī-paṭipadā ariya-saccaṃ bhāveta
 | --- | --- | --- | --- |
 | bhāvetabban'ti | ptp | nt.nom.sg | should be cultivated, should be developed |
 
-**Indeed now this noble truth of the cessation of suffering should be developed.**
+**Indeed now this noble truth of the way leading to the cessation of suffering should be developed.**
 
 taṃ kho pan'idaṃ dukkha-nirodha-gāminī-paṭipadā ariya-saccaṃ bhāvitan-ti
 
@@ -348,7 +348,7 @@ taṃ kho pan'idaṃ dukkha-nirodha-gāminī-paṭipadā ariya-saccaṃ bhāvita
 | --- | --- | --- | --- |
 | bhāvitan'ti | pp | nt.nom.sg | cultivated, developed, lit. caused to be |
 
-**Indeed now this noble truth of the origin of suffering has been developed.**
+**Indeed now this noble truth of the way leading to the cessation of suffering has been developed.**
 
 yāva-kīvañ-ca me bhikkhave imesu catūsu ariya-saccesu evan-ti-parivaṭṭaṃ dvādas'ākāraṃ yathā-bhūtaṃ ñāṇa-dassanaṃ na suvisuddhaṃ ahosi
 
@@ -360,7 +360,7 @@ yāva-kīvañ-ca me bhikkhave imesu catūsu ariya-saccesu evan-ti-parivaṭṭa�
 | catūsu | adj | nt.loc.pl | in (regard to) four |
 | ariyasaccesu | noun | nt.loc.pl | truth of the Buddha, noble truth |
 | evaṃ- | ind | | thus, this, like this, just as, such |
-| ti-parivaṭṭaṃ | noun | nt.acc.sg | three phases; three levels; lit. three circles |
+| ti-parivaṭṭaṃ | noun | masc.acc.sg | three phases; three levels; lit. three circles |
 | dvādasa- | adj (num) | | twelve (12) |
 | ākāraṃ | noun | masc.acc.sg | way, manner, method, lit. way of making |
 | yathābhūtaṃ | adj | nt.nom.sg | as it is, in reality, lit. like it has become |
@@ -378,19 +378,19 @@ n'eva tāvāhaṃ bhikkhave sadevake loke samārake sabrahmake sassamaṇa-brāh
 | n'eva | ind | emph | not even, not only |
 | tāva- | ind | | that much, as long as, to that extent, until, at least |
 | ahaṃ | pron | 1.nom.sg | I |
-| sadevake | adj | masc.loc.sg | in with devas, with gods |
+| sadevake | adj | masc.loc.sg | with devas, with gods |
 | loke | noun | masc.loc.sg | in the world |
 | samārake | adj | masc.loc.sg | with mara(s) |
 | sabrahmake | adj | masc.loc.sg | including gods, with Brahmā(s) |
 | sassamaṇa-brāhmaṇiyā | adj | fem.loc.sg | with recluse(s) and priest(s) |
 | pajāya | noun | fem.loc.sg | in population, generation, mankind |
-| sadevamanussāya | adj | masc.loc.sg | with kings and commoners, with gods and men |
-| anuttaraṃ | adj | fem.acc.sg | highest (of), unsurpassed (by), incomparable (to) superior (to) |
+| sadevamanussāya | adj | fem.loc.sg | with kings and commoners, with gods and men |
+| anuttaraṃ | adj | fem.acc.sg | highest (of), unsurpassed (by), incomparable (to), superior (to) |
 | sammā-sambodhiṃ | noun | fem.acc.sg | perfect awakening |
 | abhisambuddho'ti | pp | masc.nom.sg | completely realised, discovered, lit. woken up to |
 | paccaññāsiṃ | verb | aor.1.sg | I admitted, I claimed |
 
-**That long, I did not claim that I perfectly understood the unsurpassed perfect awakening, in this world with devas, Māras and Brahmas, among the population with its priests and renunciants, kings and commoners**
+**That long, I did not claim that I perfectly understood the unsurpassed perfect awakening, in this world with devas, Māras and Brahmas, among the population with its priests and renunciants, kings and commoners.**
 
 yato ca kho me bhikkhave imesu catūsu ariya-saccesu evan-ti-parivaṭṭaṃ dvādas'ākāraṃ yathā-bhūtaṃ ñāṇa-dassanaṃ suvisuddhaṃ ahosi
 
@@ -407,7 +407,7 @@ ath'āhaṃ bhikkhave sadevake loke samārake sabrahmake sassamaṇa-brāhmaṇi
 | --- | --- | --- | --- |
 | atha- | ind | | then, also, and so, after that |
 
-**Than, I did claim that I perfectly understood the unsurpassed perfect awakening, in this world with devas, māras and brahmas, amongst the population with its priests and renunciants, kings and commoners.**
+**Then, I did claim that I perfectly understood the unsurpassed perfect awakening, in this world with devas, Māras and Brahmas, amongst the population with its priests and renunciants, kings and commoners.**
 
 ñāṇañ'ca pana me dassanaṃ udapādi - akuppā me vimutti, ayam'antimā jāti, n'atthidāni punabbhavo'ti
 

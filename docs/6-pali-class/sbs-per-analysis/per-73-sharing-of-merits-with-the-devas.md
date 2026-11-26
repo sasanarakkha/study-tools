@@ -18,13 +18,13 @@ ettāvatā ca amhehi sambhataṃ puñña-sampadaṃ sabbe devā anumodantu sabba
 | sabbe | adj | masc.nom.pl | all |
 | devā | noun | masc.nom.pl | deities |
 | anumodantu | verb | imp.3.pl | may they rejoice in |
-| sabba | adj | masc.nom.pl | all |
+| sabba- | adj | | all |
 | sampatti | noun | fem.nom.sg | success, attainment; happiness, bliss, fortune |
 | siddhiyā | noun | fem.dat.sg | for accomplishment, success, prosperity |
 
 **May all deities rejoice in meritorious achievement so far acquired by us, for the prosperity of all fortune.**
 
-ettāvatā ca amhehi sambhataṃ puñña-sampadaṃ sabbe bhūtā anumodantu sabba sampatti siddhiyā
+ettāvatā ca amhehi sambhataṃ puñña-sampadaṃ sabbe bhūtā anumodantu sabba-sampatti-siddhiyā
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
@@ -32,7 +32,7 @@ ettāvatā ca amhehi sambhataṃ puñña-sampadaṃ sabbe bhūtā anumodantu sab
 
 **May all living beings rejoice in meritorious achievement so far acquired by us, for the prosperity of all fortune.**
 
-ettāvatā ca amhehi sambhataṃ puñña-sampadaṃ sabbe sattā anumodantu sabba sampatti siddhiyā
+ettāvatā ca amhehi sambhataṃ puñña-sampadaṃ sabbe sattā anumodantu sabba-sampatti-siddhiyā
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |

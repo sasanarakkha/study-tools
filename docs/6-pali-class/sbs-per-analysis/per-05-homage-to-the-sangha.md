@@ -56,7 +56,7 @@ yadidaṃ cattāri purisayugāni aṭṭha purisapuggalā
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
 | yadidaṃ | adv | ind | namely, that is, lit. which this |
-| cattāri | adj | masc.nom.pl | four (4) |
+| cattāri | adj | nt.nom.pl | four (4) |
 | purisayugāni | noun | nt.nom.pl | pairs of people |
 | aṭṭha | adj | masc.nom.pl | eight (8) |
 | purisapuggalā | noun | masc.nom.pl | individuals, individual person |
@@ -80,7 +80,7 @@ esa bhagavato sāvakasaṅgho
 | āhuneyyo | adj | masc.nom.sg | worthy of offering, lit. should be offered to |
 | pāhuneyyo | adj | masc.nom.sg | worthy of hospitality, deserving to be a guest |
 | dakkhiṇeyyo | adj | masc.nom.sg | worthy of gifts, worthy of offerings |
-| añjali-karaṇīyo | adj | masc.nom.sg | worthy of reverence, lit. should make anjali to |
+| añjali-karaṇīyo | adj | masc.nom.sg | worthy of reverence, lit. should make añjali to |
 | anuttaraṃ | adj | nt.nom.sg | highest, unsurpassed, unexcelled, superior |
 | puññakkhettaṃ | noun | nt.nom.sg | field of merit |
 | lokassa | noun | masc.dat.sg | for the world, universe, cosmos |
@@ -97,7 +97,7 @@ tam-ahaṃ saṅghaṃ sirasā namāmi
 | saṅghaṃ | noun | masc.acc.sg | the Community |
 | abhipūjayāmi | verb | pr.1.sg | I strongly worship, highly respect, honour |
 | tam- | pron | masc.acc.sg | this |
-| ahaṃ | pron | 1.nom.sg | i |
+| ahaṃ | pron | 1.nom.sg | I |
 | saṅghaṃ | noun | masc.acc.sg | the Community |
 | sirasā | noun | masc.ins.sg | with head |
 | namāmi | verb | pr.1.sg | I bend, bow down |

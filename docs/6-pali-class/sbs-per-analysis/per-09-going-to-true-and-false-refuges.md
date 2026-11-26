@@ -23,7 +23,7 @@ bahuṃ ve saraṇaṃ yanti – pabbatāni vanāni ca
 | manussā | noun | masc.nom.pl | human beings, men, people |
 | bhayatajjitā | adj | masc.nom.pl | startled by fear, threatened by danger |
 
-**To many a refuge they go - to mountains and forests, to parkland and tree shrines -people startled by fear.**
+**To many a refuge they go - to mountains and forests, to parkland and tree shrines – people startled by fear.**
 
 [Dhp 189](https://s.dhamma.gift/kn/dhp/index.html#dhp189)
 n'etaṃ kho saraṇaṃ khemaṃ – n'etaṃ saraṇam-uttamaṃ
@@ -44,7 +44,7 @@ n'etaṃ saraṇam-āgamma – sabba-dukkhā pamuccati
 | sabbadukkhā | noun | nt.abl.sg | from all suffering, all pain, all stress, all discomfort |
 | pamuccati | verb | pr.3.sg | is freed (from), is liberated (from) |
 
-**This refuge is not secure , this refuge is not supreme, arriving to this refuge one is not liberated from all suffering.**
+**This refuge is not secure, this refuge is not supreme, arriving to this refuge one is not liberated from all suffering.**
 
 [Dhp 190](https://s.dhamma.gift/kn/dhp/index.html#dhp190)
 yo ca buddhañ-ca dhammañ-ca – saṅghañ-ca saraṇaṃ gato
@@ -60,7 +60,7 @@ cattāri ariya-saccāni – sammappaññāya passati
 | saraṇaṃ | noun | nt.acc.sg | shelter, refuge, help, lit. protection |
 | gato | pp | masc.nom.sg | has gone (to), went (for) |
 | cattāri | adj | nt.acc.pl | four (4) |
-| ariya-saccāni | noun | nt.acc.pl | noble truth |
+| ariya-saccāni | noun | nt.acc.pl | noble truths |
 | sammappaññāya | noun | fem.ins.sg | with correct understanding, with perfect wisdom |
 | passati | verb | pr.3.sg | sees, finds, understands |
 
@@ -87,7 +87,7 @@ ariyañ-c'aṭṭh'aṅgikaṃ maggaṃ – dukkhūpasama-gāminaṃ
 **Suffering and its origin, and that which is going beyond suffering, the noble eightfold path leading to relief from suffering.**
 
 [Dhp 192](https://s.dhamma.gift/kn/dhp/index.html#dhp192)
-etaṃ kho saraṇaṃ khemaṃ – etaṃ saraṇam-uttamaṃ 
+etaṃ kho saraṇaṃ khemaṃ – etaṃ saraṇam-uttamaṃ
 etaṃ saraṇam-āgamma – sabba-dukkhā pamuccati
 
 | Pāli | POS | Grammar | English |

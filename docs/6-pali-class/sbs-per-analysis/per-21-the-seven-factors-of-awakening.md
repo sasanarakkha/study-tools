@@ -13,10 +13,10 @@ satt'ime, bhikkhave, bojjhaṅgā bhāvitā bahulīkatā ariyā niyyānikā nīy
 | ime | pron | masc.nom.pl | these |
 | bojjhaṅgā | noun | masc.nom.pl | elements of awakening, factors of enlightenment |
 | bhāvitā | pp | masc.nom.pl | cultivated, developed, lit. caused to be |
-| bahulīkatā | adj | masc.nom.pl | practised often, devoted oneself to lit. made much of |
+| bahulīkatā | adj | masc.nom.pl | practised often, devoted oneself to, lit. made much of |
 | ariyā | adj | masc.nom.pl | noble, distinguished |
 | ariyā | adj | fem.nom.sg | noble, distinguished |
-| niyyānikā | adj | fem.nom.sg | redemptive, salvatory, leading to deliverance lit. leading out |
+| niyyānikā | adj | masc.nom.pl | redemptive, salvatory, leading to deliverance, lit. leading out |
 | nīyanti | verb | pr.3.pl | go out, go forth (to); leading to |
 | takkarassa | adj | masc.dat.sg | for who does that, doing that, who practices in accordance with that |
 | sammā | ind | | completely, thoroughly, fully, totally |
@@ -38,7 +38,7 @@ ye te, bhikkhave, bhikkhū sīlasampannā samādhisampannā ñāṇasampannā vi
 | vimuttisampannā | adj | masc.nom.pl | accomplished in emancipation, skilled in liberation |
 | vimuttiñāṇadassana- | noun | nt | total understanding of emancipation, knowing and seeing of release, knowledge and vision of liberation |
 | sampannā | adj | masc.nom.pl | succeeded, prospered, accomplished |
-| dassanaṃ- | noun | nt.acc.sg | sight (of), vision (of), appearance (of) |
+| dassanam- | noun | nt.acc.sg | sight (of), vision (of), appearance (of) |
 | api | ind | | even, even then |
 | ahaṃ | pron | 1.nom.sg | I |
 | tesaṃ | pron | masc.gen.pl | their, of these, of them, of those |
@@ -58,7 +58,7 @@ savanam'p'āhaṃ, upasaṅkamanam'p'āhaṃ, payirupāsanam'p'āhaṃ, anussati
 | upasaṅkamanam- | noun | nt.acc.sg | approaching, visiting |
 | api | ind | | even, even then |
 | ahaṃ | pron | 1.nom.sg | I |
-| payirupāsanam- | noun | nt.acc.sg | associating closely (with), attending (to) lit. sitting around near |
+| payirupāsanam- | noun | nt.acc.sg | associating closely (with), attending (to), lit. sitting around near |
 | api | ind | | even, even then |
 | ahaṃ | pron | 1.nom.sg | I |
 | anussatim- | noun | fem.acc.sg | memory (of), recollection (of) |
@@ -74,7 +74,7 @@ taṃ kissa hetu? tathārūpānaṃ, bhikkhave, bhikkhūnaṃ dhammaṃ sutvā d
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
-| taṃ | pron | masc.acc.sg | that |
+| taṃ | pron | nt.nom.sg | that |
 | kissa | pron | masc.dat.sg | for what?; for what reason?; why? |
 | hetu | noun | masc.nom.sg | reason, cause |
 
@@ -108,7 +108,7 @@ so tathā vūpakaṭṭho viharanto taṃ dhammaṃ anussarati anuvitakketi.
 | taṃ | pron | masc.acc.sg | that |
 | dhammaṃ | noun | masc.acc.sg | the Teaching, Doctrine |
 | anussarati | verb | pr.3.sg | remembers, recollects, bears in mind |
-| anuvitakketi | verb | pr.3.sg | ponders (over), reflects (on), rethinks reconsiders |
+| anuvitakketi | verb | pr.3.sg | ponders (over), reflects (on), rethinks, reconsiders |
 
 **Dwelling secluded in such a way, he recollects and reflects on that teaching.**
 
@@ -125,8 +125,8 @@ so tathā sato viharanto taṃ dhammaṃ paññāya pavicinati pavicarati pariv�
 | paññāya | noun | fem.ins.sg | by wisdom, with intelligence, by understanding, with insight |
 | pavicinati | verb | pr.3.sg | investigates, examines, tests |
 | pavicarati | verb | pr.3.sg | examines, investigates, considers carefully |
-| parivīmaṃsaṃ- | noun | fem | thorough investigation, complete examination, lit. all around investigation |
-| āpajjati | verb | pr.3.sg | arouses, exhibits, produces, engages in brings into being |
+| parivīmaṃsaṃ- | noun | fem.acc.sg | thorough investigation, complete examination, lit. all around investigation |
+| āpajjati | verb | pr.3.sg | arouses, exhibits, produces, engages in, brings into being |
 
 **Dwelling mindful in such a way, he investigates with wisdom this teaching, considers carefully, and produces a complete examination.**
 
@@ -140,23 +140,23 @@ tassa taṃ dhammaṃ paññāya pavicinato pavicarato parivīmaṃsamāpajjato 
 | paññāya | noun | fem.ins.sg | by wisdom, with intelligence, by understanding, with insight |
 | pavicinato | prp | masc.dat.sg | for investigating, examining, testing |
 | pavicarato | prp | masc.dat.sg | for examining, investigating, considering carefully |
-| parivīmaṃsaṃ- | noun | fem | thorough investigation, complete examination, lit. all-around investigation |
-| āpajjato | prp | masc.dat.sg | for arousing, exhibiting, producing bringing into being |
+| parivīmaṃsaṃ- | noun | fem.acc.sg | thorough investigation, complete examination, lit. all-around investigation |
+| āpajjato | prp | masc.dat.sg | for arousing, exhibiting, producing, bringing into being |
 | āraddhaṃ | pp | nt.nom.sg | aroused, applied |
 | hoti | verb | pr.3.sg | there is |
 | vīriyaṃ | noun | nt.nom.sg | effort, energy, might, power |
 | asallīnaṃ | adj | nt.nom.sg | active, without sluggishness |
 
-**For one who investigates with wisdom this teaching, considers carefully, and produces complete examination, there is effort arises without sluggishness.**
+**For one who investigates with wisdom this teaching, considers carefully, and produces complete examination, effort arises without sluggishness.**
 
 āraddhavīriyassa uppajjati pīti nirāmisā
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
-| āraddhavīriyassa | adj | masc.dat.sg | for energetic (in), with energy aroused (to) applying energy (to), making an effort (to) |
+| āraddhavīriyassa | adj | masc.dat.sg | for energetic (in), with energy aroused (to), applying energy (to), making an effort (to) |
 | uppajjati | verb | pr.3.sg | appears, arises, takes place |
 | pīti | noun | fem.nom.sg | delight, joy, rapture, bliss |
-| nirāmisā | adj | fem.nom.sg | not worldly, spiritual, non-physical lit. not fleshly |
+| nirāmisā | adj | fem.nom.sg | not worldly, spiritual, non-physical, lit. not fleshly |
 
 **For one who is energetic, spiritual delight arises.**
 
@@ -164,7 +164,7 @@ pītimanassa kāyopi passambhati cittampi passambhati
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
-| pītimanassa | adj | masc.dat.sg | for delighted, exhilarated, thrilled lit. enraptured mind |
+| pītimanassa | adj | masc.dat.sg | for delighted, exhilarated, thrilled, lit. enraptured mind |
 | kāyo- | noun | masc.nom.sg | body |
 | api | ind | | and, even, even then |
 | passambhati | verb | pr.3.sg | calms down, relaxes |
@@ -183,7 +183,7 @@ passaddhakāyassa sukhino cittaṃ samādhiyati
 | cittaṃ | noun | nt.nom.sg | mind, heart |
 | samādhiyati | verb | pr.3.sg | is calmed, becomes collected, becomes composed, becomes stable |
 
-**For one with relaxed body and who at ease, mind becomes composed.**
+**For one with relaxed body and at ease, mind becomes composed.**
 
 so tathāsamāhitaṃ cittaṃ sādhukaṃ ajjhupekkhitā hoti
 

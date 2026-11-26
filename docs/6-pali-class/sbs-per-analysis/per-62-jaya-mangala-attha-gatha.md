@@ -28,9 +28,9 @@ bāhuṃ sahassam'abhinimmita sāvudhan'taṃ, grīmekhalaṃ udita-ghora-sasena
 | bhavatu | verb | imp.3.sg | may it be |
 | te | pron | 2.dat.sg | for you |
 | jaya- | noun | | victory, conquest, winning |
-| maṅgalāni | noun | nt.nom.pl | what is auspicious, blessings, good omens prosperity |
+| maṅgalāni | noun | nt.nom.pl | what is auspicious, blessings, good omens, prosperity |
 
-**With thousand created arms, equipped with a weapon, on the elephant Girimekhala, uttered a frightening roar, accompanied by an army, the Evil One. The Great Sage defeated him by means of such qualities as generosity. By the power of that, may the victory and blessings be for you.**
+**With a thousand created arms, equipped with a weapon, on the elephant Girimekhala, uttered a frightening roar, accompanied by an army, the Evil One. The Great Sage defeated him by means of such qualities as generosity. By the power of that, may the victory and blessings be for you.**
 
 mār'ātirekam'abhiyujjhita-sabba-rattiṃ, ghoram'pan'āḷavakam'akkhama-thaddha-yakkhaṃ, khantī-sudanta-vidhinā jitavā mun'indo.
 
@@ -41,8 +41,8 @@ mār'ātirekam'abhiyujjhita-sabba-rattiṃ, ghoram'pan'āḷavakam'akkhama-thadd
 | abhiyujjhita- | pp | | fought; battled; made war |
 | sabba- | adj | | all |
 | rattiṃ | noun | fem.acc.sg | night |
-| ghoram' | adj | | terrible, awful, dreadful |
-| pana' | ind | | moreover, and now, but |
+| ghoram' | adj | masc.acc.sg | terrible, awful, dreadful |
+| pan' | ind | | moreover, and now, but |
 | āḷavakam' | noun | masc.acc.sg | the yakkha of Āḷavī, Āḷavaka |
 | akkhama- | adj | | impatient (with), intolerant (of), not able to endure |
 | thaddha- | adj | | proud, arrogant, lit. stiff |
@@ -53,7 +53,7 @@ mār'ātirekam'abhiyujjhita-sabba-rattiṃ, ghoram'pan'āḷavakam'akkhama-thadd
 | jitavā | verb | abs | having conquered; having subdued. |
 | mun'indo | noun | masc.nom.sg | the great sage. |
 
-**Even more frightful than Mara making war all night was Āḷavaka, the arrogant impatient demon, the Great Sage defeated him by means of well-trained endurance.**
+**Even more frightful than Māra making war all night was Āḷavaka, the arrogant impatient demon, the Great Sage defeated him by means of well-trained endurance.**
 
 tan'tejasā bhavatu te jaya-maṅgalāni.
 
@@ -73,7 +73,7 @@ nāḷāgiriṃ gaja-varaṃ atimatta-bhūtaṃ, dāv'aggi-cakkam'asanī'va, sud
 | asanī'va | noun | | like thunderbolt; a lightning flash. |
 | sudāruṇan' | adj | | very brutal, savage, vicious, cruel |
 | taṃ | pron | masc.acc.sg | that |
-| metta' | noun | | goodwill, friendliness, benevolence |
+| mettā- | noun | | goodwill, friendliness, benevolence |
 | ambu- | noun | | water |
 | seka- | noun | | sprinkling |
 | vidhinā | ind | | in due method. |
@@ -124,7 +124,7 @@ katvāna kaṭṭham'udaraṃ iva gabbhinīyā, ciñcāya duṭṭha-vacanaṃ j
 | gabbhiniyā | adj | fem.gen.sg | of pregnant |
 | ciñcāya | noun | fem.ins.sg | by Ciñca (tamarind tree) |
 | duṭṭha- | adj | | wicked, evil, bad, corrupt |
-| vacanaṃ | noun | nt | word, utterance, talk, statement |
+| vacanaṃ | noun | nt.acc.sg | word, utterance, talk, statement |
 | janakāya- | noun | masc | crowd of people, lit. people body |
 | majjhe | ind | | in the middle, in the midst (of) |
 | santena | adj | masc.ins.sg | still, calm, at peace, tranquil |
@@ -133,7 +133,7 @@ katvāna kaṭṭham'udaraṃ iva gabbhinīyā, ciñcāya duṭṭha-vacanaṃ j
 | jitavā | verb | abs | having conquered; having subdued. |
 | mun'indo | noun | masc.nom.sg | the great sage. |
 
-**Having made a wooden belly like of pregnant, Ciñca made an evil statement in the midst of the crowd of people. The lord of sages defeated her with peaceful, gracious means.**
+**Having made a wooden belly like a pregnant woman's, Ciñca made an evil statement in the midst of the crowd of people. The lord of sages defeated her with peaceful, gracious means.**
 
 tan'tejasā bhavatu te jaya-maṅgalāni.
 
@@ -148,11 +148,11 @@ saccaṃ vihāya mati-saccaka-vāda-ketuṃ, vād’ābhiropita-manaṃ ati-andh
 | mati- | noun | fem | intelligence; mind |
 | saccaka- | noun | | Saccaka |
 | vāda- | noun | | speech, statement, assertion, what is said |
-| ketuṃ | noun | | pride, arrogance. (or)<br>wisdom; discernment |
+| ketuṃ | noun | masc.acc.sg | pride, arrogance. (or)<br>wisdom; discernment |
 | vāda- | noun | | debate, argument, disputation |
 | abhiropita- | pp | | put on top, placed, (of an argument) refuted, debunked, disproved |
 | manaṃ | noun | | mind, mental faculty, intellect |
-| atiandha | adj | | thoroughly blind; absolutely sightless |
+| ati-andha- | adj | | thoroughly blind; absolutely sightless |
 | bhūtaṃ | pp | masc.acc.sg | become, born |
 | paññā- | noun | | wisdom, knowledge, intelligence, intellect, understanding, insight |
 | padīpa- | noun | | lamp, light, lighting |
@@ -172,7 +172,7 @@ nandopananda-bhujagaṃ vibudhaṃ mah'iddhiṃ, puttena thera-bhujagena dam'āp
 | --- | --- | --- | --- |
 | nandopananda- | noun | | Nandopananda |
 | bhujagaṃ | noun | masc.acc.sg | snake |
-| vibudhaṃ | noun | | with distorted wisdom |
+| vibudhaṃ | adj | masc.acc.sg | with distorted wisdom |
 | mah'iddhiṃ | adj | | of great supernatural power, magically powerful |
 | puttena | noun | masc.ins.sg | by son |
 | thera- | adj | | old, elderly, senior |
@@ -230,11 +230,11 @@ etā pi buddha-jaya-maṅgala-aṭṭha-gāthā, yo vācano dina-dine sarate'm'a
 | aṭṭha- | adj | | eight (8) |
 | gāthā | noun | fem.nom.pl | verses, poems, stanzas |
 | yo | pron | masc.nom.sg | whoever |
-| vācano | noun | masc.nom.sg | recitation, reading |
+| vācano | adj | masc.nom.sg | reciting, reading |
 | dina- | noun | | day |
-| dine | noun | masc.acc.pl | days |
+| dine | noun | nt.loc.sg | on (each) day |
 | sarate-m' | verb | opt.3.sg | could remember |
-| atandī | adj | | not lazy; active. |
+| atandī | adj | masc.nom.sg | not lazy; active. |
 | hitvāna | verb | abs | having left, having left behind, having abandoned |
 | aneka- | adj | | many, various, countless, lit. not one |
 | vividhāni | adj | nt.acc.pl | various kinds of |
@@ -245,6 +245,6 @@ etā pi buddha-jaya-maṅgala-aṭṭha-gāthā, yo vācano dina-dine sarate'm'a
 | naro | noun | masc.nom.sg | man |
 | sapañño | adj | masc.nom.sg | wise, intelligent, lit. with wisdom |
 
-**These eight verses of the Buddha's auspicious victory. Whoever recites or remember them day after day not lazy, destroying all kinds of obstacles, will attain emancipation & happiness, the man with wisdom.**
+**These eight verses of the Buddha's auspicious victory. Whoever recites or remembers them day after day not lazy, destroying all kinds of obstacles, will attain emancipation & happiness, the man with wisdom.**
 
 [← previous chant](per-61-devata-uyyojana-gatha.md) | [index](../sbs-per-analysis.md) | [Feedback](https://docs.google.com/forms/d/1Z8Jjt0-E0HNX7ygABIzAcrChG23M3IOyoZGQ-EDRzXY/viewform?entry.957833742=Analysis%20of%20SBS%20P%C4%81%E1%B8%B7i-English%20Recitations&entry.438735500=per-62-jaya-mangala-attha-gatha.md) | [next chant →](per-63-jaya-parittam.md)

@@ -10,11 +10,11 @@ ekaṃ samayaṃ bhagavā kosambiyaṃ viharati ghositārāme
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
 | ekaṃ samayaṃ | idiom | | at one time, on one occasion |
-| bhagavā | noun | masc.nom.sg | the Sublime One, Blessed One, Fortunate One Buddha |
+| bhagavā | noun | masc.nom.sg | the Sublime One, Blessed One, Fortunate One, Buddha |
 | kosambiyaṃ | noun | fem.loc.sg | in Kosambī |
 | viharati | verb | pr.3.sg | lives, stays, remains, continues |
 | ghosita- | noun | | Ghosita; lit: shouted, announced, proclaimed |
-| arāme | noun | masc.loc.sg | in park, parkland, nature reserve |
+| ārāme | noun | masc.loc.sg | in park, parkland, nature reserve |
 
 **On one occasion the Blessed One was living in Kosambī, in Ghosita's park.**
 
@@ -47,17 +47,17 @@ piya-karaṇā garu-karaṇā saṅgahāya avivādāya sāmaggiyā ekībhāvāya
 
 katame cha?
 
-**what are the six?**
+**What are the six?**
 
 idha bhikkhave bhikkhuno mettaṃ kāyakammaṃ vacīkammaṃ manokammaṃ paccupaṭṭhitaṃ hoti sabrahmacārīsu āvi c'eva raho ca
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
-| mettaṃ | adj | nt.acc.sg | friendly, benevolent, kind |
-| kāyakammaṃ | noun | nt.acc.sg | physical action, bodily action |
-| vacīkammaṃ | noun | nt.acc.sg | verbal action, vocal act, speech |
-| manokammaṃ | noun | nt.acc.sg | mental action, thought, intention, lit. mind action |
-| paccupaṭṭhitaṃ | pp | nt.acc.sg | is present (for), is ready (for), is standing by (for) |
+| mettaṃ | adj | nt.nom.sg | friendly, benevolent, kind |
+| kāyakammaṃ | noun | nt.nom.sg | physical action, bodily action |
+| vacīkammaṃ | noun | nt.nom.sg | verbal action, vocal act, speech |
+| manokammaṃ | noun | nt.nom.sg | mental action, thought, intention, lit. mind action |
+| paccupaṭṭhitaṃ | pp | nt.nom.sg | is present (for), is ready (for), is standing by (for) |
 | hoti | verb | pr.3.sg | there is |
 | sabrahmacārīsu | noun | masc.loc.pl | in spiritual companions |
 | āvi | ind | | openly, in full view |
@@ -65,15 +65,15 @@ idha bhikkhave bhikkhuno mettaṃ kāyakammaṃ vacīkammaṃ manokammaṃ paccu
 | raho | ind | | in private, in secret, in seclusion |
 | ca | ind | | and |
 
-**Here for a monks there are bodily actions, verbal actions and mental actions, full of friendliness present towards (his) spiritual companions openly and even in private.**
+**Here for a monk there are bodily actions, verbal actions and mental actions, full of friendliness present towards (his) spiritual companions openly and even in private.**
 
 bhikkhu ye te lābhā dhammikā dhammaladdhā antamaso pattapariyāpannamattampi, tathārūpehi lābhehi appaṭivibhattabhogī hoti sīlavantehi sabrahmacārīhi sādhāraṇabhogī.
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
 | bhikkhu | noun | masc.nom.sg | monk |
-| ye | pron | masc.acc.pl | whatever |
-| te | pron | masc.acc.pl | those |
+| ye | pron | masc.nom.pl | whatever |
+| te | pron | masc.nom.pl | those |
 | lābhā | noun | masc.nom.pl | gains, profits, acquisitions |
 | dhammikā | adj | masc.nom.pl | legal, legitimate, righteous, just |
 | dhammaladdhā | adj | masc.nom.pl | justly acquired, honestly gained, legally obtained, legitimately acquired |
@@ -84,14 +84,14 @@ bhikkhu ye te lābhā dhammikā dhammaladdhā antamaso pattapariyāpannamattampi
 | tathārūpehi | adj | masc.ins.pl | with such, so formed, of such quality |
 | lābhehi | noun | masc.ins.pl | with gains, profits, acquisitions |
 | hoti | verb | pr.3.sg | is, there is |
-| sīlavantehi | adj | masc.ins.pl | with virtuous, ethical, moral, |
+| sīlavantehi | adj | masc.ins.pl | with virtuous, ethical, moral |
 | sabrahmacārīhi | noun | masc.ins.pl | with fellow monks, spiritual companions |
 | appaṭivibhatta- | adj | | not for onself dividing, without reservations, not without sharing with others |
 | bhogī | adj | | enjoying, using, experiencing, partaking in |
 | sādhāraṇa- | adj | | in common, together |
 | bhogī | adj | | enjoying, using, experiencing, partaking in |
 
-**Whatever a monk gains, that has been righteously and legally obtained, even including the mere contents of his bowl, such gains he does not using without sharing, but using in common with his virtuous spiritual companions.**
+**Whatever a monk gains, that has been righteously and legally obtained, even including the mere contents of his bowl, such gains he does not use without sharing, but uses in common with his virtuous spiritual companions.**
 
 bhikkhu yāni tāni sīlāni akhaṇḍāni acchiddāni asabalāni akammāsāni bhujissāni viññuppasatthāni aparāmaṭṭhāni samādhisaṃvattanikāni tathārūpesu sīlesu sīlasāmaññagato viharati sabrahmacārīsu āvi ceva raho ca.
 
@@ -118,7 +118,7 @@ bhikkhu yāni tāni sīlāni akhaṇḍāni acchiddāni asabalāni akammāsāni 
 | sabrahmacārīsu | noun | masc.loc.pl | among spiritual companions |
 | āvi ceva raho ca | idiom | | openly and even in private |
 
-**Monk dwells both in public and in private possessing in common with his companions in the holy life those virtues that are unbroken, flawless, not spotted, unblemished, liberating, praised by the wise, untarnished and conducive to stability of mind.**
+**A monk dwells both in public and in private possessing in common with his companions in the holy life those virtues that are unbroken, flawless, not spotted, unblemished, liberating, praised by the wise, untarnished and conducive to stability of mind.**
 
 bhikkhu yāyaṃ diṭṭhi ariyā niyyānikā niyyāti takkarassa sammā dukkhakkhayāya tathārūpāya diṭṭhiyā diṭṭhisāmaññagato viharati sabrahmacārīsu āvi ceva raho ca
 
@@ -141,7 +141,7 @@ bhikkhu yāyaṃ diṭṭhi ariyā niyyānikā niyyāti takkarassa sammā dukkha
 | sabrahmacārīsu | noun | masc.loc.pl | among spiritual companions |
 | āvi ceva raho ca | idiom | | openly and even in private |
 
-**Monk dwells both in public and in private possessing in common with his companions in the holy life that view that is noble and redemptive, and leads one who practises in accordance with that to the complete destruction of suffering.**
+**A monk dwells both in public and in private possessing in common with his companions in the holy life that view that is noble and redemptive, and leads one who practises in accordance with that to the complete destruction of suffering.**
 
 [MN 104](https://s.dhamma.gift/mn/mn104/index.html)
 ime kho bhikkhave cha sāraṇīyā dhammā piyakaraṇā garukaraṇā saṅgahāya avivādāya sāmaggiyā ekībhāvāya saṃvattanti
@@ -152,13 +152,13 @@ ime ce tumhe cha sāraṇīye dhamme samādāya vatteyyātha,
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
-| ime | pron | masc.nom.pl | these |
+| ime | pron | masc.acc.pl | these |
 | ce | ind | | if |
 | cha | card | x.acc.pl | six (6) |
 | sāraṇīye | adj | masc.acc.pl | polite, pleasant, charming, lit. can be delighted |
 | dhamme | noun | masc.acc.pl | principles, law |
 | samādāya | verb | ger | accepting, undertaking, taking up |
-| vatteyyātha | verb | opt.2.pl | you should proceed, continue, go forward practice |
+| vatteyyātha | verb | opt.2.pl | you should proceed, continue, go forward, practice |
 
 **If you could undertake and practice these six principles of cordiality,**
 
@@ -167,7 +167,7 @@ passatha no tumhe taṃ vacana-pathaṃ aṇuṃ vā thūlaṃ vā yaṃ tumhe n
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
 | passatha | verb | pr.2.pl | you see |
-| no | ind | interr | ? (integration) |
+| no | ind | interr | ? (interrogative) |
 | tumhe | pron | 2.nom.pl | you all, you |
 | taṃ | pron | masc.acc.sg | that |
 | vacana- | noun | | saying; expressing, speech |
@@ -190,12 +190,12 @@ no h'etaṃ bhante
 
 **'This is definitely not, Venerable Sir.'**
 
-tasmā't'iha ime cha sāraṇīyesāra dhamme samādāya vattatha
+tasmāt'iha ime cha sāraṇīye dhamme samādāya vattatha
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
-| tasmā't'iha | ind | | therefore here |
-| vattatha | verb | imp.2.sg | you must proceed, continue, go forward, practice |
+| tasmāt'iha | ind | | therefore here |
+| vattatha | verb | imp.2.pl | you must proceed, continue, go forward, practice |
 
 **Therefore you must undertake and practice these six principles of cordiality.**
 

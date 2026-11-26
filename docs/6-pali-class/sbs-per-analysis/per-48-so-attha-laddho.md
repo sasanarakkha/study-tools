@@ -11,7 +11,7 @@ te atthaladdhā sukhitā, viruḷhā buddhasāsane. arogā sukhitā hotha, saha 
 | attha- | noun | | benefit, profit, good, welfare, goal |
 | laddhā | verb | ger | getting, obtaining |
 | sukhitā | adj | masc.nom.pl | pleased, delighted, blessed, comforted, happy |
-| viruḷhā | pp | masc.nom.pl | grown, spouted, developed |
+| viruḷhā | pp | masc.nom.pl | grown, sprouted, developed |
 | buddha-sāsane | noun | nt.loc.sg | in Buddha's teaching, Buddha's message, Buddha's religion |
 | arogā | adj | masc.nom.pl | healthy, free from disease |
 | sukhitā | adj | masc.nom.pl | pleased, delighted, blessed, comforted, happy |

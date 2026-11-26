@@ -11,10 +11,10 @@ puññass'idāni katassa yān'aññāni katāni me, tesañ'ca bhāgino hontu sat
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
 | [thai] | | | |
-| puññassa- | noun | masc.gen.sg | of merit, good deed, lit. (mental) purity |
+| puññassa- | noun | nt.gen.sg | of merit, good deed, lit. (mental) purity |
 | idāni | ind | | now, soon, at present |
-| katassa | pp | masc.gen.sg | of done |
-| yāni-' | pron | nt.nom.pl | whichever |
+| katassa | pp | nt.gen.sg | of done |
+| yāni- | pron | nt.nom.pl | whichever |
 | aññāni | adj | nt.nom.pl | another, other, different, someone else, not oneself |
 | katāni | pp | nt.nom.pl | done |
 | me | pron | 1.ins.sg | by me |
@@ -66,13 +66,13 @@ sattā tiṭṭhanti lokasmiṃ te bhummā catu-yonikā, pañc'eka-catu-vokārā
 | saṃsarantā | prp | masc.nom.pl | wandering on, moving on continuously transmigrating |
 | bhavābhave | noun | masc.loc.sg | in any state of existence, repeated existence |
 
-**Beings lives in the world, from the three planes and four places of birth, with five aggregates or one or four, wandering on in any state of existence.**
+**Beings live in the world, from the three planes and four places of birth, with five aggregates or one or four, wandering on in any state of existence.**
 
 ñātaṃ ye patti-dānam'me anumodantu te sayaṃ, ye c'imaṃ nappajānanti devā tesaṃ nivedayuṃ
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
-| ñātaṃ | pp | masc.acc.sg | known |
+| ñātaṃ | pp | nt.acc.sg | known |
 | ye | pron | masc.nom.pl | whoever, whatever, whichever, those who |
 | patti- | noun | | profit, share, lit. what is obtained |
 | dānam- | noun | nt.acc.sg | alms, gift, giving, offering, charity |
@@ -87,7 +87,7 @@ sattā tiṭṭhanti lokasmiṃ te bhummā catu-yonikā, pañc'eka-catu-vokārā
 | tesaṃ | pron | masc.dat.pl | to them |
 | nivedayuṃ | verb | opt.3.pl | they could make know, report, announce |
 
-**Those who know my act of dedication, may they all rejoice by themselves in my sharing of merrit, and whoever do not know about this, may the deities let them know.**
+**Those who know my act of dedication, may they all rejoice by themselves in my sharing of merit, and whoever do not know about this, may the deities let them know.**
 
 mayā dinnāna-puññānaṃ anumodana-hetunā, sabbe sattā sadā hontu averā sukha-jīvino,
 khemappadañ'ca pappontu tesāsā sijjhataṃ subhā
@@ -98,7 +98,7 @@ khemappadañ'ca pappontu tesāsā sijjhataṃ subhā
 | dinnānaṃ- | pp | nt.dat.pl | to given, offered |
 | puññānaṃ | noun | nt.dat.pl | to merits, good deeds, lit. (mental) purity |
 | anumodana- | noun | | rejoicing, satisfaction, thanks, appreciation, blessing, thanksgiving. |
-| hetunā | adj | masc.ins.sg | by reason, cause |
+| hetunā | noun | masc.ins.sg | by reason, cause |
 | sabbe | adj | masc.nom.pl | all |
 | sattā | noun | masc.nom.pl | living beings |
 | sadā | ind | | always, ever, all the time |
@@ -107,7 +107,7 @@ khemappadañ'ca pappontu tesāsā sijjhataṃ subhā
 | sukha- | adj | | ease, comfort, happiness, pleasure |
 | jīvino | noun | masc.nom.pl | who lives at |
 | khema- | adj | | well, safe, secure, at peace, at rest |
-| padañ'ca | noun | masc.acc.sg | and place, position, state |
+| padañ'ca | noun | nt.acc.sg | and place, position, state |
 | pappontu | verb | imp.3.pl | may they obtain, attain, get, experience |
 | tesāsāṃ | sandhi | | |
 | sijjhataṃ=sijjhanaṃ | noun | nt.acc.sg | happening; success. |

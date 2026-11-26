@@ -9,9 +9,9 @@
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
-| ānāpānassati | noun | fem.nom.sg | attention to in and out breathing mindfulness of inhalation and exhalation |
+| ānāpānassati | noun | fem.nom.sg | attention to in and out breathing; mindfulness of inhalation and exhalation |
 | bhāvitā | pp | fem.nom.sg | cultivated, developed, lit. caused to be |
-| bahulīkatā | adj | fem.nom.sg | practised often, devoted oneself to, lit. made much of |
+| bahulīkatā | pp | fem.nom.sg | practised often, devoted oneself to, lit. made much of |
 | mahapphalā | adj | fem.nom.sg | of great fruit, yielding good results |
 | hoti | verb | pr.3.sg | is |
 | mahānisaṃsā | adj | fem.nom.sg | of great benefit, highly profitable |
@@ -22,28 +22,28 @@
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
-| ānāpānassati | noun | fem.nom.sg | attention to in and out breathing mindfulness of inhalation and exhalation |
+| ānāpānassati | noun | fem.nom.sg | attention to in and out breathing; mindfulness of inhalation and exhalation |
 | bhāvitā | pp | fem.nom.sg | cultivated, developed, lit. caused to be |
-| bahulīkatā | adj | fem.nom.sg | practised often, devoted oneself to, lit. made much of |
+| bahulīkatā | pp | fem.nom.sg | practised often, devoted oneself to, lit. made much of |
 | cattāro | adj | masc.acc.pl | four (4) |
 | satipaṭṭhāne | noun | masc.acc.pl | establishing mindfulness, setting up attention, foundations of mindfulness |
 | paripūreti | verb | pr.3.sg | fills up, suffuses, lit. causes to fill |
 
-**Monks, (when) mindfulness of inhalation and exhalation is developed and practised often, it is fills up four foundations of mindfulness**
+**Monks, (when) mindfulness of inhalation and exhalation is developed and practised often, it fills up four foundations of mindfulness.**
 
 cattāro satipaṭṭhānā bhāvitā bahulī-katā satta-bojjhaṅge paripūrenti
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
-| cattāro | adj | masc.acc.pl | four (4) |
+| cattāro | adj | masc.nom.pl | four (4) |
 | satipaṭṭhānā | noun | masc.nom.pl | establishing mindfulness, setting up attention, foundations of mindfulness |
-| bhāvitā | pp | fem.nom.pl | cultivated, developed, lit. caused to be |
-| bahulīkatā | adj | fem.nom.pl | practised often, devoted oneself to lit. made much of |
+| bhāvitā | pp | masc.nom.pl | cultivated, developed, lit. caused to be |
+| bahulīkatā | pp | masc.nom.pl | practised often, devoted oneself to, lit. made much of |
 | satta- | adj | | seven (7) |
 | bojjhaṅge | noun | masc.acc.pl | elements of awakening, factors of enlightenment |
-| paripūreti | verb | pr.3.pl | fill up, suffuse, lit. cause to fill |
+| paripūrenti | verb | pr.3.pl | fill up, suffuse, lit. cause to fill |
 
-**four foundations of mindfulness, (when) developed and practised often, they fill up seven factors of awakening.**
+**Four foundations of mindfulness, (when) developed and practised often, they fill up seven factors of awakening.**
 
 satta-bojjhaṅgā bhāvitā bahulī-katā vijjā-vimuttiṃ paripūrenti
 
@@ -52,7 +52,7 @@ satta-bojjhaṅgā bhāvitā bahulī-katā vijjā-vimuttiṃ paripūrenti
 | vijjā- | noun | | knowledge, wisdom, understanding |
 | vimuttiṃ | noun | fem.acc.sg | freedom, liberation |
 
-**seven factors of awakening, (when) developed and practised often, they fill up liberation by understanding.**
+**Seven factors of awakening, (when) developed and practised often, they fill up liberation by understanding.**
 
 kathaṃ bhāvitā ca bhikkhave ānāpānassati kathaṃ bahulī-katā mahapphalā hoti mahā-nisaṃsā?
 
@@ -60,13 +60,13 @@ kathaṃ bhāvitā ca bhikkhave ānāpānassati kathaṃ bahulī-katā mahapphal
 | --- | --- | --- | --- |
 | kathaṃ | ind | | how? why? |
 
-**And how monks mindfulness of inhalation and exhalation is developed? How practised often it is of great fruit and great benefit?**
+**And how, monks, is mindfulness of inhalation and exhalation developed? How practised often is it of great fruit and great benefit?**
 
 idha, bhikkhave, bhikkhu araññagato vā rukkhamūlagato vā suññāgāragato vā nisīdati, pallaṅkaṃ ābhujitvā, ujuṃ kāyaṃ paṇidhāya, parimukhaṃ satiṃ upaṭṭhapetvā
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
-| idha- | ind | | here |
+| idha | ind | | here |
 | bhikkhu | noun | masc.nom.sg | monk |
 | arañña-gato | pp | masc.nom.sg | gone to a forest |
 | vā | ind | | or |
@@ -82,9 +82,9 @@ idha, bhikkhave, bhikkhu araññagato vā rukkhamūlagato vā suññāgāragato 
 | paṇidhāya | verb | ger | guiding, directing, determining |
 | parimukhaṃ | ind | adv | as first priority, to the fore, in front of |
 | satiṃ | noun | fem.acc.sg | mindfulness, presence, awareness |
-| upaṭṭhapetvā | verb | abs.caus | having caused to attend, having set up having made sure is present |
+| upaṭṭhapetvā | verb | abs.caus | having caused to attend, having set up, having made sure is present |
 
-**Here monk, having gone to the forest, to the root of a tree, or to an empty dwelling, sits down, having folded cross-legged sitting position, directing body erectly and having set up mindfulness in front of hiṃ**
+**Here, monks, a monk, having gone to the forest, to the root of a tree, or to an empty dwelling, sits down, having folded cross-legged sitting position, directing body erectly and having set up mindfulness in front of him.**
 
 so sato'va assasati, sato'va passasati. dīghaṃ vā assasanto dīghaṃ assasāmī'ti pajānāti, dīghaṃ vā passasanto dīghaṃ passasāmī'ti pajānāti
 
@@ -96,7 +96,7 @@ so sato'va assasati, sato'va passasati. dīghaṃ vā assasanto dīghaṃ assas�
 | sato-eva | adj | masc.nom.sg | just mindful |
 | passasati | verb | pr.3.sg | breathes out |
 
-**just mindful, he breathes in, just mindful, he breathes out**
+**Just mindful, he breathes in, just mindful, he breathes out**
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
@@ -104,10 +104,10 @@ so sato'va assasati, sato'va passasati. dīghaṃ vā assasanto dīghaṃ assas�
 | vā | ind | | or |
 | assasanto | prp | masc.nom.sg | breathing in |
 | dīghaṃ | ind | adv | deeply |
-| assasāmī'ti | verb | pr.3.sg | I breathe in; inhale |
+| assasāmī'ti | verb | pr.1.sg | I breathe in; inhale |
 | pajānāti | verb | pr.3.sg | knows clearly |
 
-**breathing in deeply he knows clearly: I'm breath in deeply.'**
+**Breathing in deeply he knows clearly: I breathe in deeply.'**
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
@@ -115,10 +115,10 @@ so sato'va assasati, sato'va passasati. dīghaṃ vā assasanto dīghaṃ assas�
 | vā | ind | | or |
 | passasanto | prp | masc.nom.sg | breathing out |
 | dīghaṃ | ind | adv | deeply |
-| passasāmī'ti | verb | pr.3.sg | I breathes out |
+| passasāmī'ti | verb | pr.1.sg | I breathe out |
 | pajānāti | verb | pr.3.sg | knows clearly |
 
-**or breathing out deeply he knows clearly: I'm breath out deeply.'**
+**Or breathing out deeply he knows clearly: I breathe out deeply.'**
 
 rassaṃ vā assasanto rassaṃ assasāmī'ti pajānāti, rassaṃ vā passasanto rassaṃ passasāmī'ti pajānāti
 
@@ -128,21 +128,21 @@ rassaṃ vā assasanto rassaṃ assasāmī'ti pajānāti, rassaṃ vā passasant
 | vā | ind | | or |
 | assasanto | prp | masc.nom.sg | breathing in |
 | rassaṃ | ind | adv | shortly |
-| assasāmī'ti | verb | pr.3.sg | I breathe in; inhale |
+| assasāmī'ti | verb | pr.1.sg | I breathe in; inhale |
 | pajānāti | verb | pr.3.sg | knows clearly |
 
-**or breathing in shortly he knows clearly: I'm breath in shortly.'**
+**Or breathing in shortly he knows clearly: I breathe in shortly.'**
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
-| rassaṃ | ind | adv | short, shortly or |
+| rassaṃ | ind | adv | short, shortly |
 | vā | ind | | or |
 | passasanto | prp | masc.nom.sg | breathing out |
 | rassaṃ | ind | adv | shortly |
-| passasāmī'ti | verb | pr.3.sg | I breathe out |
+| passasāmī'ti | verb | pr.1.sg | I breathe out |
 | pajānāti | verb | pr.3.sg | knows clearly |
 
-**or breathing out shortly he knows clearly: I'm breath out shortly.'**
+**Or breathing out shortly he knows clearly: I breathe out shortly.'**
 
 sabbakāyapaṭisaṃvedī assasissāmī'ti sikkhati, sabbakāyapaṭisaṃvedī passasissāmī'ti sikkhati
 
@@ -151,20 +151,20 @@ sabbakāyapaṭisaṃvedī assasissāmī'ti sikkhati, sabbakāyapaṭisaṃvedī
 | sabba- | adj | | all, whole |
 | kāya- | noun | | body |
 | paṭisaṃvedī | adj | masc.nom.sg | who experiences, feels |
-| assasissāmī'ti | verb | fut.3.sg | I will breathe in; inhale |
+| assasissāmī'ti | verb | fut.1.sg | I will breathe in; inhale |
 | sikkhati | verb | pr.3.sg | learns; trains himself; practises |
 
-**he trains: I will breathe in experiencing the whole body.”**
+**He trains: I will breathe in experiencing the whole body.”**
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
 | sabba- | adj | | all, whole |
 | kāya- | noun | | body |
 | paṭisaṃvedī | adj | masc.nom.sg | who experiences, feels |
-| passasissāmī'ti | verb | fut.3.sg | I will breathe out |
+| passasissāmī'ti | verb | fut.1.sg | I will breathe out |
 | sikkhati | verb | pr.3.sg | learns; trains himself; practises |
 
-**he trains: I will breathe out experiencing the whole body.”**
+**He trains: I will breathe out experiencing the whole body.”**
 
 passambhayaṃ kāyasaṅkhāraṃ assasissāmī'ti sikkhati, passambhayaṃ kāyasaṅkhāraṃ passasissāmī'ti sikkhati
 
@@ -172,28 +172,28 @@ passambhayaṃ kāyasaṅkhāraṃ assasissāmī'ti sikkhati, passambhayaṃ kā
 | --- | --- | --- | --- |
 | passambhayaṃ | prp | masc.nom.sg (caus) | calming, stilling, settling |
 | kāya- | noun | masc | body |
-| saṅkhāraṃ | noun | masc.acc.sg | condition, construction, formation intention |
-| assasissāmī'ti | verb | fut.3.sg | I will breathe in; inhale |
-| sikkhati, | verb | pr.3.sg | learns; trains himself; practises |
+| saṅkhāraṃ | noun | masc.acc.sg | condition, construction, formation, intention |
+| assasissāmī'ti | verb | fut.1.sg | I will breathe in; inhale |
+| sikkhati | verb | pr.3.sg | learns; trains himself; practises |
 
-**he trains: I will breathe in calming the bodily formation.”**
+**He trains: I will breathe in calming the bodily formation.”**
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
 | passambhayaṃ | prp | masc.nom.sg (caus) | calming, stilling, settling |
 | kāya- | noun | masc | body |
-| saṅkhāraṃ | noun | masc.acc.sg | condition, construction, formation intention |
-| passasissāmī'ti | verb | fut.3.sg | I will breathe out |
-| sikkhati, | verb | pr.3.sg | learns; trains himself; practises |
+| saṅkhāraṃ | noun | masc.acc.sg | condition, construction, formation, intention |
+| passasissāmī'ti | verb | fut.1.sg | I will breathe out |
+| sikkhati | verb | pr.3.sg | learns; trains himself; practises |
 
-**he trains himself: I will breathe out calming the bodily formation.”**
+**He trains himself: I will breathe out calming the bodily formation.”**
 
 pīti-paṭisaṃvedī assasissāmī'ti sikkhati, pīti-paṭisaṃvedī passasissāmī'ti sikkhati;
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
 | pīti- | noun | fem | joy; delight; emotion |
-| paṭisaṃvedī | noun | masc.nom.sg | who experiences, feels |
+| paṭisaṃvedī | adj | masc.nom.sg | who experiences, feels |
 
 **He trains: 'I will breathe in experiencing rapture.' He trains: 'I will breathe out experiencing rapture.**
 
@@ -210,14 +210,14 @@ cittasaṅkhāra-paṭisaṃvedī assasissāmī'ti sikkhati, cittasaṅkhāra-pa
 | --- | --- | --- | --- |
 | citta-saṅkhāra- | noun | | mental activity, thought formation |
 
-**He trains: 'I will breathe in experiencing mental activity.' He trains: 'I will breathe out experiences mental activity.'**
+**He trains: 'I will breathe in experiencing mental activity.' He trains: 'I will breathe out experiencing mental activity.'**
 
 
 passambhayaṃ cittasaṅkhāraṃ assasissāmī'ti sikkhati, passambhayaṃ cittasaṅkhāraṃ passasissāmī'ti sikkhati
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
-| passambhayaṃ | prp | masc.nom.sg | calming, lit. causing to be calṃ |
+| passambhayaṃ | prp | masc.nom.sg | calming, lit. causing to be calm |
 | citta-saṅkhāra- | noun | | mental activity, thought formation |
 
 **He trains: 'I will breathe in calming mental activity.' He trains: 'I will breathe out calming mental activity.'**
@@ -228,13 +228,13 @@ cittapaṭisaṃvedī assasissāmī'ti sikkhati, cittapaṭisaṃvedī passasiss
 | --- | --- | --- | --- |
 | citta- | noun | masc | mind |
 
-**He trains: 'I will breathe in experiences the mind.' He trains: 'I will breathe out experiences the mind.'**
+**He trains: 'I will breathe in experiencing the mind.' He trains: 'I will breathe out experiencing the mind.'**
 
 abhippamodayaṃ cittaṃ assasissāmī'ti sikkhati, abhippamodayaṃ cittaṃ passasissāmī'ti sikkhati;
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
-| abhippamodayaṃ | prp | masc.nom.sg | gladdening, satisfying, making please |
+| abhippamodayaṃ | prp | masc.nom.sg | gladdening, satisfying, making pleased |
 
 **He trains: 'I will breathe in gladdening the mind.' He trains: 'I will breathe out gladdening the mind.'**
 
@@ -259,7 +259,7 @@ anicc-ānupassī assasissāmī'ti sikkhati, anicc-ānupassī passasissāmī'ti s
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
 | anicca- | noun | | impermanence, unsuitability |
-| anupassī | adj | masc.nom.sg | observer; one who contemplates. |
+| anupassī | adj | masc.nom.sg | observer; one who contemplates |
 
 **He trains: 'I will breathe in observing impermanence.' He trains: 'I will breathe out observing impermanence.'**
 
@@ -277,7 +277,7 @@ nirodhānupassī assasissāmī'ti sikkhati, nirodhānupassī passasissāmī'ti s
 | --- | --- | --- | --- |
 | nirodha- | noun | | ending, cessation, finishing |
 
-**He trains: 'I will breathe in observing cessation.' He trains: 'I will breathe out observing cessation**
+**He trains: 'I will breathe in observing cessation.' He trains: 'I will breathe out observing cessation.**
 
 paṭinissaggānupassī assasissāmī'ti sikkhati, paṭinissaggānupassī passasissāmī'ti sikkhati
 
@@ -294,9 +294,9 @@ evaṃ bhāvitā kho, bhikkhave, ānāpānassati evaṃ bahulīkatā mahapphalā
 | evaṃ | ind | | thus, this, like this, just as, such |
 | bhāvitā | pp | fem.nom.sg | cultivated, developed, lit. caused to be |
 | kho | ind | | indeed |
-| ānāpānassati | noun | fem.nom.sg | attention to in and out breathing mindfulness of inhalation and exhalation |
+| ānāpānassati | noun | fem.nom.sg | attention to in and out breathing; mindfulness of inhalation and exhalation |
 | evaṃ | ind | | thus, this, like this, just as, such |
-| bahulīkatā | adj | fem.nom.sg | practised often, devoted oneself to, lit. made much of |
+| bahulīkatā | pp | fem.nom.sg | practised often, devoted oneself to, lit. made much of |
 | mahapphalā | adj | fem.nom.sg | of great fruit, yielding good results |
 | hoti | verb | pr.3.sg | is |
 | mahānisaṃsā | adj | fem.nom.sg | of great benefit, highly profitable |

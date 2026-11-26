@@ -4,7 +4,7 @@
 
 Dhamma-gārava
 
-[sn 6.2](https://s.dhamma.gift/sn/sn6/index.html#sn6.2)
+[SN 6.2](https://s.dhamma.gift/sn/sn6/index.html#sn6.2)
 ye ca atītā sambuddhā – ye ca buddhā anāgatā
 yo c'etarahi sambuddho – bahunnaṃ soka-nāsano
 
@@ -40,11 +40,11 @@ ath'āpi viharissanti – esā buddhāna dhammatā
 | ca | ind | | and |
 | atha-api | ind | | and even |
 | viharissanti | verb | fut.3.pl | they will live, stay, remain, continue |
-| esā | noun | fem.nom.sg | this |
+| esā | pron | fem.nom.sg | this |
 | buddhānaṃ | noun | masc.gen.pl | of Buddhas |
 | dhammatā | noun | fem.nom.sg | nature, character, characteristic, attribute |
 
-**All who lived, who are living now and even who will live - are all revering the true teaching - that is the nature of all Buddhas.**
+**All who lived, who are living now and even who will live – are all revering the true teaching – that is the nature of all Buddhas.**
 
 tasmā hi atta-kāmena – mahattam-abhikaṅkhatā
 saddhammo garu-kātabbo – saraṃ buddhāna sāsanaṃ
@@ -53,14 +53,14 @@ saddhammo garu-kātabbo – saraṃ buddhāna sāsanaṃ
 | --- | --- | --- | --- |
 | tasmā | ind | adv | therefore, that is why, lit. from that |
 | hi | ind | | indeed, certainly, truly, definitely |
-| atta-kāmena | noun | masc.ins.sg | by wanting self-liberation, desiring one's own good lit. wanting self |
+| atta-kāmena | noun | masc.ins.sg | by wanting self-liberation, desiring one's own good, lit. wanting self |
 | mahattam- | noun | nt.acc.sg | greatness; illustriousness |
-| abhikaṅkhatā | pp | masc.ins.sg | by one longing, aspiring; lit. wished (for) |
+| abhikaṅkhatā | prp | masc.ins.sg | by one longing, aspiring; lit. wished (for) |
 | saddhammo | noun | masc.nom.sg | true Teaching, true Doctrine, true nature of things |
 | garu-kātabbo | ptp | masc.nom.sg | should be respected. (adj), worthy of esteem. |
 | saraṃ | prp | masc.nom.sg | remembering; recollecting |
 | buddhānaṃ | noun | masc.gen.pl | of Buddhas |
-| sāsanaṃ | noun | masc.acc.sg | teaching |
+| sāsanaṃ | noun | nt.acc.sg | teaching |
 
 **Therefore indeed those who are desiring their own welfare, aspiring for greatness, should respect the true Dhamma, recollecting the Buddhas' Teaching.**
 
@@ -75,15 +75,15 @@ adhammo nirayaṃ neti – dhammo pāpeti suggatiṃ
 | dhammo | noun | masc.nom.sg | the Teaching |
 | adhammo | noun | masc.nom.sg | false teaching, against the Teaching |
 | ca | ind | | and |
-| ubho | pron | masc.nom.sg | both |
+| ubho | pron | masc.nom.pl | both |
 | sama- | adj | | like, equal (to), same (as), identical (to) |
-| vipākino | adj | masc.nom.sg | ripening , resulting, having consequences |
+| vipākino | adj | masc.nom.pl | ripening, resulting, having consequences |
 | adhammo | noun | masc.nom.sg | false teaching, against the Teaching |
 | nirayaṃ | noun | masc.acc.sg | hell, lit. gone down |
 | neti | verb | pr.3.sg | leads, carries away, takes away |
 | dhammo | noun | masc.nom.sg | the Teaching |
 | pāpeti | verb | pr.3.sg | helps (to), brings (to), leads (to), lit. causes to go (to) |
-| suggatiṃ | noun | fem.acc.sg | state of happiness, good destination, heaven lit. going well |
+| suggatiṃ | noun | fem.acc.sg | state of happiness, good destination, heaven, lit. going well |
 
 **The Dhamma and non-Dhamma – both have not the same result. A false teaching leads to hell, the Dhamma leads to a good destination.**
 
@@ -97,7 +97,7 @@ na duggatiṃ gacchati dhammacārī.
 | dhammo | noun | masc.nom.sg | the Teaching |
 | have | ind | | indeed, surely |
 | rakkhati | verb | pr.3.sg | protects, guards |
-| dhammacāriṃ | noun | masc.acc.sg | who lives the Dhamma, who practices the Teaching who walks in truth |
+| dhammacāriṃ | noun | masc.acc.sg | who lives the Dhamma, who practices the Teaching, who walks in truth |
 | dhammo | noun | masc.nom.sg | the Teaching |
 | suciṇṇo | pp as adj | masc.nom.sg | well practised, made a habit of |
 | sukham- | noun | nt.acc.sg | ease, comfort, happiness, pleasure |
@@ -109,7 +109,7 @@ na duggatiṃ gacchati dhammacārī.
 | na | ind | | not |
 | duggatiṃ | noun | fem.acc.sg | state of misery, bad destination, hell, lit. going badly |
 | gacchati | verb | pr.3.sg | goes, walks, moves, wanders around |
-| dhammacārī | noun | masc.nom.sg | who lives the Dhamma, who practices the Teaching who walks in truth |
+| dhammacārī | noun | masc.nom.sg | who lives the Dhamma, who practices the Teaching, who walks in truth |
 
 **The Dhamma guards who lives in line with it, and leads to happiness when practiced well. This is the benefit of well-practiced Dhamma. Who practices the Dhamma does not go to the bad destination.**
 
