@@ -385,8 +385,9 @@ tasmātiha, bhikkhave, vīriyaṃ ārabhatha appattassa pattiyā, anadhigatassa 
 
 attatthaṃ vā hi, bhikkhave, sampassamānena alameva appamādena sampādetuṃ; paratthaṃ vā hi, bhikkhave, sampassamānena alameva appamādena sampādetuṃ; ubhayatthaṃ vā hi, bhikkhave, sampassamānena alameva appamādena sampādetunti.
 
-| 32031 | dasabalasamannāgato | | | | |
+| ID | Pāli | POS | Grammar | English | Construction |
 | --- | --- | --- | --- | --- | --- |
+| 32031 | dasabalasamannāgato | | | | |
 | 32027 | \#dasabalaṃ | | | | |
 | | \#\#dasa | | | | |
 | 47974 | \#\#balaṃ | | | | |
@@ -494,8 +495,9 @@ yadidaṃ avijjāpaccayā saṅkhārā; saṅkhārapaccayā viññāṇaṃ ... 
 
 yato kho, gahapati, ariyasāvakassa imāni pañca bhayāni verāni vūpasantāni honti, imehi catūhi sotāpattiyaṅgehi samannāgato hoti, ayañcassa ariyo ñāyo paññāya sudiṭṭho hoti suppaṭividdho, so ākaṅkhamāno attanāva attānaṃ byākareyya — khīṇanirayomhi khīṇatiracchānayoni khīṇapettivisayo khīṇāpāyaduggativinipāto, sotāpannohamasmi avinipātadhammo niyato sambodhiparāyanoti.
 
-| 3946 | anāthapiṇḍiko | | | | |
+| ID | Pāli | POS | Grammar | English | Construction |
 | --- | --- | --- | --- | --- | --- |
+| 3946 | anāthapiṇḍiko | | | | |
 | 24654 | gahapati | | | | |
 | 70422 | verāni | | | | |
 | 65242 | sotāpattiyaṅgehi | | | | |
@@ -638,8 +640,9 @@ sabbaso vā pana viññāṇe asati, viññāṇanirodhā api nu kho nāmarūpa�
 
 sādhu sādhu, bhikkhave, evametaṃ, bhikkhave, netaṃ aññathā. saddahatha me taṃ, bhikkhave, adhimuccatha, nikkaṅkhā ettha hotha nibbicikicchā. esevanto dukkhassāti.
 
-| 44302 | parivīmaṃsamāno | | | | |
+| ID | Pāli | POS | Grammar | English | Construction |
 | --- | --- | --- | --- | --- | --- |
+| 44302 | parivīmaṃsamāno | | | | |
 | 44300 | parivīmaṃsati | | | | |
 | 5531 | anekavidhaṃ | | | | |
 | | \#aneka | | | | |
@@ -746,8 +749,9 @@ masiṃ karitvā mahāvāte vā ophuṇeyya nadiyā vā sīghasotāya pavāheyya
 
 evameva kho, bhikkhave, upādāniyesu dhammesu ādīnavānupassino viharato taṇhā nirujjhati. taṇhānirodhā upādānanirodho; upādānanirodhā bhavanirodho ... pe ... evametassa kevalassa dukkhakkhandhassa nirodho hotīti.
 
-| 16342 | upādāniyesu | | | | |
+| ID | Pāli | POS | Grammar | English | Construction |
 | --- | --- | --- | --- | --- | --- |
+| 16342 | upādāniyesu | | | | |
 | 10053 | assādānupassino | | | | |
 | | \#assāda | | | | |
 | 4774 | \#anupassino | | | | |
@@ -815,51 +819,35 @@ tatra, bhikkhave, sutavā ariyasāvako paṭiccasamuppādaṃyeva sādhukaṃ yo
 
 evaṃ passaṃ, bhikkhave, sutavā ariyasāvako rūpasmimpi nibbindati, vedanāyapi nibbindati, saññāyapi nibbindati, saṅkhāresupi nibbindati, viññāṇasmimpi nibbindati; nibbindaṃ virajjati, virāgā vimuccati, vimuttasmiṃ vimuttamiti ñāṇaṃ hoti. khīṇā jāti, vusitaṃ brahmacariyaṃ, kataṃ karaṇīyaṃ, nāparaṃ itthattāyāti pajānātīti.
 
-| 26408 | cātumahābhūtikasmiṃ | | | | | |
-| --- | --- | --- | --- | --- | --- | --- |
-| 50152 | \#bhūta | | | | | |
-| 11274 | ācayo | | | | | |
-| 6059 | apacayo | | | | | |
-| 11511 | ādānaṃ | | | | | |
-| 36825 | nikkhepanaṃ | | | | | |
-| 13479 | itipi | | | | | |
-| 36536 | nālaṃ | | | | | |
-| 37686 | nibbindituṃ | | | | | |
-| 68826 | virajjituṃ | | | | | |
-| 68702 | vimuccituṃ | | | | | |
-| 32757 | dīgharattaṃ | | | | | |
-| | \#dīgha | | | | | |
-| 54537 | \#rattaṃ | | | | | |
-| 1437 | ajjhositaṃ | | | | | |
-| 51412 | mamāyitaṃ | | | | | |
-| 43111 | parāmaṭṭhaṃ | | | | | |
-| 15397 | upagaccheyya | | | | | |
-| 30500 | tiṭṭhamāno | | | | | |
-| 66530 | vassāni | | | | | |
-| 69937 | vīsati | | | | | |
-| 30908 | tiṃsaṃ | | | | | |
-| 26127 | cattārīsaṃ | | | | | |
-| 40096 | paññāsaṃ | | | | | |
-| 44881 | pavane | | | | | |
-| 24162 | gaṇhati | | | | | |
-| 32680 | divasassa | | | | | |
-|  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |
+| ID | Pāli | POS | Grammar | English | Construction |
+| --- | --- | --- | --- | --- | --- |
+| 26408 | cātumahābhūtikasmiṃ | | | | |
+| 50152 | \#bhūta | | | | |
+| 11274 | ācayo | | | | |
+| 6059 | apacayo | | | | |
+| 11511 | ādānaṃ | | | | |
+| 36825 | nikkhepanaṃ | | | | |
+| 13479 | itipi | | | | |
+| 36536 | nālaṃ | | | | |
+| 37686 | nibbindituṃ | | | | |
+| 68826 | virajjituṃ | | | | |
+| 68702 | vimuccituṃ | | | | |
+| 32757 | dīgharattaṃ | | | | |
+| | \#dīgha | | | | |
+| 54537 | \#rattaṃ | | | | |
+| 1437 | ajjhositaṃ | | | | |
+| 51412 | mamāyitaṃ | | | | |
+| 43111 | parāmaṭṭhaṃ | | | | |
+| 15397 | upagaccheyya | | | | |
+| 30500 | tiṭṭhamāno | | | | |
+| 66530 | vassāni | | | | |
+| 69937 | vīsati | | | | |
+| 30908 | tiṃsaṃ | | | | |
+| 26127 | cattārīsaṃ | | | | |
+| 40096 | paññāsaṃ | | | | |
+| 44881 | pavane | | | | |
+| 24162 | gaṇhati | | | | |
+| 32680 | divasassa | | | | |
 
 
 
@@ -881,8 +869,9 @@ tamanugacchiṃ; tamanugacchanto jarāmaraṇaṃ abbhaññāsiṃ; jarāmaraṇ
 
 tadabhiññā ācikkhiṃ bhikkhūnaṃ bhikkhunīnaṃ upāsakānaṃ upāsikānaṃ. tayidaṃ, bhikkhave, brahmacariyaṃ iddhañceva phītañca vitthārikaṃ bāhujaññaṃ puthubhūtaṃ yāva devamanussehi suppakāsitanti.
 
-| 3152 | adhigato | | | | |
+| ID | Pāli | POS | Grammar | English | Construction |
 | --- | --- | --- | --- | --- | --- |
+| 3152 | adhigato | | | | |
 | 46982 | purāṇañjasaṃ | | | | |
 | | \#purāṇa | | | | |
 | 1486 | \#añjasa | | | | |
@@ -983,8 +972,9 @@ atha kho, bhikkhave, tassa purisassa evamassa — sakkā kho me ayaṃ surāpip�
 
 evameva kho, bhikkhave, ye hi keci atītamaddhānaṃ samaṇā vā brāhmaṇā vā … anāgatamaddhānaṃ … etarahi samaṇā vā brāhmaṇā vā yaṃ loke piyarūpaṃ sātarūpaṃ taṃ aniccato passanti dukkhato passanti anattato passanti rogato passanti bhayato passanti, te taṇhaṃ pajahanti. ye taṇhaṃ pajahanti te upadhiṃ pajahanti. ye upadhiṃ pajahanti te dukkhaṃ pajahanti. ye dukkhaṃ pajahanti te parimuccanti jātiyā jarāya maraṇena sokehi paridevehi dukkhehi domanassehi upāyāsehi, parimuccanti dukkhasmāti vadāmīti.
 
-| 22524 | kurūsu | | | | |
+| ID | Pāli | POS | Grammar | English | Construction |
 | --- | --- | --- | --- | --- | --- |
+| 22524 | kurūsu | | | | |
 | 20396 | kammāsadhammaṃ | | | | |
 | 60772 | sammasatha | | | | |
 | 60771 | sammasaṃ | | | | |

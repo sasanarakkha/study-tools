@@ -34,8 +34,9 @@ katame cattāro? idha, bhikkhave, bhikkhu kāye kāyānupassī viharati ātāpī
 
 ekāyano ayaṃ, bhikkhave, maggo sattānaṃ visuddhiyā sokaparidevānaṃ samatikkamāya dukkhadomanassānaṃ atthaṅgamāya ñāyassa adhigamāya nibbānassa sacchikiriyāya, yadidaṃ, cattāro satipaṭṭhānāti.
 
-| 70487 | vesāliyaṃ | | | | |
+| ID | Pāli | POS | Grammar | English | Construction |
 | --- | --- | --- | --- | --- | --- |
+| 70487 | vesāliyaṃ | | | | |
 | 8640 | ambapālivane | | | | |
 | 69305 | visuddhiyā | | | | |
 | 65095 | sokaparidevānaṃ | | | | |
@@ -61,8 +62,9 @@ sato, bhikkhave, bhikkhu vihareyya sampajāno. ayaṃ vo amhākaṃ anusāsanī.
 
 kathañca, bhikkhave, bhikkhu sampajāno hoti? idha, bhikkhave, bhikkhu abhikkante paṭikkante sampajānakārī hoti, ālokite vilokite sampajānakārī hoti, samiñjite pasārite sampajānakārī hoti, saṅghāṭipattacīvaradhāraṇe sampajānakārī hoti, asite pīte khāyite sāyite sampajānakārī hoti, uccārapassāvakamme sampajānakārī hoti, gate ṭhite nisinne sutte jāgarite bhāsite tuṇhībhāve sampajānakārī hoti. evaṃ kho, bhikkhave, bhikkhu sampajānakārī hoti. sato, bhikkhave, bhikkhu vihareyya sampajāno. ayaṃ vo amhākaṃ anusāsanīti.
 
-| | vihareyya | | | | |
+| ID | Pāli | POS | Grammar | English | Construction |
 | --- | --- | --- | --- | --- | --- |
+| | vihareyya | | | | |
 | 12712 | ālokite | | | | |
 | 69076 | vilokite | | | | |
 | 59840 | samiñjite | | | | |
@@ -93,8 +95,9 @@ yepi te, bhikkhave, bhikkhū arahanto khīṇāsavā vusitavanto katakaraṇīy�
 
 yepi te, bhikkhave, bhikkhū navā acirapabbajitā adhunāgatā imaṃ dhammavinayaṃ, te vo, bhikkhave, bhikkhū imesaṃ catunnaṃ satipaṭṭhānānaṃ bhāvanāya samādapetabbā nivesetabbā patiṭṭhāpetabbāti.
 
-| 35885 | navā | | | | |
+| ID | Pāli | POS | Grammar | English | Construction |
 | --- | --- | --- | --- | --- | --- |
+| 35885 | navā | | | | |
 | 893 | acirapabbajitā | | | | |
 | 3406 | adhunāgatā | | | | |
 | 3404 | \#adhunā | | | | |
@@ -142,8 +145,9 @@ gocare, bhikkhave, caratha sake pettike visaye. gocare, bhikkhave, carataṃ sak
 
 ko ca, bhikkhave, bhikkhuno gocaro sako pettiko visayo? yadidaṃ , cattāro satipaṭṭhānā. katame cattāro? idha, bhikkhave, bhikkhu kāye kāyānupassī viharati ātāpī sampajāno satimā, vineyya loke abhijjhādomanassaṃ; vedanāsu ... citte ... dhammesu dhammānupassī viharati ātāpī sampajāno satimā, vineyya loke abhijjhādomanassaṃ. ayaṃ, bhikkhave, bhikkhuno gocaro sako pettiko visayoti.
 
-| 71245 | himavato | | | | |
+| ID | Pāli | POS | Grammar | English | Construction |
 | --- | --- | --- | --- | --- | --- |
+| 71245 | himavato | | | | |
 | 75247 | duggā | | | | |
 | 69149 | visamā | | | | |
 | 33962 | desā | | | | |
@@ -210,8 +214,9 @@ idhānanda, bhikkhu kāye kāyānupassī viharati ātāpī sampajāno satimā, v
 
 ye hi keci, ānanda, etarahi vā mamaccaye vā attadīpā viharissanti attasaraṇā anaññasaraṇā, dhammadīpā dhammasaraṇā anaññasaraṇā; tamatagge mete, ānanda, bhikkhū bhavissanti ye keci sikkhākāmāti.
 
-| 70555 | veḷuvagāmake | | | | |
+| ID | Pāli | POS | Grammar | English | Construction |
 | --- | --- | --- | --- | --- | --- |
+| 70555 | veḷuvagāmake | | | | |
 | 70558 | \#veḷuvant | | | | |
 | 24746 | \#gāmake | | | | |
 | 53663 | yathāmittaṃ | | | | |
@@ -311,8 +316,9 @@ kathañca, bhikkhave, attānaṃ rakkhanto paraṃ rakkhati? āsevanāya, bhāva
 
 attānaṃ, bhikkhave, rakkhissāmīti satipaṭṭhānaṃ sevitabbaṃ; paraṃ rakkhissāmīti satipaṭṭhānaṃ sevitabbaṃ. attānaṃ, bhikkhave, rakkhanto paraṃ rakkhati, paraṃ rakkhanto attānaṃ rakkhatīti.
 
-| 64321 | sumbhesu | | | | |
+| ID | Pāli | POS | Grammar | English | Construction |
 | --- | --- | --- | --- | --- | --- |
+| 64321 | sumbhesu | | | | |
 | 64886 | sedakaṃ | | | | |
 | 50175 | bhūtapubbaṃ | | | | |
 | | \#bhūta | | | | |
@@ -353,8 +359,9 @@ taṃ kiṃ maññatha, bhikkhave, api nu so puriso amuṃ telapattaṃ amanasik
 
 upamā kho myāyaṃ, bhikkhave, katā atthassa viññāpanāya. ayaṃ cevettha attho, samatittiko telapattoti kho, bhikkhave, kāyagatāya etaṃ satiyā adhivacanaṃ. tasmātiha, bhikkhave, evaṃ sikkhitabbaṃ, kāyagatā sati no bhāvitā bhavissati bahulīkatā yānīkatā vatthukatā anuṭṭhitā paricitā susamāraddhāti. evañhi kho, bhikkhave, sikkhitabbanti.
 
-| 27874 | janapadakalyāṇī | | | | |
+| ID | Pāli | POS | Grammar | English | Construction |
 | --- | --- | --- | --- | --- | --- |
+| 27874 | janapadakalyāṇī | | | | |
 | 27872 | \#janapadasmiṃ | | | | |
 | | \#\#jana | | | | |
 | 42053 | \#\#padasmiṃ | | | | |
@@ -419,8 +426,9 @@ yāni cimāni, bhante, bhagavatā pañcorambhāgiyāni saṃyojanāni desitāni,
 
 lābhā te, gahapati, suladdhaṃ te, gahapati! anāgāmiphalaṃ tayā, gahapati, byākatanti.
 
-| 70557 | veḷuvane | | | | |
+| ID | Pāli | POS | Grammar | English | Construction |
 | --- | --- | --- | --- | --- | --- |
+| 70557 | veḷuvane | | | | |
 | 70536 | \#veḷu | | | | |
 | 20575 | kalandakanivāpe | | | | |
 | 20574 | \#kalandakaṃ | | | | |
