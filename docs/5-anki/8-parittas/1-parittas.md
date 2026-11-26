@@ -6,13 +6,13 @@ This tool is designed for memorizing words from a few traditional paritta chants
 
 The chants can be studied using [SBS Pāḷi-English Recitations](../../2-sbs-book.md)
 
-Word by word analysis of those suttas can be found 
+Word-by-word analyses of these suttas can be found here:
 
 - [Karaṇīya-metta-sutta](https://docs.google.com/document/d/1iLTSvK02-i-V2EfiMOXs_z8X-Tf2as06dVe2AuYBREo/)
 - [Maṅgala-sutta](https://docs.google.com/document/d/1U96ujGucaUwKziqm0FNCg4u2e55oGH2ZGMP1IEsuZoQ/)
 - [Ratana-sutta](https://docs.google.com/document/d/1GE9J6Ws1ezWHxGQ5hJeFabPIoHONt7Gzrt86UNYNR4s/)
 
-For easier memorization, can be helpful to use audio of those chants.
+For easier memorization, it can be helpful to listen to recordings of these chants.
 
 - [Download the latest update](https://github.com/sasanarakkha/study-tools/releases/latest/download/parittas.apkg)
 

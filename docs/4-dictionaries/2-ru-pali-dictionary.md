@@ -15,6 +15,7 @@ An extended version of the [Digital Pāḷi Dictionary](https://digitalpalidicti
  ![Russian Pāli Dict](../assets/images/dict-rus2pali-b.png)
 
 Download the latest update in various formats:
+
 - for [GoldenDict](https://github.com/sasanarakkha/dpd-db-sbs/releases/latest/download/dpd+rus-goldendict.zip)
 - for [MDict](https://github.com/sasanarakkha/dpd-db-sbs/releases/latest/download/dpd+rus-mdict.zip)
 
@@ -26,4 +27,4 @@ Download the latest update in various formats:
 
 This work is based on the [DPD by Ven. Bodhirasa](https://digitalpalidictionary.github.io/), which is a work in progress and regularly updated. For clearer and more accurate information, please install updates regularly.
 
-Instructions for installing Goldendict and MDict can be found on the [original DPD website](https://digitalpalidictionary.github.io/titlepage.html).
+Instructions for installing GoldenDict and MDict can be found on the [original DPD website](https://digitalpalidictionary.github.io/install/).

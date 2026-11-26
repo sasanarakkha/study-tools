@@ -1,8 +1,8 @@
-# **Advanced Pāli Education**
+# Advanced Pāli Education
 
 **UNDER DEVELOPMENT**
 
-How to proceed with individual Pāli study once you're finished with the [Beginner Pāli Course](https://digitalpalidictionary.github.io/dpd-pali-courses/bpc/) and [Intermediate Pāli Course](https://digitalpalidictionary.github.io/dpd-pali-courses/ipc/).
+This page explains how to continue individual Pāli study once you have finished the [Beginner Pāli Course](https://digitalpalidictionary.github.io/dpd-pali-courses/bpc/) and [Intermediate Pāli Course](https://digitalpalidictionary.github.io/dpd-pali-courses/ipc/).
 
 The first recommendation is to review the class materials again, paying attention to the details. Now that you're familiar with the basics of grammar, you'll be able to pick up on details that might not have been obvious to you when you first learned this material. Usually, teachers say that these courses contain information that cannot be absorbed at one time. Redo class exercises as needed, and it's always a good idea to maintain your reviews in Anki.
 
@@ -14,7 +14,7 @@ It is recommended to do analysis of the SBS Pāḷi-English Recitations book tog
 
 [Analysis divided by chapters](sbs-per-analysis.md)
 
-Anki Deck - [SBS Pāḷi-English Vocab](../5-anki/1-sbs/1-sbs-vocab.md) (incluading words from pubbakicca Dhammayuttika)
+Anki Deck - [SBS Pāḷi-English Vocab](../5-anki/1-sbs/1-sbs-vocab.md) (including words from pubbakicca Dhammayuttika)
 
 ---
 
@@ -28,11 +28,11 @@ Anki Deck - [SBS Pāḷi-English Vocab](../5-anki/1-sbs/1-sbs-vocab.md) (incluad
 
 - [MN 107 gaṇakamoggallānasuttaṁ](suttas/mn-107-ganakamoggallanasuttam.md)
 
-There is an Anki Deck - [Suttas Advanced Pāli Class](https://github.com/sasanarakkha/study-tools/releases/latest/download/suttas-advanced-pali-class.apkg) which includes MN 107 and other suttas listed next. Or [update deck from csv](https://digitalpalidictionary.github.io/dpd-pali-courses/anki/) if you already using one.
+There is an Anki Deck - [Suttas Advanced Pāli Class](https://github.com/sasanarakkha/study-tools/releases/latest/download/suttas-advanced-pali-class.apkg) which includes MN 107 and other suttas listed next. Or [update the deck from CSV](https://digitalpalidictionary.github.io/dpd-pali-courses/anki/) if you are already using one.
 
 ---
 
-Detailed analysis of those sutta passages can be found in the **Reading the Buddha’s Discourses in Pāli** by Venerable Bhikkhu Bodhi.
+Detailed analysis of those sutta passages can be found in **Reading the Buddha’s Discourses in Pāli** by Bhikkhu Bodhi.
 
 1) Compilation from  Sacca Saṁyutta [(SN 56)](suttas/sacca-samyutta-sn-56.md)
 
@@ -46,9 +46,9 @@ Detailed analysis of those sutta passages can be found in the **Reading the Budd
 
 * Satipaṭṭhāna Saṁyutta [(SN 47)](suttas/satipatthana-samyutta-sn-47.md)
 
-* Bojjhaṅgasaṃyutta Saṃyutta [(SN 46)](suttas/bojjhangasamyutta-samyutta-sn-46.md)
+* Bojjhaṅga Saṃyutta [(SN 46)](suttas/bojjhangasamyutta-samyutta-sn-46.md)
 
-* Maggasaṃyutta Saṃyutta [(SN 45)](suttas/maggasamyutta-samyutta-sn-45.md)
+* Magga Saṃyutta [(SN 45)](suttas/maggasamyutta-samyutta-sn-45.md)
 
 6) Compilation from  Asaṅkhata Saṁyutta [(SN 43)](suttas/asankhata-samyutta-sn-43.md)
 
@@ -60,7 +60,7 @@ Detailed analysis of those sutta passages can be found in the **Reading the Budd
 
 ---
 
-materials in the proccess of development, if you want to see drafts, please contact us.
+These materials are in the process of development. If you would like to see drafts, please contact us.
 
 <!--This material based on the New Pāli Course Part 3 - Ven. A.P. Buddhadatta.
 

@@ -1,6 +1,6 @@
 # Field lists for Anki decks
 
-Here the names correspond the names of the Note Type in Anki Decks
+The names here correspond to the names of the note types in the Anki decks.
 
 ![Manage Note Types](../../assets/images/anki/manage-note-types-b.png)
 
@@ -26,4 +26,4 @@ Here the names correspond the names of the Note Type in Anki Decks
 
 ---
 
-Back to the index of [Anki Decks](../../index.md).
+Back to the index of [Anki Decks](../index.md).

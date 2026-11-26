@@ -1,16 +1,16 @@
 # Pāṭimokkha Book
 
-Different editions of Pāṭimokkha are made in a format comfortable for recitation and memorization.
+Several editions of the Pāṭimokkha are available, formatted for easy recitation and memorization.
 
 ## Ñāṇatusita Pāṭimokkha
 
-The edition of the Pāṭimokkha is based on the comparative study done by Ven Ñāṇatusita in his book ["The Bhikkhu Patimokkha - Word by Word Translation by Bhikkhu Ñāṇatusita."](https://www.bps.lk/olib/bp/bp626s_Nyanatusita_Analysis-of-Bhikkhu-Patimokkha.pdf)
+The edition of the Pāṭimokkha is based on the comparative study done by Ven. Ñāṇatusita in his book ["The Bhikkhu Patimokkha - Word by Word Translation by Bhikkhu Ñāṇatusita."](https://www.bps.lk/olib/bp/bp626s_Nyanatusita_Analysis-of-Bhikkhu-Patimokkha.pdf)
 
 It is available for downloading in [pdf](https://github.com/sasanarakkha/nanatusita-patimokkha/releases/latest/download/Nanatusita_Bhikkhupatimokkha.pdf) / [epub](https://github.com/sasanarakkha/nanatusita-patimokkha/releases/latest/download/Nanatusita_Bhikkhupatimokkha.epub) / [azw3](https://github.com/sasanarakkha/nanatusita-patimokkha/releases/latest/download/Nanatusita_Bhikkhupatimokkha.azw3) / [mobi](https://github.com/sasanarakkha/nanatusita-patimokkha/releases/latest/download/Nanatusita_Bhikkhupatimokkha.mobi) formats.
 
 ## Other
 
-The following materials made as a draft, you can use them on your own risk.
+The following materials are drafts; use them at your own risk.
 
 ### Thai Dhammayut Pāṭimokkha
 
@@ -21,13 +21,13 @@ It is available for downloading in [pdf](https://github.com/sasanarakkha/thai-dh
 
 ### Sri Lankan Galduwa Pāṭimokkha
 
-Edition of the Pāṭimokkha is based on the Sri Lankan edition of the Tipitaka, as recited in the Galduwa Sri Lankan tradition.
+This edition of the Pāṭimokkha is based on the Sri Lankan edition of the Tipiṭaka, as recited in the Galduwa Sri Lankan tradition.
 
 It is available for downloading in [pdf](https://github.com/sasanarakkha/galduwa-patimokkha/releases/latest/download/Galduwa_Bhikkhupatimokkha.pdf) format.
 
 
 ### Chaṭṭha Saṅgāyana Pāṭimokkha
 
-The edition of the Pāṭimokkha is based on the Dvemātikāpāḷi Bhikkhupātimokkha, from the Chaṭṭha Saṅgāyana edition. It can be found in the [DPR](https://www.digitalpalireader.online/_dprhtml/index.html?loc=v.6.0.x.x.x.x.t) (Digital Pāli Reader) or in the [Suttacentral](https://suttacentral.net/pli-tv-bu-pm/pli/ms?layout=plain&reference=cck/pts/vri&notes=asterisk&highlight=true&script=latin).
+The edition of the Pāṭimokkha is based on the Dvemātikāpāḷi Bhikkhupātimokkha, from the Chaṭṭha Saṅgāyana edition. It can be found in the [DPR](https://www.digitalpalireader.online/_dprhtml/index.html?loc=v.6.0.x.x.x.x.t) (Digital Pāli Reader) or on [SuttaCentral](https://suttacentral.net/pli-tv-bu-pm/pli/ms?layout=plain&reference=cck/pts/vri&notes=asterisk&highlight=true&script=latin).
 
 It is available for downloading in [pdf](https://github.com/sasanarakkha/chattha-sangayana-patimokkha/releases/latest/download/Chattha_Sangayana_Bhikkhupatimokkha.pdf) format.

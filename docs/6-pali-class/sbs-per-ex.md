@@ -1,13 +1,13 @@
-# **Exersises of sentences from SBS Pāḷi-English Recitations**
+# **Exercises of sentences from SBS Pāḷi-English Recitations**
 
-Made for better gramatical understanding of suttas and passages from 'SBS Pāḷi-English Recitations'. It is available for testing and [feedback](https://docs.google.com/forms/d/1Z8Jjt0-E0HNX7ygABIzAcrChG23M3IOyoZGQ-EDRzXY/viewform?).
+Made for a better grammatical understanding of suttas and passages from 'SBS Pāḷi-English Recitations'. It is available for testing and [feedback](https://docs.google.com/forms/d/1Z8Jjt0-E0HNX7ygABIzAcrChG23M3IOyoZGQ-EDRzXY/viewform?).
 
-Files that may be usefull with this analysis:
+Files that may be useful with this analysis:
 
 - [Analysis of SBS Pāḷi-English Recitations](sbs-per-analysis.md)
 - [SBS Pāḷi-English Recitations](../2-sbs-book.md)
 
-# **SBS Pāḷi-English Recitations**
+## **SBS Pāḷi-English Recitations**
 
 **HOMAGE TO THE TRIPLE GEM**
 
@@ -102,7 +102,7 @@ Files that may be usefull with this analysis:
 - [Adāsi-me ādi gāthā]()
 - [Paṁsu-kūla]()
 
-**SHARING OF MERRITS**
+**SHARING OF MERITS**
 
 - [Sharing and Aspirations]()
 - [Sharing of All Merits]()

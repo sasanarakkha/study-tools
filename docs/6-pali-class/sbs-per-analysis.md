@@ -1,15 +1,17 @@
 # **Analysis of SBS Pāḷi-English Recitations**
 
-Made for better gramatical understanding of suttas and passages from 'SBS Pāḷi-English Recitations'. It is available for testing and [feedback](https://docs.google.com/forms/d/1Z8Jjt0-E0HNX7ygABIzAcrChG23M3IOyoZGQ-EDRzXY/viewform?entry.957833742=Analysis%20of%20SBS%20P%C4%81%E1%B8%B7i-English%20Recitations&entry.438735500=docs/6-pali-class/sbs-per-analysis.md).
+Made for a better grammatical understanding of suttas and passages from 'SBS Pāḷi-English Recitations'. It is available for testing and [feedback](https://docs.google.com/forms/d/1Z8Jjt0-E0HNX7ygABIzAcrChG23M3IOyoZGQ-EDRzXY/viewform?entry.957833742=Analysis%20of%20SBS%20P%C4%81%E1%B8%B7i-English%20Recitations&entry.438735500=docs/6-pali-class/sbs-per-analysis.md).
 
 [Download sbs-per-analysis.pdf](https://github.com/sasanarakkha/study-tools/releases/latest/download/sbs-per-analysis.pdf)
 
-Files that may be usefull with this analysis:
+Files that may be useful with this analysis:
+
 - [SBS Pāḷi-English Recitations](../2-sbs-book.md)
 
-# **SBS Pāḷi-English Recitations**
+## **SBS Pāḷi-English Recitations**
 
 **HOMAGE TO THE TRIPLE GEM**
+
 - [Dedication of Offerings](sbs-per-analysis/per-01-dedication-of-offerings.md)
 - [Preliminary Homage](sbs-per-analysis/per-02-preliminary-homage.md)
 - [Homage to the Buddha](sbs-per-analysis/per-03-homage-to-the-buddha.md)
@@ -74,7 +76,7 @@ Files that may be usefull with this analysis:
 - [Kāla-dāna-sutta-gāthā](sbs-per-analysis/per-47-kala-dana-sutta-gatha.md)
 - [So attha-laddho](sbs-per-analysis/per-48-so-attha-laddho.md)
 
-Also, as a reference [Word by Word Analysis of SBS Anumodana made by Ven. Ṭhanuttamo](sbs-per-analysis/word-by-word-analysis-of-sbs-anumodana-chants-by-a-thanuttamo.md) can be made use of.
+The [Word by Word Analysis of SBS Anumodana made by Ven. Ṭhanuttamo](sbs-per-analysis/word-by-word-analysis-of-sbs-anumodana-chants-by-a-thanuttamo.md) can also be used as a reference.
 
 **PROTECTIVE RECITATIONS**
 
@@ -103,7 +105,7 @@ Also, as a reference [Word by Word Analysis of SBS Anumodana made by Ven. Ṭhan
 - [Adāsi-me ādi gāthā](sbs-per-analysis/per-68-adasi-me-adi-gatha.md)
 - [Paṃsu-kūla](sbs-per-analysis/per-69-pamsu-kula.md)
 
-**SHARING OF MERRITS**
+**SHARING OF MERITS**
 
 - [Sharing and Aspirations](sbs-per-analysis/per-70-sharing-and-aspirations.md)
 - [Sharing of All Merits](sbs-per-analysis/per-71-sharing-of-all-merits.md)

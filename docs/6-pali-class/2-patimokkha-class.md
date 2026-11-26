@@ -1,8 +1,8 @@
-# **Pātimokkha Word By Word class**
+# Pātimokkha Word By Word Class
 
 **UNDER DEVELOPMENT**
 
-This document is currently being edited. Please provide corrections or suggestions through the [feedback form](https://docs.google.com/forms/d/1Z8Jjt0-E0HNX7ygABIzAcrChG23M3IOyoZGQ-EDRzXY/) or by commenting directly in the Google document. We appreciate all ideas and feedback.
+This document is currently being edited. Please provide corrections or suggestions through the [feedback form](https://docs.google.com/forms/d/1Z8Jjt0-E0HNX7ygABIzAcrChG23M3IOyoZGQ-EDRzXY/) or by commenting directly in the Google Sheet. We appreciate all ideas and feedback.
 
 This material is for free distribution only.
 
@@ -15,13 +15,13 @@ It includes the following sources:
 - If you are using a mobile device, there is an [HTML version](bhikkhu-patimokkha/index.md) of the same analysis available.
 - [Download bhikkhu-patimokkha.pdf](https://github.com/sasanarakkha/study-tools/releases/latest/download/bhikkhu-patimokkha.pdf)
 
-# Anki decks
+## Anki decks
 
 To support vocabulary improvement, there are two Anki decks available. Please [update them](../5-anki/2-patimokkha/1-patimokkha-word-by-word.md) after each class.
 
 ---
 
-# For those who are new
+## For those who are new
 
 For those who need some basic Pāli knowledge to benefit more from this class, the following materials are available:
 

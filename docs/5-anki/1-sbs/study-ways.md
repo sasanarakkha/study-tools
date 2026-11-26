@@ -2,18 +2,18 @@
 
 ## 1. Use the order of the Recitation Book
 
-- Read analysis of the first chant.
+- Read the analysis of the first chant.
 - Then study words from this chant.
 - After this, go to the next chant.
-- Better to go with the order of the Recitation Book.
+- It is best to follow the order of the Recitation Book.
 
 Benefits: you will cover all words consistently.
 
 ## 2. Study chants that you are interested in
 
-Using this method you are at risk of missing some words, because they have been added in the order of the Recitation Book, and if a word appears later it is not always added again.
+With this method you may miss some words: words were added in the order of the Recitation Book, and a word that appears again in a later chant is not always added again.
 
-- Read the analysis of the chant that you like to study.
+- Read the analysis of the chant that you would like to study.
 - In Anki go to **Browse**
 
 ![Anki Browse SBS Vocab deck](../../assets/images/anki-browse-sbs-vocab-deck.png)

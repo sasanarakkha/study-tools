@@ -1,6 +1,6 @@
 # Advanced: Updating with CSV
 
-For users with very old versions of the deck or those who have trouble updating with the `.apkg` file, this method is more reliable but complex.
+For users with very old versions of the deck or those who have trouble updating with the `.apkg` file, this method is more reliable but more complex.
 
 ## Step 1: Download the CSV Files
 

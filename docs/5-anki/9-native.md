@@ -6,9 +6,10 @@ We are delighted to provide additional data for Russian at the moment, and we ma
 
 Download the CSV files below and import them into most SBS decks. Note that the deck must have a "native" field:
 
-- [sbs_russian.csv](https://github.com/sasanarakkha/study-tools/releases/latest/download/sbs-rus.csv)
+- [sbs-rus.csv](https://github.com/sasanarakkha/study-tools/releases/latest/download/sbs-rus.csv)
 
 For Pāli Class decks:
+
 - [ru-common-roots.csv](https://github.com/sasanarakkha/study-tools/releases/latest/download/ru-common-roots.csv) (Grammar Deck; Grammar Note Type)
 - [ru-grammar-pali-class-gramm.csv](https://github.com/sasanarakkha/study-tools/releases/latest/download/ru-grammar-pali-class-gramm.csv) (Common Roots Deck)
 
@@ -16,7 +17,7 @@ For Pāli Class decks:
 
 __! Important !__ Before doing anything, synchronize your collection across all your Anki devices. Go to **Tools > Preferences > Syncing** and enable "*On next sync force changes in one direction*". This will provide a secure backup on the Anki cloud in case of any issues.
 
-The update process is slightly different since these CSV files contain all words related to all SBS decks in a single file. Let’s describe the process for sbs_russian.csv in detail. (The process for other CSV files related to the Pāli class is similar, except for the last part of removing irrelevant cards.)
+The update process is slightly different since these CSV files contain all words related to all SBS decks in a single file. Let’s describe the process for sbs-rus.csv in detail. (The process for other CSV files related to the Pāli class is similar, except for the last part of removing irrelevant cards.)
 
 - in Anki, click on **File > Import**
 
@@ -30,13 +31,13 @@ The update process is slightly different since these CSV files contain all words
   
 ![2024-10-25_16-36](../assets/images/anki-import-field-mapping-native.png)
 
-- Double-check everything with the image above, then click  **import**
+- Double-check everything with the image above, then click **Import**
 
 - In the window **Overview**, you’ll see that along with updated existing cards, many new notes have been imported. We need to remove these. Click on **Show** to display the new notes.
   
 ![2024-10-25_16-38](../assets/images/anki-import-overview-new-notes.png)
 
-- In the window **Browse**, you’ll see all these new notes. Select them all (**Ctrl + A**) and delete (**Ctrl + del**).
+- In the window **Browse**, you’ll see all these new notes. Select them all (**Ctrl + A**) and delete (**Ctrl + Del**).
   
 ![2024-10-25_16-40](../assets/images/anki-browse-extra-notes-delete.png)
 

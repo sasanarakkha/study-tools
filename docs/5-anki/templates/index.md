@@ -1,10 +1,10 @@
-# Card Templets for Note Types
+# Card Templates for Note Types
 
-Here the names correspond the names of the Note Type in Anki Decks
+The names here correspond to the names of the note types in the Anki decks.
 
 ![Manage Note Types](../../assets/images/anki/manage-note-types-b.png)
 
-[Styling](styling.md) is the same for all Types of Notes, only for [Pātimokkha word by word](pat-styling.md) it is different.
+[Styling](styling.md) is the same for all note types except [Pātimokkha word by word](pat-styling.md), which has its own.
 
 ![Verify Note Type](../../assets/images/anki/card-settings-check-b.png)
 
@@ -32,4 +32,4 @@ Here the names correspond the names of the Note Type in Anki Decks
 
 ---
 
-Back to the index of [Anki Decks](../../index.md).
+Back to the index of [Anki Decks](../index.md).
