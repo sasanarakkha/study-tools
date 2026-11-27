@@ -22,7 +22,7 @@ uv run python scripts/check_sutta_links.py    # currently 6 failed anchors
 - `scripts/verify_key.py` and `scripts/check_sutta_links.py` are the contract. Do not add a token to a vocabulary list just to silence a finding; fix the cell or, if the check itself is wrong, say so in the thread before changing it.
 - No two findings edit the same source cell. A POS finding and a Grammar finding on one row are two cells, so they are fine; the script suppresses the letter part of a `stray` finding when a `word` finding owns that cell.
 - Line numbers drift after edits. Use the word and the current cell text to locate each row.
-- For any suspicious Pāḷi form, grammar tag, root or compound type, check DPD before changing it: `uv run python kamma/audit/scripts/dpd_lookup.py <lemma>`, or sqlite on `/Users/deva/Documents/dpd-db/dpd.db`.
+- For any suspicious Pāḷi form, grammar tag, root or compound type, check DPD before changing it: `uv run python kamma/edits/scripts/dpd_lookup.py <lemma>`, or sqlite on `/Users/deva/Documents/dpd-db/dpd.db`.
 - Re-run both verifiers after each batch. The acceptance condition is the pair of commands above exiting 0, plus `uv run pytest tests/ -q`.
 
 ## Baseline

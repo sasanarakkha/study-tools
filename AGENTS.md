@@ -13,6 +13,7 @@ This project contains materials for Pāḷi language study.
 - **Data Integrity:** All automated changes must be verified against original meaning and structure.
 - **Python Imports:** Prefer using a Hatch-based package structure (configured in `pyproject.toml`) for internal script and tool imports. Avoid `sys.path` hacks or `PYTHONPATH` exports in shell scripts.
 - **Temporary Files:** All temporary files, test fixtures, and newly created script logs MUST be placed in the `temp/` directory. Do not move existing legacy logs like `dpd_operations.log` unless explicitly asked.
+- **Shared tools and rules live in dpd-pali-courses and are symlinked here:** whatever both repos need (scripts, shared modules, guide text) has one home in `../../dpd-pali-courses` and is linked into this repo, as `kamma/audit/` already is. Edit it there. This repo keeps locally only what is specific to its own files. Where a local adaptation cannot be avoided, both files carry a note naming the sibling and saying "change both".
 
 ## GitHub (upstream repository)
 - Unless otherwise specified the repository in question is https://github.com/sasanarakkha/study-tools.
@@ -28,7 +29,7 @@ Scripts that run once (like data migrations or one-time transformations) MUST be
 
 ## Material Audits (`kamma/audit/`)
 - Read-only audits of source folders or data files (findings lists, never edit the source). Follow `kamma/audit/audit-guide.md` (process, row format, categories, limits). Work in progress and handoff state go in `kamma/audit/scratch/STATE.md` (gitignored).
-- `kamma/audit/audit-guide.md` and `kamma/audit/scripts/` are symlinks into the sibling checkout `../../dpd-pali-courses/kamma/audit/`; edit them there. Run the scripts from this repo's root, e.g. `uv run python kamma/audit/scripts/dpd_lookup.py <lemma> …`.
+- `kamma/audit/audit-guide.md` and `kamma/audit/scripts/` are symlinks into the sibling checkout `../../dpd-pali-courses/kamma/audit/`. `kamma/edits/scripts/` is a folder symlink into `../../dpd-pali-courses/kamma/edits/scripts/` in the same way, and `scripts/sbs_sync.py` is a file symlink to the same `sbs_sync.py` so this repo's code can import it (`from scripts.sbs_sync import …`). Edit all of them in dpd-pali-courses. This repo's verifier is `scripts/verify_key.py`, not `kamma/edits/scripts/verify_key.py`; put nothing of this repo's own in `kamma/edits/scripts/`. Run the scripts from this repo's root, e.g. `uv run python kamma/edits/scripts/dpd_lookup.py <lemma> …`.
 - `kamma/audit/site-audit/` is a different kind of audit and does not follow the guide.
 - No two findings may edit the same source cell. Two rows on one cell (e.g. a `keep` and an `adjust`) make the second edit fail the implementing agent's grep-before-edit check, so scan for same-cell overlap before delivering an audit and merge or `drop` the duplicate.
 - An audit lists only work still to apply or decide. When rows are implemented, or re-checked as `drop`/`gone`/✗, remove them (and fix the counts and any row references) rather than marking them done.

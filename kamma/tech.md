@@ -36,7 +36,7 @@ Developers maintaining the study-tools website.
 ## Content Improvement & Quality Assurance
 
 - **Asset Verification:** Every build runs `scripts/verify_assets.py` (via `web_preprocessing.sh`) to ensure no broken image references in markdown files.
-- **Table Verification:** `scripts/verify_key.py` verifies the word-by-word tables in `sbs-per-analysis/`, `suttas/`, `bhikkhu-patimokkha/` and `data/patimokkha_word_by_word.tsv` (table shape, POS/Grammar/root/compound vocabulary, empty or English word cells, stray characters); `--dpd` adds an advisory DPD check with a TSV report in `temp/`. It is not wired into pre-commit or CI yet; the current content baseline is tracked in `kamma/draft/key-link-test.md`.
+- **Table Verification:** `scripts/verify_key.py` verifies the word-by-word tables in `sbs-per-analysis/`, `suttas/`, `bhikkhu-patimokkha/` and `data/patimokkha_word_by_word.tsv` (table shape, POS/Grammar/root/compound vocabulary, empty or English word cells, stray characters); `--dpd` adds an advisory DPD check with a TSV report in `temp/`. It is not wired into pre-commit or CI yet; the current content has 0 findings.
 - **Sutta Link Verification:** `scripts/check_sutta_links.py` checks every `s.dhamma.gift` link in those folders for HTTP 200 and a live `#anchor` (network; ids cached in `temp/sutta_link_ids/`).
 - **Data Preservation:** Before mass reformatting or structural changes, use `scripts/compare_pali_sources.py --commit <baseline_hash> --dir <path>` to ensure no data loss.
 - **Automation First:** Prefer scripts over manual edits for large-scale formatting changes to ensure consistency and repeatability.
