@@ -15,8 +15,11 @@ bash scripts/pat_preprocessing.sh
 echo "Running web preprocessing pipeline..."
 bash scripts/web_preprocessing.sh
 
-echo "Starting MkDocs development server..."
+# Port 8000 is reserved by the dpd-pali-courses dev server; this site always serves on 8001.
+DEV_ADDR="127.0.0.1:8001"
+
+echo "Starting MkDocs development server on http://${DEV_ADDR}/study-tools/ ..."
 echo "Press Ctrl+C to stop."
 echo ""
 
-uv run mkdocs serve
+uv run mkdocs serve -a "$DEV_ADDR"
