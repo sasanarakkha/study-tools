@@ -7,28 +7,32 @@ from pathlib import Path
 
 import pytest
 
+from kamma.edits.scripts.dpd_check import (
+    DpdDb,
+    Reading,
+    classify_row,
+    classify_rows,
+    parse_tag,
+    reading_matches,
+)
+from kamma.edits.scripts.sbs_sync import example_matches
 from scripts.verify_key import (
     REPORT_COLUMNS,
     ROOT_DIR,
-    Source,
-    read_doc,
-    DpdDb,
     Doc,
-    Reading,
     Row,
+    Source,
     check_grammar,
     check_pos,
     check_root,
     check_stray,
     check_word,
-    classify_row,
     compound_problems,
     dpd_grammar_problems,
     grammar_problems,
     page_rows,
-    parse_tag,
     pos_problems,
-    reading_matches,
+    read_doc,
     root_problems,
     stray_problems,
     tsv_rows,
@@ -408,7 +412,7 @@ def make_db() -> DpdDb:
         [3, 4],
         [["dhamma", "noun", "masc acc sg"], ["dhamma", "noun", "nt acc sg"]],
     )
-    return DpdDb(con)
+    return DpdDb(con, example_matches)
 
 
 def buckets(
@@ -526,3 +530,158 @@ def test_report_escapes_cell_whitespace(tmp_path: Path) -> None:
     out = tmp_path / "r.tsv"
     write_report(classify_row(row, make_db(), "dpd"), out)
     assert "a b" in out.read_text(encoding="utf-8")
+
+
+# ---------------------------------------------------------------- EXAMPLE-CONFLICT
+
+KALLAM_SENT = "yaṃ panāniccaṃ dukkhaṃ vipariṇāmadhammaṃ, kallaṃ nu taṃ samanupassituṃ, etaṃ mama, esohamasmi, eso me attā'ti?"
+KALLAM_DPD = "yaṃ pan'āniccaṃ dukkhaṃ vipariṇāmadhammaṃ, <b>kallaṃ</b> nu taṃ samanupassituṃ, etaṃ mama, eso'ham'asmi, eso me attā'ti? no h'etaṃ, bhante"
+OTHER_SENT = "viññāṇaṃ na tumhākaṃ, taṃ pajahatha, tato bhikkhave dukkhaṃ"
+
+
+def make_example_db() -> DpdDb:
+    """DPD 20715 `kallaṃ` (ind) quotes KALLAM_DPD; the form `kallaṃ` also reads as adj `kalla`; `kallo` does not list 20715."""
+    con = sqlite3.connect(":memory:")
+    con.executescript(
+        """
+        create table lookup (lookup_key text, headwords text, grammar text);
+        create table dpd_headwords (id integer, lemma_1 text, pos text, root_key text, example_1 text default '', example_2 text default '');
+        create table dpd_roots (root text, root_group integer);
+        insert into dpd_headwords (id, lemma_1, pos, root_key) values
+          (6, 'kalla 1.1', 'adj', ''), (7, 'kalla 1.2', 'adj', '');
+        """
+    )
+    con.execute(
+        "insert into dpd_headwords (id, lemma_1, pos, root_key, example_1) values (20715, 'kallaṃ', 'ind', '', ?)",
+        (KALLAM_DPD,),
+    )
+    con.execute(
+        "insert into lookup values ('kallaṃ', '[20715, 6]', ?)",
+        (json.dumps([["kalla", "adj", "nt nom sg"]]),),
+    )
+    con.execute(
+        "insert into lookup values ('kallo', '[7]', ?)",
+        (json.dumps([["kalla", "adj", "masc nom sg"]]),),
+    )
+    return DpdDb(con, example_matches)
+
+
+def example_row(
+    source: str,
+    word: str,
+    pos: str,
+    gram: str,
+    sentence: str,
+    ids: tuple[int, ...] = (),
+) -> Row:
+    return Row(
+        source,
+        "docs/x.md",
+        7,
+        [word, pos, gram],
+        word,
+        pos,
+        gram,
+        word_cell=word,
+        word_index=0,
+        sentence=sentence,
+        headword_ids=ids,
+    )
+
+
+def example_buckets(row: Row, dialect: str = "tag") -> list[str]:
+    found = classify_row(row, make_example_db(), dialect)
+    return [f.bucket for f in found if f.check == "example"]
+
+
+def test_example_conflict_sutta_adj_against_quoting_ind() -> None:
+    row = example_row("sutta", "kallaṃ", "adj", "nt.nom.sg", KALLAM_SENT, (20715,))
+    assert example_buckets(row) == ["EXAMPLE-CONFLICT"]
+
+
+def test_example_agreement_with_ind_gives_no_conflict() -> None:
+    row = example_row("sutta", "kallaṃ", "ind", "+inf", KALLAM_SENT, (20715,))
+    assert example_buckets(row) == []
+
+
+def test_example_conflict_needs_the_matching_sentence() -> None:
+    row = example_row("sutta", "kallaṃ", "adj", "nt.nom.sg", OTHER_SENT, (20715,))
+    assert example_buckets(row) == []
+
+
+def test_example_conflict_through_the_sutta_id_only() -> None:
+    """`kallo` lists no 20715; only the ID cell points at it."""
+    with_id = example_row("sutta", "kallo", "adj", "masc.nom.sg", KALLAM_SENT, (20715,))
+    without = example_row("sutta", "kallo", "adj", "masc.nom.sg", KALLAM_SENT)
+    assert example_buckets(with_id) == ["EXAMPLE-CONFLICT"]
+    assert example_buckets(without) == []
+
+
+PER_PAGE = """# Title
+
+{pali}
+
+| Pāli | POS | Grammar | English |
+| --- | --- | --- | --- |
+| kallaṃ | {pos} | {gram} | fit |
+
+**Is it fit?**
+"""
+
+
+def per_buckets(pos: str, gram: str) -> list[str]:
+    doc = Doc("per", "per.md")
+    page_rows(doc, PER_PAGE.format(pali=KALLAM_SENT, pos=pos, gram=gram))
+    found, _ = classify_rows(doc.rows, make_example_db(), "tag")
+    return [f.bucket for f in found if f.check == "example"]
+
+
+def test_example_conflict_on_a_per_page_row() -> None:
+    assert per_buckets("adj", "nt.nom.sg") == ["EXAMPLE-CONFLICT"]
+    assert per_buckets("ind", "-") == []
+
+
+def tsv_buckets(tmp_path: Path, pos: str, gram: str) -> list[str]:
+    cells = tsv_record("kallaṃ", pos)
+    cells[3] = gram
+    cells[HEADER_FIELDS.index("sentence")] = "<b>kallaṃ</b> nu taṃ " + KALLAM_SENT
+    path = tmp_path / "pat.tsv"
+    write_tsv(path, [cells])
+    doc = Doc("tsv", "data/pat.tsv")
+    tsv_rows(doc, path)
+    found, _ = classify_rows(doc.rows, make_example_db(), "dpd")
+    return [f.bucket for f in found if f.check == "example"]
+
+
+def test_example_conflict_on_a_tsv_row(tmp_path: Path) -> None:
+    assert tsv_buckets(tmp_path, "adj", "nt nom sg of kalla") == ["EXAMPLE-CONFLICT"]
+    assert tsv_buckets(tmp_path, "ind", "ind") == []
+
+
+def test_page_rows_fill_sentence_and_headword_ids() -> None:
+    doc = parse(
+        "# Sutta\n\n"
+        "A first paragraph.\nStill the first.\n\n"
+        "A second paragraph.\n\n"
+        "| ID | Pāli | POS | Grammar |\n| --- | --- | --- | --- |\n"
+        "| 20715 | kallaṃ | ind | - |\n| x | nu | ind | - |\n\n"
+        "**An English line.**\n\n"
+        "A paragraph after the bold line.\n\n"
+        "| ID | Pāli | POS | Grammar |\n| --- | --- | --- | --- |\n"
+        "| 6 | taṃ | pron | - |\n"
+    )
+    first, second, third = doc.rows
+    want = "A first paragraph.\nStill the first.\nA second paragraph."
+    assert first.sentence == second.sentence == want
+    assert first.headword_ids == (20715,)
+    assert second.headword_ids == ()
+    assert third.sentence == "A paragraph after the bold line."
+    assert third.headword_ids == (6,)
+
+
+def test_id_and_pali_header_is_still_not_a_header() -> None:
+    """`ID` is read outside HEADER_ALIASES: a two-column ID/Pāli table keeps its old (headerless) reading."""
+    doc = parse("| ID | Pāli |\n| --- | --- |\n| 1 | so |\n")
+    assert doc.problems == []
+    assert [r.word for r in doc.rows] == ["ID", "1"]
+    assert all(r.headword_ids == () for r in doc.rows)

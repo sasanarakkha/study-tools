@@ -74,10 +74,10 @@ These scripts are used for content generation, maintenance, and data integrity:
   - Pāḷi terms with diacritics are automatically ignored.
 - `kamma/edits/scripts/dpd_lookup.py`: Looks up a Pāḷi lemma in DPD (optionally with `--sentence` to flag example matches). Symlinked from dpd-pali-courses; edit it there.
   - Usage: `uv run python kamma/edits/scripts/dpd_lookup.py <lemma> [--sentence "<text>"]`
-- `scripts/sbs_sync.py`: SBS sheet sync helper (`show`/`find`/`set`/…); this repo's code imports it as `scripts.sbs_sync`. Symlinked from dpd-pali-courses; edit it there.
+- `kamma/edits/scripts/sbs_sync.py`: SBS sheet sync helper (`show`/`find`/`set`/…). Shared code (`sbs_sync`, `dpd_check`) is imported as `kamma.edits.scripts.<module>` through the folder link; edit it in dpd-pali-courses.
   - Usage: `uv run python kamma/edits/scripts/sbs_sync.py show <id> --group discourses`
 - `scripts/verify_key.py`: Verifies the word-by-word tables in `sbs-per-analysis/`, `suttas/`, `bhikkhu-patimokkha/` and the Pātimokkha TSV (table shape, POS/Grammar/root/compound vocabulary, empty/English word cells, stray characters). Exits 1 on any finding.
-  - Usage: `uv run python scripts/verify_key.py` (all) or `--folder per|sutta|pat|tsv|all`; `--dpd` adds an advisory DPD check.
+  - Usage: `uv run python scripts/verify_key.py` (all) or `--folder per|sutta|pat|tsv|all`; `--dpd` adds an advisory DPD check (buckets IMPOSSIBLE, AMBIGUOUS, NOT-FOUND, ROOT-MISMATCH and EXAMPLE-CONFLICT) from the shared `dpd_check.py`.
 - `scripts/check_sutta_links.py`: Checks that every `s.dhamma.gift` link in the two linked folders returns HTTP 200 and that its `#anchor` exists (network; ids cached in `temp/`).
   - Usage: `uv run python scripts/check_sutta_links.py [paths…] [--refresh]`
 - `scripts/generate_pdfs.py`: Generates PDF for bhikkhu-patimokkha, sbs-per-analysis, and suttas content folders. Output: `output/pdf/`.

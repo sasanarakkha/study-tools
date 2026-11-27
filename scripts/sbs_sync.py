@@ -1,1 +1,0 @@
-../../../dpd-pali-courses/kamma/edits/scripts/sbs_sync.py
