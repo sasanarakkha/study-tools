@@ -25,3 +25,6 @@ kamma/audit/scratch/
 kamma/edits/handoff.md
 kamma/edits/history/
 kamma/edits/backups/
+
+# Local tests (this repo keeps its tests untracked)
+tests/
