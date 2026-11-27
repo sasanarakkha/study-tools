@@ -6,5 +6,5 @@ To provide a more systematic approach to your Pāli education, we offer various 
 
 - [Intermediate Pāḷi Course](https://digitalpalidictionary.github.io/dpd-pali-courses/ipc/)
 
-- [**Advanced Pāli Education**](1-pali-class-adv.md)
-- [**Pātimokkha Word By Word class**](2-patimokkha-class.md)
+- [Advanced Pāli Education](1-pali-class-adv.md)
+- [Pātimokkha Word By Word Class](2-patimokkha-class.md)

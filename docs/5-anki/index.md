@@ -4,7 +4,7 @@ Anki is a useful tool for memorizing a large amount of information in a short pe
 
 Here’s a list of all the decks we offer. You can find most of them on AnkiWeb by [searching for “pali”](https://ankiweb.net/shared/decks?search=pali). Unfortunately, AnkiWeb frequently removes decks that don’t gain popularity.
 
-You can find the date of the latest update for all decks on the [release GitHub page](https://github.com/sasanarakkha/study-tools/releases/latest).
+You can find the date of the latest update for all decks on the [GitHub release page](https://github.com/sasanarakkha/study-tools/releases/latest).
 
 - [Decks for Pāli Classes](https://digitalpalidictionary.github.io/dpd-pali-courses/anki/)
 
