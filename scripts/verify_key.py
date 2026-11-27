@@ -150,6 +150,7 @@ class Row:
     occ: int = 1
     sentence: str = ""
     headword_ids: tuple[int, ...] = ()
+    source_label: str = ""
 
     @property
     def key(self) -> str:
@@ -200,14 +201,28 @@ def is_separator(cells: list[str]) -> bool:
     return bool(cells) and bool(cells[0]) and set("".join(cells)) <= set("-: ")
 
 
+CITATION_LINE = re.compile(r"^[#*\s\d.\\]*\[[^\]]+\]\(https?://")
+LINK_RE = re.compile(r"\[([^\]]*)\]\([^)]*\)")
+
+
+def citation_label(line: str) -> str:
+    """A citation line reduced to its text: links become their labels, `*` and leading `#` are removed."""
+    text = LINK_RE.sub(r"\1", line).replace("*", "").strip().lstrip("#")
+    return " ".join(text.split())
+
+
 def block_above(lines: list[str], start: int) -> str:
-    """The text above lines[start]: non-blank lines going up (blank lines skipped) until a heading, table line, `---` or bold-only line; lines joined with a newline."""
+    """The text above lines[start]: non-blank lines going up (blank lines skipped) until a heading, table line, `---`, bold-only line or citation line (a line starting with a link to an http(s) URL); lines joined with a newline."""
     block: list[str] = []
     for j in range(start - 1, -1, -1):
         s = lines[j].strip()
         if not s:
             continue
-        if s.startswith(("#", "|", "---")) or re.match(r"^\*\*.*\*\*\s*$", s):
+        if (
+            s.startswith(("#", "|", "---"))
+            or re.match(r"^\*\*.*\*\*\s*$", s)
+            or CITATION_LINE.match(s)
+        ):
             break
         block.insert(0, s)
     return "\n".join(block)
@@ -229,9 +244,12 @@ def page_rows(doc: Doc, text: str) -> None:
     sentence = ""
     default_columns = {"word": 0, "pos": 1, "grammar": 2}
     occ: Counter[str] = Counter()
+    label = ""
     for no, line in enumerate(lines, start=1):
         if not line.startswith("|"):
             in_table = False
+            if CITATION_LINE.match(line.strip()):
+                label = citation_label(line)
             continue
         cells = split_cells(line)
         if is_separator(cells):
@@ -301,6 +319,7 @@ def page_rows(doc: Doc, text: str) -> None:
                 word_index=columns.get("word", -1),
                 occ=occ[word],
                 sentence=sentence,
+                source_label=label,
                 headword_ids=(int(id_cell),)
                 if id_cell.isascii() and id_cell.isdigit()
                 else (),

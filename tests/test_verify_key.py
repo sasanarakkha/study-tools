@@ -194,6 +194,70 @@ def test_page_rows_header_mapping() -> None:
     assert row.line == 6
 
 
+LINK_PAGE = """# [SN 22.59](https://suttacentral.net/sn22.59) Anattalakkhaṇasutta
+
+[SN 2.8](https://s.dhamma.gift/sn2.8)
+so gacchati
+
+| Pāli | POS | Grammar | English |
+| --- | --- | --- | --- |
+| so | pron | masc.nom.sg | he |
+"""
+
+
+def test_source_label_per_link_line() -> None:
+    doc = parse(
+        "[SN 2.8](https://s.dhamma.gift/sn2.8)\n"
+        "so gacchati\n\n"
+        "| Pāli | POS | Grammar | English |\n| --- | --- | --- | --- |\n"
+        "| so | pron | masc.nom.sg | he |\n"
+        "| gacchati | verb | pr.3rd.sg | goes |\n"
+    )
+    assert [r.source_label for r in doc.rows] == ["SN 2.8", "SN 2.8"]
+    assert doc.rows[0].sentence == "so gacchati"
+
+
+def test_source_label_heading_and_multi() -> None:
+    doc = parse(LINK_PAGE)
+    assert doc.rows[0].source_label == "SN 2.8"  # nearest line above the table
+    doc = parse(
+        "# [SN 22.59](https://x.org/a) Anattalakkhaṇasutta\n\n"
+        "| Pāli | POS | Grammar | English |\n| --- | --- | --- | --- |\n"
+        "| so | pron | masc.nom.sg | he |\n"
+    )
+    assert doc.rows[0].source_label == "SN 22.59 Anattalakkhaṇasutta"
+    doc = parse(
+        "**[MN 27](https://x.org/a) / [38](https://x.org/b)**\n\n"
+        "| Pāli | POS | Grammar | English |\n| --- | --- | --- | --- |\n"
+        "| so | pron | masc.nom.sg | he |\n"
+    )
+    assert doc.rows[0].source_label == "MN 27 / 38"
+
+
+def test_source_label_ignores_relative_links() -> None:
+    doc = parse(
+        "[← previous chant](per-01.md)\n"
+        "[SN 22.12 Aniccasutta](sn-22/22-12.md)\n"
+        "so gacchati\n\n"
+        "| Pāli | POS | Grammar | English |\n| --- | --- | --- | --- |\n"
+        "| so | pron | masc.nom.sg | he |\n"
+    )
+    assert doc.rows[0].source_label == ""
+    assert doc.rows[0].sentence.splitlines()[0] == "[← previous chant](per-01.md)"
+
+
+def test_block_above_stops_at_citation() -> None:
+    doc = parse(
+        "Buddha-paṭhama-bhāsita\n"
+        "[Dhp 153](https://x.org/dhp153)\n"
+        "aneka-jāti saṃsāraṃ\n\n"
+        "| Pāli | POS | Grammar | English |\n| --- | --- | --- | --- |\n"
+        "| aneka | adj | x | many |\n"
+    )
+    assert doc.rows[0].sentence == "aneka-jāti saṃsāraṃ"
+    assert doc.rows[0].source_label == "Dhp 153"
+
+
 def test_page_rows_data_row_as_header() -> None:
     """A data row followed by a separator is data, not a header."""
     doc = parse(
