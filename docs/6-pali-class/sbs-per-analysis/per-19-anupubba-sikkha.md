@@ -75,7 +75,7 @@ yan'nūn'āhaṃ kesamassuṃ ohāretvā kāsāyāni vatthāni acchādetvā agā
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
-| yannūnāhaṃ | | | what if I, maybe I should, let me |
+| yannūnāhaṃ | sandhi | | what if I, maybe I should, let me |
 | kesamassuṃ | noun | nt.acc.sg | hair and beard |
 | ohāretvā | verb | abs | having shaved, lit. having caused to take down |
 | kāsāyāni | adj | nt.acc.pl | brownish, colour of Buddhist monks' robes |

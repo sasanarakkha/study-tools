@@ -635,6 +635,22 @@ def write_report(findings: list[DpdFinding[Row]], path: Path) -> None:
     write_tsv(path, REPORT_COLUMNS, rows)
 
 
+TSV_MEANING_INDEX = 6  # `meaning` column of data/patimokkha_word_by_word.tsv
+# Gloss column after the word: pat pages `pāḷi | pos | grammar | case | meaning`, per/sutta `Pāli | POS | Grammar | English`.
+GLOSS_OFFSET = {"pat": 4}
+
+
+def is_stub(row: Row) -> bool:
+    """True for a row whose POS, Grammar and English gloss are all empty: analysis still to do."""
+    index = (
+        TSV_MEANING_INDEX
+        if row.source == "tsv"
+        else row.word_index + GLOSS_OFFSET.get(row.source, 3)
+    )
+    gloss = row.cells[index] if 0 <= index < len(row.cells) else ""
+    return not (row.pos.strip() or row.grammar.strip() or gloss.strip())
+
+
 def run_dpd(docs: list[Doc], db_path: Path, report_path: Path) -> int:
     pr.green_tmr("open DPD database")
     if not db_path.exists():
@@ -645,9 +661,10 @@ def run_dpd(docs: list[Doc], db_path: Path, report_path: Path) -> int:
     all_findings: list[DpdFinding[Row]] = []
     for doc in docs:
         pr.green_tmr(f"{doc.source} DPD check")
-        findings, counts = classify_rows(doc.rows, db, _dialect(doc.source))
+        rows = [row for row in doc.rows if not is_stub(row)]
+        findings, counts = classify_rows(rows, db, _dialect(doc.source))
         all_findings += findings
-        pr.yes(f"{len(doc.rows)} rows")
+        pr.yes(f"{len(rows)} rows, {len(doc.rows) - len(rows)} stub rows skipped")
         for bucket in BUCKETS:
             pr.summary(f"  {bucket}", counts[bucket])
     pr.green_tmr("write report")

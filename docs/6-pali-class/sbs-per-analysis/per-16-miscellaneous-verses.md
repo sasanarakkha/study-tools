@@ -121,7 +121,7 @@ mā vo pamatte viññāya, maccurājā amohayittha vas'ānuge.
 | pamatte | pp as adj | masc.acc.pl | careless, heedless, negligent, inattentive |
 | viññāya | verb | ger | knowing, understanding, being conscious (of) |
 | maccurājā | noun | masc.nom.sg | King of Death |
-| amohayittha | verb | aor.2.pl | confused, misled, misguided, deceived |
+| amohayittha | verb | reflex.aor.3.sg | confused, misled, misguided, deceived |
 | vasānuge | adj | masc.acc.pl | obedient to, subservient to, under the control of, subject to |
 
 **Get up! Sit up! Practice firmly for the sake of peace! Don't let the King of Death, knowing you heedless, deceive you under his control.**

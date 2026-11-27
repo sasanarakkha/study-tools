@@ -42,7 +42,7 @@ Source audit: written 2026-11-10 against the old `docs/` md files, then re-keyed
 ### NP 10 · rāja (TSV from line 2182)
 
 - TSV 2208 `[translation]` `cetāpetvā`: "Having bought" (NP 8, NP 10) against "exchanged" (NP 9 and the row glosses) — **re-check: adjust: TSV 2208 "Having bought a robe with this robe-fund, clothe" → "Having exchanged this robe-fund for a robe, clothe". This is for consistency only: DPD allows both (6)**
-- TSV 2407 `[doubtful]` `yatassa`: `assa` given as both pronoun and optative; the translation fits only the optative — **re-check: adjust: follow DPD yatassa (adv + pron). TSV 2407 grammar → `sandhi, adv + pron`, meaning → "from where for him; from where his"; delete opt row 2411 `- assa 2`; 2421 "may have been brought" → "was brought" (6)**
+- TSV 2407 `[doubtful]` `yatassa`: `assa` given as both pronoun and optative; the translation fits only the optative — **re-check: adjust: follow DPD yatassa (adv + pron). TSV 2407 grammar → `sandhi, adv + pron`, meaning → "from where for him; from where his"; delete opt row 2411 `- assa 2`; 2421 "may have been brought" → "was brought" (6)** (DPD example settles yatassa: 53527)
 
 ### NP 13 · dvebhāga (TSV from line 2494)
 
@@ -77,10 +77,6 @@ Source audit: written 2026-11-10 against the old `docs/` md files, then re-keyed
 
 - TSV 3710 `[grammar]` `genitive tappurisa | gihī + samārambha` — type and construction disagree; row spells `gihī-` against the heading `gihi-` — **re-check: adjust: still present. 3710 form "gihīsamārambhā" → "gihisamārambhā" (heading form), variant → "gihīsamārambhā", grammar "of gihīsamārambha" → "of gihisamārambha"; compound construction gih<b>inā</b> → gih<b>ino</b> (to fit genitive tappurisa and the gloss "of the householder") (6)**
 
-### PC 32 · gaṇabhojana (TSV from line 3755)
-
-- TSV 3794 `[gloss]` `samaṇabhattasamayo` "time of food being offered by an ascetic" — the meal is given to ascetics — **re-check: adjust: 3794 meaning → "time of a meal for ascetics"; 3795 "food offered by an ascetic" → "food offered to ascetics" (DPD has no samaṇabhatta headword; the fix rests on the rule's context) (7)** — DPD/CST check 2026-11-26: No DPD headword samaṇabhatta; Vibhaṅga defines it as a meal made by a paribbājaka ('yo koci paribbājakasamāpanno bhattaṃ karoti'), supporting the current 'by an ascetic'.
-
 ### PC 33 · paramparabhojana (TSV from line 3805)
 
 - TSV 3805, 3806 `[grammar]` construction `paramparā + bhojana` against the member row `parampara` — **re-check: adjust: 3805 construction and compound construction "paramparā + bhojana" → "parampara + bhojana"; 3806 grammar "nt, comp" → "adj, comp", construction "paraṃ + parā" → "para + [m] + para" (DPD parampara) (7)** — DPD/CST check 2026-11-26: DPD paramparabhojana: construction `paramparā + bhojana`, type `kammadhāraya paramparā + bhojana` (the current 3805 cells); DPD parampara: adj, `para + [m] + para`, `dvanda paraṃ ca para ca`.
@@ -88,10 +84,6 @@ Source audit: written 2026-11-10 against the old `docs/` md files, then re-keyed
 ### PC 38 · sannidhikāraka (TSV from line 3931)
 
 - TSV 3934, 3935 `[format]` one heading word, two rows (`sannidhikārakaṃ` adverb and `sannidhikārakaṃ 2` adjective) (?) — **re-check: adjust: one word, two analyses. Keep 3934 (ind, adv, as in DPD sannidhikārakaṃ) and delete 3935 (adj/accusative tappurisa); the owner should confirm before deleting (5)**
-
-### PC 40 · dantapona (TSV from line 3984)
-
-- TSV 3987 `[grammar]` `adinnaṃ`: `noun | nt acc sg` → adj, masc acc sg (with `āhāraṃ`) — **re-check: adjust: 3987 pos "noun" → "pp", grammar → "masc acc sg of adinna, pp of na + dadāti, neg" (agrees with āhāraṃ), meaning "something not given" → "not given" (6)**
 
 ### PC 58 · dubbaṇṇakaraṇa (TSV from line 4376)
 
@@ -110,11 +102,7 @@ Source audit: written 2026-11-10 against the old `docs/` md files, then re-keyed
 ### PC 73 · mohana (TSV from line 4952)
 
 - TSV 4966 `[pali-text]` the row is `ājānāmi`; the heading has `jānāmi` (check edition) — **re-check: undecided: check the CST/edition to see whether PC 73 reads "ahaṃ jānāmi" or "ahaṃ ājānāmi"; then align row 4966 (form, lemma, gloss) or heading 4963**
-- TSV 4989 `[grammar]` `nisinnapubbaṃ`: `noun | nt nom sg` → adj, masc acc sg (with `bhikkhuṃ`) — **re-check: adjust: 4989 pos "noun" → "adj", grammar → "masc acc sg of nisinnapubba, comp", meaning "a sitting before" → "who has sat before"; 4991 "nt acc sg" → "masc acc sg" (8)**
-
-### PC 85 · vikālagāmappavesana (TSV from line 5313)
-
-- TSV 5323 `[gloss]` `tathārūpā` "suitable, appropriate" → "of such a kind" (as `tatiyapāṭidesanīya`) — **re-check: adjust: TSV 5323 meaning "suitable, appropriate" → "such, of such a kind"; compound type kammadhāraya → kammadhāraya > bahubbīhi (DPD tathārūpa 1) (6)**
+- TSV 4989 `[grammar]` `nisinnapubbaṃ`: `noun | nt nom sg` → adj, masc acc sg (with `bhikkhuṃ`) — **re-check: adjust: 4989 pos "noun" → "adj", grammar → "masc acc sg of nisinnapubba, comp", meaning "a sitting before" → "who has sat before"; 4991 "nt acc sg" → "masc acc sg" (8)** — DPD example checked (38198): does not decide this
 
 ### PC 91 · vassikasāṭikā (TSV from line 5450)
 

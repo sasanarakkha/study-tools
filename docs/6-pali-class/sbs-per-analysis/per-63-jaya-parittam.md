@@ -101,7 +101,7 @@ padakkhiṇaṃ kāya-kammaṃ, vācā-kammaṃ padakkhiṇaṃ, padakkhiṇaṃ
 | padakkhiṇaṃ | adj | nt.nom.sg | lucky, auspicious, turning out well or favourable |
 | padakkhiṇaṃ | adj | nt.nom.sg | lucky, auspicious, turning out well or favourable |
 | mano-kammaṃ | noun | nt.nom.sg | mental action |
-| paṇīdhi | noun | fem | aspiration, intention, prayer, determination |
+| paṇīdhi | noun | masc.nom.sg | aspiration, intention, prayer, determination |
 | te | pron | 2.gen.sg | your |
 | padakkhiṇe | adj | | lucky, auspicious, turning out well or favorable |
 | padakkhiṇāni | adj | nt.acc.pl | what is lucky, auspicious, turning out well or favorable |

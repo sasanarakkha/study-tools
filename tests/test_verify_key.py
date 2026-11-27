@@ -30,6 +30,7 @@ from scripts.verify_key import (
     compound_problems,
     dpd_grammar_problems,
     grammar_problems,
+    is_stub,
     page_rows,
     pos_problems,
     read_doc,
@@ -685,3 +686,26 @@ def test_id_and_pali_header_is_still_not_a_header() -> None:
     assert doc.problems == []
     assert [r.word for r in doc.rows] == ["ID", "1"]
     assert all(r.headword_ids == () for r in doc.rows)
+
+
+def test_is_stub_page_row() -> None:
+    """A page row with POS, Grammar and English all empty is a stub; any filled cell makes it analysed."""
+    doc = parse(
+        "| ID | Pāli | POS | Grammar | English |\n| --- | --- | --- | --- | --- |\n| 1 | so | | | |\n| 2 | kho | ind | | |\n| 3 | na | | | not |\n"
+    )
+    stub, pos_only, english_only = doc.rows
+    assert is_stub(stub)
+    assert not is_stub(pos_only)
+    assert not is_stub(english_only)
+
+
+def test_is_stub_pat_page_reads_meaning_not_case() -> None:
+    """On pat pages the gloss is `meaning` (after `case`); a row with only `meaning` filled is analysed."""
+    doc = Doc("pat", "docs/pat/1.md")
+    page_rows(
+        doc,
+        "| pāḷi | pos | grammar | case | meaning |\n| --- | --- | --- | --- | --- |\n| so | | | | he |\n| ca | | | | |\n",
+    )
+    meaning_only, stub = doc.rows
+    assert not is_stub(meaning_only)
+    assert is_stub(stub)

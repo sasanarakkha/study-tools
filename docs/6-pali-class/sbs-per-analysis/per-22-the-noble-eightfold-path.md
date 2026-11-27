@@ -303,7 +303,7 @@ vitakkavicārānaṃ vūpasamā ajjhattaṃ sampasādanaṃ cetaso ekodibhāva�
 | ajjhattaṃ | adj | nt.nom.sg | inner; subjective; within oneself; what is internal; oneself |
 | sampasādanaṃ | adj | nt.nom.sg | with calmness, tranquillity, serenity |
 | cetaso | noun | masc.gen.sg | of mind |
-| ekodibhāvaṃ | adj | masc.acc.sg | with singleness; integration; unification, lit. unified state |
+| ekodibhāvaṃ | noun | masc.acc.sg | with singleness; integration; unification, lit. unified state |
 | avitakkaṃ | adj | nt.acc.sg | free from thinking |
 | avicāraṃ | adj | nt.acc.sg | free from investigation |
 | samādhijaṃ | adj | nt.acc.sg | produced by stability of mind |

@@ -86,7 +86,7 @@ Note: P-tagged rows of the **BP** policies are written in the tables with source
 | 02-01 | 9 | `handa` | Grammar ∅ → `excl` | B-P4 | keep (9) |
 | 02-05 | 19 | `karomase` | Grammar `ref.imp.1.pl` → `imp.refl.1.pl` | A5.3 | undecided — owner decision: A5.3 (`imp.refl.1.pl`) or B11.2 (`imp.1.pl`). DPD gives `karomase` as "imp, reflx 1st pl", which supports keeping refl. — interim 2026-11-25 verify_key pass: cell set to `imp.refl.1.pl` (A5.3 form, DPD reflx); A5.3/B11.2 still open |
 | 02-06 | 19 | `karomase` | Grammar `ref.imp.1.pl` → `imp.1.pl` (reviewer drops `refl`; audit 5.3 keeps it: `imp.refl.1.pl`) — policy 11.2 | B-11.2 | undecided — same A5.3/B11.2 pair as 02-05. DPD marks `karomase` as reflx. — interim 2026-11-25 verify_key pass: see 02-05 |
-| 02-07 | 27 | `namo` | Grammar ∅ → `excl` | B-P4 | keep (9) |
+| 02-07 | 27 | `namo` | Grammar ∅ → `excl` | B-P4 | keep (9) — DPD example checked (35781): does not decide this |
 
 ## 03 — Homage to the Buddha
 
@@ -194,9 +194,9 @@ Note: P-tagged rows of the **BP** policies are written in the tables with source
 | 09-01 | 14 | `ve` | Grammar ∅ → `emph` | B-P3 | keep (9) — DPD ve: ind, emph |
 | 09-02 | 19 | `ca` | Grammar ∅ → `conj` | B-P2 | keep (9) — DPD ca 2.1: ind, conj |
 | 09-03 | 35 | `kho` | Grammar ∅ → `emph` | B-P3 | keep (9) |
-| 09-04 | 43 | `āgamma` | POS `verb` → `ger`, Grammar `ger` → ∅ (reviewer; audit/corpus keep `verb` + `ger`) — policy 11.4 | B-11.4 | undecided — owner decision B11.4. DPD: āgamma 1 is ger. |
+| 09-04 | 43 | `āgamma` | POS `verb` → `ger`, Grammar `ger` → ∅ (reviewer; audit/corpus keep `verb` + `ger`) — policy 11.4 | B-11.4 | undecided — owner decision B11.4. DPD: āgamma 1 is ger. — DPD example checked (11224): does not decide this |
 | 09-06 | 56 | `ca` | Grammar ∅ → `conj` | B-P2 | keep (9) — DPD ca 2.2: ind, conj ("but") |
-| 09-07 | 62 | `cattāri` | POS `adj` → `card` | B-P8 | keep (9) |
+| 09-07 | 62 | `cattāri` | POS `adj` → `card` | B-P8 | keep (9) — DPD example checked (26118): does not decide this |
 | 09-08 | 78 | `ca` | Grammar ∅ → `conj` | B-P2 | keep (9) — DPD ca 2.1: ind, conj |
 | 09-10 | 81 | `ca-` | Grammar ∅ → `conj` | B-P2 | keep (9) — DPD ca 2.1: ind, conj |
 | 09-11 | 96 | `kho` | Grammar ∅ → `emph` | B-P3 | keep (9) |
@@ -229,9 +229,9 @@ Note: P-tagged rows of the **BP** policies are written in the tables with source
 | 11-09 | 90 | `ca` | Grammar ∅ → `conj` | B-P2 | keep (9) — DPD ca 2.1: ind, conj |
 | 11-10 | 91 | `kho` | Grammar ∅ → `emph` | B-P3 | keep (9) |
 | 11-12 | 97 | `pāram-` | Grammar ∅ → `prep` | B-P5 | keep (9) — DPD pāraṃ: ind, prep |
-| 11-13 | 112 | `vippahāya` | POS `verb` → `ger`, Grammar `ger` → ∅ (reviewer; audit/corpus keep `verb` + `ger`) — policy 11.4 | B-11.4 | undecided — owner decision B11.4. DPD: vippahāya is ger. |
+| 11-13 | 112 | `vippahāya` | POS `verb` → `ger`, Grammar `ger` → ∅ (reviewer; audit/corpus keep `verb` + `ger`) — policy 11.4 | B-11.4 | undecided — owner decision B11.4. DPD: vippahāya is ger. — DPD example checked (68513): does not decide this |
 | 11-14 | 118 | `āgamma` | POS `verb` → `ger`, Grammar `ger` → ∅ (reviewer; audit/corpus keep `verb` + `ger`) — policy 11.4 | B-11.4 | undecided — owner decision B11.4. DPD: āgamma 1 is ger. |
-| 11-15 | 120 | `yattha` | Grammar ∅ → `adv` | B-P1 | keep (9) |
+| 11-15 | 120 | `yattha` | Grammar ∅ → `adv` | B-P1 | keep (9) — DPD example checked (53542): does not decide this |
 | 11-16 | 130 | `tatra-` | Grammar ∅ → `adv` | B-P1 | keep (9) |
 | 11-17 | 133 | `hitvā` | POS `verb` → `abs`, Grammar `abs` → ∅ (reviewer; audit/corpus keep `verb` + `abs`) — policy 11.4 | B-11.4 | undecided — owner decision B11.4. DPD: hitvā is abs. |
 
@@ -243,9 +243,9 @@ Note: P-tagged rows of the **BP** policies are written in the tables with source
 |---|---|---|---|---| --- |
 | 12-01 | 14 | `have` | Grammar ∅ → `emph` | B-P3 | keep (9) |
 | 12-02 | 17 | `ca` | Grammar ∅ → `conj` | B-P2 | keep (9) — DPD ca 2.1: ind, conj |
-| 12-03 | 33 | `nikkhipitvā` | POS `verb` → `abs`, Grammar `abs` → ∅ (reviewer; audit/corpus keep `verb` + `abs`) — policy 11.4 | B-11.4 | undecided — owner decision B11.4. DPD: nikkhipitvā is abs. |
-| 12-04 | 38 | `anādiya` | POS `verb` → `ger`, Grammar `ger` → ∅ (reviewer; audit/corpus keep `verb` + `ger`) — policy 11.4 | B-11.4 | undecided — owner decision B11.4. DPD: anādiya is ger. |
-| 12-05 | 41 | `abbuyha` | POS `verb` → `ger`, Grammar `ger` → ∅ (reviewer; audit/corpus keep `verb` + `ger`) — policy 11.4 | B-11.4 | undecided — owner decision B11.4. DPD: abbuyha is ger. |
+| 12-03 | 33 | `nikkhipitvā` | POS `verb` → `abs`, Grammar `abs` → ∅ (reviewer; audit/corpus keep `verb` + `abs`) — policy 11.4 | B-11.4 | undecided — owner decision B11.4. DPD: nikkhipitvā is abs. — DPD example checked (36815): does not decide this |
+| 12-04 | 38 | `anādiya` | POS `verb` → `ger`, Grammar `ger` → ∅ (reviewer; audit/corpus keep `verb` + `ger`) — policy 11.4 | B-11.4 | undecided — owner decision B11.4. DPD: anādiya is ger. — DPD example checked (3963): does not decide this |
+| 12-05 | 41 | `abbuyha` | POS `verb` → `ger`, Grammar `ger` → ∅ (reviewer; audit/corpus keep `verb` + `ger`) — policy 11.4 | B-11.4 | undecided — owner decision B11.4. DPD: abbuyha is ger. — DPD example checked (7224): does not decide this |
 
 ## 13 — From the Elder Raṭṭhapāla
 
@@ -254,7 +254,7 @@ Note: P-tagged rows of the **BP** policies are written in the tables with source
 | ID | Line | Word | Suggestion | Source | Re-check |
 |---|---|---|---|---| --- |
 | 13-02 | 14 |  | **D3** `<br>` inside table cells (lines 14). Policy: keep (note the exception) or convert `A<br>(or)<br>B` → `A (or) B`. | A8-D3 | undecided — owner decision D3 on `<br>`. The `<br>` is still at per-13:14 (mech `gone` is a false negative). |
-| 13-04 | 22 | `dhuvaṃ` | Grammar ∅ → `adv` | B-P1 | keep (9) |
+| 13-04 | 22 | `dhuvaṃ` | Grammar ∅ → `adv` | B-P1 | keep (9) — DPD example checked (35247): does not decide this |
 | 13-08 | 37 | `ca` | Grammar ∅ → `conj` | B-P2 | keep (9) — DPD ca 2.1: ind, conj |
 | 13-09 | 38 | `aṭṭhiṃ` | Gr `nt.nom.sg` → `nt.acc.sg` — *acc., not nom.* | B-N37 | undecided — DPD aṭṭhi 1.1 is nt ("bone") but DPD silent on the form `aṭṭhiṃ`; the syntax choice is still open: the bold translation reads `aṭṭhiṃ` as the subject of `sobhati` (nom); B reads it as the object of `passa` (acc). |
 | 13-10 | 40 | `onaddhaṃ` | Gr `nt.nom.sg` → `nt.acc.sg` — *acc., not nom.* | B-N38 | undecided — depends on 329 (`onaddhaṃ` agrees with `aṭṭhiṃ`). DPD onaddha is pp, so the POS is right. |
@@ -266,7 +266,7 @@ Note: P-tagged rows of the **BP** policies are written in the tables with source
 | 13-19 | 106 | `laddhāna` | POS `verb` → `abs`, Grammar `abs` → ∅ (reviewer; audit/corpus keep `verb` + `abs`) — policy 11.4 | B-11.4 | undecided — owner decision B11.4. DPD: laddhāna is abs. |
 | 13-22 | 128 | `ca` | Grammar ∅ → `conj` | B-P2 | keep (9) — DPD ca 2.1: ind, conj |
 | 13-23 | 130 | `ca` | Grammar ∅ → `conj` | B-P2 | keep (9) — DPD ca 2.1: ind, conj |
-| 13-25 | 137 | `hutvāna` | POS `verb` → `abs`, Grammar `abs` → ∅ (reviewer; audit/corpus keep `verb` + `abs`) — policy 11.4 | B-11.4 | undecided — owner decision B11.4. DPD: hutvāna is abs. |
+| 13-25 | 137 | `hutvāna` | POS `verb` → `abs`, Grammar `abs` → ∅ (reviewer; audit/corpus keep `verb` + `abs`) — policy 11.4 | B-11.4 | undecided — owner decision B11.4. DPD: hutvāna is abs. — DPD example checked (71386): does not decide this |
 | 13-26 | 158 | `labhate` | Grammar `pr.refl.3.sg` → `pr.3.sg` (reviewer drops `refl`; audit 5.3 keeps it: `imp.refl.1.pl`) — policy 11.2 | B-11.2 | undecided — owner decision A5.3/B11.2. DPD gives labhate as "pr, reflx 3rd sg", which supports keeping refl. |
 | 13-27 | 161 | `cāpi` | POS `ind` → `sandhi` (leave Grammar empty) | B-P7 | keep (10) |
 | 13-29 | 183 | `hi` | Grammar ∅ → `emph` | B-P3 | keep (9) — DPD hi 1: ind, emph |
@@ -301,7 +301,7 @@ Note: P-tagged rows of the **BP** policies are written in the tables with source
 | 14-21 | 196 | `yathā` | Grammar ∅ → `adv` | B-P1 | keep (9) |
 | 14-22 | 207 | `upaṭṭhapetvāna,` | POS `verb` → `abs`, Grammar `abs` → ∅ (reviewer; audit/corpus keep `verb` + `abs`) — policy 11.4 | B-11.4 | undecided — owner decision B11.4; DPD upaṭṭhapetvāna pos abs |
 | 14-23 | 208 | `evaṃ` | Grammar ∅ → `adv` | B-P1 | keep (9) |
-| 14-24 | 220 | `saritvā` | POS `verb` → `abs`, Grammar `abs` → ∅ (reviewer; audit/corpus keep `verb` + `abs`) — policy 11.4 | B-11.4 | undecided — owner decision B11.4; DPD saritvā pos abs |
+| 14-24 | 220 | `saritvā` | POS `verb` → `abs`, Grammar `abs` → ∅ (reviewer; audit/corpus keep `verb` + `abs`) — policy 11.4 | B-11.4 | undecided — owner decision B11.4; DPD saritvā pos abs — DPD example checked (61084): does not decide this |
 | 14-26 | 231 | `kiñcāpi` | POS `ind` → `sandhi` (leave Grammar empty) | B-P7 | keep (9) |
 
 ## 15 — On Protection
@@ -313,7 +313,7 @@ Note: P-tagged rows of the **BP** policies are written in the tables with source
 | 15-01 | 11 | `handa` | ⚔ **C2 — keep ONE:** **Option A (audit)** Part 5.4: Grammar `emp` → `emph`  ·  **Option B (reviewer)** Grammar `emp` → `excl`  ·  *DPD: `handa` = ind, excl. Choosing B is consistent with P4 (all `handa` rows → `excl`).* | B-C2 | undecided — interim 2026-11-25 verify_key pass: Option B applied (`excl`, DPD handa = ind, excl); C2 still open |
 | 15-05 | 15 | `bhaṇāmase` | Grammar `imp.reflx.3.pl` → `imp.1.pl` (reviewer drops `refl`; audit 5.3 keeps it: `imp.refl.1.pl`) — policy 11.2 | B-11.2 | undecided — owner decision A5.3/B11.2; DPD keeps reflx (imp, reflx 1st pl) |
 | 15-06 | 27 | `parakkamma` | POS `verb` → `ger`, Grammar `ger` → ∅ (reviewer; audit/corpus keep `verb` + `ger`) — policy 11.4 | B-11.4 | undecided — owner decision B11.4; DPD parakkamma pos ger |
-| 15-07 | 31 | `nappahāya` | POS `verb` → `ger`, Grammar `ger` → ∅ (reviewer; audit/corpus keep `verb` + `ger`) — policy 11.4 | B-11.4 | undecided — owner decision B11.4; DPD nappahāya pos ger |
+| 15-07 | 31 | `nappahāya` | POS `verb` → `ger`, Grammar `ger` → ∅ (reviewer; audit/corpus keep `verb` + `ger`) — policy 11.4 | B-11.4 | undecided — owner decision B11.4; DPD nappahāya pos ger — DPD example checked (35756): does not decide this |
 | 15-09 | 53 | `hi` | Grammar ∅ → `emph` | B-P3 | keep (9) — DPD hi 1: ind, emph |
 | 15-10 | 55 | `bhiyyo` | Grammar ∅ → `adv` | B-P1 | keep (9) |
 | 15-13 | 76 | `katvā` | POS `verb` → `abs`, Grammar `abs` → ∅ (reviewer; audit/corpus keep `verb` + `abs`) — policy 11.4 | B-11.4 | undecided — owner decision B11.4; DPD katvā pos abs |
@@ -333,13 +333,13 @@ Note: P-tagged rows of the **BP** policies are written in the tables with source
 | 16-07 | 79 | `majjhe` | ⚔ **C8 — keep ONE:** **Option A (audit)** Part 5.11: Grammar `from loc. sg.` → `adv`  ·  **Option B (reviewer)** POS `ind` → `noun`, Grammar `from loc. sg.` → `nt.loc.sg` (gloss unchanged: `in the present, lit. in the middle`)  ·  *DPD `majjhe` is a locative of `majjha`; ‘adv’ vs real locative.* | B-C8 | undecided — interim 2026-11-25 verify_key pass: Option A applied (`adv`, DPD majjhe = ind, adv); C8 still open |
 | 16-09 | 121 | `pamatte` | POS `pp as adj` — unify to one form (see policy D4) | A8-D4 | undecided — owner decision D4 (POS `pp as adj`) |
 | 16-10 | 121 | `pamatte` | POS `pp as adj` → `pp` — *D4: `pp as adj` → `pp`* | B-N105 | undecided — owner decision D4 (B proposes `pp`); same cell as 16-09 |
-| 16-11 | 122 | `viññāya` | POS `verb` → `ger`, Grammar `ger` → ∅ (reviewer; audit/corpus keep `verb` + `ger`) — policy 11.4 | B-11.4 | undecided — owner decision B11.4; DPD viññāya pos ger |
+| 16-11 | 122 | `viññāya` | POS `verb` → `ger`, Grammar `ger` → ∅ (reviewer; audit/corpus keep `verb` + `ger`) — policy 11.4 | B-11.4 | undecided — owner decision B11.4; DPD viññāya pos ger — DPD example checked (67791): does not decide this |
 | 16-12 | 139 | `ca` | Grammar ∅ → `conj` | B-P2 | keep (9) — DPD ca 2.1: ind, conj |
 | 16-15 | 151 | `hi` | Grammar ∅ → `emph` | B-P3 | keep (9) — DPD hi 1: ind, emph |
 | 16-20 | 239 | `upādāya` | ⚔ **C9 — keep ONE:** **Option A (audit)** Part 5.11: Grammar `from ger` → `ger`  ·  **Option B (reviewer)** Grammar `from ger` → `adv`  ·  *Reviewer: DPD upādāya 2/3 = ind, adv, used as postposition.* | B-C9 | undecided — interim 2026-11-25 verify_key pass: Option B applied (`adv`, DPD upādāya 2–5 = ind, adv); C9 still open |
 | 16-23 | 256 | `mā pamād'attha` | POS `ind+m+imp` — unify to one form (see policy D4) | A8-D4 | undecided — owner decision D4 (POS `ind+m+imp`) — interim 2026-11-25 verify_key pass: POS set to `ind+verb` (abbreviations only); D4 still open |
 | 16-24 | 256 |  | multi-word POS tag (`v + pn` / `ind+pn` / `ind+m+imp` / `adv+ind`): use `idiom` or `sandhi` per corpus convention (policy D4) | A8-D4 | undecided — owner decision D4; duplicate of 16-23 (same cell) — interim 2026-11-25 verify_key pass: see 16-23 |
-| 16-25 | 258 | `pacchā` | Grammar ∅ → `adv` | B-P1 | keep (9) |
+| 16-25 | 258 | `pacchā` | Grammar ∅ → `adv` | B-P1 | keep (9) — DPD example checked (39600): does not decide this |
 | 16-27 | 266 |  | `There are these foots of a tree` → `There are these roots of trees` (check the table rows above for the same wording) | A6 | adjust: per-16:266 `There are these foots of a tree` → `There are these roots of trees` (7) — DPD 2026-11-26: rukkhamūla = "foot of a tree; base of a tree", not "roots"; "feet of trees" would fit DPD |
 | 16-28 | 266 |  | **D6** if a table row above glosses `rukkha-mūlāni` as "foots of a tree", align with the corrected translation ("roots of trees"). | A8-D6 | adjust: per-16:252 `foots of trees, bases of trees` → `roots of trees, bases of trees` (7) — DPD 2026-11-26: rukkhamūla = "foot of a tree; base of a tree", not "roots"; "feet of trees" would fit DPD |
 
@@ -358,7 +358,7 @@ Note: P-tagged rows of the **BP** policies are written in the tables with source
 | 17-08 | 45 | `asaṅkuppaṃ` | POS `adj (or as noun)` — unify to one form (see policy D4) | A8-D4 | undecided — owner decision D4 (POS `adj (or as noun)`); DPD asaṅkuppa: ptp |
 | 17-09 | 45 | `asaṅkuppaṃ` | POS `adj (or as noun)` → `adj` — *same* | B-N108 | undecided — owner decision D4 (B proposes `adj`); same cell as 17-08; DPD gives asaṅkuppa as ptp, not adj |
 | 17-11 | 57 | `ajja-` | Grammar ∅ → `adv` | B-P1 | keep (9) |
-| 17-12 | 64 | `suve` | Grammar ∅ → `adv` | B-P1 | keep (9) |
+| 17-12 | 64 | `suve` | Grammar ∅ → `adv` | B-P1 | keep (9) — DPD example checked (64642): does not decide this |
 | 17-14 | 80 | `evaṃ` | Grammar ∅ → `adv` | B-P1 | keep (8) — DPD evaṃ 1: ind, adv |
 | 17-15 | 81 | `vihārim-` | POS `adj (as noun)` — unify to one form (see policy D4) | A8-D4 | undecided — owner decision D4 (`adj (as noun)` form); same decision as 17-16; DPD silent: vihārin |
 | 17-16 | 81 | `vihārim-` | POS `adj (as noun)` → `adj` — *same* | B-N109 | undecided — owner decision D4 (B-N109 is one option of the D4 pair with 17-15); DPD silent: vihārin |
@@ -433,7 +433,7 @@ Note: P-tagged rows of the **BP** policies are written in the tables with source
 
 | ID | Line | Word | Suggestion | Source | Re-check |
 |---|---|---|---|---| --- |
-| 22-02 | 17 | `seyyathīdaṃ` | POS `ind` → `sandhi` (leave Grammar empty; reviewer also wrote `sandhi` in Grammar — not recommended) | B-P7 | keep (9) |
+| 22-02 | 17 | `seyyathīdaṃ` | POS `ind` → `sandhi` (leave Grammar empty; reviewer also wrote `sandhi` in Grammar — not recommended) | B-P7 | keep (9) — DPD example checked (64955): does not decide this |
 | 22-13 | 190 | `bhāvanāya` | Grammar `fem.instr.sg` → `fem.ins.sg` | A5.2 | keep (7) — DPD silent: case of bhāvanāya (DPD bhāvanā 1 confirms fem only; in `bhāvanāya pāripūriyā` it may be gen, not ins) |
 | 22-16 | 218 | `abhijjhā-` | Grammar `fem` → ∅ (reviewer blanks bare gender on compound member; audit 5.7 keeps it) — policy 11.3 | B-11.3 | undecided — owner decision A5.7/B11.3; DPD abhijjhā is fem, so the current tag is factually right |
 
@@ -459,7 +459,7 @@ Note: P-tagged rows of the **BP** policies are written in the tables with source
 | ID | Line | Word | Suggestion | Source | Re-check |
 |---|---|---|---|---| --- |
 | 24-01 | 13 | `\>avijjā-` | Grammar `fem` → ∅ (reviewer blanks bare gender on compound member; audit 5.7 keeps it) — policy 11.3 | B-11.3 | undecided — owner decision A5.7/B11.3; DPD avijjā is fem |
-| 24-02 | 14 | `\>paccayā` | Grammar `masc` → ∅ (reviewer blanks bare gender on compound member; audit 5.7 keeps it) — policy 11.3 | B-11.3 | undecided — owner decision A5.7/B11.3 (DPD paccayā is ind adv, abl sg of paccaya; paccaya itself is not in the dump) |
+| 24-02 | 14 | `\>paccayā` | Grammar `masc` → ∅ (reviewer blanks bare gender on compound member; audit 5.7 keeps it) — policy 11.3 | B-11.3 | undecided — owner decision A5.7/B11.3 (DPD paccayā is ind adv, abl sg of paccaya; paccaya itself is not in the dump) — DPD example checked (39376): does not decide this |
 | 24-07 | 383 |  | Rebuild row: `\| duvidhena \| ind \| adv \| in two ways; as of two kinds; in a twofold way \|` (also drop the stray `–` after the Pāḷi word) | A3 | keep (8) — partly done 2026-11-25 verify_key pass: Grammar `adv` and the gloss merge applied; the stray `–` and the final `.` are left — owner |
 | 24-09 | 579 |  | Rebuild row: `\| diṭṭhi- \| noun \| \| view, belief, opinion, concept, theory, attitude \|` (drop the duplicated "opinion") | A3 | keep (9) — partly done 2026-11-25 verify_key pass: gloss merged; the duplicated `opinion` is kept, not dropped — owner |
 
@@ -702,7 +702,7 @@ Note: P-tagged rows of the **BP** policies are written in the tables with source
 | ID | Line | Word | Suggestion | Source | Re-check |
 |---|---|---|---|---| --- |
 | 47-01 | 10 | `kāle` | Grammar ∅ → `adv` | B-P1 | keep (9) |
-| 47-03 | 16 | `dinnaṃ` | Gr `nt.acc.sg` → `nt.nom.sg`; Eng `given, offered` → `a gift given, what is given` — *pp is the subject: nt.nom; gloss changes to match* | B-N63 | keep (7) — DPD silent: case of dinnaṃ (DPD dinna 1 pp; dinna 2 nt "offering; gift" supports the new gloss) |
+| 47-03 | 16 | `dinnaṃ` | Gr `nt.acc.sg` → `nt.nom.sg`; Eng `given, offered` → `a gift given, what is given` — *pp is the subject: nt.nom; gloss changes to match* | B-N63 | keep (7) — DPD silent: case of dinnaṃ (DPD dinna 1 pp; dinna 2 nt "offering; gift" supports the new gloss) — DPD example checked (32583): does not decide this |
 | 47-04 | 33 | `tattha` | Grammar ∅ → `adv` | B-P1 | keep (9) |
 | 47-05 | 52 | `tasmā` | Grammar ∅ → `adv` | B-P1 | keep (9) |
 | 47-07 | 56 | `yattha` | Grammar ∅ → `adv` | B-P1 | keep (9) |
@@ -793,7 +793,7 @@ Note: P-tagged rows of the **BP** policies are written in the tables with source
 | 53-18 | 96 | `paṇḍitānaṃ-` | Gr `masc.dat.pl` → `masc.gen.pl`; Eng `to wise people` → `of wise people` — *dat → gen (gloss `to wise people` → `of wise people`)* | B-N70 | keep (7) — DPD silent on the case: DPD paṇḍita 2 = masc only; dat vs gen of paṇḍitānaṃ is a syntax call |
 | 53-19 | 97 | `ca` | Grammar ∅ → `conj` | B-P2 | keep (8) — DPD ca 2.1 = ind, conj "and" |
 | 53-20 | 100 | `ca` | Grammar ∅ → `conj` | B-P2 | keep (8) — DPD ca 2.1 = ind, conj "and" |
-| 53-21 | 101 | `pūjanīyānaṃ,` | POS `adj, ptp` → `ptp`; Gr `masc.dat.pl` → `masc.gen.pl`; Eng `to entitled to homage; should be venerated` → `of those worthy of veneration; who should be revered` — *same dat → gen fix as `bālānaṃ` / `paṇḍitānaṃ` / `ñātakānaṃ` in 12.2a* | B-N120 | keep (7) — DPD pūjanīya = ptp, which confirms POS `ptp`; DPD silent on dat vs gen of pūjanīyānaṃ |
+| 53-21 | 101 | `pūjanīyānaṃ,` | POS `adj, ptp` → `ptp`; Gr `masc.dat.pl` → `masc.gen.pl`; Eng `to entitled to homage; should be venerated` → `of those worthy of veneration; who should be revered` — *same dat → gen fix as `bālānaṃ` / `paṇḍitānaṃ` / `ñātakānaṃ` in 12.2a* | B-N120 | keep (7) — DPD pūjanīya = ptp, which confirms POS `ptp`; DPD silent on dat vs gen of pūjanīyānaṃ — DPD example checked (47156): does not decide this |
 | 53-23 | 117 | `ca` | Grammar ∅ → `conj` | B-P2 | keep (8) — DPD ca 2.1 = ind, conj "and" |
 | 53-24 | 119 | `ca` | Grammar ∅ → `conj` | B-P2 | keep (8) — DPD ca 2.1 = ind, conj "and" |
 | 53-25 | 122 | `sammā-` | Grammar ∅ → `adv` | B-P1 | keep (9) |
@@ -846,10 +846,10 @@ Note: P-tagged rows of the **BP** policies are written in the tables with source
 | 54-16 | 160 | `na` | reviewer: Grammar `neg` → ∅ — **⚑ user decision, not implemented unless you remove the ⚑** (for the word `na` the corpus has 33 rows with empty Grammar vs 7 `neg`) | **B-X2⚑** | undecided — owner decision B-X2⚑ (`na`: Grammar `neg` or empty); DPD na 1 = plain `ind` |
 | 54-17 | 202 | `nikkāmino` | `masc.ins.sg` → `masc.nom.pl` — nom. pl. agreeing with `ye … nikkāmino`; gloss stays | A4 | keep (6) — DPD silent: nikkāmin |
 | 54-19 | 206 | `patti-` | Grammar `fem` → ∅ (reviewer blanks bare gender on compound member; audit 5.7 keeps it) — policy 11.3 | B-11.3 | undecided — owner decision B11.3 / A5.7 (bare gender on compound members); DPD patti 1.1 is fem, so `fem` is correct if kept |
-| 54-20 | 211 | `mudhā` | Grammar ∅ → `adv` | B-P1 | keep (9) |
+| 54-20 | 211 | `mudhā` | Grammar ∅ → `adv` | B-P1 | keep (9) — DPD example checked (53019): does not decide this |
 | 54-21 | 224 | `yathā-` | Grammar ∅ → `adv` | B-P1 | keep (9) |
 | 54-22 | 232 | `tathā-` | Grammar ∅ → `adv` | B-P1 | keep (9) |
-| 54-23 | 238 | `avecca` | Grammar ∅ → `adv` | B-P1 | keep (9) |
+| 54-23 | 238 | `avecca` | Grammar ∅ → `adv` | B-P1 | keep (9) — DPD example checked (10771): does not decide this |
 | 54-24 | 256 | `kiñcāpi` | POS `ind` → `sandhi` (leave Grammar empty) | B-P7 | keep (9) |
 | 54-25 | 261 | `na` | reviewer: Grammar `neg` → ∅ — **⚑ user decision, not implemented unless you remove the ⚑** (for the word `na` the corpus has 33 rows with empty Grammar vs 7 `neg`) | **B-X2⚑** | undecided — owner decision B-X2⚑ (`na`: Grammar `neg` or empty); DPD na 1 = plain `ind` |
 | 54-26 | 276 | `saha-` | Grammar ∅ → `prep` | B-P5 | keep (8) |
@@ -981,14 +981,13 @@ Note: P-tagged rows of the **BP** policies are written in the tables with source
 
 ## 63 — Jaya-Parittaṃ
 
-`per-63-jaya-parittam.md` — 4 suggestion(s)
+`per-63-jaya-parittam.md` — 3 suggestion(s)
 
 | ID | Line | Word | Suggestion | Source | Re-check |
 |---|---|---|---|---| --- |
 | 63-03 | 49 | `evaṃ` | Grammar ∅ → `adv` | B-P1 | keep (9) |
 | 63-05 | 53 | `jayassu` | POS `verbimp.reflx.2.s` → `verb`; Grammar `` → `imp.refl.2.sg` | A5.8 | adjust: per-63:53 POS `verbimp.reflx.2.s` → `verb`; Grammar ∅ → `imp.refl.2.sg` (A5.3) or `imp.2.sg` (B11.2), pending owner decision A5.3/B11.2. The pattern follows sikkhassu = imp reflx 2nd sg; DPD silent: jayassu (DPD jayati = pr only) (7) — interim 2026-11-25 verify_key pass: Grammar set to `imp.refl.2.sg` (A5.3 form); A5.3/B11.2 still open |
 | 63-06 | 88 | `ca` | Grammar ∅ → `conj` | B-P2 | keep (8) — DPD ca 2.1 = ind, conj "and" |
-| 63-07 | 104 | `paṇīdhi` | Gr `fem` → `masc.nom.sg` — *DPD: paṇīdhi masc.* | B-N75 | keep (6) |
 
 ## 64 — Bhavatu-Sabba-Maṅgalaṃ
 
@@ -1017,7 +1016,7 @@ Note: P-tagged rows of the **BP** policies are written in the tables with source
 |---|---|---|---|---| --- |
 | 66-01 | 82 |  | **D8** quote style: opening quote missing / unbalanced (policy D8: straight apostrophes, balanced pairs) | A8-D8 | undecided — owner decision D8 |
 | 66-05 | 109 | `\>avijjā-` | Grammar `fem` → ∅ (reviewer blanks bare gender on compound member; audit 5.7 keeps it) — policy 11.3 | B-11.3 | undecided — owner decision A5.7/B11.3 |
-| 66-06 | 110 | `\>paccayā` | Grammar `masc` → ∅ (reviewer blanks bare gender on compound member; audit 5.7 keeps it) — policy 11.3 | B-11.3 | undecided — owner decision A5.7/B11.3 |
+| 66-06 | 110 | `\>paccayā` | Grammar `masc` → ∅ (reviewer blanks bare gender on compound member; audit 5.7 keeps it) — policy 11.3 | B-11.3 | undecided — owner decision A5.7/B11.3 — DPD example checked (39376): does not decide this |
 | 66-08 | 166 | `tv'eva` | POS `ind` → `sandhi` (leave Grammar empty) | B-P7 | keep (9) — DPD tveva 1 = sandhi, ind + ind "however; but; rather" |
 
 ## 68 — Adāsi-Me Ādi Gāthā
@@ -1203,7 +1202,7 @@ Note: P-tagged rows of the **BP** policies are written in the tables with source
 
 | Category | per-01–05 | 06–09 | 10–15 | 16–18 | 19 | 20–22 | 23 | 24 | 25–27 | 28–31 | 32–39 | 40–42 | 43–52 | 53–54 | 55–59 | 60–65 | 66–73 | 74, post | pubbakicca | Anum. | Total | Conf. ≥ 8 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| A. Pāli and grammar content errors | 1 | 5 | 1 | 5 | 3 | 7 | 1 | 1 | 8 | 8 | 0 | 1 | 8 | 2 | 12 | 13 | 8 | 1 | 8 | 5 | 98 | 17 |
+| A. Pāli and grammar content errors | 1 | 5 | 1 | 4 | 3 | 6 | 1 | 1 | 8 | 8 | 0 | 1 | 8 | 2 | 12 | 12 | 8 | 1 | 8 | 5 | 95 | 17 |
 | B. Tables, paradigms and lists that disagree with each other or themselves | 0 | 3 | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 2 | 0 | 6 | 0 | 1 | 1 | 3 | 0 | 2 | 1 | 21 | 1 |
 | C. Translation and gloss problems | 1 | 0 | 1 | 3 | 7 | 1 | 2 | 4 | 3 | 4 | 5 | 4 | 1 | 4 | 2 | 8 | 3 | 1 | 1 | 2 | 57 | 7 |
 | D. English typos and grammar | 4 | 5 | 6 | 2 | 3 | 15 | 0 | 2 | 4 | 3 | 1 | 1 | 2 | 14 | 0 | 1 | 10 | 0 | 0 | 1 | 74 | 2 |
@@ -1212,7 +1211,7 @@ Note: P-tagged rows of the **BP** policies are written in the tables with source
 | G. Links | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | H. Data to re-verify (forms, references, counts) | 1 | 1 | 5 | 4 | 9 | 0 | 0 | 11 | 0 | 2 | 5 | 4 | 1 | 0 | 0 | 2 | 3 | 3 | 3 | 2 | 56 | 5 |
 | I. Further details on the material under review | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| **Total** | **12** | **19** | **19** | **16** | **30** | **27** | **4** | **32** | **36** | **17** | **22** | **30** | **23** | **20** | **17** | **31** | **32** | **5** | **18** | **11** | **421** | **33** |
+| **Total** | **12** | **19** | **19** | **15** | **30** | **26** | **4** | **32** | **36** | **17** | **22** | **30** | **23** | **20** | **17** | **30** | **32** | **5** | **18** | **11** | **418** | **33** |
 
 Counts recomputed 2026-11-26 after the apply pass (applied rows removed); the 19 a/b and Anum. a/b halves are merged.
 
@@ -1232,7 +1231,6 @@ Conf. below 8 means "check before changing". Rows with no concrete Suggested are
 | per-06-salutation-to-the-triple-gem.md:412 | `\| sabbe \| adj \| masc.nom.pl \|` | DPD gives `sabbe` as pron, and per-08:35 uses `pron`. | POS `pron` | 8 |
 | per-14-from-the-elder-parapariya.md:181 | `\| siniddhā \| pp \| masc.nom.pl \|` | Plural is wrong: it qualifies `teladhārā` (fem.nom.sg) in the simile for `iriyāpatho` (sg); no masc pl referent; `-ā` sg form is fem | `\| siniddhā \| pp \| fem.nom.sg \|` | 6 |
 | per-16-miscellaneous-verses.md:78 | `kiñcanaṃ \| noun \| nt.acc.sg` | `pacchā te m'āhu kiñcanaṃ`: `kiñcanaṃ` is the subject of `āhu` ("let there not be anything"), so nominative; DPD kiñcana 1.2 nt gives no case. Known 16-06 touches line 77 (`m'āhu`), not this row | Grammar `nt.acc.sg` → `nt.nom.sg` | 6 |
-| per-16-miscellaneous-verses.md:124 | `amohayittha \| verb \| aor.2.pl` | subject is `maccurājā` (3 sg); `-ittha` here is the 3 sg (reflexive) aorist ending, not 2 pl. DPD has no entry for the form (only `mohayati`, caus pr). Whether to add a reflexive tag falls under the open A5.3/B11.2 pair (owner) | Grammar `aor.2.pl` → `aor.3.sg` | 6 |
 | per-17-a-single-excellent-night.md:89 | `ratto- \| noun \| \| night` | final member of `bhadd'eka-ratto` (nominative before `ti`) has empty Grammar; DPD bhaddekaratta 2 = adj (bahubbīhi) "having a single auspicious night", so masc nom sg agreeing with the sage described | Grammar ∅ → `masc.nom.sg` | 6 |
 | per-18-setting-in-motion-the-wheel-of-dhamma.md:169 | `\>yaṃ \| pron \| masc.acc.sg` | `yampicchaṃ … tampi dukkhaṃ`: "what one wishes", neuter object (DPD yaṃ 2 = acc sg of any gender). Known 18-09 touches line 168 only | Grammar `masc.acc.sg` → `nt.acc.sg` | 7 |
 | per-18-setting-in-motion-the-wheel-of-dhamma.md:170 | `\>icchaṃ \| adj \| masc.acc.sg \| wishing for, desiring, wanting` | `icchaṃ` is the present participle (nom sg) of `icchati`, agreeing with the unexpressed subject of `labhati`; DPD has no entry for the form (only `icchati` pr) | POS `adj` → `prp`; Grammar `masc.acc.sg` → `masc.nom.sg` | 7 |
@@ -1244,24 +1242,23 @@ Conf. below 8 means "check before changing". Rows with no concrete Suggested are
 | per-21-the-seven-factors-of-awakening.md:195 | `cittaṃ \| noun \| nt.nom.sg \| mind, heart` | Subject is `so`; `cittaṃ` is the object of the agent noun `ajjhupekkhitā hoti` (DPD ajjhupekkhitar masc, agent) | `nt.acc.sg` | 6 |
 | per-22-the-noble-eightfold-path.md:211 | `anupassī \| noun \| masc.nom.sg` | Second member of kāyānupassī, which DPD gives as adj (kāyānupassī adj, comp); bare `anupassī` not looked up separately | POS `adj` — DPD 2026-11-26: anupassī 2 is a masc noun "observer", matching the gloss; POS `noun` stands | 7 |
 | per-22-the-noble-eightfold-path.md:303 | `ajjhattaṃ \| adj \| nt.nom.sg` | DPD ajjhattaṃ is ind, adv (acc sg of ajjhatta used adverbially, "internally"), not an adjective in the nominative; the commentary reading as a qualifier of `sampasādanaṃ` would still need acc., not nom. | POS `ind`, Grammar ∅ | 7 |
-| per-22-the-noble-eightfold-path.md:304 | `sampasādanaṃ \| adj \| nt.nom.sg` | Agrees with or stands in apposition to `dutiyaṃ jhānaṃ` (nt.acc.sg, object of `upasampajja`), as lines 307–311 are tagged; nominative is wrong. (DPD has sampasādana only as nt noun; POS left as is here) | `nt.acc.sg` | 6 |
-| per-22-the-noble-eightfold-path.md:306 | `ekodibhāvaṃ \| adj \| masc.acc.sg` | DPD ekodibhāva is a masc noun (abstr, comp), so masc.acc.sg is right but POS `adj` is not | POS `noun` (Grammar `masc.acc.sg` unchanged) | 6 |
+| per-22-the-noble-eightfold-path.md:304 | `sampasādanaṃ \| adj \| nt.nom.sg` | Agrees with or stands in apposition to `dutiyaṃ jhānaṃ` (nt.acc.sg, object of `upasampajja`), as lines 307–311 are tagged; nominative is wrong. (DPD has sampasādana only as nt noun; POS left as is here) — DPD example checked (60365): does not decide this | `nt.acc.sg` | 6 |
 | per-23-mindfulness-of-breathing.md:229 | `\| citta- \| noun \| masc \| mind \|` | `citta` (mind) is neuter in DPD (citta 1.1 nt); `masc` is wrong whichever compound-member policy is chosen. Known 23-28 (B-11.3) blanks the same cell; this row is the gender error, which stands if A5.7 is kept | `nt` (or ∅ if B11.3 is chosen) | 9 |
 | per-24-dependent-origination.md:592 | `cetaso \| noun \| masc.gen.sg` | ceto is neuter (mano-group); DPD lookup returned no headword for `ceto`, so unconfirmed | `nt.gen.sg` — DPD 2026-11-26: cetas is masc (mano group), so the current `masc.gen.sg` is right and `nt` is wrong | 7 |
-| per-27-principles-of-cordiality.md:90 | `bhogī \| adj \| \| enjoying` | Final compound member left without case tag; it is the predicate nominative with `hoti` | Grammar `masc.nom.sg` | 6 |
-| per-27-principles-of-cordiality.md:92 | `bhogī \| adj \| \| enjoying` | Final compound member left without case tag | Grammar `masc.nom.sg` | 6 |
+| per-27-principles-of-cordiality.md:90 | `bhogī \| adj \| \| enjoying` | Final compound member left without case tag; it is the predicate nominative with `hoti` — DPD example checked (50370): does not decide this | Grammar `masc.nom.sg` | 6 |
+| per-27-principles-of-cordiality.md:92 | `bhogī \| adj \| \| enjoying` | Final compound member left without case tag — DPD example checked (50370): does not decide this | Grammar `masc.nom.sg` | 6 |
 | per-27-principles-of-cordiality.md:101 | `yāni \| pron \| nt.acc.pl` | Relative clause subject (parallel to nom `ye te lābhā`, line 70) is nominative | Grammar `nt.nom.pl` | 6 |
 | per-27-principles-of-cordiality.md:102 | `tāni \| pron \| nt.acc.pl` | Nominative, as line 101 | Grammar `nt.nom.pl` | 6 |
 | per-27-principles-of-cordiality.md:103 | `sīlāni \| noun \| nt.acc.pl` | Nominative, as line 101 | Grammar `nt.nom.pl` | 6 |
 | per-27-principles-of-cordiality.md:104 | `akhaṇḍāni \| adj \| nt.acc.pl` | Nominative, as line 101 | Grammar `nt.nom.pl` | 6 |
 | per-27-principles-of-cordiality.md:105 | `acchiddāni \| adj \| nt.acc.pl` | Nominative, as line 101 | Grammar `nt.nom.pl` | 6 |
 | per-27-principles-of-cordiality.md:106, 107, 108, 109, 110, 112 | `nt.acc.pl` | Same defect on the remaining adjectives of the clause | Grammar `nt.nom.pl` | 6 |
-| per-28-principles-of-non-decline.md:76 | `\| apaññattaṃ \| pp \| masc.acc.sg \|` | used substantively ("what has not been laid down"): neuter | `nt.acc.sg` | 6 |
+| per-28-principles-of-non-decline.md:76 | `\| apaññattaṃ \| pp \| masc.acc.sg \|` | used substantively ("what has not been laid down"): neuter — DPD example checked (6115): does not decide this | `nt.acc.sg` | 6 |
 | per-28-principles-of-non-decline.md:79 | `\| paññattaṃ \| pp \| masc.acc.sg \|` | used substantively ("what has been laid down"): neuter | `nt.acc.sg` | 6 |
-| per-28-principles-of-non-decline.md:116 | `\| sotabbaṃ \| ptp \| masc.acc.sg \|` | impersonal ptp (`tesañca sotabbaṃ maññissanti`): neuter | `nt.acc.sg` | 6 |
+| per-28-principles-of-non-decline.md:116 | `\| sotabbaṃ \| ptp \| masc.acc.sg \|` | impersonal ptp (`tesañca sotabbaṃ maññissanti`): neuter — DPD example checked (65214): does not decide this | `nt.acc.sg` | 6 |
 | per-29-striving-according-to-the-dhamma.md:79 | `\| yaṃ \| pron \| masc.acc.sg \| whatever \|` | `yaṃ taṃ … pattabbaṃ`: subject of a passive ptp, neuter | `nt.nom.sg` | 6 |
 | per-29-striving-according-to-the-dhamma.md:80 | `\| taṃ \| pron \| masc.acc.sg \| that \|` | correlative of `yaṃ … pattabbaṃ`, neuter nom | `nt.nom.sg` | 6 |
-| per-29-striving-according-to-the-dhamma.md:87 | `\| pattabbaṃ \| ptp \| masc.acc.sg \|` | predicate ptp agreeing with neuter `yaṃ taṃ` | `nt.nom.sg` | 6 |
+| per-29-striving-according-to-the-dhamma.md:87 | `\| pattabbaṃ \| ptp \| masc.acc.sg \|` | predicate ptp agreeing with neuter `yaṃ taṃ` — DPD example checked (41898): does not decide this | `nt.nom.sg` | 6 |
 | per-29-striving-according-to-the-dhamma.md:89 | `\| taṃ \| pron \| masc.acc.sg \| that \|` | object of `apāpuṇitvā`, refers to the neuter `yaṃ` | `nt.acc.sg` | 6 |
 | per-29-striving-according-to-the-dhamma.md:101 | `\| dukkhaṃ \| noun \| nt.acc.sg \|` | `dukkhaṃ viharati`: adverb (DPD dukkhaṃ ind, adv "badly; with difficulty; uncomfortably"); cf. `sukhaṃ` ind l. 138 | `\| dukkhaṃ \| ind \| \| badly, with difficulty, uncomfortably \|` | 8 |
 | per-41-aditta-pariyaya-sutta.md:72 | `\| kena \| pron \| masc.ins.sg \|` | Interrogative "by what?" refers to a thing: nt (DPD `kena` instr sg of ka, gender not given) | `\| kena \| pron \| nt.ins.sg \|` | 7 |
@@ -1299,7 +1296,6 @@ Conf. below 8 means "check before changing". Rows with no concrete Suggested are
 | per-62-jaya-mangala-attha-gatha.md:225 | `etā \| pron \| fem.nom.pl` | `etā … gāthā` is the object of sarate (yo … sarate), so acc | `etā \| pron \| fem.acc.pl` | 6 |
 | per-62-jaya-mangala-attha-gatha.md:231 | `gāthā \| noun \| fem.nom.pl` | Object of sarate, so acc | `gāthā \| noun \| fem.acc.pl` | 6 |
 | per-63-jaya-parittam.md:55 | `maṅgale \| noun \| nt.acc.pl` | `-e` is not a neuter acc.pl ending (DPD maṅgala nt); `jayassu jaya-maṅgale` is loc.sg | `maṅgale \| noun \| nt.loc.sg \| in what is auspicious, in the blessing` — Done 2026-11-26 in per-63: Gr `nt.loc.sg`; left: English rewrite (would drop "good omens, prosperities") | 8 |
-| per-65-dhamma-sangani-matika.md:197 | `bahiddhā \| adj \| masc.nom.pl` | bahiddhā is an indeclinable (DPD bahiddhā 1 ind, adv "externally; outwardly"); a case tag is wrong | `bahiddhā \| ind \| ` — DPD 2026-11-26: adj `bahiddha` "external; outward" exists (masc nom pl bahiddhā), matching the gloss and parallel ajjhattā | 7 |
 | per-66-vipassana-bhumi-patho.md:53 | `\| aṭṭhārasa \| adj \| masc.nom.pl \|` | Qualifies `dhātuyo` (fem.nom.pl, L54); DPD aṭṭhārasa 1: card, x pl (same form in every gender), so the tag must follow the noun, not masc; POS adj/card is left to policy BP8 | `\| aṭṭhārasa \| adj \| fem.nom.pl \|` | 6 |
 | per-68-adasi-me-adi-gatha.md:15 | `\| sakhā \| noun \| masc.nom.pl \|` | Translation L25 reads singular "my companion"; `sakhā` is the nom sg (DPD has sakhi masc only, no sakhā headword: number not confirmed by DPD) | `\| sakhā \| noun \| masc.nom.sg \|` | 6 |
 | per-70-sharing-and-aspirations.md:53 | `\| brahmā- \| noun \| masc.nom.pl \|` | Chant `brahma-mārā` is a compound; member written with long ā and given a full case tag (DPD brahma 1: masc, stem brahma) | `\| brahma- \| noun \| \|` | 6 |
@@ -1634,7 +1630,7 @@ None.
 | per-16-miscellaneous-verses.md:65 | `Snp 66 [v 949]` | Snp 66 is Jatukaṇṇimāṇavapucchā (verse 1099); v 949 is in Attadaṇḍasutta (Snp 53); the verse occurs in both, but the two numbers point to different suttas | verify; `Snp 66 [v 1099]` or `Snp 53 [v 949]` | 5 |
 | per-16-miscellaneous-verses.md:88, 108, 129, 158 | `Snp 22 [v` | Uṭṭhānasutta (Snp 22) is believed to be vv 331–334 (Rāhulasutta starts at 335); labels 333–336 look shifted by 2 | verify; if confirmed, 333→331, 334→332, 335→333, 336→334 | 5 |
 | per-17-a-single-excellent-night.md:16 | `yad \| pron \| nt.nom.sg \| whichever, whatever, that which (object)` | Grammar says nominative (subject of `pahīnaṃ`) but gloss says "(object)"; DPD `yad` is only nt acc sg, "which (object)", so DPD backs the gloss against the tag, while the syntax backs the tag | owner decision: keep `nt.nom.sg` and drop `(object)` from the gloss, or follow DPD `yad` and set Grammar `nt.acc.sg` | 5 |
-| per-19-anupubba-sikkha.md:78 | `\| yannūnāhaṃ \| \| \| what if I` | POS and Grammar empty; chant line 74 writes `yan'nūn'āhaṃ`; DPD silent (no headword for `yannūna` in the slice lookup) | DPD lookup: yannūna; owner decision: POS `ind` or `sandhi` (policy BP7, open), and whether to align the spelling with line 74 | 5 |
+| per-19-anupubba-sikkha.md:78 | `\| yannūnāhaṃ \| sandhi \| \| what if I` | Grammar empty; chant line 74 writes `yan'nūn'āhaṃ` | owner decision: whether to align the spelling with line 74 (DPD example settles yannūnāhaṃ: 53767) | 5 |
 | per-19-anupubba-sikkha.md:770 | `paṭisankhā` | chant line uses `n` for `ṅ`; table line 778 has `paṭisaṅkhā` | owner decision (chant `n` vs `ṅ`): `paṭisaṅkhā` | 6 |
 | per-19-anupubba-sikkha.md:785 | `paṭihankhāmi` | chant line uses `n` for `ṅ`; table line 806 has `paṭihaṅkhāmi` | owner decision (chant `n` vs `ṅ`): `paṭihaṅkhāmi` | 6 |
 | per-19-anupubba-sikkha.md:834 | `cankamena` | chant line uses `n` for `ṅ`; table line 839 has `caṅkamena` | owner decision (chant `n` vs `ṅ`): `caṅkamena` | 6 |
