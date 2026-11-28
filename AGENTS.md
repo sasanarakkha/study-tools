@@ -1,6 +1,6 @@
 # Project Rules
 
-Apply these in addition to your baseline global instructions `~/.claude/CLAUDE.md`.
+Apply these in addition to your global instructions.
 
 ## Project Overview
 
@@ -12,6 +12,7 @@ This project contains materials for Pāḷi language study.
 - **Clean Markdown Sources:** Keep `.md` files extremely user-friendly and focused on content. NEVER use raw HTML, special symbols like `&nbsp;`, or complex `<div>` wraps in the source files. All necessary formatting fixes or UI elements (like navigation buttons or table adjustments) MUST be implemented via scripts or build hooks.
 - **Data Integrity:** All automated changes must be verified against original meaning and structure.
 - **Python Imports:** Prefer using a Hatch-based package structure (configured in `pyproject.toml`) for internal script and tool imports. Avoid `sys.path` hacks or `PYTHONPATH` exports in shell scripts.
+- **No line numbers in lasting documents:** pali-class files change all the time, so guides, rules, skills and other kept documents never cite `file.md:123`. Name the file and, if needed, the chant or sutta, word or quoted text.
 - **Temporary Files:** All temporary files, test fixtures, and newly created script logs MUST be placed in the `temp/` directory. Do not move existing legacy logs like `dpd_operations.log` unless explicitly asked.
 - **Shared tools and rules live in dpd-pali-courses and are symlinked here:** whatever both repos need (scripts, shared modules, guide text) has one home in `../../dpd-pali-courses` and is linked into this repo, as `kamma/audit/` already is. Edit it there. This repo keeps locally only what is specific to its own files. Where a local adaptation cannot be avoided, both files carry a note naming the sibling and saying "change both".
 
@@ -33,6 +34,12 @@ Scripts that run once (like data migrations or one-time transformations) MUST be
 - `kamma/audit/site-audit/` is a different kind of audit and does not follow the guide.
 - No two findings may edit the same source cell. Two rows on one cell (e.g. a `keep` and an `adjust`) make the second edit fail the implementing agent's grep-before-edit check, so scan for same-cell overlap before delivering an audit and merge or `drop` the duplicate.
 - An audit lists only work still to apply or decide. When rows are implemented, or re-checked as `drop`/`gone`/✗, remove them (and fix the counts and any row references) rather than marking them done.
+
+## Pali-class Edits
+- Any owner-requested change to pali-class material (`docs/6-pali-class/sbs-per-analysis`, `suttas`, the Pātimokkha TSV `data/patimokkha_word_by_word.tsv`): a table row, Pāli line, translation, SBS sync of a change, or applying approved audit fixes: use the `edit-all` skill, i.e. follow `kamma/edits/guide.md`.
+- `kamma/edits/common.md`, `learnings.md` and `improvements.md` are symlinks into `../../dpd-pali-courses/kamma/edits/`; edit them there. `kamma/edits/guide.md` and the `edit-all` skill (`.claude/skills/`, gitignored) are local.
+- When you improve this skill, check whether the sibling skill in dpd-pali-courses needs the same change (see `kamma/edits/common.md`).
+- The guide links to rules in this file by name and section (guide → Rules in AGENTS.md): data preservation, clean Markdown, no line numbers, chant names without spaces. When you rename, move, add or remove one of these rules, update those links.
 
 ## Python Coding Standards
 - Always import the printer instance from `tools.printer`: `from tools.printer import printer as pr`. Never import the `Printer` class directly for standard logging.
@@ -59,7 +66,6 @@ For a script-only change, run the verification commands yourself and report the 
 5. `uv run pytest tests/test_<feature>.py -v` (for affected tests)
 
 **Do NOT report completion until all checks pass.** This is non-negotiable. Do not skip or defer these. Pyrefly warnings count as failures unless explicitly approved by the user. Type safety is mandatory, not optional.
-- **Verification:** Write tests for accurate data output (not UI components). Readme MUST be updated.
-- **Research:** Always perform Google Search for framework/OS quirks.
-- **Sync Tracking:** Only track and update exporters in the sync registry that contain localized data (Russian, SBS, or DPS-specific).
+- **Verification:** Write tests for accurate data output (not UI components). Update the README when a regularly run script is added or changed (see Script Registry).
+- **Research:** Search the web for framework/OS quirks.
 - **Pāli chant names never contain spaces:** write them hyphenated, e.g. `Cha-sāraṇīya-dhammā`, in the per pages, `sbs_index.csv` and the SBS table (`sbs_chant_pali_1/2`). Do not follow an epub spelling that has a space (`epub_check.py` still reports chant 27 as a `NAME` finding; it is intended).
