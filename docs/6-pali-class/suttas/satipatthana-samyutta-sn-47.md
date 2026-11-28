@@ -268,7 +268,7 @@ ye hi keci, ānanda, etarahi vā mamaccaye vā attadīpā viharissanti attasara�
 | | \#muṭṭhi | | | | |
 | 44325 | pariharissāmi | | | | |
 | 51414 | mamuddesiko | | | | |
-| 2844728448 | jiṇṇo | | | | |
+| 28447 | jiṇṇo | | | | |
 | 70086 | vuddho | | | | |
 | 51619 | mahallako | | | | |
 | 2991 | addhagato | | | | |
@@ -467,8 +467,8 @@ lābhā te, gahapati, suladdhaṃ te, gahapati! anāgāmiphalaṃ tayā, gahapat
 | 64409 | suladdhaṃ | | | | |
 | 3914 | anāgāmiphalaṃ | | | | |
 | 3919 | \#anāgāmino | | | | |
-| 47579 | \# | | | | |
-| 48774 | byākphalaṃataṃ | | | | |
+| 47579 | \#phalaṃ | | | | |
+| 48774 | byākataṃ | | | | |
 
 ---
 

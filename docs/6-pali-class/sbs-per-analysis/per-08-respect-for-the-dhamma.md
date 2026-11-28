@@ -55,7 +55,7 @@ saddhammo garu-kātabbo – saraṃ buddhāna sāsanaṃ
 | hi | ind | | indeed, certainly, truly, definitely |
 | atta-kāmena | noun | masc.ins.sg | by wanting self-liberation, desiring one's own good, lit. wanting self |
 | mahattam- | noun | nt.acc.sg | greatness; illustriousness |
-| abhikaṅkhatā | prp | masc.ins.sg | by one longing, aspiring; lit. wished (for) |
+| abhikaṅkhatā | pp | masc.ins.sg | by one longing, aspiring; lit. wished (for) |
 | saddhammo | noun | masc.nom.sg | true Teaching, true Doctrine, true nature of things |
 | garu-kātabbo | ptp | masc.nom.sg | should be respected. (adj), worthy of esteem. |
 | saraṃ | prp | masc.nom.sg | remembering; recollecting |

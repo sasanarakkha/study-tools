@@ -1,4 +1,4 @@
-# Thanksgiving Recitation
+# Thanksgiving Recitations
 
 **Yathā vāri-vahā pūrā**
 

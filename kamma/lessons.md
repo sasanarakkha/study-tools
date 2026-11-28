@@ -36,3 +36,5 @@
 - 2026-11-25 [POSITIVE] The independent review caught four Grammar cells where `adv` replaced a derivation (`from ger`, `from loc.sg`); restored in brackets.
 - 2026-11-25 [BEHAVIOR] I marked implemented audit rows `done` and kept them; the owner wants audits to list only rows still to apply, so done and dropped rows are removed.
 - 2026-11-28 [WORKFLOW] Archiving a one-time script broke its gitignored test's import; the test now loads it from scripts/archive/ by path.
+- 2026-11-28 [POSITIVE] The review replayed all 828 approved DB commands on the backup and compared 30,932 cells with live dpd.db, which proved the apply without re-running it.
+- 2026-11-28 [WORKFLOW] An owner follow-up (#53 POS change) after apply left the proposals JSON stale; the review caught it, so update the source-of-truth record in the same step as the page edit.

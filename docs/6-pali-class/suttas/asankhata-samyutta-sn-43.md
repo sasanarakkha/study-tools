@@ -2,7 +2,7 @@
 
 [SN 43.1 asaṅkhatasutta](#sn-431-asankhatasutta)
 
-[SN 43.3 - 43 anatasutta etc](#sn-4314-43-anatasutta-etc)
+[SN 43.13 - 43 anatasutta etc](#sn-4313-43-anatasutta-etc)
 
 Please make line by line translation. Breaking all sandhi and comp (naming type of comp). And fill the construction of verbs and participles in the last column
 
@@ -36,9 +36,9 @@ iti kho, bhikkhave, desitaṃ vo mayā asaṅkhataṃ, desito asaṅkhatagāmima
 |  |  |  |  |  |  |
 |  |  |  |  |  |  |
 
-## [SN 43.14 - 43](https://s.dhamma.gift/sn/sn43/index.html#sn43.14) anatasutta etc
+## [SN 43.13 - 43](https://s.dhamma.gift/sn/sn43/index.html#sn43.13) anatasutta etc
 
-anāsavañca vo, bhikkhave, desessāmi anāsavagāmiñca maggaṃ. taṃ suṇātha. katamañca, bhikkhave, anāsavaṃ ... pe ... saccañca vo, bhikkhave, desessāmi saccagāmiñca maggaṃ. taṃ suṇātha. katamañca, bhikkhave, saccaṃ ... pe ... pārañca vo, bhikkhave, desessāmi pāragāmiñca maggaṃ. taṃ suṇātha. katamañca, bhikkhave, pāraṃ ... pe ... nipuṇañca vo, bhikkhave, desessāmi nipuṇagāmiñca maggaṃ. taṃ suṇātha. katamañca, bhikkhave, nipuṇaṃ ... pe ... sududdasañca vo, bhikkhave, desessāmi sududdasagāmiñca maggaṃ. taṃ suṇātha. katamañca, bhikkhave, sududdasaṃ ... pe ... ajajjarañca vo, bhikkhave, desessāmi ajajjaragāmiñca maggaṃ. taṃ suṇātha. katamañca, bhikkhave, ajajjaraṃ ... pe ... dhuvañca vo, bhikkhave, desessāmi dhuvagāmiñca maggaṃ. taṃ suṇātha. katamañca, bhikkhave, dhuvaṃ ... pe ... apalokitañca vo, bhikkhave, desessāmi apalokitagāmiñca maggaṃ. taṃ suṇātha. katamañca, bhikkhave, apalokitaṃ ... pe ... anidassanañca vo, bhikkhave, desessāmi anidassanagāmiñca maggaṃ. taṃ suṇātha. katamañca, bhikkhave, anidassanaṃ ... pe ... nippapañcañca vo, bhikkhave, desessāmi nippapañcagāmiñca maggaṃ. taṃ suṇātha. katamañca, bhikkhave, nippapañcaṃ ... pe ...?
+anatañca vo, bhikkhave, desessāmi anatagāmiñca maggaṃ. taṃ suṇātha. katamañca, bhikkhave, anataṃ ... pe ... anāsavañca vo, bhikkhave, desessāmi anāsavagāmiñca maggaṃ. taṃ suṇātha. katamañca, bhikkhave, anāsavaṃ ... pe ... saccañca vo, bhikkhave, desessāmi saccagāmiñca maggaṃ. taṃ suṇātha. katamañca, bhikkhave, saccaṃ ... pe ... pārañca vo, bhikkhave, desessāmi pāragāmiñca maggaṃ. taṃ suṇātha. katamañca, bhikkhave, pāraṃ ... pe ... nipuṇañca vo, bhikkhave, desessāmi nipuṇagāmiñca maggaṃ. taṃ suṇātha. katamañca, bhikkhave, nipuṇaṃ ... pe ... sududdasañca vo, bhikkhave, desessāmi sududdasagāmiñca maggaṃ. taṃ suṇātha. katamañca, bhikkhave, sududdasaṃ ... pe ... ajajjarañca vo, bhikkhave, desessāmi ajajjaragāmiñca maggaṃ. taṃ suṇātha. katamañca, bhikkhave, ajajjaraṃ ... pe ... dhuvañca vo, bhikkhave, desessāmi dhuvagāmiñca maggaṃ. taṃ suṇātha. katamañca, bhikkhave, dhuvaṃ ... pe ... apalokitañca vo, bhikkhave, desessāmi apalokitagāmiñca maggaṃ. taṃ suṇātha. katamañca, bhikkhave, apalokitaṃ ... pe ... anidassanañca vo, bhikkhave, desessāmi anidassanagāmiñca maggaṃ. taṃ suṇātha. katamañca, bhikkhave, anidassanaṃ ... pe ... nippapañcañca vo, bhikkhave, desessāmi nippapañcagāmiñca maggaṃ. taṃ suṇātha. katamañca, bhikkhave, nippapañcaṃ ... pe ...?
 
 “santañca vo, bhikkhave, desessāmi santagāmiñca maggaṃ. taṃ suṇātha. katamañca, bhikkhave, santaṃ ... pe ... amatañca vo, bhikkhave, desessāmi amatagāmiñca maggaṃ. taṃ suṇātha. katamañca, bhikkhave, amataṃ ... pe ... paṇītañca vo, bhikkhave, desessāmi paṇītagāmiñca maggaṃ. taṃ suṇātha. katamañca, bhikkhave, paṇītaṃ ... pe ... sivañca vo, bhikkhave, desessāmi sivagāmiñca maggaṃ. taṃ suṇātha. katamañca, bhikkhave, sivaṃ ... pe ... khemañca vo, bhikkhave, desessāmi khemagāmiñca maggaṃ. taṃ suṇātha. katamañca, bhikkhave, khemaṃ ... pe ... taṇhākkhayañca vo, bhikkhave, desessāmi taṇhākkhayagāmiñca maggaṃ. taṃ suṇātha. katamañca, bhikkhave, taṇhākkhayaṃ ... pe ...?
 
@@ -49,7 +49,9 @@ anāsavañca vo, bhikkhave, desessāmi anāsavagāmiñca maggaṃ. taṃ suṇā
 | ID | Pāli | POS | Grammar | English | Construction |
 | --- | --- | --- | --- | --- | --- |
 | 3518 | anataṃ | | | | |
+| 34001 | desessāmi | | | | |
 | 3519 | anatagāmiṃ | | | | |
+| 19645 | katamaṃ | | | | |
 | 4053 | anāsavaṃ | | | | |
 | 37406 | nipuṇaṃ | | | | |
 | 63894 | sududdasaṃ | | | | |
