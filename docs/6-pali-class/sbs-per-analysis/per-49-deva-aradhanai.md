@@ -1,6 +1,6 @@
 # Protective Recitations
 
-**Devā-ārādhanā**
+**Deva-ārādhanā**
 
 pharitvāna mettaṃ samettā bhadantā avikkhitta-cittā parittaṃ bhaṇantu
 

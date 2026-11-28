@@ -227,7 +227,7 @@ tasmā ahaṃ pabbajitomhi rāja
 
 dumapphalānīva patanti māṇavā
 daharā ca vuḍḍhā ca sarīrabhedā
-etam'pi disvā pabbajito'mhi raja
+etam'pi disvā pabbajito'mhi rāja
 apaṇṇakaṃ sāmaññam'eva seyyo
 
 | Pāli | POS | Grammar | English |

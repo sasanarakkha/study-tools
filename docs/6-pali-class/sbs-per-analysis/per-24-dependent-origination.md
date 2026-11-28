@@ -375,93 +375,15 @@ tattha katamo upādāna-paccayā bhavo?
 
 **what is 'becoming', with clinging as a condition, in that regard?**
 
-bhavo duvidhena – atthi kammabhavo, atthi upapattibhavo.
-
-| Pāli | POS | Grammar | English |
-| --- | --- | --- | --- |
-| bhavo | noun | masc.nom.sg | becoming, being, existence |
-| duvidhena – | ind | adv | in two ways; as of two kinds; in a twofold way. |
-| atthi | verb | pr.3.sg | there is, there exists |
-| kamma- | noun | | action, deed, doing |
-| bhavo | noun | masc.nom.sg | becoming, being, existence |
-| atthi | verb | pr.3.sg | there is, there exists |
-| upapatti- | noun | | rebirth, re-arising |
-| bhavo | noun | masc.nom.sg | becoming, being, existence |
-
-**becoming is twofold – there is action-becoming, there is rebirth-becoming.**
-
-tattha katamo kammabhavo?
-
-**therein what is action-becoming?**
-
-puññābhisaṅkhāro, apuññābhisaṅkhāro, āneñjābhisaṅkhāro.
-
-| Pāli | POS | Grammar | English |
-| --- | --- | --- | --- |
-| puñña- | adj | | meritorious, good, wholesome |
-| abhisaṅkhāro | noun | masc.nom.sg | construction, fabrication, formation |
-| apuñña- | adj | | demeritorious, bad, unwholesome |
-| abhisaṅkhāro, | noun | masc.nom.sg | construction, fabrication, formation |
-| āneñja- | adj | | immovable, imperturbable |
-| abhisaṅkhāro; | noun | masc.nom.sg | construction, fabrication, formation |
-
-**wholesome formation, unwholesome formation, imperturbable formation.**
-
-ayaṃ vuccati kammabhavo.
-
-**this is called 'action-becoming'.**
-
-sabbam'pi bhava-gāmi-kammaṃ kamma-bhavo.
-
-| Pāli | POS | Grammar | English |
-| --- | --- | --- | --- |
-| sabbam- | adj | nt.nom.sg | all |
-| api | ind | | just, only |
-| bhava- | noun | | becoming, being, existence |
-| gāmi- | adj | | leading to, going to, heading to |
-| kammaṃ | noun | nt.nom.sg | action, deed, doing |
-| kamma- | noun | | action, deed, doing |
-| bhavo | noun | masc.nom.sg | becoming, being, existence |
-
-**all action(s) that leads to existence is 'action-becoming'.**
-
-tattha katamo upapattibhavo?
-
-**what is rebirth-becoming, in that regard?**
-
-kāmabhavo, rūpabhavo, arūpabhavo; saññābhavo, asaññābhavo, 
-nevasaññānāsaññābhavo; ekavokārabhavo, catuvokārabhavo, pañcavokārabhavo.
+kāmabhavo, rūpabhavo, arūpabhavo.
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
 | kāmabhavo | noun | masc.nom.sg | becoming in the realm of sense desire, sensual sphere becoming |
 | rūpabhavo | noun | masc.nom.sg | becoming in the realm of (subtle material) form, (subtle material) form sphere becoming |
 | arūpabhavo | noun | masc.nom.sg | becoming in the immaterial realm, formless sphere becoming |
-| saññā- | noun | | perception, conception, recognition |
-| bhavo | noun | masc.nom.sg | becoming, being, existence |
-| asaññā- | noun | | non perception, non conception |
-| bhavo | noun | masc.nom.sg | becoming, being, existence |
-| nevasaññānāsaññā- | noun | | neither perception nor non-perception |
-| bhavo | noun | masc.nom.sg | becoming, being, existence |
-| eka- | adj | | one |
-| vokāra- | noun | | detail, constituent, factor, component |
-| bhavo | noun | masc.nom.sg | becoming, being, existence |
-| catu- | adj | | four |
-| vokāra- | noun | | detail, constituent, factor, component |
-| bhavo | noun | masc.nom.sg | becoming, being, existence |
-| pañca- | adj | | five |
-| vokāra- | noun | | detail, constituent, factor, component |
-| bhavo | noun | masc.nom.sg | becoming, being, existence |
 
-**existence in the realm of sense desire, existence in the realm of form, existence in the formless realm, becoming with perception, becoming with non-perception, becoming with neither-perception-nor-non-perception; becoming with one-component, becoming with four-components, becoming with five-components.**
-
-ayaṃ vuccati upapattibhavo.
-
-**this is called 'rebirth-becoming'.**
-
-iti ayañ'ca kammabhavo, ayañ'ca upapattibhavo.
-
-**thus is this action-becoming and this rebirth-becoming.**
+**existence in the realm of sense desire, existence in the realm of form, existence in the formless realm.**
 
 ayaṃ vuccati upādāna-paccayā bhavo.
 
@@ -702,7 +624,7 @@ ayaṃ vuccati upāyāso.
 
 **this is called 'despair'.**
 
-evametassa kevalassa dukkhakkhandhassa samudayo hotī ti:
+evametassa kevalassa dukkhakkhandhassa samudayo hotī'ti:
 
 **such is the origin of this whole mass of suffering” means this:**
 

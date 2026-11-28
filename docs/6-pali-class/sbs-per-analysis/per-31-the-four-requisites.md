@@ -5,7 +5,7 @@
 Cattāro parikkhārā
 
 [MN 2.4](https://s.dhamma.gift/mn/mn2/index.html)
-paṭisaṅkhā yoniso cīvaraṃ paṭisevāmi yāva'd'eva sītassa paṭighātāya uṇhassa paṭighātāya ḍaṃsa-makasa-vāt'ātapa-siriṃsapa-samphassānaṃ paṭighātāya yāva'd'eva hirikopīna-paṭicchādan'atthaṃ
+paṭisaṅkhā yoniso cīvaraṃ paṭisevāmi yāva'd'eva sītassa paṭighātāya uṇhassa paṭighātāya ḍaṃsa-makasa-vāt'ātapa-siriṃsapa-samphassānaṃ paṭighātāya yāva'd'eva hirikopina-paṭicchādan'atthaṃ
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
@@ -25,7 +25,7 @@ paṭisaṅkhā yoniso cīvaraṃ paṭisevāmi yāva'd'eva sītassa paṭighāt
 | samphassānaṃ | noun | masc.gen.pl | of contacts |
 | paṭighātāya. | noun | masc.dat.sg | for purpose of warding off, staying repulsion, beating off |
 | yāva'd'eva | ind | | as much as, only as much as |
-| hirikopīna- | noun | | that which arouses shyness, private shameful parts |
+| hirikopina- | noun | | that which arouses shyness, private shameful parts |
 | paṭicchādana- | noun | | covering, clothes, clothing |
 | atthaṃ | noun | masc.acc.sg | use, function, purpose |
 
@@ -98,7 +98,7 @@ paṭisaṅkhā yoniso senāsanaṃ paṭisevāmi yāva'd'eva sītassa paṭigh�
 
 **wisely reflecting I use the lodging only to ward off cold, to ward off heat, to ward off the touch of flies, mosquitoes, wind & heat, and creeping animals, only for the sake of removal of the danger of the season and delight in seclusion.**
 
-paṭisaṅkhā yoniso gilāna-paccaya-bhesajja-parikkhāraṃ paṭisevāmi yāva'd'eva uppannānaṃ veyyābādhikānaṃ vedanānaṃ paṭighātāya abyāpajjha-paramatāyā ti
+paṭisaṅkhā yoniso gilāna-paccaya-bhesajja-parikkhāraṃ paṭisevāmi yāva'd'eva uppannānaṃ veyyābādhikānaṃ vedanānaṃ paṭighātāya abyāpajjha-paramatāyā'ti
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
@@ -115,8 +115,7 @@ paṭisaṅkhā yoniso gilāna-paccaya-bhesajja-parikkhāraṃ paṭisevāmi yā
 | vedanānaṃ | noun | fem.gen.pl | painful sensation, suffering, pain |
 | paṭighātāya | noun | masc.dat.sg | for purpose of warding off, staying repulsion, beating off |
 | abyāpajjha- | noun | | freedom from oppressive pain, relief |
-| paramatāyā | adj | fem.dat.sg | maximum, lit. extreme state |
-| ti | ind | | ” |
+| paramatāyā'ti | adj | fem.dat.sg | maximum, lit. extreme state |
 
 **wisely reflecting I use supports for the sick and medicinal requisites only to ward off arisen oppressive painful sensation, for maximum freedom from oppressive pain**
 

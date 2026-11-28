@@ -1,6 +1,6 @@
 # Cardinal Suttas
 
-**DhammacakkappavattanaSutta**
+**Dhammacakkappavattana-sutta**
 
 The Discourse on Setting in Motion the Wheel of Dhamma
 
@@ -36,16 +36,16 @@ tatra kho bhagavā pañcavaggiye bhikkhū āmantesi:
 **There the Blessed One addressed the group of five monks:**
 
 
-[Dhammacakkappavattana](https://docs.google.com/document/d/1hfC4NyprTtz5cUzTEpSTYIal9ISo865T1J6UFqndRHM/) in the chapter “Teaching”
+[SN 56.11](https://s.dhamma.gift/sn/sn56/index.html#sn56.11)
 
-idam'avoca bhagavā. attamanā te bhikkhū bhagavato bhāsitaṃ abhinanduṃ
+idam'avoca bhagavā. attamanā pañca-vaggiyā bhikkhū bhagavato bhāsitaṃ abhinanduṃ
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
 | idamavoca | verb | aor.3.sg | he said this |
 | bhagavā | noun | masc.nom.sg | Sublime One, Blessed One, Fortunate One the Buddha |
 | attamanā | adj | masc.nom.pl | pleased, happy, delighted, satisfied |
-| te | pron | masc.nom.pl | those |
+| pañca-vaggiyā | adj | masc.nom.pl | belonging to the group of five |
 | bhikkhū | noun | masc.nom.pl | monks |
 | bhagavato | noun | masc.gen.sg | of the Buddha |
 | bhāsitaṃ | noun | nt.acc.sg | saying, speech, statement, utterance, talk, words lit. what was said |
@@ -75,7 +75,7 @@ koṇḍaññassa virajaṃ vītamalaṃ dhammacakkhuṃ udapādi
 
 **While this exposition has been preached,**
 
-“yaṃ kiñci samudayadhammaṃ sabbaṃ taṃ nirodhadhamman”ti
+“yaṃ kiñci samudayadhammaṃ sabban'taṃ nirodhadhamman”ti
 pavattite ca bhagavatā dhammacakke bhummā devā saddam’anussāvesuṃ:
 “etaṃ bhagavatā bārāṇasiyaṃ isipatane migadāye anuttaraṃ dhammacakkaṃ pavattitaṃ appaṭivattiyaṃ samaṇena vā brāhmaṇena vā devena vā mārena vā brahmunā vā kenaci vā
 lokasmin”ti
@@ -136,8 +136,8 @@ cātummahārājikānaṃ devānaṃ saddaṃ sutvā tāvatiṃsā devā saddam�
 
 **itiha tena khaṇena tena muhuttena yāva brahmalokā saddo abbhuggacchi.**
 
-ayañca dasasahassilokadhātu saṅkampi sampakampi sampavedhi, appamāṇo ca uḷāro obhāso loke pāturahosi atikkamma devānaṃ devānubhāvanti.
-atha kho bhagavā imaṃ udānaṃ udānesi — “aññāsi vata, bho, koṇḍañño, aññāsi vata, bho, koṇḍañño”ti!
-iti hidaṃ āyasmato koṇḍaññassa ‘aññāsikoṇḍañño’ tveva nāmaṃ ahosī’ti
+ayañca dasasahassīlokadhātu saṅkampi sampakampi sampavedhi, appamāṇo ca oḷāro obhāso loke pāturahosi atikkamm’eva devānaṃ devānubhāvaṃ.
+atha kho bhagavā udānaṃ udānesi — “aññāsi vata, bho, koṇḍañño, aññāsi vata, bho, koṇḍañño”ti!
+iti hidaṃ āyasmato koṇḍaññassa ‘aññākoṇḍañño’ tveva nāmaṃ ahosī’ti
 
 [← previous chant](per-38-recollection-of-impermanence.md) | [index](../sbs-per-analysis.md) | [Feedback](https://docs.google.com/forms/d/1Z8Jjt0-E0HNX7ygABIzAcrChG23M3IOyoZGQ-EDRzXY/viewform?entry.957833742=Analysis%20of%20SBS%20P%C4%81%E1%B8%B7i-English%20Recitations&entry.438735500=per-39-dhammacakkappavattana-sutta.md) | [next chant →](per-40-anatta-lakkhana-sutta.md)

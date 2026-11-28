@@ -3,7 +3,7 @@
 **Maṅgala-Sutta**
 
 [SNP 16](https://s.dhamma.gift/kn/snp/index.html#snp2.4)
-evam-me sutaṃ: ekaṃ samayaṃ bhagavā, sāvatthiyaṃ viharati, jeta-vane anāthapiṇḍikassa ārāme.
+evaṃ-me sutaṃ: ekaṃ samayaṃ bhagavā, sāvatthiyaṃ viharati, jeta-vane anāthapiṇḍikassa ārāme.
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
@@ -86,7 +86,7 @@ brūhi maṅgalam-uttamaṃ.
 asevanā ca bālānaṃ,
 paṇḍitānañ'ca sevanā;
 pūjā ca pūjanīyānaṃ,
-etaṃ maṅgalam-uttamaṃ.
+etam'maṅgalam-uttamaṃ.
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
@@ -99,7 +99,7 @@ etaṃ maṅgalam-uttamaṃ.
 | pūjā | noun | fem.nom.sg | honor, worship, veneration |
 | ca | ind | | and |
 | pūjanīyānaṃ, | adj, ptp | masc.dat.pl | to entitled to homage; should be venerated |
-| etaṃ | pron | nt.nom.sg | this |
+| etam' | pron | nt.nom.sg | this |
 | maṅgalaṃ- | noun | nt.nom.sg | what is auspicious, blessing, prosperity |
 | uttamaṃ | adj | nt.nom.sg | highest; best; noble; excellent. |
 
@@ -294,8 +294,7 @@ tan-tesaṃ maṅgalam-uttaman'ti
 | taṃ- | pron | nt.nom.sg | this |
 | tesaṃ | pron | masc.gen.pl | their |
 | maṅgalaṃ- | noun | nt.nom.sg | what is auspicious, blessing, prosperity |
-| uttamaṃ | adj | nt.nom.sg | highest; best; noble; excellent. |
-| ti | ind | | ” |
+| uttaman'ti | adj | nt.nom.sg | highest; best; noble; excellent. |
 
 **having done things like this, are victorious everywhere; everywhere they go safely. that is their highest blessing.**
 

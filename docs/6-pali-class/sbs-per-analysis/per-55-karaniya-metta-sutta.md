@@ -114,7 +114,7 @@ sabbe sattā bhavantu sukhit-attā
 ye keci pāṇa-bhūt-atthi,
 tasā vā thāvarā vā anavasesā,
 dīghā vā ye mahantā vā,
-majjhimā rassak-āṇuka-thūlā.
+majjhimā rassakā aṇuka-thūlā.
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
@@ -149,8 +149,8 @@ majjhimā rassak-āṇuka-thūlā.
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
 | majjhimā | adj | masc.nom.pl | middle; medium, middling |
-| rassaka- | adj | | short |
-| āṇuka- | adj | | subtle, tiny, minute, atomic |
+| rassakā | adj | masc.nom.pl | short |
+| aṇuka- | adj | | subtle, tiny, minute, atomic |
 | thūlā | adj | masc.nom.pl | massive, large, gross |
 
 **middling, short, tiny, or gross**
@@ -195,7 +195,7 @@ whether they are seen or unseen, whether they dwell far or near, whether they ha
 
 
 na paro paraṃ nikubbetha,
-n'ātimaññetha katthaci naṃ kañci
+n'ātimaññetha katthaci naṃ kiñci
 byārosanā, paṭigha-saññā,
 nāññam-aññassa dukkham-iccheyya.
 
@@ -213,7 +213,7 @@ nāññam-aññassa dukkham-iccheyya.
 | na-atimaññetha | verb | opt.refl.3.sg | should not despise, scorn, look down (on), have contempt (for), condescending (about); lit. should not think too much |
 | katthaci | adv | | somewhere, anywhere |
 | naṃ | pron | masc.acc.sg | that, him |
-| kañci | pron | masc.acc.sg | someone, anyone |
+| kiñci | pron | masc.acc.sg | someone, anyone |
 
 **one should not look down on anyone anywhere**
 
@@ -340,7 +340,7 @@ brahmam'etaṃ vihāraṃ idha'm'āhu.
 
 **here they call this a sublime dwelling.**
 
-diṭṭhiñ'ca anupaggamma,
+diṭṭhiñ'ca anupagamma,
 sīlavā dassanena sampanno,
 kāmesu vineyya gedhaṃ,
 na hi jātu gabbha-seyyaṃ punar-etī'ti.
@@ -349,7 +349,7 @@ na hi jātu gabbha-seyyaṃ punar-etī'ti.
 | --- | --- | --- | --- |
 | diṭṭhiṃ- | noun | fem.acc.sg | view, belief, opinion, concept, theory, attitude |
 | ca | ind | | and, but, although |
-| anupaggamma, | verb | abs | avoiding, not going near, lit. not approaching |
+| anupagamma, | verb | abs | avoiding, not going near, lit. not approaching |
 | sīlavā | adj | masc.nom.sg | virtuous; observing the moral practices |
 | dassanena | noun | nt.ins.sg | with vision, seeing, looking; sight of |
 | sampanno, | adj | masc.nom.sg | accomplished, fulfilled; successful, completed, perfected, endowed |
@@ -372,8 +372,7 @@ na hi jātu gabbha-seyyaṃ punar-etī'ti.
 | gabbha- | noun | | womb |
 | seyyaṃ | noun | fem.acc.sg | sleeping, sleeping posture |
 | puna- | ind | | again |
-| eti | verb | pr.3.sg | goes, comes, comes back, returns |
-| ti | ind | | ' |
+| etī'ti | verb | pr.3.sg | goes, comes, comes back, returns |
 
 **one definitely and undoubtedly never again comes back to lying in a womb.**
 

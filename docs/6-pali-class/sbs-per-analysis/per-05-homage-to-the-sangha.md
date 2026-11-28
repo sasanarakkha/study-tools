@@ -73,7 +73,7 @@ esa bhagavato sāvakasaṅgho
 
 **this is the Community of disciples of the Blessed One,**
 
-āhuṇeyyo pāhuṇeyyo dakkhiṇeyyo añjali-karaṇīyo anuttaraṃ puññakkhettaṃ lokassa
+āhuneyyo pāhuneyyo dakkhiṇeyyo añjali-karaṇīyo anuttaraṃ puññakkhettaṃ lokassa
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |

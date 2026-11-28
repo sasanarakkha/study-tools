@@ -1,6 +1,6 @@
 # Reflections
 
-**Five Subjects for Frequent Recollection**
+**Five Subjects for Frequent Reflection**
 
 Pañca-abhiṇha-paccavekkhaṇā
 

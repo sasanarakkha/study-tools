@@ -1,6 +1,6 @@
 # Teachings
 
-**Setting in Motion The Wheel of Dhamma**
+**Turning the Wheel of Dhamma**
 
 Dhamma-cakkappavattana
 
@@ -48,12 +48,12 @@ yo c'āyaṃ atta-kilamath'ānuyogo dukkho anariyo anattha-sañhito.
 
 **And there is whatever is devotion to self-mortification, which is painful, ignoble and pointless.**
 
-ete kho, bhikkhave, ubho ante anupagamma majjhimā paṭipadā tathāgatena abhisambuddhā
+ete te, bhikkhave, ubho ante anupagamma majjhimā paṭipadā tathāgatena abhisambuddhā
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
 | ete | pron | masc.acc.pl | these |
-| kho | ind | | indeed |
+| te | pron | masc.acc.pl | those |
 | ubho | pron | masc.acc.pl | both |
 | ante | noun | masc.acc.pl | ends, sides, extremes |
 | anupagamma | verb | ger | avoiding, not going near, lit. not approaching |
@@ -115,7 +115,7 @@ idaṃ kho pana bhikkhave dukkhaṃ ariya-saccaṃ
 
 **Monks, this is the noble truth of suffering.**
 
-jātipi dukkhā, jarāpi dukkhā, byādhipi dukkho, maraṇampi dukkhaṃ, soka-parideva-dukkha-domanassupāyāsāpi dukkhā
+jātipi dukkhā, jarāpi dukkhā, byādhipi dukkho, maraṇampi dukkhaṃ
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
@@ -131,15 +131,8 @@ jātipi dukkhā, jarāpi dukkhā, byādhipi dukkho, maraṇampi dukkhaṃ, soka-
 | maraṇaṃ | noun | nt.nom.sg | death |
 | pi | ind | | also, and also, even so |
 | dukkhaṃ | adj | nt.nom.sg | uncomfortable, painful, unpleasant; unsatisfactory |
-| soka- | noun | | grief, sorrow, sadness |
-| parideva- | noun | | mourning, lament, wail, cry |
-| dukkha- | noun | | discomfort, suffering, pain, unease, something unsatisfactory, problem, trouble |
-| domanassa- | noun | | (mental) suffering, distress, dissatisfaction |
-| upāyāsā | noun | masc.nom.pl | irritation, mental disturbance, mental affliction |
-| pi | ind | | also, and also, even so |
-| dukkhā | adj | masc.nom.pl | uncomfortable, painful, unpleasant; unsatisfactory |
 
-**Birth is suffering, ageing is suffering, sickness is suffering, death is suffering, grief, mourning, pain, distress, mental affliction is/are suffering.**
+**Birth is suffering, ageing is suffering, sickness is suffering, death is suffering.**
 
 appiyehi sampayogo dukkho,
 
@@ -371,7 +364,7 @@ yāva-kīvañ-ca me bhikkhave imesu catūsu ariya-saccesu evan-ti-parivaṭṭa�
 
 **Monks, as long as my knowledge and understanding, as it actually is, with regard to these four noble truths with their three circles and twelve methods, was not perfectly purified,**
 
-n'eva tāvāhaṃ bhikkhave sadevake loke samārake sabrahmake sassamaṇa-brāhmaṇiyā pajāya sadeva-manussāya anuttaraṃ sammā-sambodhiṃ abhisambuddho'ti paccaññāsiṃ
+n'eva tāvāhaṃ bhikkhave sadevake loke samārake sabrahmake sassamaṇa-brāhmaṇiyā pajāya sadeva-manussāya anuttaraṃ sammā-sambodhiṃ abhisambuddho paccaññāsiṃ
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
@@ -387,7 +380,7 @@ n'eva tāvāhaṃ bhikkhave sadevake loke samārake sabrahmake sassamaṇa-brāh
 | sadevamanussāya | adj | fem.loc.sg | with kings and commoners, with gods and men |
 | anuttaraṃ | adj | fem.acc.sg | highest (of), unsurpassed (by), incomparable (to), superior (to) |
 | sammā-sambodhiṃ | noun | fem.acc.sg | perfect awakening |
-| abhisambuddho'ti | pp | masc.nom.sg | completely realised, discovered, lit. woken up to |
+| abhisambuddho | pp | masc.nom.sg | completely realised, discovered, lit. woken up to |
 | paccaññāsiṃ | verb | aor.1.sg | I admitted, I claimed |
 
 **That long, I did not claim that I perfectly understood the unsurpassed perfect awakening, in this world with devas, Māras and Brahmas, among the population with its priests and renunciants, kings and commoners.**

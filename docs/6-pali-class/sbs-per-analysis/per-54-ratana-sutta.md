@@ -73,13 +73,13 @@ tasmā hi ne rakkhatha appamattā.
 
 **by day and night, they give offerings, therefore, may you, who are heedful, protect them**
 
-yaṃ kiñci vittaṃ idha vā huraṃ vā,
+yaṅ'kiñci vittaṃ idha vā huraṃ vā,
 saggesu vā yaṃ ratanaṃ paṇītaṃ.
 na no samaṃ atthi tathāgatena,
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
-| yaṃ | pron | nt.nom.sg | whatever |
+| yaṅ' | pron | nt.nom.sg | whatever |
 | kiñci | pron | nt.nom.sg | some, something, anything |
 | vittaṃ | noun | nt.nom.sg | wealth; property |
 | idha vā | ind | | here or |
@@ -135,7 +135,7 @@ na tena dhammena sam-atthi kiñci,
 
 **the excellent deathlessness, destruction and dispassion, that which has been achieved by the settled Sakyan Sage. There is nothing equal to that Dhamma**
 
-yaṃ buddha-seṭṭho parivaṇṇayī suciṃ,
+yam'buddha-seṭṭho parivaṇṇayī suciṃ,
 
 samādhim'ānantarikañ'ñam'āhu.
 
@@ -212,8 +212,8 @@ laddhā mudhā nibbutiṃ bhuñjamānā.
 
 **those who with firm mind, with effort, well applied in Gotama's Teaching, reached attainment, having plunged into the Deathlessness, having got, they enjoy the peace freely.**
 
-yath'inda-khīlo pathaviṃ sito siyā,
-catubbhi vātehi asampakampiyo.
+yath'inda-khīlo paṭhaviṃ sito siyā,
+catubbhi vātebhi asampakampiyo.
 tath'ūpamaṃ sappurisaṃ vadāmi,
 yo ariya-saccāni avecca passati.
 
@@ -221,11 +221,11 @@ yo ariya-saccāni avecca passati.
 | --- | --- | --- | --- |
 | yathā- | ind | | as; like; just as |
 | indakhīlo | noun | masc.nom.sg | Indra's column, gate post of a city |
-| pathaviṃ | noun | fem.acc.sg | (in) the earth, ground |
+| paṭhaviṃ | noun | fem.acc.sg | (in) the earth, ground |
 | sito | pp | masc.nom.sg | planted (in); fixed (to); lying (in); lit. dependent |
 | siyā, | verb | opt.3.sg | it could be |
 | catubbhi | card | masc.ins.pl | by four |
-| vātehi | noun | masc.ins.pl | by winds |
+| vātebhi | noun | masc.ins.pl | by winds |
 | asampakampiyo. | ptp | masc.nom.sg | cannot be shaken, cannot be moved |
 | tathā- | ind | | thus; so; in that way; likewise |
 | upamaṃ | adj | masc.acc.sg | like, similar, equal |
@@ -309,7 +309,7 @@ cha c'ābhiṭhānāni abhabbo kātuṃ
 **released from the four hells, and incapable of doing the six great crimes**
 
 kiñcāpi so kammaṃ karoti pāpakaṃ,
-kāyena vācāy-uda cetasā vā.
+kāyena vācā uda cetasā vā.
 abhabbo so tassa paṭicchadāya,
 abhabbatā diṭṭha-padassa vuttā.
 
@@ -321,7 +321,7 @@ abhabbatā diṭṭha-padassa vuttā.
 | karoti | verb | pr.3.sg | does, performs, makes |
 | pāpakaṃ, | adj | nt.acc.sg | bad, wicked; sinful |
 | kāyena | noun | masc.ins.sg | by body |
-| vācāya | noun | fem.ins.sg | by word; speech; saying. |
+| vācā | noun | fem.ins.sg | by word; speech; saying. |
 | uda | ind | | or |
 | cetasā | noun | masc.ins.sg | by mind |
 | vā | ind | | or |
@@ -379,7 +379,7 @@ anuttaro dhamma-varaṃ adesayi.
 
 khīṇaṃ purāṇaṃ navaṃ n'atthi sambhavaṃ,
 viratta-citt'āyatike bhavasmiṃ.
-te khīṇa-bījā avirūḷhi-chandā,
+te khīṇa-bījā aviruḷhi-chandā,
 nibbanti dhīrā yath'āyaṃ padīpo.
 
 | Pāli | POS | Grammar | English |
@@ -395,7 +395,7 @@ nibbanti dhīrā yath'āyaṃ padīpo.
 | bhavasmiṃ | noun | masc.loc.sg | being, existence, becoming |
 | te | pron | masc.nom.pl | they |
 | khīṇabījā | adj | masc.nom.pl | who has destroyed the seed; with no possibility of rebirth |
-| avirūḷhi- | noun | | absence of growth |
+| aviruḷhi- | noun | | absence of growth |
 | chandā, | noun | masc.nom.pl | interest (in); desire (for); wish (for); intention (to); impulse (for) |
 | nibbanti | verb | pr.3.pl | are completely quenched; are entirely emancipated; are completely cooled; lit. blow away |
 | dhīrā | noun | masc.nom.pl | wise people |

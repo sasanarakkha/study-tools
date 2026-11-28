@@ -61,7 +61,7 @@ iminā puñña-kammena mā me bāla-samāgamo. sataṃ samāgamo hotu, yāva nib
 **may I have an assembly with virtuous people, up to reaching freedom from desire.**
 
 [DN 16.27](https://s.dhamma.gift/dn/dn16/index.html#16.27)
-yo kho bhikkhu vā bhikkhunī vā upāsako vā upāsikā vā dhamm'ānudhamma-ppaṭipanno viharati sāmīcippaṭipanno anudhammacārī,
+yo kho bhikkhu vā bhikkhunī vā upāsako vā upāsikā vā dhamm'ānudhamma-paṭipanno viharati sāmīcipaṭipanno anudhammacārī,
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
@@ -79,12 +79,12 @@ yo kho bhikkhu vā bhikkhunī vā upāsako vā upāsikā vā dhamm'ānudhamma-pp
 | anudhamma- | adj | | according to, in line with |
 | paṭipanno | pp | masc.nom.sg | practicing (for), lit. following the way |
 | viharati | verb | pr.3.sg | lives, stays, remains, continues |
-| sāmīcippaṭipanno | adj | masc.nom.sg | following the right way |
+| sāmīcipaṭipanno | adj | masc.nom.sg | following the right way |
 | anudhammacārī | adj | masc.nom.sg | living according to the Dhamma, following the Dhamma, practicing according to the Dhamma |
 
 **Whoever indeed monk or nun or lay devotee or female disciple remains practising in line with Dhamma, following the right way and living according to the Dhamma.**
 
-so tathāgataṃ sakkaroti garuṃ karoti māneti pūjeti apacayati, paramāya pūjāya.
+so tathāgataṃ sakkaroti garuṃ karoti māneti pūjeti apaciyati, paramāya pūjāya.
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |

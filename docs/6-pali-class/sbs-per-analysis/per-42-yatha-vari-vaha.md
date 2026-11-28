@@ -1,6 +1,6 @@
 # Thanksgiving Recitation
 
-**Yathā Vāri-Vahā**
+**Yathā vāri-vahā pūrā**
 
 [khp 7](https://s.dhamma.gift/kn/kp/index.html#kp7)
 yathā vāri-vahā pūrā paripūrenti sāgaraṃ

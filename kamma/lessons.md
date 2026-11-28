@@ -35,3 +35,4 @@
 - 2026-11-25 [CONFUSION] The handoff's prescribed fixes (`kho` row, `x.nom.pl` for compound members, `fut.1.sg.caus`) conflicted with the chant text or the verifier; checking the source first avoided invented data.
 - 2026-11-25 [POSITIVE] The independent review caught four Grammar cells where `adv` replaced a derivation (`from ger`, `from loc.sg`); restored in brackets.
 - 2026-11-25 [BEHAVIOR] I marked implemented audit rows `done` and kept them; the owner wants audits to list only rows still to apply, so done and dropped rows are removed.
+- 2026-11-28 [WORKFLOW] Archiving a one-time script broke its gitignored test's import; the test now loads it from scripts/archive/ by path.

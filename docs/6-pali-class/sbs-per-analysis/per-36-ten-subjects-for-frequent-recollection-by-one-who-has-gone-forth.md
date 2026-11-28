@@ -1,16 +1,16 @@
 # Reflections
 
-**Ten Subjects for Frequent Recollection by One Who Has Gone Forth**
+**Ten Subjects for Frequent Reflection by One Gone Forth**
 
 Dasadhammā pabbajita-abhiṇha-paccavekkhaṇā
 
 [AN 10.48](https://s.dhamma.gift/an/an10/index.html#an10.48)
-dasa ime bhikkhave dhammā pabbajitena abhiṇhaṃ paccavekkhitabbā. katame dasa?
+dasa yime bhikkhave dhammā pabbajitena abhiṇhaṃ paccavekkhitabbā. katame dasa?
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
 | dasa | adj | masc.nom.pl | ten |
-| ime | pron | masc.nom.pl | these |
+| yime | pron | masc.nom.pl | these |
 | bhikkhave | noun | masc.voc.pl | o monks! |
 | dhammā | noun | masc.nom.pl | truths, realities, principles, laws |
 | pabbajitena | noun | masc.ins.sg | by a monk, one who has gone forth |
@@ -21,13 +21,13 @@ dasa ime bhikkhave dhammā pabbajitena abhiṇhaṃ paccavekkhitabbā. katame da
 
 **o monks, these ten principles should often be reflected by one who has gone forth. which ten?**
 
-vevaṇṇiy-amhi ajjhupagato'ti, pabbajitena abhiṇhaṃ paccavekkhitabbaṃ
+vevaṇṇiy-amhi ajjhūpagato'ti, pabbajitena abhiṇhaṃ paccavekkhitabbaṃ
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
 | vevaṇṇiya- | adj | | state of having no caste, who change appearance, social order; lit. discoloured |
 | amhi | verb | pr.1.sg | I am |
-| ajjhupagato'ti | pp | masc.nom.sg | arrived, reached |
+| ajjhūpagato'ti | pp | masc.nom.sg | arrived, reached |
 
 **I have reached a state of castelessness.**
 
@@ -83,7 +83,7 @@ kacci nu kho maṃ anuvicca viññū sabrahmacārī sīlato na upavadantī'ti
 
 **I wonder, do wise fellow monks not criticize me, investigating with regard to virtue?**
 
-sabbehi me piyehi manāpehi nānābhāvo vinābhāvo' ti
+sabbehi me piyehi manāpehi nānābhāvo vinābhāvo'ti
 
 **there is separation and parting from all that is dear and pleasing to me.**
 
@@ -92,14 +92,14 @@ yaṃ kammaṃ karissāmi - kalyāṇaṃ vā pāpakaṃ vā - tassa dāyādo bh
 
 **I am possessing of actions, inheriting of actions, born from actions, bound by actions, protected by actions, whatever action I will do - good or bad - of that I will be the heir.**
 
-kathaṃ-bhūtassa me rattin'divā vītivattantī'ti;
+katham-bhūtassa me rattin'divā vītipatantī'ti;
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
-| kathaṃbhūtassa | adj | masc.gen.sg | of how? of what kind? what way? lit. how become? |
+| kathambhūtassa | adj | masc.gen.sg | of how? of what kind? what way? lit. how become? |
 | me | pron | 1.gen.sg | my |
 | rattin'divā | noun | masc.nom.pl | nights and days |
-| vītivattantī'ti | verb | pr.3.pl | they spend, pass |
+| vītipatantī'ti | verb | pr.3.pl | they spend, pass |
 
 **How do my days and nights pass?**
 
@@ -143,7 +143,7 @@ atthi nu kho me uttari-manussa-dhammā alam'ariya-ñāṇa-dassana-viseso adhiga
 
 **Is there (any) superior human states, attainment of knowledge & vision, suitable for a noble one, obtained by me? That in the last days, questioned by fellow monks, I will not be abashed.**
 
-ime kho bhikkhave dasa dhammā pabbajitena abhiṇhaṃ paccavekkhitabbā' ti
+ime kho bhikkhave dasa dhammā pabbajitena abhiṇhaṃ paccavekkhitabbā'ti
 
 **o monks, these ten principles should often be reflected by one who has gone forth.**
 

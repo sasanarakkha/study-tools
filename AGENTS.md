@@ -36,6 +36,7 @@ Scripts that run once (like data migrations or one-time transformations) MUST be
 
 ## Python Coding Standards
 - Always import the printer instance from `tools.printer`: `from tools.printer import printer as pr`. Never import the `Printer` class directly for standard logging.
+- Use `pr` for all script output: `pr.green_tmr("task")` → `pr.yes("ok")` on success (`green_tmr` prints the task and starts the timer, so "ok" and the timing stay on the same line; plain `pr.green` adds a newline and never starts the timer), `pr.no(f"{n} files")` + `pr.amber(f)` per item on failure. Collect per-item warnings during the step and print them after `pr.yes`/`pr.no`, never between `green_tmr` and the result. No bare `print()`. Shell scripts have no `echo` step labels. (Same rule in `../../dpd-pali-courses/AGENTS.md` → Output & Debugging and `../../dpd-db/AGENTS.md` → Tools/printer.py; change all three.)
 - Use `icecream` (`from icecream import ic`) for debug output, not `print()`.
 - When a change adds a Python dependency, also add it to the dependency list in `kamma/tech.md`, not only to the section describing the feature.
 
@@ -61,3 +62,4 @@ For a script-only change, run the verification commands yourself and report the 
 - **Verification:** Write tests for accurate data output (not UI components). Readme MUST be updated.
 - **Research:** Always perform Google Search for framework/OS quirks.
 - **Sync Tracking:** Only track and update exporters in the sync registry that contain localized data (Russian, SBS, or DPS-specific).
+- **Pāli chant names never contain spaces:** write them hyphenated, e.g. `Cha-sāraṇīya-dhammā`, in the per pages, `sbs_index.csv` and the SBS table (`sbs_chant_pali_1/2`). Do not follow an epub spelling that has a space (`epub_check.py` still reports chant 27 as a `NAME` finding; it is intended).

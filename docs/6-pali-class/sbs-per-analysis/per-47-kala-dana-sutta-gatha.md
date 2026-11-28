@@ -3,13 +3,13 @@
 **Kāla-Dāna-Sutta-Gāthā**
 
 [AN 5.36](https://s.dhamma.gift/an/an5/index.html#an5.36)
-kāle dadanti sappaññā, vadaññū vītamaccharā. kālena dinnaṃ ariyesu, ujubhūtesu tādisu. vippasannamanā tassa, vipulā hoti dakkhiṇā.
+kāle dadanti sapaññā, vadaññū vītamaccharā. kālena dinnaṃ ariyesu, ujubhūtesu tādisu. vippasannamanā tassa, vipulā hoti dakkhiṇā.
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
 | kāle | ind | | at the right time, at the proper time |
 | dadanti | verb | pr.3.pl | they give, offer, donate |
-| sappaññā | adj | masc.nom.pl | wise, intelligent, lit. with wisdom |
+| sapaññā | adj | masc.nom.pl | wise, intelligent, lit. with wisdom |
 | vadaññū | adj | masc.nom.pl | generous, giving, liberal |
 | vīta-maccharā | adj | masc.nom.pl | selfless, not selfish |
 | kālena | ind | adv | timely, at the right moment, at a suitable time, at the proper time |

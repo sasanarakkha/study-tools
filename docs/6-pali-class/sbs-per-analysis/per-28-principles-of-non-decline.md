@@ -5,7 +5,7 @@
 Aparihāniya-dhammā
 
 [AN 7.23](https://s.dhamma.gift/an/an7/index.html#an7.23)
-katame ca bhikkhave satta aparihāniyā dhammā?
+katame bhikkhave satta aparihāniyā dhammā?
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
@@ -15,7 +15,7 @@ katame ca bhikkhave satta aparihāniyā dhammā?
 | aparihāniyā | adj | masc.nom.pl | not connected with loss, deterioration, decrease, decline |
 | dhammā | noun | masc.nom.pl | principles, laws |
 
-**and what bhikkhus are the seven principles, not connected with loss?**
+**what bhikkhus are the seven principles, not connected with loss?**
 
 yāvakīvañca bhikkhave bhikkhū abhiṇhaṃ sannipātā bhavissanti sannipātabahulā
 
@@ -219,7 +219,7 @@ imesu ca sattasu aparihāniyesu dhammesu bhikkhū sandississanti
 
 **and monks will live conformably in these seven principles, not connected with loss**
 
-vuddhiyeva bhikkhave bhikkhūnaṃ pāṭikaṅkhā no parihānī ti
+vuddhiyeva bhikkhave bhikkhūnaṃ pāṭikaṅkhā no parihāni
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |

@@ -200,7 +200,7 @@ so tathāsamāhitaṃ cittaṃ sādhukaṃ ajjhupekkhitā hoti
 **He is one who looks on with equanimity at the mind thus composed.**
 
 [SN 46.22](https://s.dhamma.gift/sn/sn46/index.html#sn46.22)
-ime kho bhikkhave satta bojjhaṅgā ti
+ime kho bhikkhave satta bojjhaṅgā'ti
 
 **O monks, these are the seven factors of awakening.**
 

@@ -1,4 +1,4 @@
-> **STATUS: COMPLETE (2026-11-27).** Done in thread `20261127_dpd_example_rule` (archived at `kamma/archive/20261127_dpd_example_rule/`); review PASSED. Commit: not recorded yet. The owner commits; message `fix: apply the DPD example-sentence rule to per, sutta and pat tables`. Fill in the hash here after committing.
+> **STATUS: COMPLETE (2026-11-27).** Done in thread `20261127_dpd_example_rule` (archived at `kamma/archive/20261127_dpd_example_rule/`, git-ignored); review PASSED. Commit: `647bd5a7`.
 
 # Handoff 3: DPD example-sentence rule for the pali-class tables
 

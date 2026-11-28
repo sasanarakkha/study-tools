@@ -1,6 +1,6 @@
 # Homage to the Triple Gem
 
-**Salutation to The Triple Gem**
+**Salutation to the Triple Gem**
 
 handa mayaṃ ratanattaya-paṇāma-gāthāyo ceva saṃvegaparikittana-pāṭhañca bhaṇāmase
 

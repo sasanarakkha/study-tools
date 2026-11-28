@@ -1,10 +1,10 @@
 # Verses
 
-**Respect for The Dhamma**
+**Respect for the Dhamma**
 
 Dhamma-gārava
 
-[SN 6.2](https://s.dhamma.gift/sn/sn6/index.html#sn6.2)
+[AN 4.21](https://s.dhamma.gift/an/an4/index.html#an4.21)
 ye ca atītā sambuddhā – ye ca buddhā anāgatā
 yo c'etarahi sambuddho – bahunnaṃ soka-nāsano
 
@@ -28,7 +28,7 @@ yo c'etarahi sambuddho – bahunnaṃ soka-nāsano
 **Whichever Buddhas of the past, whichever Buddhas of the future, and the present Buddha – removing the grief of many (beings)**
 
 sabbe saddhamma-garuno – vihariṃsu viharanti ca
-ath'āpi viharissanti – esā buddhāna dhammatā
+ath'opi viharissanti – esā buddhāna dhammatā
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
@@ -38,7 +38,7 @@ ath'āpi viharissanti – esā buddhāna dhammatā
 | vihariṃsu | verb | aor.3.pl | they lived, dwelt |
 | viharanti | verb | pr.3.pl | they live, stay, remain, continue |
 | ca | ind | | and |
-| atha-api | ind | | and even |
+| atho-api | ind | | and even |
 | viharissanti | verb | fut.3.pl | they will live, stay, remain, continue |
 | esā | pron | fem.nom.sg | this |
 | buddhānaṃ | noun | masc.gen.pl | of Buddhas |
@@ -64,7 +64,7 @@ saddhammo garu-kātabbo – saraṃ buddhāna sāsanaṃ
 
 **Therefore indeed those who are desiring their own welfare, aspiring for greatness, should respect the true Dhamma, recollecting the Buddhas' Teaching.**
 
-[TH 8.195](https://s.dhamma.gift/kn/thag/index.html#thag4.10) dhammika-theragāthā
+[Thag 4.10](https://s.dhamma.gift/kn/thag/index.html#thag4.10) dhammika-theragāthā
 na hi dhammo adhammo ca – ubho sama-vipākino
 adhammo nirayaṃ neti – dhammo pāpeti suggatiṃ
 

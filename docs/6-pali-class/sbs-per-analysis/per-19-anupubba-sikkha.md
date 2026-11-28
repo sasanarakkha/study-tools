@@ -1,6 +1,6 @@
 # Teachings
 
-**Anupubba-Sikkhā**
+**Anupubba-sikkhā**
 
 The Gradual Training
 
@@ -767,7 +767,7 @@ tamenaṃ tathāgato uttariṃ vineti:
 
 **The Tathagata trains him further:**
 
-ehi tvaṃ bhikkhu bhojane mattaññū hohi. paṭisankhā yoniso āhāraṃ āhāreyyāsi
+ehi tvaṃ bhikkhu bhojane mattaññū hohi. paṭisaṅkhā yoniso āhāraṃ āhāreyyāsi
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
@@ -782,7 +782,7 @@ ehi tvaṃ bhikkhu bhojane mattaññū hohi. paṭisankhā yoniso āhāraṃ āh
 
 **Come you, monk, you have to be moderate in eating, reflecting wisely, you should take food.**
 
-neva davāya na madāya na maṇḍanāya na vibhūsanāya yāva'd'eva imassa kāyassa ṭhitiyā yāpanāya vihiṃsūparatiyā brahmacariyānuggahāya—iti purāṇañca vedanaṃ paṭihankhāmi navañca vedanaṃ na uppādessāmi yātrā ca me bhavissati anavajjatā ca phāsuvihāro cā'ti.
+neva davāya na madāya na maṇḍanāya na vibhūsanāya yāva'd'eva imassa kāyassa ṭhitiyā yāpanāya vihiṃsūparatiyā brahmacariyānuggahāya—iti purāṇañca vedanaṃ paṭihaṅkhāmi navañca vedanaṃ na uppādessāmi yātrā ca me bhavissati anavajjatā ca phāsuvihāro cā'ti.
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
@@ -831,7 +831,7 @@ ehi tvaṃ bhikkhu jāgariyaṃ anuyutto viharāhi,
 
 **Come you, monk, dwell intent on vigilance!**
 
-divasaṃ cankamena nisajjāya āvaraṇīyehi dhammehi cittaṃ parisodhehi,
+divasaṃ caṅkamena nisajjāya āvaraṇīyehi dhammehi cittaṃ parisodhehi,
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
@@ -845,7 +845,7 @@ divasaṃ cankamena nisajjāya āvaraṇīyehi dhammehi cittaṃ parisodhehi,
 
 **During the day while walking up and down, while sitting down, you must clean the mind from obstructive mental states.**
 
-rattiyā paṭhamaṃ yāmaṃ cankamena nisajjāya āvaraṇīyehi dhammehi cittaṃ parisodhehi
+rattiyā paṭhamaṃ yāmaṃ caṅkamena nisajjāya āvaraṇīyehi dhammehi cittaṃ parisodhehi
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
@@ -882,7 +882,7 @@ rattiyā majjhimaṃ yāmaṃ dakkhiṇena passena sīhaseyyaṃ kappeyyāsi pā
 
 **During the middle watch of the night, lie down on the right side in the lion posture, foot resting on foot, mindful, clearly conscious, reflecting on the thought of getting up.**
 
-rattiyā pacchimaṃ yāmaṃ paccuṭṭhāya cankamena nisajjāya āvaraṇīyehi dhammehi cittaṃ parisodhehī'ti.
+rattiyā pacchimaṃ yāmaṃ paccuṭṭhāya caṅkamena nisajjāya āvaraṇīyehi dhammehi cittaṃ parisodhehī'ti.
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
@@ -903,7 +903,7 @@ tamenaṃ tathāgato uttariṃ vineti:
 
 **The Tathagata trains him further:**
 
-ehi tvaṃ bhikkhu satisampajaññena samannāgato hohi abhikkante paṭikkante sampajānakārī ālokite vilokite sampajānakārī samiñjite pasārite sampajānakārī sanghāṭipattacīvaradhāraṇe sampajānakārī
+ehi tvaṃ bhikkhu satisampajaññena samannāgato hohi abhikkante paṭikkante sampajānakārī ālokite vilokite sampajānakārī samiñjite pasārite sampajānakārī saṅghāṭipattacīvaradhāraṇe sampajānakārī
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
@@ -976,7 +976,7 @@ kandaraṃ giriguhaṃ susānaṃ vanapatthaṃ abbhokāsaṃ palālapuñjan'ti.
 
 **You should resort to secluded lodging, or a forest, or a foot of a tree, or a mountain, or a grotto, or a mountain cave, or a cemetery, or a forest wilderness, or an open space or a heap of straw.**
 
-so pacchābhattaṃ piṇḍapātapaṭikkanto nisīdati pallankaṃ ābhujitvā ujuṃ kāyaṃ paṇidhāya parimukhaṃ satiṃ upaṭṭhapetvā.
+so pacchābhattaṃ piṇḍapātapaṭikkanto nisīdati pallaṅkaṃ ābhujitvā ujuṃ kāyaṃ paṇidhāya parimukhaṃ satiṃ upaṭṭhapetvā.
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
@@ -1141,7 +1141,7 @@ so ime pañca nīvaraṇe pahāya cetaso upakkilese paññāya dubbalīkaraṇe 
 
 **Giving up these five hindrances, corruptions of the mind which weaken wisdom, he reaches and dwells in the first state of meditation, …, the second state of meditation, …, the third state of meditation, …, the fourth state of meditation.**
 
-so evaṃ samāhite citte parisuddhe pariyodāte anangaṇe vigatūpakkilese mudubhūte kammaniye ṭhite āneñjappatte pubbe-nivāsānussati-ñāṇāya sattānaṃ cutūpapāta-ñāṇāya
+so evaṃ samāhite citte parisuddhe pariyodāte anaṅgaṇe vigatūpakkilese mudubhūte kammaniye ṭhite āneñjappatte pubbe-nivāsānussati-ñāṇāya sattānaṃ cutūpapāta-ñāṇāya
 āsavānaṃ khaya-ñāṇāya cittaṃ abhininnāmeti.
 
 | Pāli | POS | Grammar | English |

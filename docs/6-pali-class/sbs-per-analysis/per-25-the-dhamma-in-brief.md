@@ -29,7 +29,7 @@ mahāpajāpatī gotamī yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavan
 
 **Mahāpajāpatī Gotamī where the Blessed One there approached. Having approached, having paid homage to the Blessed One, she stood on one side. Standing on one side, that Mahāpajāpatī Gotamī said this to the Blessed One.**
 
-sādhu me, bhante, bhagavā saṃkhittena dhammaṃ desetu, yamahaṃ bhagavato dhammaṃ sutvā ekā vūpakaṭṭhā appamattā ātāpinī pahitattā vihareyyan”ti.
+sādhu me, bhante, bhagavā saṅkhittena dhammaṃ desetu, yamahaṃ bhagavato dhammaṃ sutvā ekā vūpakaṭṭhā appamattā ātāpinī pahitattā vihareyyan”ti.
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
@@ -37,7 +37,7 @@ sādhu me, bhante, bhagavā saṃkhittena dhammaṃ desetu, yamahaṃ bhagavato 
 | me | pron | 1.dat.sg | for me |
 | bhante | noun | masc.voc.sg | Venerable Sir |
 | bhagavā | noun | masc.nom.sg | the Buddha, Blessed One |
-| saṃkhittena | ind | adv | in brief |
+| saṅkhittena | ind | adv | in brief |
 | dhammaṃ | noun | masc.acc.sg | the Teaching |
 | desetu | verb | imp.3.sg | he would teach |
 | yaṃ- | pron | masc.acc.sg | whatever, that which |
@@ -55,7 +55,7 @@ sādhu me, bhante, bhagavā saṃkhittena dhammaṃ desetu, yamahaṃ bhagavato 
 
 **Venerable Sir, it would be good if the Blessed One would teach me the Dhamma in brief, whatever having heard the Teaching of the Blessed One, I might dwell alone, secluded, vigilant, ardent and resolute**
 
-ye ca kho tvaṃ, gotamī, dhamme jāneyyāsi
+ye ca kho tvaṃ, gotami, dhamme jāneyyāsi
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
@@ -63,7 +63,7 @@ ye ca kho tvaṃ, gotamī, dhamme jāneyyāsi
 | ca | ind | | but, and |
 | kho | ind | | indeed, definitely |
 | tvaṃ | pron | 2.nom.sg | you |
-| gotamī | noun | fem.voc.sg | Gotami |
+| gotami | noun | fem.voc.sg | Gotami |
 | dhamme | noun | masc.acc.pl | qualities |
 | jāneyyāsi | verb | opt.2.sg | you might know, find |
 

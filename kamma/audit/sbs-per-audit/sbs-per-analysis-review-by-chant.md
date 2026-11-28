@@ -101,7 +101,6 @@ Note: P-tagged rows of the **BP** policies are written in the tables with source
 | 03-05 | 46 | `bhagavā` | POS `adj` → `noun`; Eng `fortunate, illustrious, sublime, blessed, happy glorious, auspicious` → `Sublime One, Blessed One, Fortunate One` — *DPD: bhagavant 1 = masc noun* | B-N88 | keep (9) |
 | 03-06 | 71 | `abhiññā` | POS `verb` → `ger`, Grammar `ger` → ∅ (reviewer; audit/corpus keep `verb` + `ger`) — policy 11.4 | B-11.4 | undecided — owner decision B11.4: POS `ger` with empty Grammar, or the corpus form `verb` + `ger`. DPD: abhiññā 3 is ger. |
 | 03-07 | 72 | `sacchikatvā` | POS `verb` → `abs`, Grammar `abs` → ∅ (reviewer; audit/corpus keep `verb` + `abs`) — policy 11.4 | B-11.4 | undecided — owner decision B11.4 (as 03-06). DPD: sacchikatvā is abs. |
-| 03-09 | 90 |  | Pāḷi chant text: `sātthaṃ sabyañjaṇaṃ kevala-paripuṇṇaṃ …` → `sabyañjaṇaṃ` → `sabyañjanaṃ` — headword row per-03:95 is already `sabyañjanaṃ`; DPD spelling  *(decision; data-preservation rule)* | B-Q1 | keep (8) — DPD sabyañjana (and the idiom `sātthaṃ sabyañjanaṃ`) is spelt with dental n; the chant-line change still needs owner sign-off (data preservation) |
 
 ## 04 — Homage to the Dhamma
 
@@ -127,7 +126,6 @@ Note: P-tagged rows of the **BP** policies are written in the tables with source
 | 05-05 | 58 | `yadidaṃ` | ⚔ **same cells as the A5.10 row above — keep ONE:** **Option A (A5.10)** POS `adv` → `ind`, Grammar `ind` → `adv`  ·  **Option B (B-P7)** POS `adv` → `sandhi`, Grammar `ind` → ∅ (reviewer himself wrote `sandhi` in both POS and Grammar; I recommend Grammar empty)  ·  *Do not apply both.* | B-P7 | undecided |
 | 05-07 | 59 | `cattāri` | POS `adj` → `card` | B-P8 | keep (9) |
 | 05-08 | 61 | `aṭṭha` | POS `adj` → `card` | B-P8 | keep (9) |
-| 05-09 | 76 |  | Pāḷi chant text: `āhuṇeyyo pāhuṇeyyo dakkhiṇeyyo …` → `āhuneyyo pāhuneyyo` — headword rows per-05:80/81 and per-57:68/69 already `āhuneyyo`/`pāhuneyyo`; per-57 chant line was not flagged  *(decision; data-preservation rule)* | B-Q2 | keep (8) — DPD headwords āhuneyya, pāhuneyya (dental n); the chant-line change still needs owner sign-off (data preservation) |
 
 ## 06 — Salutation to The Triple Gem
 
@@ -178,7 +176,7 @@ Note: P-tagged rows of the **BP** policies are written in the tables with source
 | 08-02 | 18 | `ca` | Grammar ∅ → `conj` | B-P2 | keep (9) — DPD ca 2.1: ind, conj |
 | 08-03 | 22 | `c'etarahi` | POS `ind` → `sandhi` (leave Grammar empty; reviewer also wrote `sandhi` in Grammar — not recommended) | B-P7 | keep (7) — DPD silent: c'etarahi (DPD etarahi: ind, adv; the parallel fusions cāpi, athāpi are sandhi) |
 | 08-04 | 40 | `ca` | Grammar ∅ → `conj` | B-P2 | keep (9) — DPD ca 2.1: ind, conj |
-| 08-05 | 41 | `atha-api` | POS `ind` → `sandhi` (leave Grammar empty; reviewer also wrote `sandhi` in Grammar — not recommended) | B-P7 | keep (9) — DPD athāpi: sandhi |
+| 08-05 | 41 | `atho-api` | POS `ind` → `sandhi` (leave Grammar empty; reviewer also wrote `sandhi` in Grammar — not recommended) | B-P7 | keep (9) — DPD athopi: sandhi |
 | 08-07 | 55 | `hi` | Grammar ∅ → `emph` | B-P3 | keep (9) — DPD hi 1: ind, emph |
 | 08-10 | 74 | `hi` | Grammar ∅ → `emph` | B-P3 | keep (9) — DPD hi 1: ind, emph |
 | 08-11 | 77 | `ca` | Grammar ∅ → `conj` | B-P2 | keep (9) — DPD ca 2.1: ind, conj |
@@ -336,12 +334,12 @@ Note: P-tagged rows of the **BP** policies are written in the tables with source
 | 16-11 | 122 | `viññāya` | POS `verb` → `ger`, Grammar `ger` → ∅ (reviewer; audit/corpus keep `verb` + `ger`) — policy 11.4 | B-11.4 | undecided — owner decision B11.4; DPD viññāya pos ger — DPD example checked (67791): does not decide this |
 | 16-12 | 139 | `ca` | Grammar ∅ → `conj` | B-P2 | keep (9) — DPD ca 2.1: ind, conj |
 | 16-15 | 151 | `hi` | Grammar ∅ → `emph` | B-P3 | keep (9) — DPD hi 1: ind, emph |
-| 16-20 | 239 | `upādāya` | ⚔ **C9 — keep ONE:** **Option A (audit)** Part 5.11: Grammar `from ger` → `ger`  ·  **Option B (reviewer)** Grammar `from ger` → `adv`  ·  *Reviewer: DPD upādāya 2/3 = ind, adv, used as postposition.* | B-C9 | undecided — interim 2026-11-25 verify_key pass: Option B applied (`adv`, DPD upādāya 2–5 = ind, adv); C9 still open |
-| 16-23 | 256 | `mā pamād'attha` | POS `ind+m+imp` — unify to one form (see policy D4) | A8-D4 | undecided — owner decision D4 (POS `ind+m+imp`) — interim 2026-11-25 verify_key pass: POS set to `ind+verb` (abbreviations only); D4 still open |
-| 16-24 | 256 |  | multi-word POS tag (`v + pn` / `ind+pn` / `ind+m+imp` / `adv+ind`): use `idiom` or `sandhi` per corpus convention (policy D4) | A8-D4 | undecided — owner decision D4; duplicate of 16-23 (same cell) — interim 2026-11-25 verify_key pass: see 16-23 |
-| 16-25 | 258 | `pacchā` | Grammar ∅ → `adv` | B-P1 | keep (9) — DPD example checked (39600): does not decide this |
-| 16-27 | 266 |  | `There are these foots of a tree` → `There are these roots of trees` (check the table rows above for the same wording) | A6 | adjust: per-16:266 `There are these foots of a tree` → `There are these roots of trees` (7) — DPD 2026-11-26: rukkhamūla = "foot of a tree; base of a tree", not "roots"; "feet of trees" would fit DPD |
-| 16-28 | 266 |  | **D6** if a table row above glosses `rukkha-mūlāni` as "foots of a tree", align with the corrected translation ("roots of trees"). | A8-D6 | adjust: per-16:252 `foots of trees, bases of trees` → `roots of trees, bases of trees` (7) — DPD 2026-11-26: rukkhamūla = "foot of a tree; base of a tree", not "roots"; "feet of trees" would fit DPD |
+| 16-20 | 238 | `upādāya` | ⚔ **C9 — keep ONE:** **Option A (audit)** Part 5.11: Grammar `from ger` → `ger`  ·  **Option B (reviewer)** Grammar `from ger` → `adv`  ·  *Reviewer: DPD upādāya 2/3 = ind, adv, used as postposition.* | B-C9 | undecided — interim 2026-11-25 verify_key pass: Option B applied (`adv`, DPD upādāya 2–5 = ind, adv); C9 still open |
+| 16-23 | 255 | `mā pamād'attha` | POS `ind+m+imp` — unify to one form (see policy D4) | A8-D4 | undecided — owner decision D4 (POS `ind+m+imp`) — interim 2026-11-25 verify_key pass: POS set to `ind+verb` (abbreviations only); D4 still open |
+| 16-24 | 255 |  | multi-word POS tag (`v + pn` / `ind+pn` / `ind+m+imp` / `adv+ind`): use `idiom` or `sandhi` per corpus convention (policy D4) | A8-D4 | undecided — owner decision D4; duplicate of 16-23 (same cell) — interim 2026-11-25 verify_key pass: see 16-23 |
+| 16-25 | 257 | `pacchā` | Grammar ∅ → `adv` | B-P1 | keep (9) — DPD example checked (39600): does not decide this |
+| 16-27 | 265 |  | `There are these foots of a tree` → `There are these roots of trees` (check the table rows above for the same wording) | A6 | adjust: per-16:266 `There are these foots of a tree` → `There are these roots of trees` (7) — DPD 2026-11-26: rukkhamūla = "foot of a tree; base of a tree", not "roots"; "feet of trees" would fit DPD |
+| 16-28 | 265 |  | **D6** if a table row above glosses `rukkha-mūlāni` as "foots of a tree", align with the corrected translation ("roots of trees"). | A8-D6 | adjust: per-16:252 `foots of trees, bases of trees` → `roots of trees, bases of trees` (7) — DPD 2026-11-26: rukkhamūla = "foot of a tree; base of a tree", not "roots"; "feet of trees" would fit DPD |
 
 ## 17 — A single Excellent Night
 
@@ -364,8 +362,7 @@ Note: P-tagged rows of the **BP** policies are written in the tables with source
 | 17-16 | 81 | `vihārim-` | POS `adj (as noun)` → `adj` — *same* | B-N109 | undecided — owner decision D4 (B-N109 is one option of the D4 pair with 17-15); DPD silent: vihārin |
 | 17-18 | 83 | `ahorattam-` | ⚔ **same cell as A5.7 row above — keep ONE:** **Option A (A5.7)** Grammar `nt.acc.sg.` → `nt.acc.sg`  ·  **Option B (B-P1)** Grammar `nt.acc.sg.` → `adv` (reviewer wrote `adv`; current cell is `nt.acc.sg.`, not empty) | B-P1 | undecided — interim 2026-11-25 verify_key pass: 17-17 adjust applied (`adv`) |
 | 17-19 | 86 | `ve` | Grammar ∅ → `emph` | B-P3 | keep (9) — DPD ve: ind, emph |
-| 17-20 | 90 | `ti –` | Grammar ∅ → `adv` | B-P1 | keep (7) — DPD iti: ind, adv |
-| 17-21 | 92 | `ācikkhate` | Grammar `reflex.opt.3.sg` → `opt.refl.3.sg` | A5.3 | undecided — owner decision A5.3/B11.2; DPD writes reflexive as `reflx`; DPD silent: ācikkhate (DPD ācikkhati is pr only; `-te` is a pr reflx ending, so the `opt` mood may also be wrong) |
+| 17-21 | 91 | `ācikkhate` | Grammar `reflex.opt.3.sg` → `opt.refl.3.sg` | A5.3 | undecided — owner decision A5.3/B11.2; DPD writes reflexive as `reflx`; DPD silent: ācikkhate (DPD ācikkhati is pr only; `-te` is a pr reflx ending, so the `opt` mood may also be wrong) |
 
 ## 18 — Setting in Motion The Wheel of Dhamma
 
@@ -374,22 +371,21 @@ Note: P-tagged rows of the **BP** policies are written in the tables with source
 | ID | Line | Word | Suggestion | Source | Re-check |
 |---|---|---|---|---| --- |
 | 18-02 | 28 | `kāmasukhallikā-` | Grammar `fem` → ∅ (reviewer blanks bare gender on compound member; audit 5.7 keeps it) — policy 11.3 | B-11.3 | undecided — owner decision A5.7/B11.3; DPD kāmasukhallikā: fem, comp (the gender itself is right) |
-| 18-03 | 56 | `kho` | Grammar ∅ → `emph` | B-P3 | keep (9) — DPD kho: ind, emph |
 | 18-04 | 90 | `eva` | Grammar ∅ → `emph` | B-P3 | keep (8) — DPD eva 1: ind, emph ("only; just") |
-| 18-07 | 158 | `piyehi` | POS `adj (as noun)` — unify to one form (see policy D4) | A8-D4 | undecided — owner decision D4 (`adj (as noun)` form); same decision as 18-08; DPD piya 1 is adj, with noun senses piya 3 (nt, "dear one") and piya 5 (masc) |
-| 18-08 | 158 | `piyehi` | POS `adj (as noun)` → `adj` — *same* | B-N110 | undecided — owner decision D4 (B-N110 is one option of the D4 pair with 18-07); DPD piya 1: adj (noun senses piya 3 nt, piya 5 masc) |
-| 18-10 | 171 | `na` | reviewer: Grammar `neg` → ∅ — **⚑ user decision, not implemented unless you remove the ⚑** (for the word `na` the corpus has 33 rows with empty Grammar vs 7 `neg`) | **B-X2⚑** | undecided — owner decision: Grammar for `na` (`neg` vs ∅, B-X2⚑); count 33/7 not re-checked; DPD na 1 is ind with no sub-type, which supports ∅ |
-| 18-11 | 245 | `dukkhaṃ` | ⚔ **C4 — keep ONE:** **Option A (audit)** Part 2: rebuilt row `noun` / `nt.nom.sg` (subject of `idaṃ dukkhaṃ ariyasaccaṃ`)  ·  **Option B (reviewer)** Rebuilt row `noun` / `nt.acc.sg` (reviewer just fixed the `nt.ac.s` typo)  ·  *Row is column-shifted: both options rebuild the same row, only the case differs. Reviewer's meaning/POS fix is identical to A.* | B-C4 | undecided |
-| 18-14 | 262 |  | **D8** quote style: opening quote missing / unbalanced (policy D8: straight apostrophes, balanced pairs) | A8-D8 | undecided — owner decision D8 (per-18:262 opening `“` missing before `This is`) |
-| 18-15 | 269 | `kho` | Grammar ∅ → `emph` | B-P3 | keep (9) — DPD kho: ind, emph |
-| 18-16 | 283 | `kho` | Grammar ∅ → `emph` | B-P3 | keep (9) — DPD kho: ind, emph |
-| 18-17 | 286 | `dukkhaṃ` | Grammar `nt.acc.sg.` → `nt.acc.sg` | A5.7 | undecided — owner decision A5.7 (trailing period); `dukkhaṃ` at per-18:286 may be nom (subject), not acc — not judged — partly done 2026-11-25 verify_key pass: the trailing period is removed (`nt.acc.sg`); the nom/acc question (fresh row 1784) is still open |
-| 18-18 | 294 |  | **D8** quote style: opening quote missing / unbalanced (policy D8: straight apostrophes, balanced pairs) | A8-D8 | undecided — owner decision D8 (per-18:294 opening `“` missing) |
-| 18-19 | 314 |  | **D8** quote style: opening quote missing / unbalanced (policy D8: straight apostrophes, balanced pairs) | A8-D8 | undecided — owner decision D8 (per-18:314 opening `“` missing) |
-| 18-22 | 335 |  | **D8** quote style: opening quote missing / unbalanced (policy D8: straight apostrophes, balanced pairs) | A8-D8 | undecided — owner decision D8 (per-18:335 opening `“` missing) |
-| 18-25 | 364 | `dvādasa-` | POS `adj (num)` — unify to one form (see policy D4) | A8-D4 | undecided — owner decision D4; DPD dvādasa 1 = card (supports 517) |
-| 18-26 | 364 | `dvādasa-` | POS `adj` → `card` | B-P8 | adjust: per-18:364 `\| dvādasa- \| adj (num) \| \|` → `\| dvādasa- \| card \| \|` (the current POS is `adj (num)`, not `adj`; DPD dvādasa 1: card) (9) |
-| 18-29 | 400 | `ca` | Grammar ∅ → `conj` | B-P2 | keep (9) — DPD ca 2.2: ind, conj ("but") |
+| 18-07 | 151 | `piyehi` | POS `adj (as noun)` — unify to one form (see policy D4) | A8-D4 | undecided — owner decision D4 (`adj (as noun)` form); same decision as 18-08; DPD piya 1 is adj, with noun senses piya 3 (nt, "dear one") and piya 5 (masc) |
+| 18-08 | 151 | `piyehi` | POS `adj (as noun)` → `adj` — *same* | B-N110 | undecided — owner decision D4 (B-N110 is one option of the D4 pair with 18-07); DPD piya 1: adj (noun senses piya 3 nt, piya 5 masc) |
+| 18-10 | 164 | `na` | reviewer: Grammar `neg` → ∅ — **⚑ user decision, not implemented unless you remove the ⚑** (for the word `na` the corpus has 33 rows with empty Grammar vs 7 `neg`) | **B-X2⚑** | undecided — owner decision: Grammar for `na` (`neg` vs ∅, B-X2⚑); count 33/7 not re-checked; DPD na 1 is ind with no sub-type, which supports ∅ |
+| 18-11 | 238 | `dukkhaṃ` | ⚔ **C4 — keep ONE:** **Option A (audit)** Part 2: rebuilt row `noun` / `nt.nom.sg` (subject of `idaṃ dukkhaṃ ariyasaccaṃ`)  ·  **Option B (reviewer)** Rebuilt row `noun` / `nt.acc.sg` (reviewer just fixed the `nt.ac.s` typo)  ·  *Row is column-shifted: both options rebuild the same row, only the case differs. Reviewer's meaning/POS fix is identical to A.* | B-C4 | undecided |
+| 18-14 | 255 |  | **D8** quote style: opening quote missing / unbalanced (policy D8: straight apostrophes, balanced pairs) | A8-D8 | undecided — owner decision D8 (per-18:262 opening `“` missing before `This is`) |
+| 18-15 | 262 | `kho` | Grammar ∅ → `emph` | B-P3 | keep (9) — DPD kho: ind, emph |
+| 18-16 | 276 | `kho` | Grammar ∅ → `emph` | B-P3 | keep (9) — DPD kho: ind, emph |
+| 18-17 | 279 | `dukkhaṃ` | Grammar `nt.acc.sg.` → `nt.acc.sg` | A5.7 | undecided — owner decision A5.7 (trailing period); `dukkhaṃ` at per-18:286 may be nom (subject), not acc — not judged — partly done 2026-11-25 verify_key pass: the trailing period is removed (`nt.acc.sg`); the nom/acc question (fresh row 1784) is still open |
+| 18-18 | 287 |  | **D8** quote style: opening quote missing / unbalanced (policy D8: straight apostrophes, balanced pairs) | A8-D8 | undecided — owner decision D8 (per-18:294 opening `“` missing) |
+| 18-19 | 307 |  | **D8** quote style: opening quote missing / unbalanced (policy D8: straight apostrophes, balanced pairs) | A8-D8 | undecided — owner decision D8 (per-18:314 opening `“` missing) |
+| 18-22 | 328 |  | **D8** quote style: opening quote missing / unbalanced (policy D8: straight apostrophes, balanced pairs) | A8-D8 | undecided — owner decision D8 (per-18:335 opening `“` missing) |
+| 18-25 | 357 | `dvādasa-` | POS `adj (num)` — unify to one form (see policy D4) | A8-D4 | undecided — owner decision D4; DPD dvādasa 1 = card (supports 517) |
+| 18-26 | 357 | `dvādasa-` | POS `adj` → `card` | B-P8 | adjust: per-18:364 `\| dvādasa- \| adj (num) \| \|` → `\| dvādasa- \| card \| \|` (the current POS is `adj (num)`, not `adj`; DPD dvādasa 1: card) (9) |
+| 18-29 | 393 | `ca` | Grammar ∅ → `conj` | B-P2 | keep (9) — DPD ca 2.2: ind, conj ("but") |
 
 ## 19 — Anupubba-Sikkhā
 
@@ -460,8 +456,7 @@ Note: P-tagged rows of the **BP** policies are written in the tables with source
 |---|---|---|---|---| --- |
 | 24-01 | 13 | `\>avijjā-` | Grammar `fem` → ∅ (reviewer blanks bare gender on compound member; audit 5.7 keeps it) — policy 11.3 | B-11.3 | undecided — owner decision A5.7/B11.3; DPD avijjā is fem |
 | 24-02 | 14 | `\>paccayā` | Grammar `masc` → ∅ (reviewer blanks bare gender on compound member; audit 5.7 keeps it) — policy 11.3 | B-11.3 | undecided — owner decision A5.7/B11.3 (DPD paccayā is ind adv, abl sg of paccaya; paccaya itself is not in the dump) — DPD example checked (39376): does not decide this |
-| 24-07 | 383 |  | Rebuild row: `\| duvidhena \| ind \| adv \| in two ways; as of two kinds; in a twofold way \|` (also drop the stray `–` after the Pāḷi word) | A3 | keep (8) — partly done 2026-11-25 verify_key pass: Grammar `adv` and the gloss merge applied; the stray `–` and the final `.` are left — owner |
-| 24-09 | 579 |  | Rebuild row: `\| diṭṭhi- \| noun \| \| view, belief, opinion, concept, theory, attitude \|` (drop the duplicated "opinion") | A3 | keep (9) — partly done 2026-11-25 verify_key pass: gloss merged; the duplicated `opinion` is kept, not dropped — owner |
+| 24-09 | 501 |  | Rebuild row: `\| diṭṭhi- \| noun \| \| view, belief, opinion, concept, theory, attitude \|` (drop the duplicated "opinion") | A3 | keep (9) — partly done 2026-11-25 verify_key pass: gloss merged; the duplicated `opinion` is kept, not dropped — owner |
 
 ## 25 — The Dhamma in Brief
 
@@ -477,7 +472,7 @@ Note: P-tagged rows of the **BP** policies are written in the tables with source
 
 | ID | Line | Word | Suggestion | Source | Re-check |
 |---|---|---|---|---| --- |
-| 26-06 | 173 | `h'etaṃ` | POS `ind+pn` — unify to one form (see policy D4) | A8-D4 | undecided — owner decision D4 (POS form for `ind+pn`; DPD has no h'etaṃ headword) — interim 2026-11-25 verify_key pass: POS set to `ind+pron` (abbreviations only); D4 still open |
+| 26-06 | 157 | `h'etaṃ` | POS `ind+pn` — unify to one form (see policy D4) | A8-D4 | undecided — owner decision D4 (POS form for `ind+pn`; DPD has no h'etaṃ headword) — interim 2026-11-25 verify_key pass: POS set to `ind+pron` (abbreviations only); D4 still open |
 
 ## 27 — Principles of Cordiality
 
@@ -485,9 +480,9 @@ Note: P-tagged rows of the **BP** policies are written in the tables with source
 
 | ID | Line | Word | Suggestion | Source | Re-check |
 |---|---|---|---|---| --- |
-| 27-05 | 82 |  | Rebuild row: `\| pariyāpanna- \| adj \| \| gone completely into, included in, belonging to, got into \|` (also drop the stray `”`)  ✔ *Reviewer B proposes the same.* | A3 | keep (9) — partly done 2026-11-25 verify_key pass: gloss merged; the stray `”` is kept — owner |
-| 27-06 | 89 |  | Rebuild row: `\| appaṭivibhatta- \| adj \| \| not dividing for oneself, without reservations, not without sharing with others \|` (also fixes typo "onself")  ✔ *Reviewer B proposes the same row, but keeps the gloss "not for oneself dividing".* | A3 | keep (8) — partly done 2026-11-25 verify_key pass: gloss merged as written; the wording/typo change (`onself`) is not applied — owner |
-| 27-09 | 138 |  | Rebuild row: `\| diṭṭhi- \| noun \| \| view, belief, opinion, concept, theory, attitude \|` (drop duplicated "opinion")  ✔ *Reviewer B proposes the same row but keeps the duplicated "opinion".* | A3 | keep (9) — partly done 2026-11-25 verify_key pass: gloss merged; the duplicated `opinion` is kept, not dropped — owner |
+| 27-05 | 69 |  | Rebuild row: `\| pariyāpanna- \| adj \| \| gone completely into, included in, belonging to, got into \|` (also drop the stray `”`)  ✔ *Reviewer B proposes the same.* | A3 | keep (9) — partly done 2026-11-25 verify_key pass: gloss merged; the stray `”` is kept — owner |
+| 27-06 | 76 |  | Rebuild row: `\| appaṭivibhatta- \| adj \| \| not dividing for oneself, without reservations, not without sharing with others \|` (also fixes typo "onself")  ✔ *Reviewer B proposes the same row, but keeps the gloss "not for oneself dividing".* | A3 | keep (8) — partly done 2026-11-25 verify_key pass: gloss merged as written; the wording/typo change (`onself`) is not applied — owner |
+| 27-09 | 125 |  | Rebuild row: `\| diṭṭhi- \| noun \| \| view, belief, opinion, concept, theory, attitude \|` (drop duplicated "opinion")  ✔ *Reviewer B proposes the same row but keeps the duplicated "opinion".* | A3 | keep (9) — partly done 2026-11-25 verify_key pass: gloss merged; the duplicated `opinion` is kept, not dropped — owner |
 
 ## 28 — Principles of Non-Decline
 
@@ -587,7 +582,6 @@ Note: P-tagged rows of the **BP** policies are written in the tables with source
 
 | ID | Line | Word | Suggestion | Source | Re-check |
 |---|---|---|---|---| --- |
-| 39-01 | 3 |  | **D9** Title `DhammacakkappavattanaSutta` → `Dhammacakkappavattana-Sutta` | A8-D9 | undecided — owner decision: title style. DPD headword is one word, `dhammacakkappavattanasutta`; the only defect is the capital S inside the word |
 | 39-04 | 28 | `tatra` | Grammar ∅ → `adv` | B-P1 | keep (9) |
 | 39-05 | 29 | `kho` | Grammar ∅ → `emph` | B-P3 | keep (9) |
 | 39-07 | 89 |  | **D5** Pāḷi chant line is bolded like a translation → unbold (policy D5; per-39's deva-refrain block is systematic — decide once) | A8-D5 | undecided — owner decision D5 (line 89 is a word-breakdown label `>mahārājā + ikā`, not a chant line) |
@@ -605,19 +599,19 @@ Note: P-tagged rows of the **BP** policies are written in the tables with source
 | ID | Line | Word | Suggestion | Source | Re-check |
 |---|---|---|---|---| --- |
 | 40-01 | 11 | `evaṃ-` | Grammar ∅ → `adv` | B-P1 | keep (9) |
-| 40-06 | 27 | `tatra` | Grammar ∅ → `adv` | B-P1 | keep (9) |
-| 40-07 | 28 | `kho` | Grammar ∅ → `emph` | B-P3 | keep (9) |
-| 40-11 | 60 | `ca` | Grammar ∅ → `conj` | B-P2 | keep (9) |
-| 40-12 | 62 | `evaṃ` | Grammar ∅ → `adv` | B-P1 | keep (9) |
-| 40-13 | 66 | `evaṃ` | Grammar ∅ → `adv` | B-P1 | keep (9) |
-| 40-16 | 78 | `yasmā` | Grammar ∅ → `adv` | B-P1 | keep (9) |
-| 40-17 | 79 | `ca` | Grammar ∅ → `conj` | B-P2 | keep (9) |
-| 40-18 | 80 | `kho` | Grammar ∅ → `emph` | B-P3 | keep (9) |
-| 40-19 | 82 | `tasmā` | Grammar ∅ → `adv` | B-P1 | keep (9) |
-| 40-29 | 186 | `nu` | Grammar ∅ → `interr` | B-P6 | keep (9) |
-| 40-31 | 205 | `hi-` | Grammar ∅ → `emph` | B-P3 | keep (9) |
-| 40-33 | 283 | `tasmā-(t)` | Grammar ∅ → `adv` | B-P1 | keep (9) |
-| 40-43 | 327 |  | **D8** quote style: `''` closers on lines 327–343 (policy D8) | A8-D8 | undecided — owner decision D8 |
+| 40-06 | 26 | `tatra` | Grammar ∅ → `adv` | B-P1 | keep (9) |
+| 40-07 | 27 | `kho` | Grammar ∅ → `emph` | B-P3 | keep (9) |
+| 40-11 | 59 | `ca` | Grammar ∅ → `conj` | B-P2 | keep (9) |
+| 40-12 | 61 | `evaṃ` | Grammar ∅ → `adv` | B-P1 | keep (9) |
+| 40-13 | 65 | `evaṃ` | Grammar ∅ → `adv` | B-P1 | keep (9) |
+| 40-16 | 77 | `yasmā` | Grammar ∅ → `adv` | B-P1 | keep (9) |
+| 40-17 | 78 | `ca` | Grammar ∅ → `conj` | B-P2 | keep (9) |
+| 40-18 | 79 | `kho` | Grammar ∅ → `emph` | B-P3 | keep (9) |
+| 40-19 | 81 | `tasmā` | Grammar ∅ → `adv` | B-P1 | keep (9) |
+| 40-29 | 185 | `nu` | Grammar ∅ → `interr` | B-P6 | keep (9) |
+| 40-31 | 204 | `hi-` | Grammar ∅ → `emph` | B-P3 | keep (9) |
+| 40-33 | 282 | `tasmā-(t)` | Grammar ∅ → `adv` | B-P1 | keep (9) |
+| 40-43 | 326 |  | **D8** quote style: `''` closers on lines 327–343 (policy D8) | A8-D8 | undecided — owner decision D8 |
 
 ## 41 — Āditta-Pariyāya-Sutta
 
@@ -826,7 +820,7 @@ Note: P-tagged rows of the **BP** policies are written in the tables with source
 | 53-53 | 295 | `sabbattha'm-` | Grammar ∅ → `adv` | B-P1 | keep (9) |
 | 53-54 | 297 | `sabbattha` | Grammar ∅ → `adv` | B-P1 | keep (9) |
 | 53-55 | 298 | `sotthiṃ` | Grammar ∅ → `adv` | B-P1 | keep (9) |
-| 53-56 | 304 |  | **D8** quote style: opening quote missing / unbalanced (policy D8: straight apostrophes, balanced pairs) | A8-D8 | undecided — owner decision D8 (quote style); the row's English cell holds only `”` |
+| 53-56 | 303 |  | **D8** quote style: opening quote missing / unbalanced (policy D8: straight apostrophes, balanced pairs) | A8-D8 | undecided — owner decision D8 (quote style); the row's English cell holds only `”` |
 
 ## 54 — Ratana-Sutta
 
@@ -1072,7 +1066,7 @@ Note: P-tagged rows of the **BP** policies are written in the tables with source
 | 70-17 | 152 | `sabbadā` | Grammar ∅ → `adv` | B-P1 | keep (9) |
 | 70-18 | 153 | `yeva` | POS `ind` → `sandhi` (leave Grammar empty) | B-P7 | keep (9) |
 | 70-19 | 154 | `yattha` | Grammar ∅ → `adv` | B-P1 | keep (9) |
-| 70-23 | 210 | `ca` | Grammar ∅ → `conj` | B-P2 | keep (8) — DPD ca 2.1 = ind, conj "and" |
+| 70-23 | 211 | `ca` | Grammar ∅ → `conj` | B-P2 | keep (8) — DPD ca 2.1 = ind, conj "and" |
 
 ## 71 — Sharing of All Merits
 
@@ -1232,8 +1226,8 @@ Conf. below 8 means "check before changing". Rows with no concrete Suggested are
 | per-14-from-the-elder-parapariya.md:181 | `\| siniddhā \| pp \| masc.nom.pl \|` | Plural is wrong: it qualifies `teladhārā` (fem.nom.sg) in the simile for `iriyāpatho` (sg); no masc pl referent; `-ā` sg form is fem | `\| siniddhā \| pp \| fem.nom.sg \|` | 6 |
 | per-16-miscellaneous-verses.md:78 | `kiñcanaṃ \| noun \| nt.acc.sg` | `pacchā te m'āhu kiñcanaṃ`: `kiñcanaṃ` is the subject of `āhu` ("let there not be anything"), so nominative; DPD kiñcana 1.2 nt gives no case. Known 16-06 touches line 77 (`m'āhu`), not this row | Grammar `nt.acc.sg` → `nt.nom.sg` | 6 |
 | per-17-a-single-excellent-night.md:89 | `ratto- \| noun \| \| night` | final member of `bhadd'eka-ratto` (nominative before `ti`) has empty Grammar; DPD bhaddekaratta 2 = adj (bahubbīhi) "having a single auspicious night", so masc nom sg agreeing with the sage described | Grammar ∅ → `masc.nom.sg` | 6 |
-| per-18-setting-in-motion-the-wheel-of-dhamma.md:169 | `\>yaṃ \| pron \| masc.acc.sg` | `yampicchaṃ … tampi dukkhaṃ`: "what one wishes", neuter object (DPD yaṃ 2 = acc sg of any gender). Known 18-09 touches line 168 only | Grammar `masc.acc.sg` → `nt.acc.sg` | 7 |
-| per-18-setting-in-motion-the-wheel-of-dhamma.md:170 | `\>icchaṃ \| adj \| masc.acc.sg \| wishing for, desiring, wanting` | `icchaṃ` is the present participle (nom sg) of `icchati`, agreeing with the unexpressed subject of `labhati`; DPD has no entry for the form (only `icchati` pr) | POS `adj` → `prp`; Grammar `masc.acc.sg` → `masc.nom.sg` | 7 |
+| per-18-setting-in-motion-the-wheel-of-dhamma.md:162 | `\>yaṃ \| pron \| masc.acc.sg` | `yampicchaṃ … tampi dukkhaṃ`: "what one wishes", neuter object (DPD yaṃ 2 = acc sg of any gender). Known 18-09 touches line 168 only | Grammar `masc.acc.sg` → `nt.acc.sg` | 7 |
+| per-18-setting-in-motion-the-wheel-of-dhamma.md:163 | `\>icchaṃ \| adj \| masc.acc.sg \| wishing for, desiring, wanting` | `icchaṃ` is the present participle (nom sg) of `icchati`, agreeing with the unexpressed subject of `labhati`; DPD has no entry for the form (only `icchati` pr) | POS `adj` → `prp`; Grammar `masc.acc.sg` → `masc.nom.sg` | 7 |
 | per-19-anupubba-sikkha.md:260 | `\| methunā \| noun \| masc.abl.sg \|` | in `methunā gāmadhammā` methuna qualifies gāmadhamma (masc), so it is DPD methuna 1 adj "sexual"; the noun methuna 2 is neuter and could not be masc.abl; the gloss `from sexual intercourse` follows the noun reading and would need adjusting too | `\| methunā \| adj \| masc.abl.sg \|` | 7 |
 | per-19-anupubba-sikkha.md:898 | `parisodhehi, \| verb` | chant line 885 has `parisodhehī'ti`; row copied from the earlier tables (844, 860) | `parisodhehī'ti` | 6 |
 | per-19-anupubba-sikkha.md:1230 | `vimuttasmiṃ \| pp \| masc.loc.sg` | qualifies citta (nt) understood from the preceding sentence (cittaṃ vimuccati, line 1205) | `nt.loc.sg` | 6 |
@@ -1244,15 +1238,15 @@ Conf. below 8 means "check before changing". Rows with no concrete Suggested are
 | per-22-the-noble-eightfold-path.md:303 | `ajjhattaṃ \| adj \| nt.nom.sg` | DPD ajjhattaṃ is ind, adv (acc sg of ajjhatta used adverbially, "internally"), not an adjective in the nominative; the commentary reading as a qualifier of `sampasādanaṃ` would still need acc., not nom. | POS `ind`, Grammar ∅ | 7 |
 | per-22-the-noble-eightfold-path.md:304 | `sampasādanaṃ \| adj \| nt.nom.sg` | Agrees with or stands in apposition to `dutiyaṃ jhānaṃ` (nt.acc.sg, object of `upasampajja`), as lines 307–311 are tagged; nominative is wrong. (DPD has sampasādana only as nt noun; POS left as is here) — DPD example checked (60365): does not decide this | `nt.acc.sg` | 6 |
 | per-23-mindfulness-of-breathing.md:229 | `\| citta- \| noun \| masc \| mind \|` | `citta` (mind) is neuter in DPD (citta 1.1 nt); `masc` is wrong whichever compound-member policy is chosen. Known 23-28 (B-11.3) blanks the same cell; this row is the gender error, which stands if A5.7 is kept | `nt` (or ∅ if B11.3 is chosen) | 9 |
-| per-24-dependent-origination.md:592 | `cetaso \| noun \| masc.gen.sg` | ceto is neuter (mano-group); DPD lookup returned no headword for `ceto`, so unconfirmed | `nt.gen.sg` — DPD 2026-11-26: cetas is masc (mano group), so the current `masc.gen.sg` is right and `nt` is wrong | 7 |
-| per-27-principles-of-cordiality.md:90 | `bhogī \| adj \| \| enjoying` | Final compound member left without case tag; it is the predicate nominative with `hoti` — DPD example checked (50370): does not decide this | Grammar `masc.nom.sg` | 6 |
-| per-27-principles-of-cordiality.md:92 | `bhogī \| adj \| \| enjoying` | Final compound member left without case tag — DPD example checked (50370): does not decide this | Grammar `masc.nom.sg` | 6 |
-| per-27-principles-of-cordiality.md:101 | `yāni \| pron \| nt.acc.pl` | Relative clause subject (parallel to nom `ye te lābhā`, line 70) is nominative | Grammar `nt.nom.pl` | 6 |
-| per-27-principles-of-cordiality.md:102 | `tāni \| pron \| nt.acc.pl` | Nominative, as line 101 | Grammar `nt.nom.pl` | 6 |
-| per-27-principles-of-cordiality.md:103 | `sīlāni \| noun \| nt.acc.pl` | Nominative, as line 101 | Grammar `nt.nom.pl` | 6 |
-| per-27-principles-of-cordiality.md:104 | `akhaṇḍāni \| adj \| nt.acc.pl` | Nominative, as line 101 | Grammar `nt.nom.pl` | 6 |
-| per-27-principles-of-cordiality.md:105 | `acchiddāni \| adj \| nt.acc.pl` | Nominative, as line 101 | Grammar `nt.nom.pl` | 6 |
-| per-27-principles-of-cordiality.md:106, 107, 108, 109, 110, 112 | `nt.acc.pl` | Same defect on the remaining adjectives of the clause | Grammar `nt.nom.pl` | 6 |
+| per-24-dependent-origination.md:514 | `cetaso \| noun \| masc.gen.sg` | ceto is neuter (mano-group); DPD lookup returned no headword for `ceto`, so unconfirmed | `nt.gen.sg` — DPD 2026-11-26: cetas is masc (mano group), so the current `masc.gen.sg` is right and `nt` is wrong | 7 |
+| per-27-principles-of-cordiality.md:77 | `bhogī \| adj \| \| enjoying` | Final compound member left without case tag; it is the predicate nominative with `hoti` — DPD example checked (50370): does not decide this | Grammar `masc.nom.sg` | 6 |
+| per-27-principles-of-cordiality.md:79 | `bhogī \| adj \| \| enjoying` | Final compound member left without case tag — DPD example checked (50370): does not decide this | Grammar `masc.nom.sg` | 6 |
+| per-27-principles-of-cordiality.md:88 | `yāni \| pron \| nt.acc.pl` | Relative clause subject (parallel to nom `ye te lābhā`, line 70) is nominative | Grammar `nt.nom.pl` | 6 |
+| per-27-principles-of-cordiality.md:89 | `tāni \| pron \| nt.acc.pl` | Nominative, as line 101 | Grammar `nt.nom.pl` | 6 |
+| per-27-principles-of-cordiality.md:90 | `sīlāni \| noun \| nt.acc.pl` | Nominative, as line 101 | Grammar `nt.nom.pl` | 6 |
+| per-27-principles-of-cordiality.md:91 | `akhaṇḍāni \| adj \| nt.acc.pl` | Nominative, as line 101 | Grammar `nt.nom.pl` | 6 |
+| per-27-principles-of-cordiality.md:92 | `acchiddāni \| adj \| nt.acc.pl` | Nominative, as line 101 | Grammar `nt.nom.pl` | 6 |
+| per-27-principles-of-cordiality.md:93, 94, 95, 96, 97, 99 | `nt.acc.pl` | Same defect on the remaining adjectives of the clause | Grammar `nt.nom.pl` | 6 |
 | per-28-principles-of-non-decline.md:76 | `\| apaññattaṃ \| pp \| masc.acc.sg \|` | used substantively ("what has not been laid down"): neuter — DPD example checked (6115): does not decide this | `nt.acc.sg` | 6 |
 | per-28-principles-of-non-decline.md:79 | `\| paññattaṃ \| pp \| masc.acc.sg \|` | used substantively ("what has been laid down"): neuter | `nt.acc.sg` | 6 |
 | per-28-principles-of-non-decline.md:116 | `\| sotabbaṃ \| ptp \| masc.acc.sg \|` | impersonal ptp (`tesañca sotabbaṃ maññissanti`): neuter — DPD example checked (65214): does not decide this | `nt.acc.sg` | 6 |
@@ -1267,7 +1261,6 @@ Conf. below 8 means "check before changing". Rows with no concrete Suggested are
 | per-45-culla-mangala-cakka-vala.md:109 | `\| lābhaṃ \| noun \| nt.nom.sg \|` | Same as per-43:41 (DPD lābha 1 masc) | `\| lābhaṃ \| noun \| masc.nom.sg \|` | 6 |
 | per-44-bhojana-dananumodana.md:55-56 | `\| yattha- \| ind \| \| wherever, where \|` | Chant `yattha yatth'ūpapajjatī'ti` contains the DPD idiom `yattha yattha` (idiom, adv + adv, "wherever; wheresoever"); the split into `yattha` + `yattha-` hyphenates the second word as if compounded. Known 44-02/44-03 only fill the Grammar cells of these rows | Replace lines 55–56 with `\| yattha yattha \| idiom \| \| wherever, wheresoever \|` | 8 |
 | per-45-culla-mangala-cakka-vala.md:18 | `saṅgha-ratanaṃtiṇṇaṃ` | Missing space between two words (table lines 27–28 list them separately) | `saṅgha-ratanaṃ tiṇṇaṃ` | 9 |
-| per-45-culla-mangala-cakka-vala.md:34 | `piṭakattay'ānubhavena` | Misspelling: the word in the series is `ānubhāvena` (DPD ānubhāva 2 "power"), as in the two neighbouring compounds; DPD anubhava means "experience". Chant-line change: owner approves | `piṭakattay'ānubhāvena` | 8 |
 | per-45-culla-mangala-cakka-vala.md:43 | `\| anubhavena \| noun \| masc.ins.sg \|` | Same misspelling in the table; the gloss is that of DPD ānubhāva | `\| ānubhāvena \| noun \| masc.ins.sg \|` | 8 |
 | per-51-nama-kara-siddhi-gatha.md:51 | `\| vināsamentu \| verb \| imp.3.pl \| may they be destroyed \|` | Not one verb form: sandhi `vināsaṃ` (DPD vināsa masc) + `entu` (DPD eti 2 "goes (to)"), "may they go to destruction" | Split: `\| vināsaṃ \| noun \| masc.acc.sg \| destruction \|` + `\| entu \| verb \| imp.3.pl \| may they go \|` | 7 |
 | per-54-ratana-sutta.md:132 | `\| sama- \| adj \| \|` | chant `sam-atthi` = samaṃ + atthi, an inflected word, not a compound member. DPD gives this as samaṃ 4 ind, adv `equal (to)`; note :93 tags the same word `adj \| nt.nom.sg` | `\| samaṃ- \| ind \| adv \|` | 6 |
@@ -1299,7 +1292,7 @@ Conf. below 8 means "check before changing". Rows with no concrete Suggested are
 | per-66-vipassana-bhumi-patho.md:53 | `\| aṭṭhārasa \| adj \| masc.nom.pl \|` | Qualifies `dhātuyo` (fem.nom.pl, L54); DPD aṭṭhārasa 1: card, x pl (same form in every gender), so the tag must follow the noun, not masc; POS adj/card is left to policy BP8 | `\| aṭṭhārasa \| adj \| fem.nom.pl \|` | 6 |
 | per-68-adasi-me-adi-gatha.md:15 | `\| sakhā \| noun \| masc.nom.pl \|` | Translation L25 reads singular "my companion"; `sakhā` is the nom sg (DPD has sakhi masc only, no sakhā headword: number not confirmed by DPD) | `\| sakhā \| noun \| masc.nom.sg \|` | 6 |
 | per-70-sharing-and-aspirations.md:53 | `\| brahmā- \| noun \| masc.nom.pl \|` | Chant `brahma-mārā` is a compound; member written with long ā and given a full case tag (DPD brahma 1: masc, stem brahma) | `\| brahma- \| noun \| \|` | 6 |
-| per-70-sharing-and-aspirations.md:224 | `\| ānubhāvena \|` | Long ā comes from sandhi with `uttama` (chant `tes'ottam'ānubhāvena`); DPD headword is anubhāva (its construction notes anu > ānu, so ānubhāva is an attested variant: stem-convention choice) | `\| anubhāvena \|` | 6 |
+| per-70-sharing-and-aspirations.md:225 | `\| ānubhāvena \|` | Long ā comes from sandhi with `uttama` (chant `tes'ottam'ānubhāvena`); DPD headword is anubhāva (its construction notes anu > ānu, so ānubhāva is an attested variant: stem-convention choice) | `\| anubhāvena \|` | 6 |
 | per-71-sharing-of-all-merits.md:21 | `\| tesañ'ca \| pron \| masc.gen.pl \|` | Refers back to the merits (`puññassa`, `yāni … katāni`, neuter); DPD tesaṃ 2 allows masc & nt gen pl, gender from context only | `\| tesañ'ca \| pron \| nt.gen.pl \|` | 6 |
 | per-71-sharing-of-all-merits.md:58 | `\| te \| adj \| masc.nom.pl \| three \|` | Glossed "three" (translation L69 "three planes"), so it is the compound form te- (ti > te) of `tebhummā`, a member without case (DPD: no tebhumma headword) | `\| te- \| adj \| \| three \|` | 6 |
 | per-71-sharing-of-all-merits.md:84 | `\| c'imaṃ \| pron \| masc.acc.sg \|` | Refers to the `pattidānaṃ` (neuter); DPD imaṃ allows masc, fem & nt acc sg, gender from context only | `\| c'imaṃ \| pron \| nt.acc.sg \|` | 6 |
@@ -1338,7 +1331,7 @@ Conf. below 8 means "check before changing". Rows with no concrete Suggested are
 | per-44-bhojana-dananumodana.md:41 | `\| dātā \| adj \| masc.nom.sg \|` | Same word in the same phrase (`dātā medhāvī`) is POS `noun` in per-46:69; `dātu` is an agent noun (DPD has no `dātu` headword) | `\| dātā \| noun \| masc.nom.sg \|` | 6 |
 | per-56-khandha-parittam.md:135 | `\| katā \| pp \| masc.nom.pl \|` | `katā` agrees with `rakkhā` (DPD rakkhā fem); masc does not agree; translation line 152 is singular ("Protection done by me") | `fem.nom.sg` | 6 |
 | per-62-jaya-mangala-attha-gatha.md:124 | `gabbhiniyā \| adj \| fem.gen.sg` | Chant line 116 has `gabbhinīyā` (the metre needs long nī); table and chant disagree | `gabbhinīyā \| adj \| fem.gen.sg` | 6 |
-| per-70-sharing-and-aspirations.md:212 | `\| nātha- \| noun \| masc.nom.sg \|` | Compound member (chant `nāth'ottaro`) carries a full case tag; every other member in the file (`buddha-`, `adhipa-`, `vara-` L193–199) has empty Grammar; wrong under both A5.7 and B11.3 | `\| nātha- \| noun \| \|` | 7 |
+| per-70-sharing-and-aspirations.md:213 | `\| nātha- \| noun \| masc.nom.sg \|` | Compound member (chant `nāth'ottaro`) carries a full case tag; every other member in the file (`buddha-`, `adhipa-`, `vara-` L193–199) has empty Grammar; wrong under both A5.7 and B11.3 | `\| nātha- \| noun \| \|` | 7 |
 | per-71-sharing-of-all-merits.md:39 | `\| mātāpitā- \| noun \| masc.nom.pl \|` | Member of `mātāpit'ādayo` carries a full case tag; other members in the file (`satta-`, `majjhatta-`) have empty Grammar | `\| mātāpitā- \| noun \| \|` | 6 |
 | per-73-sharing-of-merits-with-the-devas.md:22 | `\| sampatti \| noun \| fem.nom.sg \|` | Member of `sabba-sampatti-siddhiyā` treated as a free word with a case tag | `\| sampatti- \| noun \| \|` | 7 |
 | pubbakicca-analysis.md:107 | `fem.dat.pl \| to the nuns` | Same compound parsed as gen at :323 (`fem.gen.pl \| of the nuns`). | `fem.gen.pl \| of the nuns` | 5 |
@@ -1367,10 +1360,9 @@ Conf. below 8 means "check before changing". Rows with no concrete Suggested are
 | per-24-dependent-origination.md:118 | `bodily formations, verbal formations, mental formation.` | number drift: all six Pāḷi words are singular | `bodily formation, verbal formation, mental formation.` | 5 |
 | per-24-dependent-origination.md:236 | `the feeling, perceptions, intention, contact and attention.` | saññā is singular like the rest | `the feeling, perception, intention, contact and attention.` | 5 |
 | per-24-dependent-origination.md:284 | `base of mental, mind` | gloss broken: "mental" without a noun (DPD manāyatana "field of the mind; mental sphere") | `mental base, mind` | 5 |
-| per-24-dependent-origination.md:419 | `api \| ind \| \| just, only` | in `sabbam'pi` the sense is "even, also" (DPD api 1.2 "even"), not "just, only" (api 1.1) | `even, also` | 7 |
-| per-26-the-four-great-references.md:56 | `including chiefs, first, excellents, eminents` | Ungrammatical plurals of adjectives; DPD sapāmokkha "with leaders; with eminent monks" | `with leaders, with eminent monks` | 7 |
-| per-26-the-four-great-references.md:183 | `ceva \| ind \| \| only if, if just` | In `sutte ceva … vinaye ca` it reads as ca + eva "both … and" (DPD ceva 2), not ce + eva "only if" (DPD ceva 1); English line 199 "Only if" follows the current gloss | `and even, as well as; (ceva … ca) both … and` | 6 |
-| per-27-principles-of-cordiality.md:191 | `'This is definitely not, Venerable Sir.'` | Literal rendering of `no h'etaṃ` is not idiomatic English | `'Definitely not, Venerable Sir.'` | 5 |
+| per-26-the-four-great-references.md:46 | `including chiefs, first, excellents, eminents` | Ungrammatical plurals of adjectives; DPD sapāmokkha "with leaders; with eminent monks" | `with leaders, with eminent monks` | 7 |
+| per-26-the-four-great-references.md:167 | `ceva \| ind \| \| only if, if just` | In `sutte ceva … vinaye ca` it reads as ca + eva "both … and" (DPD ceva 2), not ce + eva "only if" (DPD ceva 1); English line 199 "Only if" follows the current gloss | `and even, as well as; (ceva … ca) both … and` | 6 |
+| per-27-principles-of-cordiality.md:178 | `'This is definitely not, Venerable Sir.'` | Literal rendering of `no h'etaṃ` is not idiomatic English | `'Definitely not, Venerable Sir.'` | 5 |
 | per-28-principles-of-non-decline.md:217 | `\| bhikkhū \| noun \| masc.nom.pl \| monks, among monks \|` | nominative subject; "among monks" belongs to `bhikkhūsu` (l. 203) | `monks` | 8 |
 | per-28-principles-of-non-decline.md:283 | `**Do not come to a stop midway because of some minor achievement of distinction**` | Pāḷi `na … āpajjissanti` is future, in the "as long as" frame, not an imperative | `**will not come to a stop midway because of some minor achievement of distinction**` | 6 |
 | per-29-striving-according-to-the-dhamma.md:161 | `\| paripūreti \| verb \| pr.3.sg \| is swelling, is filling up, is increasing \|` | with `sadatthaṃ` the sense is DPD paripūreti 3 "fulfils; completes" (opposite of `parihāpeti`); current gloss is DPD paripūreti 2 | `fulfils, completes, accomplishes` | 6 |
@@ -1380,9 +1372,9 @@ Conf. below 8 means "check before changing". Rows with no concrete Suggested are
 | per-39-dhammacakkappavattana-sutta.md:24 | `Thus was heard by me: on one occasion the Fortunate One staying in` | Translation stops mid-sentence; "Thus was heard by me" has no Pāḷi in line 11 | `**On one occasion the Fortunate One was staying near Bārāṇasī, at Isipatana in the Deer Park.**` | 7 |
 | per-39-dhammacakkappavattana-sutta.md:63 | `while answer, explanation, exposition` | "while" belongs to the loc. absolute (row 64), not to the noun gloss | `answer, explanation, exposition` | 6 |
 | per-39-dhammacakkappavattana-sutta.md:76 | `While this exposition has been preached,` | Translation stops mid-sentence; Koṇḍañña and the Dhamma-eye (line 57) are not translated | `**While this exposition was being preached, there arose in Venerable Koṇḍañña the dust-free, stainless eye of Dhamma.**` | 6 |
-| per-40-anatta-lakkhana-sutta.md:70 | `but pr. - may it be,` | Garbled gloss for `ahosī'ti` (DPD `ahosi` aor of hoti; same defect as known D6 at line 122, not listed for 70) | `be (aor. with mā: may it not be)` | 7 |
-| per-40-anatta-lakkhana-sutta.md:385 | `When liberated, there is understanding 'This is liberated'.` | Line 371 has no such clause; it repeats the translation of line 345 (already at 369) | delete this sentence; start with `He knows clearly:` | 7 |
-| per-40-anatta-lakkhana-sutta.md:419 | `While this exposition has been preached` | `bhaññamāne` is a present participle (DPD `bhaññamāna` prp "being spoken"), loc abs: ongoing, past narrative; known 40-46 fixes only `throught` | `While this exposition was being spoken` | 7 |
+| per-40-anatta-lakkhana-sutta.md:69 | `but pr. - may it be,` | Garbled gloss for `ahosī'ti` (DPD `ahosi` aor of hoti; same defect as known D6 at line 122, not listed for 70) | `be (aor. with mā: may it not be)` | 7 |
+| per-40-anatta-lakkhana-sutta.md:384 | `When liberated, there is understanding 'This is liberated'.` | Line 371 has no such clause; it repeats the translation of line 345 (already at 369) | delete this sentence; start with `He knows clearly:` | 7 |
+| per-40-anatta-lakkhana-sutta.md:418 | `While this exposition has been preached` | `bhaññamāne` is a present participle (DPD `bhaññamāna` prp "being spoken"), loc abs: ongoing, past narrative; known 40-46 fixes only `throught` | `While this exposition was being spoken` | 7 |
 | per-41-aditta-pariyaya-sutta.md:277 | `While this exposition has been preached` | `bhaññamāne` is a present participle (DPD `bhaññamāna` prp), loc abs; known 41-20 fixes only `throught` | `While this exposition was being spoken` | 7 |
 | per-49-deva-aradhanai.md:52 | `and may they come from āyāti` | Derivation note inside the gloss | `and may they come` | 6 |
 | per-53-mangala-sutta.md:231 | `eloquence, suavity, gentleness (in speech) obedience` | in the Maṅgala context sovacassatā is DPD sovacassatā 2 (docility; obedience; amenability to instruction); `eloquence` is not in DPD, and `suavity; gentleness` is DPD sense 1 | `docility, obedience, amenability to instruction` | 6 |
@@ -1426,8 +1418,6 @@ Conf. below 8 means "check before changing". Rows with no concrete Suggested are
 | per-11-the-three-characteristics.md:58 | `**everything is void of self'` | Lower-case sentence start (opening quote is known item 11-07, D8) | `**Everything is void of self'` | 6 |
 | per-11-the-three-characteristics.md:93 | `in Dhamma, \|` | Stray trailing comma in gloss | `in Dhamma \|` | 6 |
 | per-14-from-the-elder-parapariya.md:156 | `un-defiled` | Stray hyphen (translation line 163 has `undefiled`) | `undefiled` | 6 |
-| per-17-a-single-excellent-night.md:3 | `**A single Excellent Night**` | title case inconsistent | `**A Single Excellent Night**` | 6 |
-| per-18-setting-in-motion-the-wheel-of-dhamma.md:3 | `**Setting in Motion The Wheel of Dhamma**` | capital `The` mid-title | `**Setting in Motion the Wheel of Dhamma**` | 5 |
 | per-19-anupubba-sikkha.md:187 | `one, realising the danger` | stray comma | `one realising the danger` | 6 |
 | per-19-anupubba-sikkha.md:612 | `flies with its wings as its only burden**` | missing punctuation; the sentence continues at line 627 (`so too, …`) | `flies with its wings as its only burden,**` | 6 |
 | per-19-anupubba-sikkha.md:627 | `with almsfood to maintain his stomach**` | missing final punctuation; the sentence continues in lower case at line 639 (`and wherever he goes …`), as line 627 itself continues line 612 | `with almsfood to maintain his stomach,**` | 6 |
@@ -1446,17 +1436,15 @@ Conf. below 8 means "check before changing". Rows with no concrete Suggested are
 | per-22-the-noble-eightfold-path.md:295 | `**he attaining and remains` | Lower-case sentence start (known 22-23 on this line covers only `attaining` → `attains`) | `**He attaining and remains` (capital only) | 6 |
 | per-22-the-noble-eightfold-path.md:375 | `**this monks is called right stability of mind**` | Lower-case sentence start | `**This monks is called right stability of mind**` | 6 |
 | per-22-the-noble-eightfold-path.md:379 | `**this is the noble eightfold path**` | Lower-case sentence start | `**This is the noble eightfold path**` | 6 |
-| per-24-dependent-origination.md:442 | `non perception, non conception` | missing hyphens (cf. `non-perception` line 456) | `non-perception, non-conception` | 6 |
-| per-24-dependent-origination.md:426 | `all action(s) that leads to existence` | verb agreement with optional plural | `all action that leads to existence` | 5 |
-| per-27-principles-of-cordiality.md:46 | `that making friendship and respect, and conduce to collaboration` | No finite verb in the first clause | `that create affection and respect, and conduce to collaboration` | 7 |
-| per-27-principles-of-cordiality.md:129 | `theory, opinion attitude` | Duplicated "opinion" and missing comma (known 27-09 covers line 138 only) | `theory, attitude` | 8 |
-| per-27-principles-of-cordiality.md:137 | `theory opinion, attitude` | Duplicated "opinion" and missing comma in the `diṭṭhiyā` row (known 27-09 covers the `diṭṭhi-` row, line 138, only) | `theory, attitude` | 8 |
-| per-27-principles-of-cordiality.md:149 | `that making friendship and respect, and conduce to collaboration` | No finite verb in the first clause | `that create affection and respect, and conduce to collaboration` | 7 |
+| per-27-principles-of-cordiality.md:33 | `that making friendship and respect, and conduce to collaboration` | No finite verb in the first clause | `that create affection and respect, and conduce to collaboration` | 7 |
+| per-27-principles-of-cordiality.md:116 | `theory, opinion attitude` | Duplicated "opinion" and missing comma (known 27-09 covers line 138 only) | `theory, attitude` | 8 |
+| per-27-principles-of-cordiality.md:124 | `theory opinion, attitude` | Duplicated "opinion" and missing comma in the `diṭṭhiyā` row (known 27-09 covers the `diṭṭhi-` row, line 138, only) | `theory, attitude` | 8 |
+| per-27-principles-of-cordiality.md:136 | `that making friendship and respect, and conduce to collaboration` | No finite verb in the first clause | `that create affection and respect, and conduce to collaboration` | 7 |
 | per-28-principles-of-non-decline.md:202 | `\| dhammā \| noun \| masc.nom.pl \| principles, law \|` | plural form glossed `law`; l. 16 has `principles, laws` | `principles, laws` | 6 |
 | per-28-principles-of-non-decline.md:216 | `\| dhammesu \| noun \| masc.loc.pl \| in principles, law \|` | plural glossed `law` | `in principles, laws` | 6 |
 | per-31-the-four-requisites.md:71 | `thus (should think) :` | space before colon (known 31-11 fixes other typos on this line, not this one) | `thus (should think):` | 6 |
 | per-36-ten-subjects-for-frequent-recollection-by-one-who-has-gone-forth.md:144 | `Is there (any) superior human states` | Verb number with plural subject; moot if the H row at :128 (abl.sg reading) is accepted | `Are there (any) superior human states` | 6 |
-| per-40-anatta-lakkhana-sutta.md:289 | `past; gone by. (m.), the past` | Stray dictionary residue `. (m.),` | `past; gone by; the past` | 6 |
+| per-40-anatta-lakkhana-sutta.md:288 | `past; gone by. (m.), the past` | Stray dictionary residue `. (m.),` | `past; gone by; the past` | 6 |
 | per-44-bhojana-dananumodana.md:27 | `Longevity, strength, ease, beauty and intelligence as fifth.**` | Mid-sentence capital after `five (things)` with no colon | `five (things): longevity, strength, ease, beauty and intelligence as fifth.**` | 6 |
 | per-45-culla-mangala-cakka-vala.md:80 | `**increasing of longevity` | A new sentence (line 63 ends with a full stop) starts lower-case | `**Increasing of longevity` | 6 |
 | per-53-mangala-sutta.md:274 | `\| shake, tremble, waver \|` | 3rd sg verb glossed as bare infinitive (cf. `viharati` `stays`) | `\| shakes, trembles, wavers \|` | 6 |
@@ -1497,15 +1485,14 @@ Conf. below 8 means "check before changing". Rows with no concrete Suggested are
 | per-19-anupubba-sikkha.md:951 | `**Cultivating attention in eating, drinking, chewing and tasting.` | trailing space (mech check); a single space makes no line break, so the bold lines 951–953 run together | delete the trailing space (line breaks, if wanted, via build hook) | 6 |
 | per-19-anupubba-sikkha.md:952 | `Cultivating attention in urinating and defecating.` | trailing space (mech check); no line break rendered | delete the trailing space (line breaks, if wanted, via build hook) | 6 |
 | per-19-anupubba-sikkha.md:1245 | `There is nothing further than this existence.'` | trailing space (mech check); lines 1245–1246 render as one line | delete the trailing space (line breaks, if wanted, via build hook) | 6 |
-| per-24-dependent-origination.md:432, 433 | `saññābhavo, asaññābhavo,` | chant line hard-wrapped across two lines, with a trailing space after `asaññābhavo,` (mech check) | join 432–433 into one line: `… asaññābhavo, nevasaññānāsaññābhavo; …` | 6 |
 | per-38-recollection-of-impermanence.md:128 | `\| uppāda-vaya-dhammino \| \| \| \|` | The chant line is missing before this table; the phrase sits as an empty first table row | Move `uppāda-vaya-dhammino` out of the table as the chant line before line 126 (after line 124) | 7 |
 | per-39-dhammacakkappavattana-sutta.md:89 | `**\>mahārājā + ikā**` | Sub-row of the cātummahārājikā table, cut off by a blank line and rendered as a bold paragraph | Make it a table row after line 87: `\| \>mahārājā + ikā \| \| \| \|` | 6 |
-| per-40-anatta-lakkhana-sutta.md:213 | `**Monks, what do you think: 'Is feeling permanent or impermanent?'` | Bold spans a hard line break (trailing spaces) into line 214 | close bold at end of 213 (`…impermanent?'**`) and reopen at start of 214 (`**Impermanent`) | 5 |
-| per-40-anatta-lakkhana-sutta.md:224 | `**'Is what is impermanent, unsatisfactory and subject to change` | Bold spans a hard line break into line 225 | close bold at end of 224 and reopen at start of 225 | 5 |
-| per-40-anatta-lakkhana-sutta.md:230 | `**Monks, what do you think: 'Is perception permanent or impermanent?'` | Bold spans a hard line break into line 231 | close bold at end of 230 and reopen at start of 231 | 5 |
-| per-40-anatta-lakkhana-sutta.md:241 | `**'Is what is impermanent, unsatisfactory and subject to change` | Bold spans a hard line break into line 242 | close bold at end of 241 and reopen at start of 242 | 5 |
-| per-40-anatta-lakkhana-sutta.md:247 | `**Monks, what do you think: 'Are volitional formations permanent or impermanent?'` | Bold spans a hard line break into line 248 | close bold at end of 247 and reopen at start of 248 | 5 |
-| per-40-anatta-lakkhana-sutta.md:258, 264, 276, 385 | `**` | Same bold-across-line-break pattern (remaining lines; pairs 258–259, 264–265, 276–277, 385–386) | close bold at end of each first line and reopen on the next | 5 |
+| per-40-anatta-lakkhana-sutta.md:212 | `**Monks, what do you think: 'Is feeling permanent or impermanent?'` | Bold spans a hard line break (trailing spaces) into line 214 | close bold at end of 213 (`…impermanent?'**`) and reopen at start of 214 (`**Impermanent`) | 5 |
+| per-40-anatta-lakkhana-sutta.md:223 | `**'Is what is impermanent, unsatisfactory and subject to change` | Bold spans a hard line break into line 225 | close bold at end of 224 and reopen at start of 225 | 5 |
+| per-40-anatta-lakkhana-sutta.md:229 | `**Monks, what do you think: 'Is perception permanent or impermanent?'` | Bold spans a hard line break into line 231 | close bold at end of 230 and reopen at start of 231 | 5 |
+| per-40-anatta-lakkhana-sutta.md:240 | `**'Is what is impermanent, unsatisfactory and subject to change` | Bold spans a hard line break into line 242 | close bold at end of 241 and reopen at start of 242 | 5 |
+| per-40-anatta-lakkhana-sutta.md:246 | `**Monks, what do you think: 'Are volitional formations permanent or impermanent?'` | Bold spans a hard line break into line 248 | close bold at end of 247 and reopen at start of 248 | 5 |
+| per-40-anatta-lakkhana-sutta.md:257, 263, 275, 384 | `**` | Same bold-across-line-break pattern (remaining lines; pairs 258–259, 264–265, 276–277, 385–386) | close bold at end of each first line and reopen on the next | 5 |
 | per-41-aditta-pariyaya-sutta.md:243 | `**He knows clearly: 'Birth is exhausted.` | Bold spans a hard line break into line 244 | close bold at end of 243 and reopen at start of 244 | 5 |
 | per-55-karaniya-metta-sutta.md:9 | `\| karaṇīyam-attha-kusalena \| \| \| \|` | The first chant line is put in a one-row table (with its own header at lines 7–8) instead of standing as a chant line like lines 13–14 | Replace lines 7–9 with the plain chant line `karaṇīyam-attha-kusalena` | 7 |
 | per-64-bhavatu-sabba-mangalam.md:10 | `sabba-buddh-ānubhāvena,` | The third chant line is rendered as a table row under a Pāli/POS/Grammar/English header (lines 8–10) | Replace lines 8–10 with the plain chant line `sabba-buddh'ānubhāvena,` — Done 2026-11-26 in per-64: chant line taken out of the table; left: `sabba-buddh-ānubhāvena,` → `sabba-buddh'ānubhāvena,` (chant notation change) | 8 |
@@ -1542,15 +1529,15 @@ Conf. below 8 means "check before changing". Rows with no concrete Suggested are
 | per-24-dependent-origination.md:113 | `abhisaṅkhāro; \| noun` | chant punctuation carried into the Pāḷi cell | `abhisaṅkhāro \| noun` | 6 |
 | per-24-dependent-origination.md:131 | `rūpāvacarā; \| adj` | chant punctuation carried into the Pāḷi cell | `rūpāvacarā \| adj` | 6 |
 | per-24-dependent-origination.md:194 | `cakkhuviññāṇaṃ, \| noun` | chant punctuation carried into the Pāḷi cell | `cakkhuviññāṇaṃ \| noun` | 6 |
-| per-24-dependent-origination.md:583 | `samannāgatassa, \| adj` | chant punctuation carried into the Pāḷi cell | `samannāgatassa \| adj` | 6 |
+| per-24-dependent-origination.md:505 | `samannāgatassa, \| adj` | chant punctuation carried into the Pāḷi cell | `samannāgatassa \| adj` | 6 |
 | per-24-dependent-origination.md:196 | `ghānaviññāṇaṃ, \| noun` | chant punctuation carried into the Pāḷi cell | `ghānaviññāṇaṃ \| noun` | 6 |
 | per-24-dependent-origination.md:197 | `jivhāviññāṇaṃ, \| noun` | chant punctuation carried into the Pāḷi cell | `jivhāviññāṇaṃ \| noun` | 6 |
 | per-24-dependent-origination.md:199 | `manoviññāṇaṃ. \| noun` | chant punctuation carried into the Pāḷi cell | `manoviññāṇaṃ \| noun` | 6 |
 | per-24-dependent-origination.md:279 | `cakkhāyatanaṃ, \| noun` | chant punctuation carried into the Pāḷi cell | `cakkhāyatanaṃ \| noun` | 6 |
 | per-24-dependent-origination.md:280 | `sotāyatanaṃ, \| noun` | chant punctuation carried into the Pāḷi cell | `sotāyatanaṃ \| noun` | 6 |
-| per-24-dependent-origination.md:300, 404, 406, 524, 588, 589, 593, 616, 617, 618, 619, 620, 621, 642, 646, 670, 674 | `cakkhusamphasso, \| noun`; `abhisaṅkhāro, \| noun`; `abhisaṅkhāro; \| noun`; `paripāko; \| noun`; `socanā, \| noun`; `socitattaṃ; \| noun`; `parijjhāyanā, \| noun`; `paridevitattaṃ; \| noun`; `vācā, \| noun`; `palāpo, \| noun`; `vippalāpo; \| noun`; `lālappo, \| noun`; `lālappanā, \| noun`; `dukkhaṃ; \| noun`; `vedayitaṃ; \| noun`; `dukkhaṃ; \| noun`; `vedayitaṃ; \| noun` | same: trailing `,` `;` `.` in the Pāḷi cell (remaining lines, in the order cited; 406 even has `;` where chant line 397 has `.`) | drop the trailing punctuation from each Pāḷi cell (e.g. `cakkhusamphasso \| noun`) | 6 |
+| per-24-dependent-origination.md:300, 446, 510, 511, 515, 538, 539, 540, 541, 542, 543, 564, 568, 592, 596 | `cakkhusamphasso, \| noun`; `abhisaṅkhāro, \| noun`; `abhisaṅkhāro; \| noun`; `paripāko; \| noun`; `socanā, \| noun`; `socitattaṃ; \| noun`; `parijjhāyanā, \| noun`; `paridevitattaṃ; \| noun`; `vācā, \| noun`; `palāpo, \| noun`; `vippalāpo; \| noun`; `lālappo, \| noun`; `lālappanā, \| noun`; `dukkhaṃ; \| noun`; `vedayitaṃ; \| noun`; `dukkhaṃ; \| noun`; `vedayitaṃ; \| noun` | same: trailing `,` `;` `.` in the Pāḷi cell (remaining lines, in the order cited; 406 even has `;` where chant line 397 has `.`) | drop the trailing punctuation from each Pāḷi cell (e.g. `cakkhusamphasso \| noun`) | 6 |
 | per-24-dependent-origination.md:321 | `cakkhu-samphassa-jā` | hyphenated, unlike chant line 317 and sibling rows 322–326 | `cakkhusamphassajā` | 7 |
-| per-24-dependent-origination.md:484 | `satta-nikāye` | hyphenated, unlike chant line 474 `sattanikāye` | `sattanikāye` | 7 |
+| per-24-dependent-origination.md:406 | `satta-nikāye` | hyphenated, unlike chant line 474 `sattanikāye` | `sattanikāye` | 7 |
 | per-25-the-dhamma-in-brief.md:81 | `sarāgāya;` | Chant punctuation copied into the Pāḷi cell; other cells are bare | `sarāgāya` | 6 |
 | per-25-the-dhamma-in-brief.md:92 | `saṃyogāya;` | Chant punctuation copied into the Pāḷi cell | `saṃyogāya` | 6 |
 | per-25-the-dhamma-in-brief.md:103 | `ācayāya;` | Chant punctuation copied into the Pāḷi cell | `ācayāya` | 6 |
@@ -1560,18 +1547,16 @@ Conf. below 8 means "check before changing". Rows with no concrete Suggested are
 | per-25-the-dhamma-in-brief.md:147 | `kosajjāya;` | Chant punctuation copied into the Pāḷi cell | `kosajjāya` | 6 |
 | per-25-the-dhamma-in-brief.md:167 | `ekaṃsena,` | Chant punctuation copied into the Pāḷi cell | `ekaṃsena` | 6 |
 | per-25-the-dhamma-in-brief.md:171 | `dhammo,` | Chant punctuation copied into the Pāḷi cell | `dhammo` | 6 |
-| per-26-the-four-great-references.md:12 | `mah'āpadesā` | Chant spelling differs from line 224 `mahāpadesā` | `mahāpadesā` | 5 |
-| per-26-the-four-great-references.md:44 | `has been learned - this is` | Hyphen used as a dash (known 26-01 on this line is only `a monks`) | `has been learned – this is` | 7 |
-| per-26-the-four-great-references.md:60 | `sammukhā \| ind \| \| face to face (with)` | Lines 29 and 35 give Grammar `(+gen)` for the same word | Grammar `(+gen)` | 6 |
-| per-26-the-four-great-references.md:62 | `sammukhā \| ind \| \| face to face (with)` | Lines 29 and 35 give Grammar `(+gen)` | Grammar `(+gen)` | 6 |
-| per-26-the-four-great-references.md:86 | `sammukhā \| ind \| \| face to face (with)` | Lines 29 and 35 give Grammar `(+gen)` | Grammar `(+gen)` | 6 |
-| per-26-the-four-great-references.md:88 | `sammukhā \| ind \| \| face to face (with)` | Lines 29 and 35 give Grammar `(+gen)` | Grammar `(+gen)` | 6 |
-| per-26-the-four-great-references.md:108 | `neva \| ind \| \| neither` | Pāḷi cell differs from chant line 101 `n'eva` | `n'eva` | 5 |
-| per-26-the-four-great-references.md:224 | `mahāpadesā ti` | Detached `ti`; elsewhere the quotative is `'ti` (line 97) | `mahāpadesā'ti` | 6 |
-| per-26-the-four-great-references.md:38 | `dhammo,` | Chant punctuation copied into the Pāḷi cell | `dhammo` | 6 |
-| per-26-the-four-great-references.md:56 | `sapāmokkho.` | Chant punctuation copied into the Pāḷi cell | `sapāmokkho` | 6 |
-| per-26-the-four-great-references.md:167 | `sammāsambuddhassa;` | Chant punctuation copied into the Pāḷi cell | `sammāsambuddhassa` | 6 |
-| per-26-the-four-great-references.md:197 | `sammāsambuddhassa;` | Chant punctuation copied into the Pāḷi cell | `sammāsambuddhassa` | 6 |
+| per-26-the-four-great-references.md:8 | `mah'āpadesā` | Chant spelling differs from line 224 `mahāpadesā` | `mahāpadesā` | 5 |
+| per-26-the-four-great-references.md:50 | `sammukhā \| ind \| \| face to face (with)` | Lines 29 and 35 give Grammar `(+gen)` for the same word | Grammar `(+gen)` | 6 |
+| per-26-the-four-great-references.md:52 | `sammukhā \| ind \| \| face to face (with)` | Lines 29 and 35 give Grammar `(+gen)` | Grammar `(+gen)` | 6 |
+| per-26-the-four-great-references.md:76 | `sammukhā \| ind \| \| face to face (with)` | Lines 29 and 35 give Grammar `(+gen)` | Grammar `(+gen)` | 6 |
+| per-26-the-four-great-references.md:78 | `sammukhā \| ind \| \| face to face (with)` | Lines 29 and 35 give Grammar `(+gen)` | Grammar `(+gen)` | 6 |
+| per-26-the-four-great-references.md:98 | `neva \| ind \| \| neither` | Pāḷi cell differs from chant line 101 `n'eva` | `n'eva` | 5 |
+| per-26-the-four-great-references.md:208 | `mahāpadesā ti` | Detached `ti`; elsewhere the quotative is `'ti` (line 97) | `mahāpadesā'ti` | 6 |
+| per-26-the-four-great-references.md:46 | `sapāmokkho.` | Chant punctuation copied into the Pāḷi cell | `sapāmokkho` | 6 |
+| per-26-the-four-great-references.md:151 | `sammāsambuddhassa;` | Chant punctuation copied into the Pāḷi cell | `sammāsambuddhassa` | 6 |
+| per-26-the-four-great-references.md:181 | `sammāsambuddhassa;` | Chant punctuation copied into the Pāḷi cell | `sammāsambuddhassa` | 6 |
 | per-32-the-repulsiveness-of-food.md:39 | `a'jigucchanīyo` | Apostrophe inside the word; chant line 31 has `ajigucchanīyo` (DPD ajigucchanīya) | `ajigucchanīyo` | 7 |
 | per-33-universal-well-being.md:100 | `good or bad – of that` | En dash and hyphen mixed in one sentence (`- good or bad –`); per-35:84 uses `-` both times | `good or bad - of that` | 7 |
 | per-34-the-divine-abidings.md:73 | `pharitvā viharati …` | `…` here; parallel lines 65 and 81 use `...` | `pharitvā viharati ...` | 6 |
@@ -1579,8 +1564,8 @@ Conf. below 8 means "check before changing". Rows with no concrete Suggested are
 | per-36-ten-subjects-for-frequent-recollection-by-one-who-has-gone-forth.md:146 | `paccavekkhitabbā' ti` | Space after the elision apostrophe; line 24 writes `'ti` | `paccavekkhitabbā'ti` | 6 |
 | per-39-dhammacakkappavattana-sutta.md:9 | `**[SN 56.11]**` | Reference bolded; other chants write it plain (`[AN 7.49]`, `[DN 13.8]`) | `[SN 56.11]` | 6 |
 | per-39-dhammacakkappavattana-sutta.md:45 | `idamavoca \| verb` | Row drops the apostrophe of chant line 41 `idam'avoca` | `idam'avoca` | 6 |
-| per-40-anatta-lakkhana-sutta.md:113 | `saṅkhārā ca hidaṃ` | Lines 45, 87, 100 write `h'idaṃ` | `saṅkhārā ca h'idaṃ` | 6 |
-| per-40-anatta-lakkhana-sutta.md:130 | `viññāṇañ'ca hidaṃ` | Lines 45, 87, 100 write `h'idaṃ` | `viññāṇañ'ca h'idaṃ` | 6 |
+| per-40-anatta-lakkhana-sutta.md:112 | `saṅkhārā ca hidaṃ` | Lines 45, 87, 100 write `h'idaṃ` | `saṅkhārā ca h'idaṃ` | 6 |
+| per-40-anatta-lakkhana-sutta.md:129 | `viññāṇañ'ca hidaṃ` | Lines 45, 87, 100 write `h'idaṃ` | `viññāṇañ'ca h'idaṃ` | 6 |
 | per-41-aditta-pariyaya-sutta.md:89 | `tam pi ādittaṃ` | Same word is `tampi` (43) and `tam'pi` (table 63) | `tam'pi ādittaṃ` | 6 |
 | per-41-aditta-pariyaya-sutta.md:104 | `tam pi ādittaṃ` | Spelling drift (see 43, 63) | `tam'pi ādittaṃ` | 6 |
 | per-41-aditta-pariyaya-sutta.md:119 | `tam pi ādittaṃ` | Spelling drift (see 43, 63) | `tam'pi ādittaṃ` | 6 |
@@ -1619,26 +1604,14 @@ None.
 
 | Location | Current | Problem | Suggested | Conf. |
 | --- | --- | --- | --- | --- |
-| per-03-homage-to-the-buddha.md:77 | `pariyosāṇa-kalyāṇaṃ` | Chant line has retroflex `ṇ`; DPD headword is pariyosāna (dental `n`), as is table row 86. Changing a Pāḷi chant line is an owner decision (data-preservation rule, like known B-Q1/B-Q2) | owner decision: change chant line to `pariyosāna-kalyāṇaṃ` (DPD pariyosāna 1) | 7 |
-| per-08-respect-for-the-dhamma.md:67 | `[TH 8.195] dhammika-theragāthā` | The Dhammikattheragāthā (`na hi dhammo adhammo ca…`, `dhammo have rakkhati…`) is, from memory, Th 4.10 (Thag 303–306); `8.195` does not fit. Not checked against SuttaCentral. | Verify on SuttaCentral; probably `[Th 4.10]` | 6 |
 | per-11-the-three-characteristics.md:13 | `\| sabbe \| adj \| masc.nom.pl \|` | DPD: sabba pos `pron` (grammar "pron, adj"); the corpus tags sabba `adj` (e.g. per-10:13 `sabba-`), so this is a corpus-wide POS choice for the owner (near D4), not a single-row fix | Owner decision: if DPD `pron` is adopted for sabba, `\| sabbe \| pron \| masc.nom.pl \|` | 7 |
 | per-11-the-three-characteristics.md:41 | `\| sabbe \| adj \| masc.nom.pl \|` | Same as line 13 (DPD sabba `pron`; corpus-wide POS choice, near D4) | Owner decision: if DPD `pron` is adopted for sabba, `\| sabbe \| pron \| masc.nom.pl \|` | 7 |
 | per-11-the-three-characteristics.md:54 | `\| sabbe \| adj \| masc.nom.pl \|` | Same as line 13 (DPD sabba `pron`; corpus-wide POS choice, near D4) | Owner decision: if DPD `pron` is adopted for sabba, `\| sabbe \| pron \| masc.nom.pl \|` | 7 |
-| per-13-from-the-elder-ratthapala.md:230 | `pabbajito'mhi raja` | Chant line: the vocative is `rāja` elsewhere (chant line 205, rows 224, 250); a Pāḷi chant-text change is an owner decision (data-preservation rule); DPD silent (no `rājan` headword in saved output) | Owner decision: `pabbajito'mhi rāja` | 7 |
 | per-14-from-the-elder-parapariya.md:22 | `\| iriyaṃ \| noun \| fem.acc.sg \|` | Subject of `āsi`, so cannot be acc; DPD has only iriyā fem (no `iriya` headword), so the gender is right and the `nt` alternative is ruled out, but `iriyaṃ` is not a regular fem nom form | Owner/verify: `fem.nom.sg` (metrical `-ṃ` for `iriyā`, per DPD fem) or keep `fem.acc.sg` with a note | 6 |
 | per-16-miscellaneous-verses.md:169 | `rajo \| adj \| masc.nom.sg \| one with impurity, defiled` | `pamād'ānupatito rajo`: `rajo` is the same word as line 165 ("dust/defilement follows heedlessness"); DPD has only `raja` adj = "dusty; dirty; with dirt" (from `rajas`), not "one with impurity", and no entry for the form `rajo`; translation line 176 is built on the adj reading | owner decision / DPD lookup `rajas`: likely `rajo \| noun \| masc.nom.sg \| (mental) impurity, defilement, lit: dust` (as line 165) and line 176 retranslated | 5 |
-| per-16-miscellaneous-verses.md:65 | `Snp 66 [v 949]` | Snp 66 is Jatukaṇṇimāṇavapucchā (verse 1099); v 949 is in Attadaṇḍasutta (Snp 53); the verse occurs in both, but the two numbers point to different suttas | verify; `Snp 66 [v 1099]` or `Snp 53 [v 949]` | 5 |
 | per-16-miscellaneous-verses.md:88, 108, 129, 158 | `Snp 22 [v` | Uṭṭhānasutta (Snp 22) is believed to be vv 331–334 (Rāhulasutta starts at 335); labels 333–336 look shifted by 2 | verify; if confirmed, 333→331, 334→332, 335→333, 336→334 | 5 |
 | per-17-a-single-excellent-night.md:16 | `yad \| pron \| nt.nom.sg \| whichever, whatever, that which (object)` | Grammar says nominative (subject of `pahīnaṃ`) but gloss says "(object)"; DPD `yad` is only nt acc sg, "which (object)", so DPD backs the gloss against the tag, while the syntax backs the tag | owner decision: keep `nt.nom.sg` and drop `(object)` from the gloss, or follow DPD `yad` and set Grammar `nt.acc.sg` | 5 |
 | per-19-anupubba-sikkha.md:78 | `\| yannūnāhaṃ \| sandhi \| \| what if I` | Grammar empty; chant line 74 writes `yan'nūn'āhaṃ` | owner decision: whether to align the spelling with line 74 (DPD example settles yannūnāhaṃ: 53767) | 5 |
-| per-19-anupubba-sikkha.md:770 | `paṭisankhā` | chant line uses `n` for `ṅ`; table line 778 has `paṭisaṅkhā` | owner decision (chant `n` vs `ṅ`): `paṭisaṅkhā` | 6 |
-| per-19-anupubba-sikkha.md:785 | `paṭihankhāmi` | chant line uses `n` for `ṅ`; table line 806 has `paṭihaṅkhāmi` | owner decision (chant `n` vs `ṅ`): `paṭihaṅkhāmi` | 6 |
-| per-19-anupubba-sikkha.md:834 | `cankamena` | chant line uses `n` for `ṅ`; table line 839 has `caṅkamena` | owner decision (chant `n` vs `ṅ`): `caṅkamena` | 6 |
-| per-19-anupubba-sikkha.md:848 | `cankamena` | chant line uses `n` for `ṅ`; table line 855 has `caṅkamena` | owner decision (chant `n` vs `ṅ`): `caṅkamena` | 6 |
-| per-19-anupubba-sikkha.md:885 | `cankamena` | chant line uses `n` for `ṅ`; table line 893 has `caṅkamena` | owner decision (chant `n` vs `ṅ`): `caṅkamena` | 6 |
-| per-19-anupubba-sikkha.md:906 | `sanghāṭipattacīvaradhāraṇe` | chant line uses `n` for `ṅ`; table line 923 has `saṅghāṭi-` | owner decision (chant `n` vs `ṅ`): `saṅghāṭipattacīvaradhāraṇe` | 6 |
-| per-19-anupubba-sikkha.md:979 | `pallankaṃ` | chant line uses `n` for `ṅ`; table line 987 has `pallaṅkaṃ` | owner decision (chant `n` vs `ṅ`): `pallaṅkaṃ` | 6 |
-| per-19-anupubba-sikkha.md:1144 | `anangaṇe` | chant line uses `n` for `ṅ`; table line 1155 has `anaṅgaṇe` | owner decision (chant `n` vs `ṅ`): `anaṅgaṇe` | 6 |
 | per-24-dependent-origination.md:62 | `**such is arising of this whole heap of suffering.**` | translation sentence starts lower-case; the file mostly uses lower-case starts (upper-case only at 27, 49, 72, 118, 526, 551), and this may be corpus-wide, so the direction is a convention decision | owner decision: capitalise translation starts (then `**Such is arising of this whole heap of suffering.**`) or lower-case the six upper-case lines | 5 |
 | per-24-dependent-origination.md:89 | `**not knowing suffering` | lower-case translation start (convention decision, see :62) | owner decision; if capitalising: `**Not knowing suffering` | 5 |
 | per-24-dependent-origination.md:102 | `**what are formations'` | lower-case translation start (convention decision, see :62) | owner decision; if capitalising: `**What are formations'` | 5 |
@@ -1649,23 +1622,20 @@ None.
 | per-24-dependent-origination.md:152 | `**this is called unwholesome practice'.**` | lower-case translation start (convention decision, see :62) | owner decision; if capitalising: `**This is called` | 5 |
 | per-24-dependent-origination.md:168 | `**this is called practice of imperturbability'.**` | lower-case translation start (convention decision, see :62) | owner decision; if capitalising: `**This is called` | 5 |
 | per-24-dependent-origination.md:184 | `**these are called formations'` | lower-case translation start (convention decision, see :62) | owner decision; if capitalising: `**These are called` | 5 |
-| per-24-dependent-origination.md:205, 240, 261, 269, 290, 311, 332, 353, 372, 412, 460, 468, 498, 559, 601, 628, 656, 684, 703 | `**this is called` | same lower-case translation start (remaining lines; the other lower-case `what is` / `therein` / `thus` lines follow the same pattern) | owner decision; if capitalising: `**This is called` | 5 |
+| per-24-dependent-origination.md:205, 240, 261, 269, 290, 311, 332, 353, 372, 390, 420, 481, 523, 550, 578, 606, 625 | `**this is called` | same lower-case translation start (remaining lines; the other lower-case `what is` / `therein` / `thus` lines follow the same pattern) | owner decision; if capitalising: `**This is called` | 5 |
 | per-28-principles-of-non-decline.md:69, 85 | `yathāpaññattesu sikkhāpadesu vattissanti` … `\| samādāya \| verb \| ger \|` | table and translation (l. 88 "undertaking") have `samādāya`, the chant line does not (AN 7.23 reads `sikkhāpadesu samādāya vattissanti`) | verify SBS chant book: add `samādāya` to the chant line, or drop the table row | 8 |
 | per-29-striving-according-to-the-dhamma.md:250, 260 | `avaṅkatā avaññā bhavissati` … `\| avañjhā \|` | chant line `avaññā` disagrees with table `avañjhā` (DPD avañjha adj "productive; profitable"; SN 12.22 `avañjhā`) | verify SBS chant book; if it reads `avañjhā`, correct the chant line to `avañjhā` (owner decision: chant-text change) | 7 |
 | per-35-five-subjects-for-frequent-recollection.md:24 | `byādhi- \| noun \| nt` | DPD byādhi is masc; the bare gender is wrong only if A5.7 (keep bare gender) is chosen; known 35-02 (B11.3) blanks this cell instead | Owner decision A5.7/B11.3: under A5.7 Grammar `masc`; under B11.3 ∅ (known 35-02) | 8 |
 | per-36-ten-subjects-for-frequent-recollection-by-one-who-has-gone-forth.md:128 | `dhammā \| noun \| masc.nom.pl \| mental states` | In the AN 10.48 phrase `uttarimanussadhammā alamariyañāṇadassanaviseso adhigato` (chant line 119), `viseso` is the subject and `uttarimanussadhammā` is usually read as masc.abl.sg ("beyond the human state"); the row and translation line 144 make it a plural subject. DPD uttarimanussadhamma masc gives no case | Verify against the SBS book / CST and a commentary; if abl.sg: row `dhammā \| noun \| masc.abl.sg \| (beyond) human states`, chant unchanged, translation 144 rebuilt | 5 |
 | per-39-dhammacakkappavattana-sutta.md:65, 66, 67, 68, 69, 70, 71, 72, 73, 74 | `\| āyasmato \| \| \| \|` | Rows āyasmato … udapādi have no POS, Grammar or English; saved DPD output covers only koṇḍañña (masc) | Fill POS, Grammar and English for each row from DPD (lookup: āyasmant, viraja, vītamala, dhammacakkhu, uppajjati) | 8 |
 | per-39-dhammacakkappavattana-sutta.md:86, 87, 95, 101, 107, 113, 114, 115, 121, 122, 123, 124, 125, 126, 127, 133, 134, 135 | `\| cātummahārājikā \| \| \| \|` | Deva-name tables have only the Pāḷi column filled | Fill POS, Grammar and English from DPD, or owner decision to drop the empty tables | 7 |
-| per-39-dhammacakkappavattana-sutta.md:139, 140, 141 | `ayañca dasasahassilokadhātu saṅkampi` | Closing chant lines (and lines 78–82) have no table and no translation | Owner decision: add tables and translations, or mark the passage as untranslated | 5 |
-| per-40-anatta-lakkhana-sutta.md:329 | `yā kiñci vedanā` | `kiñci` is nt (DPD `kiñci 2/3` nt nom, masc & nt acc) and cannot agree with fem `vedanā`; DPD `kāci` fem nom sg & pl. Chant-line change; the SN 22.59 reading `yā kāci vedanā` is from memory and must be checked | owner: check SN 22.59 / SBS chant book; if confirmed, `yā kāci vedanā` | 7 |
-| per-40-anatta-lakkhana-sutta.md:333 | `yā kiñci saññā` | `kiñci` is nt; fem nom is `kāci` (DPD). Chant-line change, reading from memory | owner: check SN 22.59 / SBS chant book; if confirmed, `yā kāci saññā` | 7 |
-| per-40-anatta-lakkhana-sutta.md:337 | `yā kiñci saṅkhārā … sabbā saṅkhārā` | `saṅkhārā` is masc pl (DPD `saṅkhāra` masc); relative and `sabba` must agree (DPD `keci` masc nom pl). Chant-line change; SN 22.59 reading from memory | owner: check SN 22.59 / SBS chant book; if confirmed, `ye keci saṅkhārā … ye dūre santike vā, sabbe saṅkhārā` | 7 |
+| per-39-dhammacakkappavattana-sutta.md:139, 140, 141 | `ayañca dasasahassīlokadhātu saṅkampi` | Closing chant lines (and lines 78–82) have no table and no translation | Owner decision: add tables and translations, or mark the passage as untranslated | 5 |
+| per-40-anatta-lakkhana-sutta.md:328 | `yā kiñci vedanā` | `kiñci` is nt (DPD `kiñci 2/3` nt nom, masc & nt acc) and cannot agree with fem `vedanā`; DPD `kāci` fem nom sg & pl. Chant-line change; the SN 22.59 reading `yā kāci vedanā` is from memory and must be checked | owner: check SN 22.59 / SBS chant book; if confirmed, `yā kāci vedanā` | 7 |
+| per-40-anatta-lakkhana-sutta.md:332 | `yā kiñci saññā` | `kiñci` is nt; fem nom is `kāci` (DPD). Chant-line change, reading from memory | owner: check SN 22.59 / SBS chant book; if confirmed, `yā kāci saññā` | 7 |
 | per-41-aditta-pariyaya-sutta.md:68 | `rāg'agginā, dos'agginā, moh'agginā ādittaṃ` | Refrain differs from lines 100, 115, 130, 145, 160 (`ādittaṃ rāgagginā dosagginā mohagginā, ādittaṃ`) in word order and apostrophes; chant-line change | owner: check SN 35.28 and unify the six refrains | 5 |
 | per-45-culla-mangala-cakka-vala.md:54 | `\| te \| pron \| 2.gen.sg \| your, of you \|` | DPD has the idiom `sabbe te` "all of them" and te 1.1 masc nom pl "they; those"; `te` here may be "those", not "your" (translation line 63 follows "your"); te 2.4 "your" is also possible | Owner decision: `te` masc.nom.pl "those" (and line 63 "all those …") vs keep 2.gen.sg "your" | 5 |
 | per-62-jaya-mangala-attha-gatha.md:26 | `tan' \| pron \| masc.acc.sg` | The refrain `tan'tejasā` means "by the power of that" (taṃ as compound member, = tassa tejasā); an acc tag does not fit that meaning. DPD has tejasā only as ind, adv ("powerfully"), which does not settle tan' | Owner decision / DPD lookup: Grammar empty (compound member `tan-`) | 5 |
-| per-63-jaya-parittam.md:77 | `[AN 3.156]` | The verse is from the Pubbaṇhasutta, whose number differs between editions (SuttaCentral may number it AN 3.155) | Verify the sutta number against SuttaCentral | 4 |
 | per-67-patthana-matika-patho.md:5 | `[Abhi-A Dh.s]` | The 24 conditions are the Paṭṭhāna mātikā (paccayuddesa of the Paṭṭhāna), not Dhammasaṅgaṇī (that is per-65) | verify the source and relabel to a Paṭṭhāna reference (owner picks the label form) | 7 |
-| per-70-sharing-and-aspirations.md:161 | `viriyavā'minā. (?viriyamhinā)` | Editorial query left inside the chant line; DPD viriyavant adj (nom sg viriyavā) supports the table's reading `viriyavā- + iminā` (L170–171) | owner decision on the reading; if `viriyavā'minā` is kept, delete `(?viriyamhinā)` | 7 |
 | per-70-sharing-and-aspirations.md:101 | `\| pāpetha \| verb \| opt.refl.3.sg \|` | Mood/person doubtful: subject is plural `puññāni` (L87) and the parallel `dentu` is imp.3.pl; DPD pāpeti 1.1 confirms caus "leads (to)" but has no pāpetha form, which may be pr/imp 2.pl or opt.refl.3.sg | DPD lookup: pāpeti inflection table for `pāpetha`, then fix mood/person (refl notation per A5.3/B11.2) | 4 |
 | per-74-the-highest-honour-and-aspirations.md:133 | `āsavakkhayā-vahaṃ` | Chant hyphen falls inside the second member (DPD: āsavakkhaya + āvaha) | owner decision on chant text: `āsavakkhayāvahaṃ` or `āsavakkhaya-āvahaṃ` | 8 |
 | per-74-the-highest-honour-and-aspirations.md:63 | `DN 16.27` | Reference format/number doubtful; the passage is in DN 16 (Mahāparinibbāna), SuttaCentral segment dn16:5.3 | verify reference and use the corpus citation style | 4 |

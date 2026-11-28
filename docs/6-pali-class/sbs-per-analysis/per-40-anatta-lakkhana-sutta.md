@@ -1,10 +1,10 @@
 # Cardinal Suttas
 
-**Anatta-Lakkhaṇa-Sutta**
+**Anatta-lakkhaṇa-sutta**
 
 The Discourse on the Characteristic of Not-Self
 [SN 22.59](https://s.dhamma.gift/sn/sn22/index.html#sn22.59)
-evaṃ me sutaṃ — ekaṃ samayaṃ bhagavā sāvatthiyaṃ viharati jetavane anāthapiṇḍikassa ārāme. tatra kho bhagavā pañcavaggiye bhikkhū āmantesi — 'bhikkhavo'ti. 'bhadante'ti te bhikkhū bhagavato paccassosuṃ. bhagavā etadavoca.
+evaṃ me sutaṃ — ekaṃ samayaṃ bhagavā bārāṇasiyaṃ viharati isipatane migadāye. tatra kho bhagavā pañcavaggiye bhikkhū āmantesi — 'bhikkhavo'ti. 'bhadante'ti te bhikkhū bhagavato paccassosuṃ. bhagavā etadavoca.
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
@@ -14,13 +14,12 @@ evaṃ me sutaṃ — ekaṃ samayaṃ bhagavā sāvatthiyaṃ viharati jetavane
 | ekaṃ | adj | masc.acc.sg | one |
 | samayaṃ | noun | masc.acc.sg | time; occasion |
 | bhagavā | noun | masc.nom.sg | Fortunate One, the Buddha |
-| sāvatthiyaṃ | noun | fem.loc.sg | in Sāvatthī |
+| bārāṇasiyaṃ | noun | fem.loc.sg | in Bārāṇasī |
 | viharati | verb | pr.3.sg | stays, abides, dwells, lives |
-| jeta-vane | noun | nt.loc.sg | in Jetavana (Jeta's grove) |
-| anāthapiṇḍikassa | noun | masc.gen.sg | of Anāthapiṇḍika |
-| ārāme | noun | masc.loc.sg | in park |
+| isipatane | noun | nt.loc.sg | in Isipatana |
+| migadāye | noun | masc.loc.sg | in the deer park |
 
-**Thus was heard by me: on one occasion the Fortunate One was staying in Sāvatthī in Jeta's Grove in Anāthapiṇḍika's park.**
+**Thus was heard by me: on one occasion the Fortunate One was staying in Bārāṇasī, in the deer park at Isipatana.**
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
@@ -160,11 +159,11 @@ aniccaṃ bhante.
 
 **Impermanent, venerable Sir.**
 
-'yaṃ pan'āniccaṃ dukkhaṃ vā taṃ sukhaṃ vā'ti? 'dukkhaṃ, bhante'.
+'yam'pan'āniccaṃ dukkhaṃ vā taṃ sukhaṃ vā'ti? 'dukkhaṃ, bhante'.
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
-| yaṃ | pron | nt.nom.sg | which, whoever, whatever, that which |
+| yam' | pron | nt.nom.sg | which, whoever, whatever, that which |
 | pana- | ind | | moreover, and now, but |
 | aniccaṃ | adj | nt.nom.sg | impermanent, unstable, unreliable |
 | dukkhaṃ | adj | nt.nom.sg | uncomfortable, painful, unpleasant |
@@ -173,11 +172,11 @@ aniccaṃ bhante.
 
 **'Is what is impermanent satisfactory or unsatisfactory?' 'Unsatisfactory, venerable Sir.'**
 
-'yaṃ pan'āniccaṃ dukkhaṃ vipariṇāmadhammaṃ, kallaṃ nu taṃ samanupassituṃ — etaṃ mama, esohamasmi, eso me attā'ti?
+'yam'pan'āniccaṃ dukkhaṃ vipariṇāmadhammaṃ, kallaṃ nu taṃ samanupassituṃ — etaṃ mama, esohamasmi, eso me attā'ti?
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
-| yaṃ | pron | nt.nom.sg | which, whoever, whatever, that which |
+| yam' | pron | nt.nom.sg | which, whoever, whatever, that which |
 | pana- | ind | | moreover, and now, but |
 | aniccaṃ | adj | nt.nom.sg | impermanent, unstable, unreliable |
 | dukkhaṃ | adj | nt.nom.sg | uncomfortable, painful, unpleasant |
@@ -214,12 +213,12 @@ aniccā bhante.
 **Monks, what do you think: 'Is feeling permanent or impermanent?' 
 Impermanent, venerable Sir.**
 
-yaṃ pan'āniccaṃ dukkhaṃ vā taṃ sukhaṃ vā'ti?
+yam'pan'āniccaṃ dukkhaṃ vā taṃ sukhaṃ vā'ti?
 dukkhaṃ bhante.
 
 **'Is what is impermanent satisfactory or unsatisfactory?' 'Unsatisfactory, venerable Sir.'**
 
-'yaṃ pan'āniccaṃ dukkhaṃ vipariṇāmadhammaṃ, kallaṃ nu taṃ samanupassituṃ — etaṃ mama, esohamasmi, eso me attā'ti?
+'yam'pan'āniccaṃ dukkhaṃ vipariṇāmadhammaṃ, kallaṃ nu taṃ samanupassituṃ — etaṃ mama, esohamasmi, eso me attā'ti?
 no h'etaṃ bhante.
 
 **'Is what is impermanent, unsatisfactory and subject to change, fit to be regarded thus: 'This is mine, this I am, this is my self?' 
@@ -231,12 +230,12 @@ aniccā bhante.
 **Monks, what do you think: 'Is perception permanent or impermanent?' 
 Impermanent, venerable Sir.**
 
-yaṃ pan'āniccaṃ dukkhaṃ vā taṃ sukhaṃ vā'ti?
+yam'pan'āniccaṃ dukkhaṃ vā taṃ sukhaṃ vā'ti?
 dukkhaṃ bhante.
 
 **'Is what is impermanent satisfactory or unsatisfactory?' 'Unsatisfactory, venerable Sir.'**
 
-'yaṃ pan'āniccaṃ dukkhaṃ vipariṇāmadhammaṃ, kallaṃ nu taṃ samanupassituṃ — etaṃ mama, esohamasmi, eso me attā'ti?
+'yam'pan'āniccaṃ dukkhaṃ vipariṇāmadhammaṃ, kallaṃ nu taṃ samanupassituṃ — etaṃ mama, esohamasmi, eso me attā'ti?
 no h'etaṃ bhante.
 
 **'Is what is impermanent, unsatisfactory and subject to change, fit to be regarded thus: 'This is mine, this I am, this is my self?' 
@@ -248,12 +247,12 @@ aniccā bhante.
 **Monks, what do you think: 'Are volitional formations permanent or impermanent?' 
 Impermanent, venerable Sir.**
 
-yaṃ pan'āniccaṃ dukkhaṃ vā taṃ sukhaṃ vā'ti?
+yam'pan'āniccaṃ dukkhaṃ vā taṃ sukhaṃ vā'ti?
 dukkhaṃ bhante.
 
 **'Is what is impermanent satisfactory or unsatisfactory?' 'Unsatisfactory, venerable Sir.'**
 
-'yaṃ pan'āniccaṃ dukkhaṃ vipariṇāmadhammaṃ, kallaṃ nu taṃ samanupassituṃ — etaṃ mama, esohamasmi, eso me attā'ti? 
+'yam'pan'āniccaṃ dukkhaṃ vipariṇāmadhammaṃ, kallaṃ nu taṃ samanupassituṃ — etaṃ mama, esohamasmi, eso me attā'ti? 
 no h'etaṃ bhante.
 
 **'Is what is impermanent, unsatisfactory and subject to change, fit to be regarded thus: 'This is mine, this I am, this is my self?' 
@@ -266,25 +265,25 @@ aniccaṃ bhante.
 Impermanent, venerable Sir.**
 
 
-yaṃ pan'āniccaṃ dukkhaṃ vā taṃ sukhaṃ vā'ti?
+yam'pan'āniccaṃ dukkhaṃ vā taṃ sukhaṃ vā'ti?
 dukkhaṃ bhante.
 
 **'Is what is impermanent satisfactory or unsatisfactory?' 'Unsatisfactory, venerable Sir.'**
 
-'yaṃ pan'āniccaṃ dukkhaṃ vipariṇāmadhammaṃ, kallaṃ nu taṃ samanupassituṃ — etaṃ mama, esohamasmi, eso me attā'ti? 
+'yam'pan'āniccaṃ dukkhaṃ vipariṇāmadhammaṃ, kallaṃ nu taṃ samanupassituṃ — etaṃ mama, esohamasmi, eso me attā'ti? 
 no h'etaṃ bhante.
 
 **'Is what is impermanent, unsatisfactory and subject to change, fit to be regarded thus: 'This is mine, this I am, this is my self?' 
 'This is definitely not, venerable Sir.'**
 
-'tasmātiha, bhikkhave, yaṃ kiñci rūpaṃ atīt'ānāgata-paccuppannaṃ ajjhattaṃ vā bahiddhā vā oḷārikaṃ vā sukhumaṃ vā hīnaṃ vā paṇītaṃ vā yaṃ dūre santike vā, sabbaṃ rūpaṃ — n'etaṃ mama, n'eso'ham'asmi, na m'eso attā'ti evam'etaṃ yathābhūtaṃ sammappaññāya daṭṭhabbaṃ.
+'tasmātiha, bhikkhave, yaṅ'kiñci rūpaṃ atīt'ānāgata-paccuppannaṃ ajjhattaṃ vā bahiddhā vā oḷārikaṃ vā sukhumaṃ vā hīnaṃ vā paṇītaṃ vā yaṃ dūre santike vā, sabbaṃ rūpaṃ — n'etaṃ mama, n'eso'ham'asmi, na m'eso attā'ti evam'etaṃ yathābhūtaṃ sammappaññāya daṭṭhabbaṃ.
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
 | tasmā-(t) | ind | | therefore |
 | iha | ind | | here |
 | bhikkhave | noun | masc.voc.pl | o monks! |
-| yaṃ | pron | nt.nom.sg | whatever |
+| yaṅ' | pron | nt.nom.sg | whatever |
 | kiñci | pron | nt.nom.sg | something, anything |
 | rūpaṃ | noun | nt.nom.sg | form, matter |
 | atīta- | adj | | past; gone by. (m.), the past |
@@ -327,19 +326,19 @@ no h'etaṃ bhante.
 
 **Therefore, monks, whatever form in the past, future, or present; internally or externally; gross or subtle; inferior or superior; far away or nearby, all form should be seen with perfect wisdom as it truly is - This is not mine; I am not this, this is not my self''.**
 
-yā kiñci vedanā atīt'ānāgata-paccuppannā ajjhattaṃ vā bahiddhā vā oḷārikā vā sukhumā vā hīnā vā paṇītā vā yā dūre santike vā, sabbā vedanā — n'etaṃ mama, n'eso'ham'asmi, na m'eso attā'ti evam'etaṃ yathābhūtaṃ sammappaññāya daṭṭhabbaṃ.
+yā kāci vedanā atīt'ānāgata-paccuppannā ajjhattā vā bahiddhā vā oḷārikā vā sukhumā vā hīnā vā paṇītā vā yā dūre santike vā, sabbā vedanā — n'etaṃ mama, n'eso'ham'asmi, na m'eso attā'ti evam'etaṃ yathābhūtaṃ sammappaññāya daṭṭhabbaṃ.
 
 **Therefore, monks, whatever feeling in the past, future, or present; internally or externally; gross or subtle; inferior or superior; far away or nearby, all feelings should be seen with perfect wisdom as it truly is - This is not mine; I am not this, this is not my self''.**
 
-yā kiñci saññā atīt'ānāgata-paccuppannā ajjhattaṃ vā bahiddhā vā oḷārikā vā sukhumā vā hīnā vā paṇītā vā yā dūre santike vā, sabbā saññā — n'etaṃ mama, n'eso'ham'asmi, na m'eso attā'ti evam'etaṃ yathābhūtaṃ sammappaññāya daṭṭhabbaṃ.
+yā kāci saññā atīt'ānāgata-paccuppannā ajjhattā vā bahiddhā vā oḷārikā vā sukhumā vā hīnā vā paṇītā vā yā dūre santike vā, sabbā saññā — n'etaṃ mama, n'eso'ham'asmi, na m'eso attā'ti evam'etaṃ yathābhūtaṃ sammappaññāya daṭṭhabbaṃ.
 
 **Therefore, monks, whatever perception in the past, future, or present; internally or externally; gross or subtle; inferior or superior; far away or nearby, all perceptions should be seen with perfect wisdom as it truly is - This is not mine; I am not this, this is not my self''.**
 
-yā kiñci saṅkhārā atīt'ānāgata-paccuppannā ajjhattaṃ vā bahiddhā vā oḷārikā vā sukhumā vā hīnā vā paṇītā vā yā dūre santike vā, sabbā saṅkhārā — n'etaṃ mama, n'eso'ham'asmi, na m'eso attā'ti evam'etaṃ yathābhūtaṃ sammappaññāya daṭṭhabbaṃ.
+ye keci saṅkhārā atīt'ānāgata-paccuppannā ajjhattā vā bahiddhā vā oḷārikā vā sukhumā vā hīnā vā paṇītā vā ye dūre santike vā, sabbe saṅkhārā — n'etaṃ mama, n'eso'ham'asmi, na m'eso attā'ti evam'etaṃ yathābhūtaṃ sammappaññāya daṭṭhabbaṃ.
 
 **Therefore, monks, whatever volitional formations in the past, future, or present; internally or externally; gross or subtle; inferior or superior; far away or nearby, all volitional formations should be seen with perfect wisdom as it truly is - This is not mine; I am not this, this is not my self''.**
 
-yaṃ kiñci viññāṇaṃ atīt'ānāgata-paccuppannaṃ ajjhattaṃ vā bahiddhā vā oḷārikaṃ vā sukhumaṃ vā hīnaṃ vā paṇītaṃ vā yaṃ dūre santike vā, sabbaṃ viññāṇaṃ — n'etaṃ mama, n'eso'ham'asmi, na m'eso attā'ti evam'etaṃ yathābhūtaṃ sammappaññāya daṭṭhabbaṃ.
+yaṅ'kiñci viññāṇaṃ atīt'ānāgata-paccuppannaṃ ajjhattaṃ vā bahiddhā vā oḷārikaṃ vā sukhumaṃ vā hīnaṃ vā paṇītaṃ vā yaṃ dūre santike vā, sabbaṃ viññāṇaṃ — n'etaṃ mama, n'eso'ham'asmi, na m'eso attā'ti evam'etaṃ yathābhūtaṃ sammappaññāya daṭṭhabbaṃ.
 
 **Therefore, monks, whatever consciousness in the past, future, or present; internally or externally; gross or subtle; inferior or superior; far away or nearby, all consciousnesses should be seen with perfect wisdom as it truly is - This is not mine, I am not this, this is not my self''.**
 

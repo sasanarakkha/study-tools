@@ -27,7 +27,7 @@ yo yassa bhojanaṃ deti, so tassa deti pañca'pi
 
 
 [AN 5.37](https://s.dhamma.gift/an/an5/index.html#an5.37)
-āyudo balado dhīro, vaṇṇado paṭibhānado. sukhassa dātā medhāvī, sukhaṃ so adhigacchati. āyuṃ datvā balaṃ vaṇṇaṃ, sukhañ'ca paṭibhānakaṃ, dīgh'āyu yasavā hoti, yattha yatth'ūpapajjatī'ti.
+āyudo balado dhīro, vaṇṇado paṭibhānado. sukhassa dātā medhāvī, sukhaṃ so adhigacchati. āyuṃ datvā balaṃ vaṇṇaṃ, sukhañ'ca paṭibhānakaṃ, dīgh'āyu yasavā hoti, yattha yatth'ūpapajjati.
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
@@ -53,7 +53,7 @@ yo yassa bhojanaṃ deti, so tassa deti pañca'pi
 | hoti | verb | pr.3.sg | he is |
 | yattha | ind | | wherever, where |
 | yattha- | ind | | wherever, where |
-| upapajjatī'ti | verb | pr.3.sg | is reborn (in), re-arises (in) |
+| upapajjati | verb | pr.3.sg | is reborn (in), re-arises (in) |
 
 **The wise-one is a longevity-giver, strength-giver, beauty-giver, understanding-giver. Intelligent man, who is giver of happiness, he attains happiness.**
 

@@ -110,7 +110,7 @@ na bāḷhaṃ ussukā āsuṃ, yathā te āsavakkhaye.
 **they were not overly zealously desiring, just as they (zealously desired) extinction of the effluents.**
 
 araññe rukkhamūlesu, kandarāsu guhāsu ca.
-vivekam'anubrūhantā, vihaṃsu tap'parāyanā.
+vivekam'anubrūhantā, vihaṃsu tap'parāyaṇā.
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
@@ -128,9 +128,9 @@ vivekam'anubrūhantā, vihaṃsu tap'parāyanā.
 | \>vivekaṃ- | noun | masc.acc.sg | seclusion |
 | \>anubrūhantā | prp | masc.nom.pl | continuously increasing, spreading, cultivating, developing |
 | vihaṃsu | verb | aor.3.pl | they lived |
-| tap'parāyanā | adj | masc.nom.pl | having that as one's goal; focussed on that |
+| tap'parāyaṇā | adj | masc.nom.pl | having that as one's goal; focussed on that |
 | \>taṃ- | pron | masc.acc.sg | that, it |
-| \>parāyanā | adj | masc.nom.pl | destined for, culminating in, sloping to lit. going beyond |
+| \>parāyaṇā | adj | masc.nom.pl | destined for, culminating in, sloping to lit. going beyond |
 
 **continuously developing (mental) seclusion, they lived having that as a goal.**
 

@@ -1,6 +1,6 @@
 # Verses
 
-**A single Excellent Night**
+**A Single Excellent Night**
 
 Bhadd'eka-ratta
 
@@ -23,13 +23,13 @@ atītaṃ n'ānvāgameyya, nappaṭikaṅkhe anāgataṃ. yad-atītam'pahīnan't
 
 **One should not follow the past, one should not wish for the future. Whatever is past that is given up, the future - not (yet) attained.**
 
-paccuppannañ'ca yaṃ dhammaṃ, tattha tattha vipassati.
+paccuppannañ'ca yo dhammaṃ, tattha tattha vipassati.
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
 | paccuppannañ- | adj | masc.acc.sg | present, existing, current |
 | ca | ind | | and |
-| yaṃ | pron | masc.acc.sg | whatever, whichever, that which |
+| yo | pron | masc.nom.sg | whoever, whichever |
 | dhammaṃ | noun | masc.acc.sg | (mental) state |
 | tattha tattha | ind | adv | right there, here and now, in each and every case, lit. there and there |
 | vipassati | verb | pr.3.sg | sees deeply (into), sees in detail, understands with insight |
@@ -86,8 +86,7 @@ evaṃ vihārim'ātāpiṃ, ahorattam'atanditaṃ. taṃ ve bhadd'eka-ratto'ti, 
 | ve | ind | | indeed, truly, really |
 | bhadda- | adj | | good, lucky, auspicious |
 | eka- | adj | | one |
-| ratto- | noun | | night |
-| ti | ind | | (end of direct speech) |
+| ratto'ti | noun | | night |
 | santo | adj | masc.nom.sg | still, calm, at peace, tranquil |
 | ācikkhate | verb | reflex.opt.3.sg | would tell by himself, describes, points out, teaches |
 | muni | noun | masc.nom.sg | monk, sage, seer, hermit, silent sage |

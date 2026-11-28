@@ -74,7 +74,7 @@ sassamaṇa-brāhmaṇiṃ pajaṃ sadeva-manussaṃ sayaṃ abhiññā sacchika
 
 **with it(s) population of recluses and priests, with kings and commoners, having realized it himself higher understanding, proclaimed**
 
-yo dhammaṃ desesi ādi-kalyāṇaṃ majjhe-kalyāṇaṃ pariyosāṇa-kalyāṇaṃ
+yo dhammaṃ desesi ādi-kalyāṇaṃ majjhe-kalyāṇaṃ pariyosāna-kalyāṇaṃ
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
@@ -87,7 +87,7 @@ yo dhammaṃ desesi ādi-kalyāṇaṃ majjhe-kalyāṇaṃ pariyosāṇa-kalyā
 
 **one who taught the Teaching beneficial in the beginning, beneficial in the middle and beneficial at the end.**
 
-sātthaṃ sabyañjaṇaṃ kevala-paripuṇṇaṃ parisuddhaṃ brahmacariyaṃ pakāsesi
+sātthaṃ sabyañjanaṃ kevala-paripuṇṇaṃ parisuddhaṃ brahmacariyaṃ pakāsesi
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |

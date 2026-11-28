@@ -2,7 +2,7 @@
 
 **The Divine Abidings**
 
-Brahmavihāra
+Brahmavihārā
 
 [DN 13.8](https://s.dhamma.gift/dn/dn13/index.html)
 mettā-sahagatena cetasā ekaṃ disaṃ pharitvā viharati

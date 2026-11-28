@@ -31,7 +31,7 @@ buddha-ratanaṃ dhamma-ratanaṃ saṅgha-ratanaṃtiṇṇaṃ ratanānaṃ ā
 
 **the gem of the Buddha, the gem of the Dhamma, the gem of the Saṅgha, by the power of the triple gem**
 
-catur'āsīti-sahassa-dhammakkhandh'ānubhāvena piṭakattay'ānubhavena jina-sāvak'ānubhāvena
+catur'āsīti-sahassa-dhammakkhandh'ānubhāvena piṭakattay'ānubhāvena jina-sāvak'ānubhāvena
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |

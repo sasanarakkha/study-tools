@@ -2,22 +2,9 @@
 
 **Principles of Cordiality**
 
-Cha sāraṇīya-dhammā
+Cha-sāraṇīya-dhammā
 
 [MN 48](https://s.dhamma.gift/mn/mn48/index.html)
-ekaṃ samayaṃ bhagavā kosambiyaṃ viharati ghositārāme
-
-| Pāli | POS | Grammar | English |
-| --- | --- | --- | --- |
-| ekaṃ samayaṃ | idiom | | at one time, on one occasion |
-| bhagavā | noun | masc.nom.sg | the Sublime One, Blessed One, Fortunate One, Buddha |
-| kosambiyaṃ | noun | fem.loc.sg | in Kosambī |
-| viharati | verb | pr.3.sg | lives, stays, remains, continues |
-| ghosita- | noun | | Ghosita; lit: shouted, announced, proclaimed |
-| ārāme | noun | masc.loc.sg | in park, parkland, nature reserve |
-
-**On one occasion the Blessed One was living in Kosambī, in Ghosita's park.**
-
 chayime bhikkhave dhammā sāraṇīyā
 
 | Pāli | POS | Grammar | English |
@@ -93,7 +80,7 @@ bhikkhu ye te lābhā dhammikā dhammaladdhā antamaso pattapariyāpannamattampi
 
 **Whatever a monk gains, that has been righteously and legally obtained, even including the mere contents of his bowl, such gains he does not use without sharing, but uses in common with his virtuous spiritual companions.**
 
-bhikkhu yāni tāni sīlāni akhaṇḍāni acchiddāni asabalāni akammāsāni bhujissāni viññuppasatthāni aparāmaṭṭhāni samādhisaṃvattanikāni tathārūpesu sīlesu sīlasāmaññagato viharati sabrahmacārīsu āvi ceva raho ca.
+bhikkhu yāni tāni sīlāni akhaṇḍāni acchiddāni asabalāni akammāsāni bhujissāni viññuppasatthāni aparāmaṭṭhāni samādhisaṃvattanikāni tathārūpesu sīlesu sīlasāmaññagato viharati sabrahmacārīhi āvi ceva raho ca.
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
@@ -115,12 +102,12 @@ bhikkhu yāni tāni sīlāni akhaṇḍāni acchiddāni asabalāni akammāsāni 
 | sīla- | noun | | behaviour, conduct, morality |
 | sāmaññagato | adj | masc.nom.sg | possessing, endowed (with), having lit. going together (with) |
 | viharati | verb | pr.3.sg | lives, stays, remains, continues |
-| sabrahmacārīsu | noun | masc.loc.pl | among spiritual companions |
+| sabrahmacārīhi | noun | masc.ins.pl | with spiritual companions |
 | āvi ceva raho ca | idiom | | openly and even in private |
 
 **A monk dwells both in public and in private possessing in common with his companions in the holy life those virtues that are unbroken, flawless, not spotted, unblemished, liberating, praised by the wise, untarnished and conducive to stability of mind.**
 
-bhikkhu yāyaṃ diṭṭhi ariyā niyyānikā niyyāti takkarassa sammā dukkhakkhayāya tathārūpāya diṭṭhiyā diṭṭhisāmaññagato viharati sabrahmacārīsu āvi ceva raho ca
+bhikkhu yāyaṃ diṭṭhi ariyā niyyānikā niyyāti takkarassa sammā dukkhakkhayāya tathārūpāya diṭṭhiyā diṭṭhisāmaññagato viharati sabrahmacārīhi āvi ceva raho ca
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
@@ -138,7 +125,7 @@ bhikkhu yāyaṃ diṭṭhi ariyā niyyānikā niyyāti takkarassa sammā dukkha
 | diṭṭhi- | noun | | view, belief, opinion, concept, theory, opinion, attitude |
 | sāmaññagato | adj | masc.nom.sg | possessing, endowed (with), having lit. going together (with) |
 | viharati | verb | pr.3.sg | lives, stays, remains, continues |
-| sabrahmacārīsu | noun | masc.loc.pl | among spiritual companions |
+| sabrahmacārīhi | noun | masc.ins.pl | with spiritual companions |
 | āvi ceva raho ca | idiom | | openly and even in private |
 
 **A monk dwells both in public and in private possessing in common with his companions in the holy life that view that is noble and redemptive, and leads one who practises in accordance with that to the complete destruction of suffering.**

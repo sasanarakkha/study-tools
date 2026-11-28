@@ -21,7 +21,7 @@ dhammadīpā dhammasaraṇā anaññasaraṇā.
 **O Monks! You should be self-reliant, with yourselves as a refuge, not depending on others, relying on the Dhamma, not depending on anything else.**
 
 [Dhp 152](https://s.dhamma.gift/kn/dhp/index.html#dhp152)
-appassut'āyaṃ puriso, balibaddho'va jīrati,
+appassut'āyaṃ puriso, balibaddo'va jīrati,
 maṃsāni tassa vaḍḍhanti, paññā tassa na vaḍḍhati.
 
 | Pāli | POS | Grammar | English |
@@ -29,7 +29,7 @@ maṃsāni tassa vaḍḍhanti, paññā tassa na vaḍḍhati.
 | appassuta- | adj | masc.nom.sg | ignorant, uneducated, unlearned, lit. heard little |
 | ayaṃ | pron | masc.nom.sg | this, this person |
 | puriso | noun | masc.nom.sg | man, person |
-| balibaddho'va | noun | masc.nom.sg | like an ox, bull |
+| balibaddo'va | noun | masc.nom.sg | like an ox, bull |
 | jīrati | verb | pr.3.sg | ages, grows old |
 | maṃsāni | noun | nt.nom.pl | meat, flesh |
 | tassa | pron | masc.gen.sg | his |
@@ -62,7 +62,7 @@ haṃsā'va pallalaṃ hitvā, okam'okaṃ jahanti te.
 
 **The mindful ones exert themselves. They do not delight in a home. Like swans that abandon the lake, they leave home after home behind.**
 
-[Snp 66](https://s.dhamma.gift/kn/snp/index.html#snp5.12) [v 949]
+[Snp 4.15](https://s.dhamma.gift/kn/snp/index.html#snp4.15) [v 949]
 yaṃ pubbe taṃ visosehi, pacchā te m'āhu kiñcanaṃ,
 majjhe ce no gahessasi, upasanto carissasi.
 
@@ -157,7 +157,7 @@ khaṇ'ātītā hi socanti, nirayamhi samappitā.
 
 [Snp 22](https://s.dhamma.gift/kn/snp/index.html#snp2.10) [v 336]
 pamādo rajo pamādo, pamād'ānupatito rajo,
-appamādena vijjāya, abbahe sallam'attano'ti.
+appamādena vijjāya, abbahe sallam'attano.
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
@@ -171,7 +171,7 @@ appamādena vijjāya, abbahe sallam'attano'ti.
 | vijjāya | noun | fem.ins.sg | by knowledge, wisdom, understanding |
 | abbahe | verb | opt.3.sg | should pull out, should pluck out, should extract |
 | sallaṃ- | noun | masc.acc.sg | (any sharp pointed object which causes pain) arrow, spike, dagger, dart, barb |
-| attano'ti | noun | masc.gen.sg | of self, of oneself, one's own, my own |
+| attano | noun | masc.gen.sg | of self, of oneself, one's own, my own |
 
 **Heedlessness is (always) defilement, one with defilement immersed in heedlessness. By heedfulness and wisdom one should pull out one's own arrow.**
 
@@ -197,7 +197,7 @@ piyato vippamuttassa, n'atthi soko kuto bhayaṃ.
 **From what is dear arises grief, from what is dear arises fear. For one who is released from what is dear there is no grief, not to mention fear.**
 
 [MN 107](https://s.dhamma.gift/mn/mn107/index.html)
-tiṭṭhat'eva nibbānaṃ, tiṭṭhati nibbānagāmī maggo, maggakkhāyī'haṃ tathāgato
+tiṭṭhat'eva nibbānaṃ, tiṭṭhati nibbānagāmī maggo, maggakkhāyī tathāgato
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
@@ -207,11 +207,10 @@ tiṭṭhat'eva nibbānaṃ, tiṭṭhati nibbānagāmī maggo, maggakkhāyī'ha
 | tiṭṭhati | verb | pr.3.sg | lasts, remains, persists, exists, lit. stand |
 | nibbānagāmī | adj | masc.nom.sg | leading to putting out the fire, conducive to Nibbāna |
 | maggo | noun | masc.nom.sg | road, path, track, way |
-| maggakkhāyī- | adj | masc.nom.sg | one who shows a path, announcing the way |
-| ahaṃ | pron | 1.nom.sg | I |
+| maggakkhāyī | adj | masc.nom.sg | one who shows a path, announcing the way |
 | tathāgato | noun | masc.nom.sg | the Such Become, Realised, being in such a state |
 
-**Extinguishing exists, the path leading to putting out the fire exists, I am the Such Become who announces the way.**
+**Extinguishing exists, the path leading to putting out the fire exists, the Such Become announces the way.**
 
 [Dhp 276](https://s.dhamma.gift/kn/dhp/index.html#dhp276)
 tumhehi kiccam'ātappaṃ

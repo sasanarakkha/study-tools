@@ -18,7 +18,7 @@ handa mayaṃ tāyana-gāthāyo bhaṇāmase
 
 [sn 2.8](https://s.dhamma.gift/sn/sn2/index.html#sn2.8)
 chinda sotaṃ parakkamma, kāme panūda brāhmaṇa.
-nappahāya munī kāme, n'ekattam'upapajjati.
+nappahāya muni kāme, n'ekattam'upapajjati.
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
@@ -29,7 +29,7 @@ nappahāya munī kāme, n'ekattam'upapajjati.
 | panūda | verb | imp.2.sg | you dispel, drive out, reject, push away |
 | brāhmaṇa | noun | masc.voc.sg | o saint, holy man, paragon, sage |
 | nappahāya | verb | ger | not leaving behind, not giving up, not abandoning |
-| munī | noun | masc.nom.sg | monk, sage, seer, hermit, silent sage |
+| muni | noun | masc.nom.sg | monk, sage, seer, hermit, silent sage |
 | kāme | noun | masc.acc.pl | pleasures, sensual pleasures |
 | na- | ind | | not |
 | ekattaṃ- | noun | nt.acc.sg | unity; identity; integration |
@@ -79,7 +79,7 @@ katañ'ca sukataṃ seyyo, yaṃ katvā n'ānutappati.
 **A bad deed not done is better, (for) afterwards one regrets (on account of) a bad deed. A good deed done is better, having done which, one does not regret.**
 
 kuso yathā duggahito, hattham'ev'ānukantati,
-sāmaññaṃ dupparāmaṭṭhaṃ, nirayāy'upakaḍḍhati.
+sāmaññaṃ dupparāmaṭṭhaṃ, nirayāy'ūpakaḍḍhati.
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
@@ -92,7 +92,7 @@ sāmaññaṃ dupparāmaṭṭhaṃ, nirayāy'upakaḍḍhati.
 | sāmaññaṃ | noun | nt.nom.sg | monkhood, state of being a monk |
 | dupparāmaṭṭhaṃ | pp | nt.nom.sg | wrongly held, incorrectly grasped |
 | nirayāya- | noun | masc.dat.sg | to hell, lit. gone down |
-| upakaḍḍhati | verb | pr.3.sg | drags towards, pulls to |
+| ūpakaḍḍhati | verb | pr.3.sg | drags towards, pulls to |
 
 **Just as Kusa grass, when wrongly held, only cuts the hand, wrongly held monkhood drags (one) towards hell.**
 

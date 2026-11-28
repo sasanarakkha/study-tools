@@ -5,10 +5,6 @@
 Cattāro mahāpadesā
 
 [AN 4.180](https://s.dhamma.gift/an/an4/index.html#an4.180)
-ekaṃ samayaṃ bhagavā bhoganagare viharati ānandacetiye
-
-**On one occasion the Blessed One was dwelling at Bhoganagara near the Ānanda shrine.**
-
 katame bhikkhave cattāro mah'āpadesā?
 
 | Pāli | POS | Grammar | English |
@@ -18,7 +14,7 @@ katame bhikkhave cattāro mah'āpadesā?
 
 **What, monks, are the four great references?**
 
-idha, bhikkhave, bhikkhu evaṃ vadeyya — sammukhā m'etaṃ, āvuso, bhagavato sutaṃ sammukhā paṭiggahitaṃ — ayaṃ dhammo, ayaṃ vinayo, idaṃ satthusāsanan'ti.
+idha, bhikkhave, bhikkhu evaṃ vadeyya — sammukhā m'etaṃ, āvuso, bhagavato sutaṃ sammukhā paṭiggahitaṃ.
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
@@ -34,14 +30,8 @@ idha, bhikkhave, bhikkhu evaṃ vadeyya — sammukhā m'etaṃ, āvuso, bhagavat
 | sutaṃ | pp | nt.nom.sg | heard |
 | sammukhā | ind | (+gen) | face to face (with), in front (of) |
 | paṭiggahitaṃ | pp | nt.nom.sg | received, got, learned, taken |
-| ayaṃ | pron | masc.nom.sg | this |
-| dhammo, | noun | masc.nom.sg | Teaching |
-| ayaṃ | pron | masc.nom.sg | this |
-| vinayo | noun | masc.nom.sg | Discipline |
-| idaṃ | pron | nt.nom.sg | this |
-| satthusāsanan'ti | noun | nt.nom.sg | Teacher's instruction, Teacher's message, Teacher's doctrine |
 
-**Here a monk could say thus: in the presence of the Buddha this has been heard by me, in (His) presence (this) has been learned - this is the Teaching, this is the Discipline, this is the Teacher's instruction.**
+**Here a monk could say thus: in the presence of the Buddha this has been heard by me, in (His) presence (this) has been learned.**
 
 asukasmiṃ nāma āvāse saṅgho viharati sathero sapāmokkho. tassa me saṅghassa sammukhā sutaṃ sammukhā paṭiggahitaṃ.
 
@@ -129,16 +119,10 @@ anabhinanditvā appaṭikkositvā padabyañjanāni sādhukaṃ uggahetvā sutte 
 
 **Having not approved or not disapproved (them), having thoroughly learned (those) words and phrases, they should be checked in discourses, should be compared with discipline.**
 
-tāni ce sutte otāriyamānāni vinaye sandassiyamānāni na ceva sutte otaranti na vinaye sandissanti, niṭṭham'ettha gantabbaṃ:
+na ceva sutte otaranti na vinaye sandissanti, niṭṭham'ettha gantabbaṃ:
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
-| tāni | pron | nt.nom.pl | those |
-| ce | ind | | if |
-| sutte | noun | nt.loc.sg | in discourse |
-| otāriyamānāni | prp | nt.nom.pl | being caused to go into, being checked |
-| vinaye | noun | masc.loc.sg | in discipline, training |
-| sandassiyamānāni | prp | nt.nom.pl | being compared, verified; lit: being caused to be seen together with |
 | na | ind | | not |
 | ceva | ind | | and even, as well as; (na ceva … na) neither … nor |
 | sutte | noun | nt.loc.sg | in discourse |
@@ -150,7 +134,7 @@ tāni ce sutte otāriyamānāni vinaye sandassiyamānāni na ceva sutte otaranti
 | ettha | ind | | here, in this place, in this regard |
 | gantabbaṃ | ptp | nt.nom.sg | should be made, lit. should be gone |
 
-**If those (statements) being checked in discourses and being compared with discipline, if those (statements) do not fit the discourses, do not agree with discipline, in this regard conclusion should be made.**
+**If they neither fit the discourses nor agree with the discipline, in this regard a conclusion should be made.**
 
 addhā idaṃ na ceva tassa bhagavato vacanaṃ arahato sammāsambuddhassa; tassa ca therassa duggahitan'ti. iti hetaṃ bhikkhave chaḍḍeyyātha.
 
@@ -221,7 +205,7 @@ tassa ca therassa suggahitan'ti
 
 **It has been learned well by that elder.**
 
-ime kho bhikkhave cattāro mahāpadesā ti
+ime kho bhikkhave cattāro mahāpadesā'ti
 
 **Indeed, o monks, these are the four great references.**
 

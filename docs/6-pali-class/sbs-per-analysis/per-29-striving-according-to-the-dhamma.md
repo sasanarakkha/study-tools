@@ -2,10 +2,10 @@
 
 **Striving According to the Dhamma**
 
-Dhamma-pahaṃsāna
+Dhamm'ānudhamma-padhāna
 
 [SN 12.22](https://s.dhamma.gift/sn/sn12/index.html#sn12.22)
-[handa mayaṃ dhamma-pahaṃsāna-pāṭham bhaṇāmase]
+[handa mayaṃ dhamm'ānudhamma-padhāna-pāṭhaṃ bhaṇāmase]
 evaṃ svākkhāto bhikkhave mayā dhammo
 
 | Pāli | POS | Grammar | English |
@@ -247,7 +247,7 @@ asacchikatassa sacchikiriyāya
 
 **for the personal realization of not experienced**
 
-evaṃ no ayaṃ amhākaṃ pabbajjā avaṅkatā avaññā bhavissati saphalā saudrayā
+evaṃ no ayaṃ amhākaṃ pabbajjā avaṅkatā avañjhā bhavissati saphalā saudrayā
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
@@ -264,7 +264,7 @@ evaṃ no ayaṃ amhākaṃ pabbajjā avaṅkatā avaññā bhavissati saphalā 
 
 **indeed in such a way our renunciation will be not-dishonest, not barren, (it will be) fruitful and profitable.**
 
-yesaṃ mayaṃ paribhuñjāma cīvara-piṇḍapāta-senāsana-gilānappaccaya-bhesajja-parikkhāraṃ tesaṃ te kārā amhesu mahapphalā bhavissanti mahānisaṃsā'ti
+yesaṃ mayaṃ paribhuñjāma cīvara-piṇḍapāta-senāsana-gilānapaccaya-bhesajja-parikkhāraṃ tesaṃ te kārā amhesu mahapphalā bhavissanti mahānisaṃsā'ti
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |

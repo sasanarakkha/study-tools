@@ -17,6 +17,16 @@ Bring `sbs_1`/`sbs_2` and `discourses` in dpd-db into step with this repo's text
     | --- | --- | --- | --- | --- | --- | --- |
     | per | 170 | 214 | 200 | 119 | 37 (chapter 2, title 5, citation 30) | 740 |
     | sutta | 25 | 39 | 274 | 79 | 77 (page source without rows 1, DB source cited by no page 76) | 494 |
+  - **Fresh counts after the epub alignment (2026-11-28, thread `20261127_epub_alignment`, which came first; same commands, 76 of 77 and 55 of 58 pages):**
+
+    | group | PALI | POS | ORPHAN | NO-SBS | META | total |
+    | --- | --- | --- | --- | --- | --- | --- |
+    | per | 90 | 226 | 148 | 103 | 30 (chapter 2, title 2, citation 26) | 597 |
+    | sutta | 25 | 39 | 274 | 79 | 77 | 494 |
+
+    The per row is after round 2 of the epub alignment (apply 2026-11-28, citation and `'ti` fixes; first-round values were PALI 93, META 34 (citation 30), total 604). The sutta row was not re-run: round 2 touched no sutta page.
+
+    The epub alignment changed per Pāli text, headword rows and line counts (per-24 −78, per-26 −16, per-27 −13, per-18 −7, per-16/40 −1, per-70 +1), so line numbers in older notes and the audit moved; the sbs-per-audit's line references were shifted by the apply. Sutta pages and `discourses_*` columns were not touched.
 - Handoff 3's list of applied rows that changed a Pāli text, a POS or a headword: `kamma/audit/scratch/dpd-example-applied-for-sbs.json` (confirm the path when handoff 3 finishes).
 - The open audits (`sbs-per-audit`, `sutta-audit`; `pat-audit` has no SBS side). A finding on a spot that an open audit row still wants changed must not be synced blindly (see Stage 2).
 - Sutta stub rows (POS, Grammar and English all empty; see `0-overview.md`) are analysis still to do. Never sync their empty cells into SBS, and never treat them as `text→SBS` edits.

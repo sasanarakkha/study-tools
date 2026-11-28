@@ -2,8 +2,8 @@
 
 **So Attha-Laddho**
 
-[AN 3.156](https://s.dhamma.gift/an/an3/index.html#an3.156)
-te atthaladdhā sukhitā, viruḷhā buddhasāsane. arogā sukhitā hotha, saha sabbehi ñātibhī'ti.
+[AN 3.155](https://s.dhamma.gift/an/an3/index.html#an3.155)
+te atthaladdhā sukhitā, viruḷhā buddhasāsane. arogā sukhitā hotha, saha sabbehi ñātibhi.
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |

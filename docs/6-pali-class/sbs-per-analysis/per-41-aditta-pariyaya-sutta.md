@@ -1,6 +1,6 @@
 # Cardinal Suttas
 
-**Āditta-Pariyāya-Sutta**
+**Āditta-pariyāya-sutta**
 
 The Fire Sermon
 

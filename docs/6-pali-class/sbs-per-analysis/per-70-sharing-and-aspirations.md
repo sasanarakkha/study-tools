@@ -158,19 +158,20 @@ nassantu sabbadā yeva. yattha jāto bhave bhave
 
 **… may they always be destroyed. Wherever in existence I will be born, may I be...**
 
-uju-citto sati-pañño sallekho viriyavā'minā. (?viriyamhinā)
+uju-cittaṃ sati-paññā sallekho viriyamhinā.
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
 | uju- | adj | | straight, upright |
-| citto | adj | masc.nom.sg | with mind, heart |
+| cittaṃ | noun | nt.nom.sg | mind, heart |
 | sati- | noun | | memory, mindfulness, presence, recollection awareness |
-| pañño | adj | masc.nom.sg | with wisdom |
-| sallekho | adj | masc.nom.sg | austere, having higher life |
-| viriyavā- | adj | masc.nom.sg | heroic, brave, vigorous, energetic |
-| iminā | pron | nt.ins.sg | by this |
+| paññā | noun | fem.nom.sg | wisdom |
+| sallekho | noun | masc.nom.sg | austerity, austere living |
+| viriyaṃ- | noun | nt.nom.sg | energy, effort |
+| hi- | ind | emph | indeed |
+| inā | pron | nt.ins.sg | by this (= iminā) |
 
-**with upright mind, with mindfulness and wisdom, austere and vigorous, by this (merit).**
+**by this (merit), an upright mind, mindfulness and wisdom, austerity and energy.**
 
 mārā labhantu n'okāsaṃ kātuñ'ca viriyesu me.
 

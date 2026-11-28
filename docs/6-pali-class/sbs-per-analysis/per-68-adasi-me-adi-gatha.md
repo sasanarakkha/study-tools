@@ -50,7 +50,7 @@ na hi ruṇṇaṃ vā soko vā, yā v'aññā paridevanā. na taṃ petānam'at
 
 **Indeed no weeping, or grief, or any other lamentations. That is not for the good of the departed just as relatives persist in that way.**
 
-ayañ'ca kho dakkhiṇā dinnā, saṅghamhi suppatiṭṭhitā. dīgharattaṃ hitāy'assa, ṭhānaso upakappati.
+ayañ'ca kho dakkhiṇā dinnā, saṅghamhi supatiṭṭhitā. dīgharattaṃ hitāy'assa, ṭhānaso upakappati.
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
@@ -59,7 +59,7 @@ ayañ'ca kho dakkhiṇā dinnā, saṅghamhi suppatiṭṭhitā. dīgharattaṃ 
 | dakkhiṇā | noun | fem.nom.sg | gift, donation |
 | dinnā | pp | fem.nom.sg | given, offered |
 | saṅghamhi | noun | masc.loc.sg | in the Community |
-| suppatiṭṭhitā | pp | fem.nom.sg | well placed, well established |
+| supatiṭṭhitā | pp | fem.nom.sg | well placed, well established |
 | dīgharattaṃ | ind | | for a long time |
 | hitāya- | noun | nt.dat.sg | for the welfare, good, benefit, blessing |
 | assa | verb | opt.3.sg | may be, could be, should be |

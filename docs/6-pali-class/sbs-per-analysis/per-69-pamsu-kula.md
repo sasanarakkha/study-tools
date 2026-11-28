@@ -1,6 +1,6 @@
 # Funeral Chants
 
-**Paṃsu-Kūla for the Dead**
+**Reflections on Death**
 
 [DN 16.37](https://s.dhamma.gift/dn/dn16/index.html#16.37)
 
