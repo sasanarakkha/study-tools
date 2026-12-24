@@ -44,7 +44,7 @@ ekāyano ayaṃ, bhikkhave, maggo sattānaṃ visuddhiyā sokaparidevānaṃ sam
 | 32892 | dukkhadomanassānaṃ | | | | |
 | 57625 | satipaṭṭhānā | | | | |
 | | \#satiyā | | | | |
-| | \#upaṭṭhāna<br>or<br>\#paṭṭhāna | | | | |
+| | \#upaṭṭhāna / or / \#paṭṭhāna | | | | |
 | 21263 | kāyānupassī | | | | |
 | 68256 | vineyya | | | | |
 | 70261 | vedanānupassī | | | | |

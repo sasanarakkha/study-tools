@@ -6,6 +6,8 @@ import re
 import sys
 import markdown
 from bs4 import BeautifulSoup
+from tools.clean_markup import stack_table_cells
+from tools.markup_hook import in_scope
 from tools.printer import printer as pr
 
 # Ensure Homebrew libraries are found on macOS
@@ -497,6 +499,15 @@ def get_markdown_files() -> dict[str, list[str]]:
     return result
 
 
+def read_source(file_path: str) -> str:
+    """Read one page, with stacked table cells turned into <br> on in-scope pages."""
+    with open(file_path, "r", encoding="utf-8") as f:
+        content = f.read()
+    if in_scope(os.path.relpath(file_path)):
+        content = stack_table_cells(content, "<br>")
+    return content
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(
         description="Generate PDF documents from Pāli class markdown."
@@ -530,8 +541,7 @@ def main() -> None:
         pr.green(f"{fld}")
         data = []
         for file_path in files:
-            with open(file_path, "r", encoding="utf-8") as f:
-                data.append((file_path, f.read()))
+            data.append((file_path, read_source(file_path)))
 
         root_index = ""
         if fld == "suttas":

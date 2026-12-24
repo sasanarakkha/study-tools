@@ -35,7 +35,7 @@ evaṃ kho, bhikkhave, bhikkhu sīlaṃ nissāya sīle patiṭṭhāya satta boj
 | ID | Pāli | POS | Grammar | English | Construction |
 | --- | --- | --- | --- | --- | --- |
 | 38325 | nissāya | | | | |
-| 36030<br>36031 | nāgā | | | | |
+| 36030 / 36031 | nāgā | | | | |
 | 47973 | balaṃ | | | | |
 | 24874 | gāhenti | | | | |
 | 65869 | vaḍḍhetvā | | | | |

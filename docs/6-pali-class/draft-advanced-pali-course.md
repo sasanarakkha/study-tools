@@ -280,14 +280,14 @@ Here there are few others similar to *atta group* but slightly different:
 
 | | **masc sg** | **masc pl** |
 | --- | --- | --- |
-| **nom** | **brahmā** | **brahmā**<br>**brahmāno** |
-| **acc** | **brahmaṃ**<br>**brahmānaṃ** | **brahmāno** |
-| **instr** | **brahmunā** | **brahmūhi**<br>**brahmehi** |
-| **dat** | **brahmassa**<br>**brahmuno** | **brahmānaṃ**<br>**brahmūnaṃ** |
-| **abl** | **brahmunā** | **brahmūhi**<br>**brahmehi** |
-| **gen** | **brahmassa**<br>**brahmuno** | **brahmānaṃ**<br>**brahmūnaṃ** |
-| **loc** | **brahmani**<br>**brahmasmiṃ** | **brahmesu** |
-| **voc** | **brahma**<br>**brahme** | **brahmāno** |
+| **nom** | **brahmā** | **brahmā** / **brahmāno** |
+| **acc** | **brahmaṃ** / **brahmānaṃ** | **brahmāno** |
+| **instr** | **brahmunā** | **brahmūhi** / **brahmehi** |
+| **dat** | **brahmassa** / **brahmuno** | **brahmānaṃ** / **brahmūnaṃ** |
+| **abl** | **brahmunā** | **brahmūhi** / **brahmehi** |
+| **gen** | **brahmassa** / **brahmuno** | **brahmānaṃ** / **brahmūnaṃ** |
+| **loc** | **brahmani** / **brahmasmiṃ** | **brahmesu** |
+| **voc** | **brahma** / **brahme** | **brahmāno** |
 | **in comps** | **brahma** | |
 
 ***
@@ -300,14 +300,14 @@ Here there are few others similar to *atta group* but slightly different:
 
 | | **masc sg** | **masc pl** |
 | --- | --- | --- |
-| **nom** | **addhā** | **addhā**<br>**addhāno** |
-| **acc** | **addhaṃ**<br>**addhānaṃ** | **addhāne**<br>**addhāno** |
-| **instr** | **addhunā**<br>**addhena** | **addhānebhi**<br>**addhānehi** |
+| **nom** | **addhā** | **addhā** / **addhāno** |
+| **acc** | **addhaṃ** / **addhānaṃ** | **addhāne** / **addhāno** |
+| **instr** | **addhunā** / **addhena** | **addhānebhi** / **addhānehi** |
 | **dat** | **addhuno** | **addhānaṃ** |
-| **abl** | **addhunā** | **addhānebhi**<br>**addhānehi** |
+| **abl** | **addhunā** | **addhānebhi** / **addhānehi** |
 | **gen** | **addhuno** | **addhānaṃ** |
-| **loc** | **addhani**<br>**addhāne** | **addhanesu** |
-| **voc** | **addha**<br>**addhā** | **addhāno** |
+| **loc** | **addhani** / **addhāne** | **addhanesu** |
+| **voc** | **addha** / **addhā** | **addhāno** |
 | **in comps** | **addha** | |
 
 ***
@@ -321,11 +321,11 @@ Here there are few others similar to *atta group* but slightly different:
 | | **masc sg** | **masc pl** |
 | --- | --- | --- |
 | **nom** | **yuvā** | **yuvāno** |
-| **acc** | **yuvanaṃ**<br>**yuvaṃ**<br>**yuvānaṃ** | **yuvāno** |
-| **instr** | **yuvanā**<br>**yuvena** | **yuvanehi** |
+| **acc** | **yuvanaṃ** / **yuvaṃ** / **yuvānaṃ** | **yuvāno** |
+| **instr** | **yuvanā** / **yuvena** | **yuvanehi** |
 | **dat** | **yuvano** | **yuvānaṃ** |
 | **abl** | **yuvanā** | **yuvanehi** |
-| **gen** | **yuvassa**<br>**yuvino** | **yuvānaṃ** |
+| **gen** | **yuvassa** / **yuvino** | **yuvānaṃ** |
 | **loc** | **yuvani** | **yuvanesu** |
 
 ***
@@ -340,11 +340,11 @@ Here there are few others similar to *atta group* but slightly different:
 | **pr 2nd** | **karosi** | **karotha** | **kuruse** | **kuruvhe** |
 | **pr 1st** | **karomi** | **karoma** | **kare** | **kurumhe** |
 | **imp 3rd** | **karotu** | **karontu** | **kurutaṃ** | **kuruntaṃ** |
-| **imp 2nd** | **karohi** | **karotha** | **karassu**<br>**kurussu** | **kuruvho** |
-| **imp 1st** | **karomi** | **karoma** | **kare** | **karomasi**<br>**karomase** |
-| **opt 3rd** | **kare**<br>**kareyya** | **kareyyuṃ** | **kayirātha** | |
+| **imp 2nd** | **karohi** | **karotha** | **karassu** / **kurussu** | **kuruvho** |
+| **imp 1st** | **karomi** | **karoma** | **kare** | **karomasi** / **karomase** |
+| **opt 3rd** | **kare** / **kareyya** | **kareyyuṃ** | **kayirātha** | |
 | **opt 2nd** | **kareyyāsi** | **kareyyātha** | | |
-| **opt 1st** | **kareyyāmi** | **kareyyāma** | **kare**<br>**kareyyaṃ** | **kareyyāmhe** |
+| **opt 1st** | **kareyyāmi** | **kareyyāma** | **kare** / **kareyyaṃ** | **kareyyāmhe** |
 | **fut 3rd** | **karissati** | **karissanti** | **karissate** | **karissante** |
 | **fut 2nd** | **karissasi** | **karissatha** | **karissase** | **karissavhe** |
 | **fut 1st** | **karissāmi** | **karissāma** | **karissaṃ** | **karissāmhe** |
@@ -356,10 +356,10 @@ Here there are few others similar to *atta group* but slightly different:
 | **pr 3rd** | **kubbati** | **kubbanti** | **kubbate** | **kubbante** |
 | **pr 2nd** | **kubbasi** | **kubbatha** | **kubbase** | **kubbavhe** |
 | **pr 1st** | **kubbāmi** | **kubbāma** | **kubbe** | **kubbamhe** |
-| **imp 3rd** | **karotu**<br>**kubbatu** | **karontu**<br>**kubbantu** | **kubbataṃ** | **kubbantaṃ** |
+| **imp 3rd** | **karotu** / **kubbatu** | **karontu** / **kubbantu** | **kubbataṃ** | **kubbantaṃ** |
 | **imp 2nd** | **kubbāhi** | **kubbatha** | **kubbassu** | **kubbavho** |
 | **imp 1st** | **kubbāmi** | **kubbāma** | **kubbe** | **kubbāmase** |
-| **opt 3rd** | **kubbaye**<br>**kubbe**<br>**kubbeyya** | **kayiruṃ**<br>**kareyyuṃ**<br>**kubbeyyuṃ** | **kubbetha** | **kubberaṃ** |
+| **opt 3rd** | **kubbaye** / **kubbe** / **kubbeyya** | **kayiruṃ** / **kareyyuṃ** / **kubbeyyuṃ** | **kubbetha** | **kubberaṃ** |
 | **opt 2nd** | **kubbeyyāsi** | **kubeyyātha** | **kubbetho** | **kubbeyyavho** |
 | **opt 1st** | **kubeyyāmi** | **kubeyyāma** | **kubbeyyaṃ** | **kubbeyyāmhe** |
 
@@ -367,25 +367,25 @@ Here there are few others similar to *atta group* but slightly different:
 
 | | **sg** | **pl** | **reflexive sg** | **reflexive pl** |
 | --- | --- | --- | --- | --- |
-| **aor 3rd** | **kari**<br>**karī** | **kariṃsu**<br>**karuṃ**<br>**kaṃsu**<br>**kaṃsuṃ** | **karā** | **karū** |
-| **aor 2nd** | **kari**<br>**karo** | **karittha** | **karuse** | **karivhaṃ** |
-| **aor 1st** | **kariṃ** | **karamha**<br>**karamhā**<br>**karimha**<br>**karimhā** | **karaṃ** | **karimhe** |
+| **aor 3rd** | **kari** / **karī** | **kariṃsu** / **karuṃ** / **kaṃsu** / **kaṃsuṃ** | **karā** | **karū** |
+| **aor 2nd** | **kari** / **karo** | **karittha** | **karuse** | **karivhaṃ** |
+| **aor 1st** | **kariṃ** | **karamha** / **karamhā** / **karimha** / **karimhā** | **karaṃ** | **karimhe** |
 
 ***
 
 | | **sg** | **pl** | **reflexive sg** | **reflexive pl** |
 | --- | --- | --- | --- | --- |
-| **imperf 3rd** | ak**ā** | ak**u**<br>ak**uṃ**<br>ak**ū** | ak**attha**<br>ak**atthu** | ak**atthuṃ** |
-| **imperf 2nd** | ak**a**<br>ak**o** | ak**attha** | ak**ase** | ak**avhaṃ** |
-| **imperf 1st** | ak**a**<br>ak**aṃ** | ak**amha**<br>ak**amhā** | ak**iṃ** | ak**amhase** |
+| **imperf 3rd** | ak**ā** | ak**u** / ak**uṃ** / ak**ū** | ak**attha** / ak**atthu** | ak**atthuṃ** |
+| **imperf 2nd** | ak**a** / ak**o** | ak**attha** | ak**ase** | ak**avhaṃ** |
+| **imperf 1st** | ak**a** / ak**aṃ** | ak**amha** / ak**amhā** | ak**iṃ** | ak**amhase** |
 
 ***
 
 | | **sg** | **pl** | **reflexive sg** | **reflexive pl** |
 | --- | --- | --- | --- | --- |
-| **cond 3rd** | akar**issa**<br>akar**issā** | akar**issaṃsu**<br>akar**issiṃsu** | akar**issatha** | akar**issisu** |
-| **cond 2nd** | akar**issa**<br>akar**isse** | akar**issatha** | akar**issase** | akar**issavhe** |
-| **cond 1st** | akar**issaṃ** | akar**issamha**<br>akar**issamhā**<br>akar**issāmhā** | akar**issiṃ** | akar**issāmhase** |
+| **cond 3rd** | akar**issa** / akar**issā** | akar**issaṃsu** / akar**issiṃsu** | akar**issatha** | akar**issisu** |
+| **cond 2nd** | akar**issa** / akar**isse** | akar**issatha** | akar**issase** | akar**issavhe** |
+| **cond 1st** | akar**issaṃ** | akar**issamha** / akar**issamhā** / akar**issāmhā** | akar**issiṃ** | akar**issāmhase** |
 
 # Class 31
 
@@ -401,14 +401,14 @@ Here there are few others similar to *atta group* but slightly different:
 
 | | **masc sg** | **masc pl** |
 | --- | --- | --- |
-| **nom** | **santo**<br>**saṃ** | **santā**<br>**santo** |
-| **acc** | **sataṃ**<br>**santaṃ**<br>**saṃ** | **sante** |
-| **instr** | **satā**<br>**santena** | **santebhi**<br>**santehi**<br>**sabbhi** |
-| **dat** | **sato**<br>**santassa** | **sataṃ**<br>**satānaṃ**<br>**santānaṃ** |
-| **abl** | **satā**<br>**santamhā**<br>**santasmā**<br>**santā** | **santebhi**<br>**santehi**<br>**sabbhi** |
-| **gen** | **sato**<br>**santassa** | **sataṃ**<br>**satānaṃ**<br>**santānaṃ** |
-| **loc** | **santamhi**<br>**santasmiṃ**<br>**sante** | **santesu** |
-| **voc** | **santa** | **santā**<br>**santo** |
+| **nom** | **santo** / **saṃ** | **santā** / **santo** |
+| **acc** | **sataṃ** / **santaṃ** / **saṃ** | **sante** |
+| **instr** | **satā** / **santena** | **santebhi** / **santehi** / **sabbhi** |
+| **dat** | **sato** / **santassa** | **sataṃ** / **satānaṃ** / **santānaṃ** |
+| **abl** | **satā** / **santamhā** / **santasmā** / **santā** | **santebhi** / **santehi** / **sabbhi** |
+| **gen** | **sato** / **santassa** | **sataṃ** / **satānaṃ** / **santānaṃ** |
+| **loc** | **santamhi** / **santasmiṃ** / **sante** | **santesu** |
+| **voc** | **santa** | **santā** / **santo** |
 | **in comps** | **santa** | |
 
 ***
@@ -417,14 +417,14 @@ Here there are few others similar to *atta group* but slightly different:
 
 | | **masc sg** | **masc pl** |
 | --- | --- | --- |
-| **nom** | **bhavaṃ**<br>**bho** | **bhavantā**<br>**bhavanto**<br>**bhonto** |
+| **nom** | **bhavaṃ** / **bho** | **bhavantā** / **bhavanto** / **bhonto** |
 | **acc** | **bhavantaṃ** | **bhavante** |
-| **instr** | **bhavatā**<br>**bhavantena**<br>**bhotā** | **bhavantebhi**<br>**bhavantehi** |
-| **dat** | **bhavato**<br>**bhavantassa**<br>**bhoto** | **bhavataṃ**<br>**bhavantānaṃ** |
-| **abl** | **bhavatā**<br>**bhotā** | **bhavantebhi**<br>**bhavantehi** |
-| **gen** | **bhavato**<br>**bhavantassa**<br>**bhoto** | **bhavataṃ**<br>**bhavantānaṃ** |
-| **loc** | **bhavati**<br>**bhavantamhi**<br>**bhavantasmiṃ**<br>**bhavante** | **bhavantesu** |
-| **voc** | **bhante**<br>**bho** | **bhavanto**<br>**bhonto** |
+| **instr** | **bhavatā** / **bhavantena** / **bhotā** | **bhavantebhi** / **bhavantehi** |
+| **dat** | **bhavato** / **bhavantassa** / **bhoto** | **bhavataṃ** / **bhavantānaṃ** |
+| **abl** | **bhavatā** / **bhotā** | **bhavantebhi** / **bhavantehi** |
+| **gen** | **bhavato** / **bhavantassa** / **bhoto** | **bhavataṃ** / **bhavantānaṃ** |
+| **loc** | **bhavati** / **bhavantamhi** / **bhavantasmiṃ** / **bhavante** | **bhavantesu** |
+| **voc** | **bhante** / **bho** | **bhavanto** / **bhonto** |
 | **in comps** | **bhavanta** | |
 
 ***
@@ -476,25 +476,25 @@ yo pana bhikkhu, otiṇṇo vipariṇatena cittena, **mātugāmena** saddhiṃ k
 
 | | **sg** | **pl** | **reflexive sg** | **reflexive pl** |
 | --- | --- | --- | --- | --- |
-| **opt 3rd** | huv**e**<br>huv**eyya** | huv**eyyuṃ** | huv**etha** | huv**eraṃ** |
-| **opt 2nd** | huv**e**<br>huv**eyyāsi** | huv**etha**<br>huv**eyyātha** | huv**etho** | huv**eyyavho**<br>huv**eyyāvho** |
-| **opt 1st** | huv**e**<br>huv**eyyāmi** | huv**ema**<br>huv**emu**<br>huv**eyyāma** | huv**eyyaṃ** | huv**eyyāmhe** |
+| **opt 3rd** | huv**e** / huv**eyya** | huv**eyyuṃ** | huv**etha** | huv**eraṃ** |
+| **opt 2nd** | huv**e** / huv**eyyāsi** | huv**etha** / huv**eyyātha** | huv**etho** | huv**eyyavho** / huv**eyyāvho** |
+| **opt 1st** | huv**e** / huv**eyyāmi** | huv**ema** / huv**emu** / huv**eyyāma** | huv**eyyaṃ** | huv**eyyāmhe** |
 
 ***
 
 | | **sg** | **pl** | **reflexive sg** | **reflexive pl** |
 | --- | --- | --- | --- | --- |
-| **aor 3rd** | a**hu**<br>a**hosi** | a**huṃ**<br>a**hesuṃ** | a**huvā** | a**huvu** |
-| **aor 2nd** | a**huvo**<br>a**hosi** | a**huvattha**<br>a**hosittha** | a**huvase** | a**huvivhaṃ** |
-| **aor 1st** | a**huvāsiṃ**<br>a**huṃ**<br>a**hosiṃ** | a**humha**<br>a**humhā**<br>a**huvamhā**<br>a**hesumha**<br>a**hosimha** | a**hu**<br>a**huvaṃ**<br>a**huṃ** | a**huvimhe** |
+| **aor 3rd** | a**hu** / a**hosi** | a**huṃ** / a**hesuṃ** | a**huvā** | a**huvu** |
+| **aor 2nd** | a**huvo** / a**hosi** | a**huvattha** / a**hosittha** | a**huvase** | a**huvivhaṃ** |
+| **aor 1st** | a**huvāsiṃ** / a**huṃ** / a**hosiṃ** | a**humha** / a**humhā** / a**huvamhā** / a**hesumha** / a**hosimha** | a**hu** / a**huvaṃ** / a**huṃ** | a**huvimhe** |
 
 ***
 
 | | **sg** | **pl** | **reflexive sg** | **reflexive pl** |
 | --- | --- | --- | --- | --- |
-| **imperf 3rd** | ahuv**ā** | ahuv**u**<br>ahuv**uṃ**<br>ahuv**ū** | ahuv**attha**<br>ahuv**atthu** | ahuv**atthuṃ** |
-| **imperf 2nd** | ahuv**a**<br>ahuv**o** | ahuv**attha** | ahuv**ase** | ahuv**avhaṃ** |
-| **imperf 1st** | ahuv**a**<br>ahuv**aṃ** | ahuv**amha**<br>ahuv**amhā** | ahuv**iṃ** | ahuv**amhase** |
+| **imperf 3rd** | ahuv**ā** | ahuv**u** / ahuv**uṃ** / ahuv**ū** | ahuv**attha** / ahuv**atthu** | ahuv**atthuṃ** |
+| **imperf 2nd** | ahuv**a** / ahuv**o** | ahuv**attha** | ahuv**ase** | ahuv**avhaṃ** |
+| **imperf 1st** | ahuv**a** / ahuv**aṃ** | ahuv**amha** / ahuv**amhā** | ahuv**iṃ** | ahuv**amhase** |
 
 ***
 
@@ -502,7 +502,7 @@ yo pana bhikkhu, otiṇṇo vipariṇatena cittena, **mātugāmena** saddhiṃ k
 | --- | --- | --- | --- | --- |
 | **fut 3rd** | hess**ati** | hess**anti** | hess**ate** | hess**ante** |
 | **fut 2nd** | hess**asi** | hess**atha** | hess**ase** | hess**avhe** |
-| **fut 1st** | hess**āmi** | hess**āma** | hess**aṃ** | hess**āmase**<br>hess**āmhe** |
+| **fut 1st** | hess**āmi** | hess**āma** | hess**aṃ** | hess**āmase** / hess**āmhe** |
 
 ***
 
@@ -520,13 +520,13 @@ yo pana bhikkhu, otiṇṇo vipariṇatena cittena, **mātugāmena** saddhiṃ k
 
 | | **masc sg** | **masc pl** |
 | --- | --- | --- |
-| **nom** | **arahanto**<br>**arahaṃ**<br>**arahā** | **arahantā**<br>**arahanto** |
+| **nom** | **arahanto** / **arahaṃ** / **arahā** | **arahantā** / **arahanto** |
 | **acc** | **arahantaṃ** | **arahante** |
-| **instr** | **arahatā**<br>**arahantena** | **arahantehi** |
-| **dat** | **arahato** | **arahataṃ**<br>**arahantānaṃ** |
-| **abl** | **arahatā**<br>**arahantamhā**<br>**arahantasmā** | **arahantehi** |
-| **gen** | **arahato**<br>**arahantassa** | **arahataṃ**<br>**arahantānaṃ** |
-| **loc** | **arahati**<br>**arahantamhi**<br>**arahantasmiṃ**<br>**arahante** | **arahantesu** |
+| **instr** | **arahatā** / **arahantena** | **arahantehi** |
+| **dat** | **arahato** | **arahataṃ** / **arahantānaṃ** |
+| **abl** | **arahatā** / **arahantamhā** / **arahantasmā** | **arahantehi** |
+| **gen** | **arahato** / **arahantassa** | **arahataṃ** / **arahantānaṃ** |
+| **loc** | **arahati** / **arahantamhi** / **arahantasmiṃ** / **arahante** | **arahantesu** |
 | **voc** | **arahā** | **arahanto** |
 | **in comps** | **arahanta** | |
 
@@ -538,14 +538,14 @@ yo pana bhikkhu, otiṇṇo vipariṇatena cittena, **mātugāmena** saddhiṃ k
 
 | | **masc sg** | **masc pl** | **fem sg** | **fem pl** | **neut sg** | **neut pl** |
 | --- | --- | --- | --- | --- | --- | --- |
-| **nom** | mah**anto**<br>mah**aṃ**<br>mah**ā** | mah**antā**<br>mah**anto** | mah**atī**<br>mah**antī** | mah**atiyo**<br>mah**antiyo** | mah**antaṃ**<br>mah**aṃ** | mah**antāni** |
-| **acc** | mah**antaṃ** | mah**ante**<br>mah**anto** | mah**atiṃ**<br>mah**antiṃ** | mah**atiyo**<br>mah**antiyo** | mah**antaṃ**<br>mah**aṃ** | mah**antāni** |
-| **instr** | mah**atā**<br>mah**antena** | mah**antehi** | mah**atiyā**<br>mah**antāya**<br>mah**antiyā** | mah**atīhi**<br>mah**antīhi** | mah**atā** | mah**antehi** |
-| **dat** | mah**ato** | mah**ataṃ**<br>mah**antānaṃ** | mah**atiyā**<br>mah**antāya**<br>mah**antiyā** | mah**atīnaṃ**<br>mah**antīnaṃ** | mah**ato** | mah**antānaṃ** |
-| **abl** | mah**atā**<br>mah**antamhā**<br>mah**antasmā** | mah**antehi** | mah**atiyā**<br>mah**antāya**<br>mah**antiyā** | mah**atīhi**<br>mah**antīhi** | mah**atā** | mah**antehi** |
-| **gen** | mah**ato**<br>mah**antassa** | mah**ataṃ**<br>mah**antānaṃ** | mah**atiyā**<br>mah**antāya**<br>mah**antiyā** | mah**atīnaṃ**<br>mah**antīnaṃ** | mah**ato** | mah**antānaṃ** |
-| **loc** | mah**ati**<br>mah**antamhi**<br>mah**antasmiṃ**<br>mah**ante** | mah**antesu** | mah**atiyaṃ**<br>mah**atiyā**<br>mah**antiyaṃ**<br>mah**antiyā** | mah**atīsu**<br>mah**antīsu** | mah**ati** | mah**antesu** |
-| **voc** | mah**a**<br>mah**ā** | mah**anto** | mah**atī**<br>mah**antī** | mah**atiyo**<br>mah**antiyo** | mah**a**<br>mah**aṃ** | mah**antāni** |
+| **nom** | mah**anto** / mah**aṃ** / mah**ā** | mah**antā** / mah**anto** | mah**atī** / mah**antī** | mah**atiyo** / mah**antiyo** | mah**antaṃ** / mah**aṃ** | mah**antāni** |
+| **acc** | mah**antaṃ** | mah**ante** / mah**anto** | mah**atiṃ** / mah**antiṃ** | mah**atiyo** / mah**antiyo** | mah**antaṃ** / mah**aṃ** | mah**antāni** |
+| **instr** | mah**atā** / mah**antena** | mah**antehi** | mah**atiyā** / mah**antāya** / mah**antiyā** | mah**atīhi** / mah**antīhi** | mah**atā** | mah**antehi** |
+| **dat** | mah**ato** | mah**ataṃ** / mah**antānaṃ** | mah**atiyā** / mah**antāya** / mah**antiyā** | mah**atīnaṃ** / mah**antīnaṃ** | mah**ato** | mah**antānaṃ** |
+| **abl** | mah**atā** / mah**antamhā** / mah**antasmā** | mah**antehi** | mah**atiyā** / mah**antāya** / mah**antiyā** | mah**atīhi** / mah**antīhi** | mah**atā** | mah**antehi** |
+| **gen** | mah**ato** / mah**antassa** | mah**ataṃ** / mah**antānaṃ** | mah**atiyā** / mah**antāya** / mah**antiyā** | mah**atīnaṃ** / mah**antīnaṃ** | mah**ato** | mah**antānaṃ** |
+| **loc** | mah**ati** / mah**antamhi** / mah**antasmiṃ** / mah**ante** | mah**antesu** | mah**atiyaṃ** / mah**atiyā** / mah**antiyaṃ** / mah**antiyā** | mah**atīsu** / mah**antīsu** | mah**ati** | mah**antesu** |
+| **voc** | mah**a** / mah**ā** | mah**anto** | mah**atī** / mah**antī** | mah**atiyo** / mah**antiyo** | mah**a** / mah**aṃ** | mah**antāni** |
 | **in comps** | mah**ā** | | | | | |
 
 ***
@@ -556,14 +556,14 @@ yo pana bhikkhu, otiṇṇo vipariṇatena cittena, **mātugāmena** saddhiṃ k
 
 | | **masc sg** | **masc pl** |
 | --- | --- | --- |
-| **nom** | **jantu** | **jantavo**<br>**jantuno**<br>**jantuyo**<br>**jantū** |
-| **acc** | **jantuṃ** | **jantavo**<br>**jantū** |
+| **nom** | **jantu** | **jantavo** / **jantuno** / **jantuyo** / **jantū** |
+| **acc** | **jantuṃ** | **jantavo** / **jantū** |
 | **instr** | **jantunā** | **jantūhi** |
-| **dat** | **jantuno**<br>**jantussa** | **jantūnaṃ** |
-| **abl** | **jantunā**<br>**jantumhā**<br>**jantusmā** | **jantūhi** |
-| **gen** | **jantuno**<br>**jantussa** | **jantūnaṃ** |
-| **loc** | **jantumhi**<br>**jantusmiṃ** | **jantūsu** |
-| **voc** | **jantu** | **jantavo**<br>**jantū** |
+| **dat** | **jantuno** / **jantussa** | **jantūnaṃ** |
+| **abl** | **jantunā** / **jantumhā** / **jantusmā** | **jantūhi** |
+| **gen** | **jantuno** / **jantussa** | **jantūnaṃ** |
+| **loc** | **jantumhi** / **jantusmiṃ** | **jantūsu** |
+| **voc** | **jantu** | **jantavo** / **jantū** |
 | **in comps** | **jantu** | |
 
 ***
@@ -584,34 +584,34 @@ reminder that mano group can have acc sg ending in **o,** e.g. ayo, ceto, vaco
 
 | | **sg** | **pl** |
 | --- | --- | --- |
-| **pr 3rd** | **atthi** | **atthi**<br>**santi** |
+| **pr 3rd** | **atthi** | **atthi** / **santi** |
 | **pr 2nd** | **asi** | **attha** |
-| **pr 1st** | **amhi**<br>**asmi** | **amha**<br>**amhase**<br>**amhā**<br>**amhāsi**<br>**asma**<br>**asmase**<br>**asmā** |
+| **pr 1st** | **amhi** / **asmi** | **amha** / **amhase** / **amhā** / **amhāsi** / **asma** / **asmase** / **asmā** |
 | **imp 3rd** | **atthu** | **santu** |
 | **imp 2nd** | **āhi** | **attha** |
-| **imp 1st** | **amhi**<br>**asmi** | **amha**<br>**amhā**<br>**asma**<br>**asmā** |
+| **imp 1st** | **amhi** / **asmi** | **amha** / **amhā** / **asma** / **asmā** |
 
 ***
 
 | | **sg** | **pl** |
 | --- | --- | --- |
-| **opt 3rd** | **siyā** | **siyaṃsu**<br>**siyuṃ** |
+| **opt 3rd** | **siyā** | **siyaṃsu** / **siyuṃ** |
 | **opt 2nd** | | |
-| **opt 1st** | **saṃ**<br>**siyaṃ** | |
+| **opt 1st** | **saṃ** / **siyaṃ** | |
 
 | | **sg** | **pl** |
 | --- | --- | --- |
 | **opt 3rd** | a**ssa** | a**ssu** |
-| **opt 2nd** | a**ssa**<br>a**ssasi** | a**ssatha** |
+| **opt 2nd** | a**ssa** / a**ssasi** | a**ssatha** |
 | **opt 1st** | a**ssaṃ** | a**ssāma** |
 
 ***
 
 | | **sg** | **pl** |
 | --- | --- | --- |
-| **aor 3rd** | **āsa**<br>**āsi** | **aṃsu**<br>**āsiṃsu**<br>**āsuṃ**<br>**iṃsu** |
+| **aor 3rd** | **āsa** / **āsi** | **aṃsu** / **āsiṃsu** / **āsuṃ** / **iṃsu** |
 | **aor 2nd** | **āsi** | **āsittha** |
-| **aor 1st** | **āsiṃ** | **āsimha**<br>**āsimhā** |
+| **aor 1st** | **āsiṃ** | **āsimha** / **āsimhā** |
 
 ***
 
@@ -629,14 +629,14 @@ reminder that mano group can have acc sg ending in **o,** e.g. ayo, ceto, vaco
 
 | | **fem sg** | **fem pl** |
 | --- | --- | --- |
-| **nom** | **ratti** | **rattiyo**<br>**rattī**<br>**ratyo** |
-| **acc** | **rattiṃ** | **rattiyo**<br>**rattī**<br>**ratyo** |
-| **instr** | **rattiyā**<br>**ratyā** | **rattīhi** |
-| **dat** | **rattiyā**<br>**ratyā** | **rattīnaṃ** |
-| **abl** | **rattiyā**<br>**ratyā** | **rattīhi** |
-| **gen** | **rattiyā**<br>**ratyā** | **rattīnaṃ** |
-| **loc** | **rattaṃ**<br>**rattiyaṃ**<br>**rattiyā**<br>**ratto**<br>**ratyaṃ**<br>**ratyā** | **rattisu**<br>**rattīsu** |
-| **voc** | **ratti** | **rattiyo**<br>**rattī** |
+| **nom** | **ratti** | **rattiyo** / **rattī** / **ratyo** |
+| **acc** | **rattiṃ** | **rattiyo** / **rattī** / **ratyo** |
+| **instr** | **rattiyā** / **ratyā** | **rattīhi** |
+| **dat** | **rattiyā** / **ratyā** | **rattīnaṃ** |
+| **abl** | **rattiyā** / **ratyā** | **rattīhi** |
+| **gen** | **rattiyā** / **ratyā** | **rattīnaṃ** |
+| **loc** | **rattaṃ** / **rattiyaṃ** / **rattiyā** / **ratto** / **ratyaṃ** / **ratyā** | **rattisu** / **rattīsu** |
+| **voc** | **ratti** | **rattiyo** / **rattī** |
 | **in comps** | **ratti** | |
 
 ***
@@ -645,14 +645,14 @@ reminder that mano group can have acc sg ending in **o,** e.g. ayo, ceto, vaco
 
 | | **fem sg** | **fem pl** |
 | --- | --- | --- |
-| **nom** | **nadī** | **najjāyo**<br>**najjo**<br>**nadiyo**<br>**nadī** |
-| **acc** | **najjaṃ**<br>**nadiyaṃ**<br>**nadiṃ** | **najjāyo**<br>**najjo**<br>**nadiyo**<br>**nadī** |
-| **instr** | **najjā**<br>**nadiyā** | **nadīhi** |
-| **dat** | **najjā**<br>**nadiyā** | **nadīnaṃ** |
-| **abl** | **najjā**<br>**nadiyā** | **nadīhi** |
-| **gen** | **najjā**<br>**nadiyā** | **nadīnaṃ** |
-| **loc** | **najjaṃ**<br>**nadiyaṃ**<br>**nadiyā** | **nadīsu** |
-| **voc** | **nadi**<br>**nadī** | **nadiyo**<br>**nadī** |
+| **nom** | **nadī** | **najjāyo** / **najjo** / **nadiyo** / **nadī** |
+| **acc** | **najjaṃ** / **nadiyaṃ** / **nadiṃ** | **najjāyo** / **najjo** / **nadiyo** / **nadī** |
+| **instr** | **najjā** / **nadiyā** | **nadīhi** |
+| **dat** | **najjā** / **nadiyā** | **nadīnaṃ** |
+| **abl** | **najjā** / **nadiyā** | **nadīhi** |
+| **gen** | **najjā** / **nadiyā** | **nadīnaṃ** |
+| **loc** | **najjaṃ** / **nadiyaṃ** / **nadiyā** | **nadīsu** |
+| **voc** | **nadi** / **nadī** | **nadiyo** / **nadī** |
 | **in comps** | **nadī** | |
 
 ***
@@ -661,15 +661,15 @@ reminder that mano group can have acc sg ending in **o,** e.g. ayo, ceto, vaco
 
 | | **fem sg** | **fem pl** |
 | --- | --- | --- |
-| **nom** | **pokkharaṇī** | **pokkharañño**<br>**pokkharaṇiyo**<br>**pokkharaṇī** |
-| **acc** | **pokkharaṇiṃ** | **pokkharañño**<br>**pokkharaṇiyo**<br>**pokkharaṇī** |
-| **instr** | **pokkharaññā**<br>**pokkharaṇiyā** | **pokkharaṇīhi** |
-| **dat** | **pokkharaññā**<br>**pokkharaṇiyā** | **pokkharaṇīnaṃ** |
-| **abl** | **pokkharaññā**<br>**pokkharaṇiyā** | **pokkharaṇīhi** |
-| **gen** | **pokkharaññā**<br>**pokkharaṇiyā** | **pokkharaṇīnaṃ** |
-| **loc** | **pokkharaññaṃ**<br>**pokkharaññā**<br>**pokkharaṇiyaṃ**<br>**pokkharaṇiyā** | **pokkharaṇīsu** |
-| **voc** | **pokkharaṇi**<br>**pokkharaṇī** | **pokkharañño**<br>**pokkharaṇiyo**<br>**pokkharaṇī** |
-| **in comps** | **pokkharaṇi**<br>**pokkharaṇī** | |
+| **nom** | **pokkharaṇī** | **pokkharañño** / **pokkharaṇiyo** / **pokkharaṇī** |
+| **acc** | **pokkharaṇiṃ** | **pokkharañño** / **pokkharaṇiyo** / **pokkharaṇī** |
+| **instr** | **pokkharaññā** / **pokkharaṇiyā** | **pokkharaṇīhi** |
+| **dat** | **pokkharaññā** / **pokkharaṇiyā** | **pokkharaṇīnaṃ** |
+| **abl** | **pokkharaññā** / **pokkharaṇiyā** | **pokkharaṇīhi** |
+| **gen** | **pokkharaññā** / **pokkharaṇiyā** | **pokkharaṇīnaṃ** |
+| **loc** | **pokkharaññaṃ** / **pokkharaññā** / **pokkharaṇiyaṃ** / **pokkharaṇiyā** | **pokkharaṇīsu** |
+| **voc** | **pokkharaṇi** / **pokkharaṇī** | **pokkharañño** / **pokkharaṇiyo** / **pokkharaṇī** |
+| **in comps** | **pokkharaṇi** / **pokkharaṇī** | |
 
 ***
 
@@ -685,14 +685,14 @@ andū, camū, jambū, bhū, sarabhū, vadhū, abhū
 
 | | **fem sg** | **fem pl** |
 | --- | --- | --- |
-| **nom** | sarabh**ū** | sarabh**uyo**<br>sarabh**ū** |
-| **acc** | sarabh**uṃ** | sarabh**uyo**<br>sarabh**ū** |
+| **nom** | sarabh**ū** | sarabh**uyo** / sarabh**ū** |
+| **acc** | sarabh**uṃ** | sarabh**uyo** / sarabh**ū** |
 | **instr** | sarabh**uyā** | sarabh**ūhi** |
 | **dat** | sarabh**uyā** | sarabh**ūnaṃ** |
 | **abl** | sarabh**uyā** | sarabh**ūhi** |
 | **gen** | sarabh**uyā** | sarabh**ūnaṃ** |
-| **loc** | sarabh**uyaṃ**<br>sarabh**uyā** | sarabh**usu**<br>sarabh**ūsu** |
-| **voc** | sarabh**u** | sarabh**uyo**<br>sarabh**ū** |
+| **loc** | sarabh**uyaṃ** / sarabh**uyā** | sarabh**usu** / sarabh**ūsu** |
+| **voc** | sarabh**u** | sarabh**uyo** / sarabh**ū** |
 | **in comps** | sarabh**u** | |
 
 ***
@@ -703,51 +703,51 @@ andū, camū, jambū, bhū, sarabhū, vadhū, abhū
 
 | | **sg** | **pl** | **reflexive sg** | **reflexive pl** |
 | --- | --- | --- | --- | --- |
-| **pr 3rd** | vad**ati** | vad**anti** | vad**ate** | vad**ante**<br>vad**are** |
+| **pr 3rd** | vad**ati** | vad**anti** | vad**ate** | vad**ante** / vad**are** |
 | **pr 2nd** | vad**asi** | vad**atha** | vad**ase** | vad**avhe** |
-| **pr 1st** | vad**āmi** | vad**āma** | vad**e** | vad**amhase**<br>vad**āmhe** |
+| **pr 1st** | vad**āmi** | vad**āma** | vad**e** | vad**amhase** / vad**āmhe** |
 | **imp 3rd** | vad**atu** | vad**antu** | vad**ataṃ** | vad**antaṃ** |
-| **imp 2nd** | vad**a**<br>vad**āsi**<br>vad**āhi** | vad**atha** | vad**assu** | vad**avho** |
+| **imp 2nd** | vad**a** / vad**āsi** / vad**āhi** | vad**atha** | vad**assu** | vad**avho** |
 | **imp 1st** | vad**āmi** | vad**āma** | vad**e** | vad**āmase** |
-| **opt 3rd** | vad**e**<br>vad**eyya** | vad**eyyu**<br>vad**eyyuṃ** | vad**etha** | vad**eraṃ** |
-| **opt 2nd** | vad**e**<br>vad**eyyāsi** | vad**etha**<br>vad**eyyātha** | vad**etho**<br>vad**eyyātho** | vad**eyyavho**<br>vad**eyyāvho** |
-| **opt 1st** | vad**e**<br>vad**eyyāmi** | vad**ema**<br>vad**emu**<br>vad**eyyāma** | vad**eyyaṃ** | vad**emase**<br>vad**eyyāmhe** |
+| **opt 3rd** | vad**e** / vad**eyya** | vad**eyyu** / vad**eyyuṃ** | vad**etha** | vad**eraṃ** |
+| **opt 2nd** | vad**e** / vad**eyyāsi** | vad**etha** / vad**eyyātha** | vad**etho** / vad**eyyātho** | vad**eyyavho** / vad**eyyāvho** |
+| **opt 1st** | vad**e** / vad**eyyāmi** | vad**ema** / vad**emu** / vad**eyyāma** | vad**eyyaṃ** | vad**emase** / vad**eyyāmhe** |
 | **fut 3rd** | vad**issati** | vad**issanti** | vad**issate** | vad**issante** |
 | **fut 2nd** | vad**issasi** | vad**issatha** | vad**issase** | vad**issavhe** |
-| **fut 1st** | vad**issāmi** | vad**issāma** | vad**issaṃ** | vad**issāmase**<br>vad**issāmhe** |
+| **fut 1st** | vad**issāmi** | vad**issāma** | vad**issaṃ** | vad**issāmase** / vad**issāmhe** |
 
 ***
 
 | | **sg** | **pl** | **reflexive sg** | **reflexive pl** |
 | --- | --- | --- | --- | --- |
-| **pr 3rd** | vajj**ati** | vajj**anti** | vajj**ate** | vajj**ante**<br>vajj**are** |
+| **pr 3rd** | vajj**ati** | vajj**anti** | vajj**ate** | vajj**ante** / vajj**are** |
 | **pr 2nd** | vajj**asi** | vajj**atha** | vajj**ase** | vajj**avhe** |
-| **pr 1st** | vajj**āmi** | vajj**āma** | vajj**e** | vajj**amhase**<br>vajj**āmhe** |
+| **pr 1st** | vajj**āmi** | vajj**āma** | vajj**e** | vajj**amhase** / vajj**āmhe** |
 | **imp 3rd** | vajj**atu** | vajj**antu** | vajj**ataṃ** | vajj**antaṃ** |
-| **imp 2nd** | vajj**a**<br>vajj**āsi**<br>vajj**āhi** | vajj**atha** | vajj**assu** | vajj**avho** |
+| **imp 2nd** | vajj**a** / vajj**āsi** / vajj**āhi** | vajj**atha** | vajj**assu** | vajj**avho** |
 | **imp 1st** | vajj**āmi** | vajj**āma** | vajj**e** | vajj**āmase** |
-| **opt 3rd** | vajj**e**<br>vajj**eyya** | vajj**eyyu**<br>vajj**eyyuṃ** | vajj**etha** | vajj**eraṃ** |
-| **opt 2nd** | vajj**e**<br>vajj**eyyāsi** | vajj**etha**<br>vajj**eyyātha** | vajj**etho**<br>vajj**eyyātho** | vajj**eyyavho**<br>vajj**eyyāvho** |
-| **opt 1st** | vajj**e**<br>vajj**eyyāmi** | vajj**ema**<br>vajj**emu**<br>vajj**eyyāma** | vajj**eyyaṃ** | vajj**emase**<br>vajj**eyyāmhe** |
+| **opt 3rd** | vajj**e** / vajj**eyya** | vajj**eyyu** / vajj**eyyuṃ** | vajj**etha** | vajj**eraṃ** |
+| **opt 2nd** | vajj**e** / vajj**eyyāsi** | vajj**etha** / vajj**eyyātha** | vajj**etho** / vajj**eyyātho** | vajj**eyyavho** / vajj**eyyāvho** |
+| **opt 1st** | vajj**e** / vajj**eyyāmi** | vajj**ema** / vajj**emu** / vajj**eyyāma** | vajj**eyyaṃ** | vajj**emase** / vajj**eyyāmhe** |
 | **fut 3rd** | vajj**issati** | vajj**issanti** | vajj**issate** | vajj**issante** |
 | **fut 2nd** | vajj**issasi** | vajj**issatha** | vajj**issase** | vajj**issavhe** |
-| **fut 1st** | vajj**issāmi** | vajj**issāma** | vajj**issaṃ** | vajj**issāmase**<br>vajj**issāmhe** |
+| **fut 1st** | vajj**issāmi** | vajj**issāma** | vajj**issaṃ** | vajj**issāmase** / vajj**issāmhe** |
 
 ***
 
 | | **sg** | **pl** | **reflexive sg** | **reflexive pl** |
 | --- | --- | --- | --- | --- |
-| **aor 3rd** | vad**i**<br>vad**ī** | vad**iṃsu**<br>vad**uṃ** | vad**atha**<br>vad**ā**<br>vad**ittha** | vad**ū** |
-| **aor 2nd** | vad**i**<br>vad**o** | vad**ittha** | vad**ittho**<br>vad**ise** | vad**ivhaṃ** |
-| **aor 1st** | vad**iṃ** | vad**imha**<br>vad**imhā** | vad**a**<br>vad**aṃ**<br>vad**itthaṃ** | vad**imhase**<br>vad**imhe** |
+| **aor 3rd** | vad**i** / vad**ī** | vad**iṃsu** / vad**uṃ** | vad**atha** / vad**ā** / vad**ittha** | vad**ū** |
+| **aor 2nd** | vad**i** / vad**o** | vad**ittha** | vad**ittho** / vad**ise** | vad**ivhaṃ** |
+| **aor 1st** | vad**iṃ** | vad**imha** / vad**imhā** | vad**a** / vad**aṃ** / vad**itthaṃ** | vad**imhase** / vad**imhe** |
 
 ***
 
 | | **sg** | **pl** |
 | --- | --- | --- |
 | **aor 3rd** | vad**esi** | vad**esuṃ** |
-| **aor 2nd** | vad**esi** | vad**ittha**<br>vad**ettha** |
-| **aor 1st** | vad**esiṃ** | vad**imha**<br>vad**imhā** |
+| **aor 2nd** | vad**esi** | vad**ittha** / vad**ettha** |
+| **aor 1st** | vad**esiṃ** | vad**imha** / vad**imhā** |
 
 ***
 
@@ -767,17 +767,17 @@ Simple forms of this base in Present, Imperative and Optative Moods are not foun
 
 | | **sg** | **pl** | **reflexive sg** | **reflexive pl** |
 | --- | --- | --- | --- | --- |
-| **imperf 3rd** | **avaca**<br>**avacā** | **avacū** | **avacuttha** | **avacatthuṃ** |
+| **imperf 3rd** | **avaca** / **avacā** | **avacū** | **avacuttha** | **avacatthuṃ** |
 | **imperf 2nd** | **avaco** | **avacuttha** | **avacase** | **avacuvhaṃ** |
-| **imperf 1st** | **avacaṃ** | **avacumha**<br>**avacumhā** | **avaciṃ** | **avacamhase** |
+| **imperf 1st** | **avacaṃ** | **avacumha** / **avacumhā** | **avaciṃ** | **avacamhase** |
 
 ***
 
 | | **sg** | **pl** | **reflexive sg** | **reflexive pl** |
 | --- | --- | --- | --- | --- |
-| **aor 3rd** | avacāsi<br>avacī | avaciṃsu<br>avocisuṃ<br>avocuṃ | **avoca** | **avocu** |
-| **aor 2nd** | avaca<br>avoco | avacuttha<br>avocuttha | **avocase** | **avocivhaṃ** |
-| **aor 1st** | **avociṃ** | avocumha<br>avocumhā | avocaṃ<br>avociṃ | **avocimhe** |
+| **aor 3rd** | avacāsi / avacī | avaciṃsu / avocisuṃ / avocuṃ | **avoca** | **avocu** |
+| **aor 2nd** | avaca / avoco | avacuttha / avocuttha | **avocase** | **avocivhaṃ** |
+| **aor 1st** | **avociṃ** | avocumha / avocumhā | avocaṃ / avociṃ | **avocimhe** |
 
 ***
 
@@ -787,11 +787,11 @@ In the future **vaca** is changed to **vakkha** which was derived from Skt. futu
 
 ***
 
-| | <br>sg | pl | reflexive sg | reflexive pl |
+| | sg | pl | reflexive sg | reflexive pl |
 | --- | --- | --- | --- | --- |
 | fut 3rd | vakkh**ati** | vakkh**anti** | vakkh**ate** | vakkh**ante** |
 | fut 2nd | vakkh**asi** | vakkh**atha** | vakkh**ase** | vakkh**avhe** |
-| fut 1st | vakkh**āmi** | vakkh**āma** | vakkh**aṃ** | vakkh**āmase**<br>vakkh**āmhe** |
+| fut 1st | vakkh**āmi** | vakkh**āma** | vakkh**aṃ** | vakkh**āmase** / vakkh**āmhe** |
 
 ***
 
@@ -805,14 +805,14 @@ In the future **vaca** is changed to **vakkha** which was derived from Skt. futu
 
 | | **neut sg** | **neut pl** |
 | --- | --- | --- |
-| **nom** | **kamma**<br>**kammaṃ**<br>**kamme** | **kammā**<br>**kammāni** |
-| **acc** | **kamma**<br>**kammaṃ** | **kammāni**<br>**kamme** |
-| **instr** | **kammanā**<br>**kammunā**<br>**kammena** | **kammehi** |
-| **dat** | **kammassa**<br>**kammuno** | **kammānaṃ** |
-| **abl** | **kammamhā**<br>**kammasmā**<br>**kammunā** | **kammehi** |
-| **gen** | **kammassa**<br>**kammuno** | **kammānaṃ** |
-| **loc** | **kammani**<br>**kammamhi**<br>**kammasmiṃ**<br>**kamme** | **kammesu** |
-| **voc** | **kamma** | **kammā**<br>**kammāni** |
+| **nom** | **kamma** / **kammaṃ** / **kamme** | **kammā** / **kammāni** |
+| **acc** | **kamma** / **kammaṃ** | **kammāni** / **kamme** |
+| **instr** | **kammanā** / **kammunā** / **kammena** | **kammehi** |
+| **dat** | **kammassa** / **kammuno** | **kammānaṃ** |
+| **abl** | **kammamhā** / **kammasmā** / **kammunā** | **kammehi** |
+| **gen** | **kammassa** / **kammuno** | **kammānaṃ** |
+| **loc** | **kammani** / **kammamhi** / **kammasmiṃ** / **kamme** | **kammesu** |
+| **voc** | **kamma** | **kammā** / **kammāni** |
 | **in comps** | **kamma** | |
 
 ***
@@ -833,13 +833,13 @@ adj ubhaya (= both) and pron ubha (== both) have irregular forms
 
 | | **masc sg** | **masc pl** | **fem sg** | **fem pl** | **neut sg** | **neut pl** |
 | --- | --- | --- | --- | --- | --- | --- |
-| **nom** | **ubhayo** | **ubhaye**<br>**ubhayo** | **ubhayā** | **ubhayā**<br>**ubhayāyo** | **ubhayaṃ** | **ubhayāni**<br>**ubhaye** |
-| **acc** | **ubhayaṃ** | **ubhaye**<br>**ubhayo** | **ubhayaṃ** | **ubhayā**<br>**ubhayāyo** | **ubhayaṃ** | **ubhayāni**<br>**ubhaye** |
-| **instr** | **ubhayena** | **ubhayehi** | **ubhayāya** | **ubhayābhi**<br>**ubhayāhi** | **ubhayena** | **ubhayehi** |
-| **dat** | **ubhayassa** | **ubhayānaṃ**<br>**ubhayesaṃ** | **ubhayassa**<br>**ubhayāya** | **ubhayāsaṃ**<br>**ubhayāsānaṃ** | **ubhayassa** | **ubhayānaṃ**<br>**ubhayesaṃ** |
-| **abl** | **ubhayato**<br>**ubhayamhā**<br>**ubhayasmā**<br>**ubhayā** | **ubhayehi** | **ubhayāya** | **ubhayābhi**<br>**ubhayāhi** | **ubhayato**<br>**ubhayamhā**<br>**ubhayasmā**<br>**ubhayā** | **ubhayehi** |
-| **gen** | **ubhayassa** | **ubhayānaṃ**<br>**ubhayesaṃ** | **ubhayassa**<br>**ubhayāya** | **ubhayāsaṃ**<br>**ubhayāsānaṃ** | **ubhayassa** | **ubhayānaṃ**<br>**ubhayesaṃ** |
-| **loc** | **ubhayamhi**<br>**ubhayasmiṃ** | **ubhayesu** | **ubhayassaṃ**<br>**ubhayāya**<br>**ubhayāyaṃ** | **ubhayāsu** | **ubhayamhi**<br>**ubhayasmiṃ** | **ubhayesu** |
+| **nom** | **ubhayo** | **ubhaye** / **ubhayo** | **ubhayā** | **ubhayā** / **ubhayāyo** | **ubhayaṃ** | **ubhayāni** / **ubhaye** |
+| **acc** | **ubhayaṃ** | **ubhaye** / **ubhayo** | **ubhayaṃ** | **ubhayā** / **ubhayāyo** | **ubhayaṃ** | **ubhayāni** / **ubhaye** |
+| **instr** | **ubhayena** | **ubhayehi** | **ubhayāya** | **ubhayābhi** / **ubhayāhi** | **ubhayena** | **ubhayehi** |
+| **dat** | **ubhayassa** | **ubhayānaṃ** / **ubhayesaṃ** | **ubhayassa** / **ubhayāya** | **ubhayāsaṃ** / **ubhayāsānaṃ** | **ubhayassa** | **ubhayānaṃ** / **ubhayesaṃ** |
+| **abl** | **ubhayato** / **ubhayamhā** / **ubhayasmā** / **ubhayā** | **ubhayehi** | **ubhayāya** | **ubhayābhi** / **ubhayāhi** | **ubhayato** / **ubhayamhā** / **ubhayasmā** / **ubhayā** | **ubhayehi** |
+| **gen** | **ubhayassa** | **ubhayānaṃ** / **ubhayesaṃ** | **ubhayassa** / **ubhayāya** | **ubhayāsaṃ** / **ubhayāsānaṃ** | **ubhayassa** | **ubhayānaṃ** / **ubhayesaṃ** |
+| **loc** | **ubhayamhi** / **ubhayasmiṃ** | **ubhayesu** | **ubhayassaṃ** / **ubhayāya** / **ubhayāyaṃ** | **ubhayāsu** | **ubhayamhi** / **ubhayasmiṃ** | **ubhayesu** |
 | **in comps** | **ubhaya** | | | | | |
 |  |  |  |  |  |  |  |
 
@@ -855,7 +855,7 @@ ubha has only plural forms. The nom. plural ubho is derived from Skt. dual ubhau
 
 | | **dual** |
 | --- | --- |
-| **nom** | **ubhe**<br>**ubho** |
+| **nom** | **ubhe** / **ubho** |
 | **acc** | **ubho** |
 | **instr** | **ubhohi** |
 | **dat** | **ubhinnaṃ** |
@@ -876,9 +876,9 @@ kati (= how many) also have only plural forms and similarly declined in all gend
 | --- | --- | --- | --- |
 | **nom** | **kati** | **kati** | **kati** |
 | **acc** | **kati** | **kati** | **kati** |
-| **instr** | **katibhi**<br>**katihi**<br>**katīhi** | **katibhi**<br>**katihi**<br>**katīhi** | **katibhi**<br>**katihi**<br>**katīhi** |
+| **instr** | **katibhi** / **katihi** / **katīhi** | **katibhi** / **katihi** / **katīhi** | **katibhi** / **katihi** / **katīhi** |
 | **dat** | **katinaṃ** | **katinaṃ** | **katinaṃ** |
-| **abl** | **katibhi**<br>**katihi**<br>**katīhi** | **katibhi**<br>**katihi**<br>**katīhi** | **katibhi**<br>**katihi**<br>**katīhi** |
+| **abl** | **katibhi** / **katihi** / **katīhi** | **katibhi** / **katihi** / **katīhi** | **katibhi** / **katihi** / **katīhi** |
 | **gen** | **katinaṃ** | **katinaṃ** | **katinaṃ** |
 | **loc** | **katisu** | **katisu** | **katisu** |
 | **in comps** | **kati** | | |
@@ -893,15 +893,15 @@ kati (= how many) also have only plural forms and similarly declined in all gend
 
 | | **sg** | **pl** | **reflexive sg** | **reflexive pl** |
 | --- | --- | --- | --- | --- |
-| **pr 3rd** | dad**āti** | dad**anti** | dad**āte** | dad**ante**<br>dad**are** |
-| **pr 2nd** | dad**asi**<br>dad**āsi** | dad**ātha** | dad**āse** | dad**avhe** |
-| **pr 1st** | dad**āmi** | dad**āma** | dad**e** | dad**amhase**<br>dad**āmhe** |
-| **imp 3rd** | dad**atu**<br>dad**ātu** | dad**antu** | dad**ataṃ** | dad**antaṃ** |
-| **imp 2nd** | dad**ahi**<br>dad**āhi** | dad**atha**<br>dad**ātha** | dad**assu** | dad**avho** |
+| **pr 3rd** | dad**āti** | dad**anti** | dad**āte** | dad**ante** / dad**are** |
+| **pr 2nd** | dad**asi** / dad**āsi** | dad**ātha** | dad**āse** | dad**avhe** |
+| **pr 1st** | dad**āmi** | dad**āma** | dad**e** | dad**amhase** / dad**āmhe** |
+| **imp 3rd** | dad**atu** / dad**ātu** | dad**antu** | dad**ataṃ** | dad**antaṃ** |
+| **imp 2nd** | dad**ahi** / dad**āhi** | dad**atha** / dad**ātha** | dad**assu** | dad**avho** |
 | **imp 1st** | dad**āmi** | dad**āma** | dad**e** | dad**āmase** |
-| **opt 3rd** | dad**e**<br>dad**eyya** | dad**eyyuṃ** | dad**etha** | dad**eraṃ** |
-| **opt 2nd** | dad**e**<br>dad**eyyāsi** | dad**etha**<br>dad**eyyātha** | dad**etho** | dad**eyyavho**<br>dad**eyyāvho** |
-| **opt 1st** | dad**e**<br>dad**eyyāmi** | dad**ema**<br>dad**emu**<br>dad**eyyāma** | dad**eyyaṃ** | dad**eyyāmhe** |
+| **opt 3rd** | dad**e** / dad**eyya** | dad**eyyuṃ** | dad**etha** | dad**eraṃ** |
+| **opt 2nd** | dad**e** / dad**eyyāsi** | dad**etha** / dad**eyyātha** | dad**etho** | dad**eyyavho** / dad**eyyāvho** |
+| **opt 1st** | dad**e** / dad**eyyāmi** | dad**ema** / dad**emu** / dad**eyyāma** | dad**eyyaṃ** | dad**eyyāmhe** |
 | **fut 3rd** | dad**issati** | dad**issanti** | dad**issate** | dad**issante** |
 | **fut 2nd** | dad**issasi** | dad**issatha** | dad**issase** | dad**issavhe** |
 | **fut 1st** | dad**issāmi** | dad**issāma** | dad**issaṃ** | dad**issāmhe** |
@@ -914,22 +914,22 @@ kati (= how many) also have only plural forms and similarly declined in all gend
 | **pr 2nd** | d**esi** | d**etha** | | |
 | **pr 1st** | d**emi** | d**ema** | | |
 | **imp 3rd** | d**etu** | d**entu** | d**etaṃ** | d**entaṃ** |
-| **imp 2nd** | d**ehi** | d**etha** | d**assu**<br>d**essu** | d**avho**<br>d**evho** |
-| **imp 1st** | d**emi** | d**ema** | d**e** | d**amase**<br>d**emase** |
-| **opt 3rd** | d**e**<br>d**eyya** | d**eyyuṃ** | d**etha** | d**eraṃ** |
-| **opt 2nd** | d**e**<br>d**eyyāsi** | d**etha**<br>d**eyyātha** | d**etho**<br>d**eyyātho** | d**eyyavho**<br>d**eyyāvho** |
-| **opt 1st** | d**e**<br>d**eyyāmi** | d**ema**<br>d**emu**<br>d**eyyāma** | d**eyyaṃ** | d**eyyāmhe** |
-| **fut 3rd** | d**issati**<br>d**essati** | d**issanti**<br>d**essanti** | d**essate** | d**essante** |
-| **fut 2nd** | d**issasi**<br>d**essasi** | d**issatha**<br>d**essatha** | d**essase** | d**essavhe** |
-| **fut 1st** | d**issāmi**<br>d**essāmi** | d**issāma**<br>d**essāma** | d**essaṃ** | d**essāmhe** |
+| **imp 2nd** | d**ehi** | d**etha** | d**assu** / d**essu** | d**avho** / d**evho** |
+| **imp 1st** | d**emi** | d**ema** | d**e** | d**amase** / d**emase** |
+| **opt 3rd** | d**e** / d**eyya** | d**eyyuṃ** | d**etha** | d**eraṃ** |
+| **opt 2nd** | d**e** / d**eyyāsi** | d**etha** / d**eyyātha** | d**etho** / d**eyyātho** | d**eyyavho** / d**eyyāvho** |
+| **opt 1st** | d**e** / d**eyyāmi** | d**ema** / d**emu** / d**eyyāma** | d**eyyaṃ** | d**eyyāmhe** |
+| **fut 3rd** | d**issati** / d**essati** | d**issanti** / d**essanti** | d**essate** | d**essante** |
+| **fut 2nd** | d**issasi** / d**essasi** | d**issatha** / d**essatha** | d**essase** | d**essavhe** |
+| **fut 1st** | d**issāmi** / d**essāmi** | d**issāma** / d**essāma** | d**essaṃ** | d**essāmhe** |
 
 ***
 
 | | **sg** | **pl** | **reflexive sg** | **reflexive pl** |
 | --- | --- | --- | --- | --- |
-| **imperf 3rd** | ad**ā** | ad**u**<br>ad**uṃ**<br>ad**ū** | ad**attha**<br>ad**atthu** | ad**atthuṃ** |
-| **imperf 2nd** | ad**a**<br>ad**o** | ad**attha** | ad**ase** | ad**avhaṃ** |
-| **imperf 1st** | ad**a**<br>ad**aṃ** | ad**amha**<br>ad**amhā** | ad**iṃ** | ad**amhase** |
+| **imperf 3rd** | ad**ā** | ad**u** / ad**uṃ** / ad**ū** | ad**attha** / ad**atthu** | ad**atthuṃ** |
+| **imperf 2nd** | ad**a** / ad**o** | ad**attha** | ad**ase** | ad**avhaṃ** |
+| **imperf 1st** | ad**a** / ad**aṃ** | ad**amha** / ad**amhā** | ad**iṃ** | ad**amhase** |
 
 ***
 
@@ -937,9 +937,9 @@ kati (= how many) also have only plural forms and similarly declined in all gend
 
 | | **sg** | **pl** | **reflexive sg** | **reflexive pl** |
 | --- | --- | --- | --- | --- |
-| **aor 3rd** | adad**i**<br>adad**ī** | adad**iṃsu**<br>adad**uṃ** | adad**atha**<br>adad**ā**<br>adad**ittha** | adad**ū** |
-| **aor 2nd** | adad**i**<br>adad**o** | adad**ittha** | adad**ittho**<br>adad**ise** | adad**ivhaṃ** |
-| **aor 1st** | adad**iṃ** | adad**imha**<br>adad**imhā** | adad**a**<br>adad**aṃ**<br>adad**itthaṃ** | adad**imhase**<br>adad**imhe** |
+| **aor 3rd** | adad**i** / adad**ī** | adad**iṃsu** / adad**uṃ** | adad**atha** / adad**ā** / adad**ittha** | adad**ū** |
+| **aor 2nd** | adad**i** / adad**o** | adad**ittha** | adad**ittho** / adad**ise** | adad**ivhaṃ** |
+| **aor 1st** | adad**iṃ** | adad**imha** / adad**imhā** | adad**a** / adad**aṃ** / adad**itthaṃ** | adad**imhase** / adad**imhe** |
 
 ***
 
@@ -961,13 +961,13 @@ Pronoun ekacca and adjectives ekatiya and ekacciya, all having the meaning “so
 
 | | **masc sg** | **masc pl** | **fem sg** | **fem pl** | **neut sg** | **neut pl** |
 | --- | --- | --- | --- | --- | --- | --- |
-| **nom** | **ekacco** | **ekacce** | **ekaccā** | **ekaccā**<br>**ekaccāyo** | **ekaccaṃ** | **ekaccāni**<br>**ekacce** |
-| **acc** | **ekaccaṃ** | **ekacce** | **ekaccaṃ** | **ekaccā**<br>**ekaccāyo** | **ekaccaṃ** | **ekaccāni**<br>**ekacce** |
+| **nom** | **ekacco** | **ekacce** | **ekaccā** | **ekaccā** / **ekaccāyo** | **ekaccaṃ** | **ekaccāni** / **ekacce** |
+| **acc** | **ekaccaṃ** | **ekacce** | **ekaccaṃ** | **ekaccā** / **ekaccāyo** | **ekaccaṃ** | **ekaccāni** / **ekacce** |
 | **instr** | **ekaccena** | **ekaccehi** | **ekaccāya** | **ekaccāhi** | **ekaccena** | **ekaccehi** |
 | **dat** | **ekaccassa** | **ekaccānaṃ** | **ekaccāya** | **ekaccānaṃ** | **ekaccassa** | **ekaccānaṃ** |
 | **abl** | **ekaccato** | **ekaccehi** | **ekaccāya** | **ekaccāhi** | **ekaccato** | **ekaccehi** |
 | **gen** | **ekaccassa** | **ekaccānaṃ** | **ekaccāya** | **ekaccānaṃ** | **ekaccassa** | **ekaccānaṃ** |
-| **loc** | **ekaccasmiṃ** | **ekaccesu** | **ekaccāya**<br>**ekaccāyaṃ** | **ekaccāsu** | **ekaccasmiṃ** | **ekaccesu** |
+| **loc** | **ekaccasmiṃ** | **ekaccesu** | **ekaccāya** / **ekaccāyaṃ** | **ekaccāsu** | **ekaccasmiṃ** | **ekaccesu** |
 | **in comps** | **ekacca** | | | | | |
 
 ***
@@ -986,13 +986,13 @@ ekatiya and ekacciya decline like normal “a adj”
 
 | | **masc sg** | **masc pl** | **fem sg** | **fem pl** | **neut sg** | **neut pl** |
 | --- | --- | --- | --- | --- | --- | --- |
-| **nom** | **amu**<br>**asu** | **amū** | **amu**<br>**asu** | **amayo**<br>**amū** | **aduṃ** | **adūni**<br>**amūni** |
-| **acc** | **amuṃ** | **amuyo**<br>**amū** | **amuṃ** | **amayo**<br>**amū** | **amuṃ** | **amayo**<br>**amū**<br>**amūni** |
+| **nom** | **amu** / **asu** | **amū** | **amu** / **asu** | **amayo** / **amū** | **aduṃ** | **adūni** / **amūni** |
+| **acc** | **amuṃ** | **amuyo** / **amū** | **amuṃ** | **amayo** / **amū** | **amuṃ** | **amayo** / **amū** / **amūni** |
 | **instr** | **amunā** | **amūhi** | **amuyā** | **amūhi** | **amunā** | **amūhi** |
-| **dat** | **amuno**<br>**amussa** | **amūsaṃ**<br>**amūsānaṃ** | **amuyā**<br>**amussā** | **amūsaṃ**<br>**amūsānaṃ** | **amuno**<br>**amussa** | **amūsaṃ**<br>**amūsānaṃ** |
-| **abl** | **amunā**<br>**amumhā**<br>**asmā**<br>**usmā** | **amūhi** | **amuyā** | **amūhi** | **amunā**<br>**amumhā**<br>**asmā**<br>**usmā** | **amūhi** |
-| **gen** | **amuno**<br>**amussa** | **amūsaṃ**<br>**amūsānaṃ** | **amuyā**<br>**amussā** | **amūsaṃ**<br>**amūsānaṃ** | **amuno**<br>**amussa** | **amūsaṃ**<br>**amūsānaṃ** |
-| **loc** | **amumhi**<br>**amusmiṃ** | **amūsu** | **amuyaṃ**<br>**amussaṃ** | **amūsu** | **amumhi**<br>**amusmiṃ** | **amūsu** |
+| **dat** | **amuno** / **amussa** | **amūsaṃ** / **amūsānaṃ** | **amuyā** / **amussā** | **amūsaṃ** / **amūsānaṃ** | **amuno** / **amussa** | **amūsaṃ** / **amūsānaṃ** |
+| **abl** | **amunā** / **amumhā** / **asmā** / **usmā** | **amūhi** | **amuyā** | **amūhi** | **amunā** / **amumhā** / **asmā** / **usmā** | **amūhi** |
+| **gen** | **amuno** / **amussa** | **amūsaṃ** / **amūsānaṃ** | **amuyā** / **amussā** | **amūsaṃ** / **amūsānaṃ** | **amuno** / **amussa** | **amūsaṃ** / **amūsānaṃ** |
+| **loc** | **amumhi** / **amusmiṃ** | **amūsu** | **amuyaṃ** / **amussaṃ** | **amūsu** | **amumhi** / **amusmiṃ** | **amūsu** |
 
 ***
 
@@ -1010,47 +1010,47 @@ The original form of this is almost absent in the Active Voice.
 
 | | **sg** | **pl** | **reflexive sg** | **reflexive pl** |
 | --- | --- | --- | --- | --- |
-| **pr 3rd** | pass**ati** | pass**anti** | pass**ate** | pass**ante**<br>pass**are** |
+| **pr 3rd** | pass**ati** | pass**anti** | pass**ate** | pass**ante** / pass**are** |
 | **pr 2nd** | pass**asi** | pass**atha** | pass**ase** | pass**avhe** |
-| **pr 1st** | pass**āmi** | pass**āma** | pass**e** | pass**amhase**<br>pass**āmhe** |
+| **pr 1st** | pass**āmi** | pass**āma** | pass**e** | pass**amhase** / pass**āmhe** |
 | **imp 3rd** | pass**atu** | pass**antu** | pass**ataṃ** | pass**antaṃ** |
-| **imp 2nd** | pass**a**<br>pass**āsi**<br>pass**āhi** | pass**atha** | pass**assu** | pass**avho** |
+| **imp 2nd** | pass**a** / pass**āsi** / pass**āhi** | pass**atha** | pass**assu** | pass**avho** |
 | **imp 1st** | pass**āmi** | pass**āma** | pass**e** | pass**āmase** |
-| **opt 3rd** | pass**e**<br>pass**eyya** | pass**eyyu**<br>pass**eyyuṃ** | pass**etha** | pass**eraṃ** |
-| **opt 2nd** | pass**e**<br>pass**eyyāsi** | pass**etha**<br>pass**eyyātha** | pass**etho**<br>pass**eyyātho** | pass**eyyavho**<br>pass**eyyāvho** |
-| **opt 1st** | pass**e**<br>pass**eyyāmi** | pass**ema**<br>pass**emu**<br>pass**eyyāma** | pass**eyyaṃ** | pass**emase**<br>pass**eyyāmhe** |
+| **opt 3rd** | pass**e** / pass**eyya** | pass**eyyu** / pass**eyyuṃ** | pass**etha** | pass**eraṃ** |
+| **opt 2nd** | pass**e** / pass**eyyāsi** | pass**etha** / pass**eyyātha** | pass**etho** / pass**eyyātho** | pass**eyyavho** / pass**eyyāvho** |
+| **opt 1st** | pass**e** / pass**eyyāmi** | pass**ema** / pass**emu** / pass**eyyāma** | pass**eyyaṃ** | pass**emase** / pass**eyyāmhe** |
 | **fut 3rd** | pass**issati** | pass**issanti** | pass**issate** | pass**issante** |
 | **fut 2nd** | pass**issasi** | pass**issatha** | pass**issase** | pass**issavhe** |
-| **fut 1st** | pass**issāmi** | pass**issāma** | pass**issaṃ** | pass**issāmase**<br>pass**issāmhe** |
+| **fut 1st** | pass**issāmi** | pass**issāma** | pass**issaṃ** | pass**issāmase** / pass**issāmhe** |
 
 | | **sg** | **pl** | **reflexive sg** | **reflexive pl** |
 | --- | --- | --- | --- | --- |
-| **pr 3rd** | **dakkhati**<br>**dakkhiti** | **dakkhanti**<br>**dakkhinti** | **dakkhate** | **dakkhante**<br>**dakkhare** |
+| **pr 3rd** | **dakkhati** / **dakkhiti** | **dakkhanti** / **dakkhinti** | **dakkhate** | **dakkhante** / **dakkhare** |
 | **pr 2nd** | **dakkhasi** | **dakkhatha** | **dakkhase** | **dakkhavhe** |
 | **pr 1st** | **dakkhāmi** | **dakkhāma** | **dakkhe** | **dakkhāmhe** |
 | **imp 3rd** | **dakkhatu** | **dakkhantu** | **dakkhataṃ** | **dakkhantaṃ** |
-| **imp 2nd** | **dakkha**<br>**dakkhāhi** | **dakkhatha** | **dakkhassu** | **dakkhavho** |
+| **imp 2nd** | **dakkha** / **dakkhāhi** | **dakkhatha** | **dakkhassu** | **dakkhavho** |
 | **imp 1st** | **dakkhāmi** | **dakkhāma** | **dakkhe** | **dakkhāmase** |
-| **opt 3rd** | **dakkhe**<br>**dakkheyya** | **dakkheyyuṃ** | **dakkhetha** | **dakkheraṃ** |
-| **opt 2nd** | **dakkhe**<br>**dakkheyyāsi** | **dakkhetha**<br>**dakkheyyātha** | **dakkhetho** | **dakkheyyavho**<br>**dakkheyyāvho** |
-| **opt 1st** | **dakkhe**<br>**dakkheyyāmi** | **dakkhema**<br>**dakkhemu**<br>**dakkheyyāma** | **dakkheyyaṃ** | **dakkheyyāmhe** |
-| **fut 3rd** | **dakkhati**<br>**dakkhiti**<br>**dakkhissati** | **dakkhinti**<br>**dakkhissanti** | **dakkhissate** | **dakkhissante** |
-| **fut 2nd** | **dakkhisi**<br>**dakkhissasi** | **dakkhissatha** | **dakkhissase** | **dakkhissavhe** |
-| **fut 1st** | **dakkhissāmi** | **dakkhissāma** | **dakkhissaṃ**<br>**dacchaṃ** | **dakkhissāmhe** |
+| **opt 3rd** | **dakkhe** / **dakkheyya** | **dakkheyyuṃ** | **dakkhetha** | **dakkheraṃ** |
+| **opt 2nd** | **dakkhe** / **dakkheyyāsi** | **dakkhetha** / **dakkheyyātha** | **dakkhetho** | **dakkheyyavho** / **dakkheyyāvho** |
+| **opt 1st** | **dakkhe** / **dakkheyyāmi** | **dakkhema** / **dakkhemu** / **dakkheyyāma** | **dakkheyyaṃ** | **dakkheyyāmhe** |
+| **fut 3rd** | **dakkhati** / **dakkhiti** / **dakkhissati** | **dakkhinti** / **dakkhissanti** | **dakkhissate** | **dakkhissante** |
+| **fut 2nd** | **dakkhisi** / **dakkhissasi** | **dakkhissatha** | **dakkhissase** | **dakkhissavhe** |
+| **fut 1st** | **dakkhissāmi** | **dakkhissāma** | **dakkhissaṃ** / **dacchaṃ** | **dakkhissāmhe** |
 
 ***
 
 | | **sg** | **pl** |
 | --- | --- | --- |
-| **imperf 3rd** | **adissā**<br>**addakkhā**<br>**addasā**<br>**apassā** | **addakkhu**<br>**addakkhuṃ**<br>**addasu**<br>**addasuṃ**<br>**apassuṃ** |
-| **imperf 2nd** | **addakkho**<br>**apasso** | **addakkhittha**<br>**apassittha** |
-| **imperf 1st** | **addakkhaṃ**<br>**addasaṃ**<br>**apassaṃ** | **addakkhamhā**<br>**apassamhā** |
+| **imperf 3rd** | **adissā** / **addakkhā** / **addasā** / **apassā** | **addakkhu** / **addakkhuṃ** / **addasu** / **addasuṃ** / **apassuṃ** |
+| **imperf 2nd** | **addakkho** / **apasso** | **addakkhittha** / **apassittha** |
+| **imperf 1st** | **addakkhaṃ** / **addasaṃ** / **apassaṃ** | **addakkhamhā** / **apassamhā** |
 
 | | **sg** | **pl** |
 | --- | --- | --- |
-| **aor 3rd** | a**dakkhi**<br>a**dda**<br>a**ddakkhi**<br>a**ddasa**<br>a**ddasāsi**<br>a**ddā**<br>a**passi** | a**ddakkhiṃsu**<br>a**ddakkhuṃ**<br>a**ddasaṃsu**<br>a**ddasāsuṃ**<br>a**ddasuṃ**<br>a**passiṃsu** |
-| **aor 2nd** | a**ddakkho**<br>a**ddasa**<br>a**passi** | a**ddakkhittha**<br>a**ddasatha**<br>a**ddassatha**<br>a**passittha** |
-| **aor 1st** | a**ddakkhiṃ**<br>a**ddasaṃ**<br>a**ddasāmi**<br>a**ddasāsiṃ**<br>a**passiṃ** | a**ddakkhimha**<br>a**ddasāma**<br>a**passimha** |
+| **aor 3rd** | a**dakkhi** / a**dda** / a**ddakkhi** / a**ddasa** / a**ddasāsi** / a**ddā** / a**passi** | a**ddakkhiṃsu** / a**ddakkhuṃ** / a**ddasaṃsu** / a**ddasāsuṃ** / a**ddasuṃ** / a**passiṃsu** |
+| **aor 2nd** | a**ddakkho** / a**ddasa** / a**passi** | a**ddakkhittha** / a**ddasatha** / a**ddassatha** / a**passittha** |
+| **aor 1st** | a**ddakkhiṃ** / a**ddasaṃ** / a**ddasāmi** / a**ddasāsiṃ** / a**passiṃ** | a**ddakkhimha** / a**ddasāma** / a**passimha** |
 
 ***
 
@@ -1064,14 +1064,14 @@ ka - pron - who?; what?; which?
 
 | | **masc sg** | **masc pl** | **fem sg** | **fem pl** | **neut sg** | **neut pl** |
 | --- | --- | --- | --- | --- | --- | --- |
-| **nom** | **ke**<br>**ko** | **ke** | **kā** | **kā**<br>**kāyo** | **kaṃ**<br>**kiṃ** | **kāni**<br>**ke** |
-| **acc** | **kaṃ** | **ke** | **kaṃ** | **kā**<br>**kāyo** | **kaṃ**<br>**kiṃ** | **kāni**<br>**ke** |
+| **nom** | **ke** / **ko** | **ke** | **kā** | **kā** / **kāyo** | **kaṃ** / **kiṃ** | **kāni** / **ke** |
+| **acc** | **kaṃ** | **ke** | **kaṃ** | **kā** / **kāyo** | **kaṃ** / **kiṃ** | **kāni** / **ke** |
 | **instr** | **kena** | **kehi** | **kāya** | **kāhi** | **kena** | **kehi** |
-| **dat** | **kassa**<br>**kissa**<br>**kissassa** | **kesaṃ**<br>**kesānaṃ** | **kassā**<br>**kāya**<br>**kissā** | **kāsaṃ**<br>**kāsānaṃ** | **kassa**<br>**kissa**<br>**kissassa** | **kesaṃ**<br>**kesānaṃ** |
-| **abl** | **kamhā**<br>**kasmā**<br>**kismā** | **kehi** | **kāya** | **kāhi** | **kamhā**<br>**kasmā**<br>**kismā** | **kehi** |
-| **gen** | **kassa**<br>**kissa**<br>**kissassa** | **kesaṃ**<br>**kesānaṃ** | **kassā**<br>**kāya**<br>**kissā** | **kāsaṃ**<br>**kāsānaṃ** | **kassa**<br>**kissa**<br>**kissassa** | **kesaṃ**<br>**kesānaṃ** |
-| **loc** | **kamhi**<br>**kasmiṃ**<br>**kimhi**<br>**kismiṃ** | **kesu** | **kassaṃ**<br>**kassā**<br>**kāya**<br>**kāyaṃ**<br>**kissaṃ** | **kāsu** | **kamhi**<br>**kasmiṃ**<br>**kimhi**<br>**kismiṃ** | **kesu** |
-| **in comps** | **ka**<br>**ky** | | | | | |
+| **dat** | **kassa** / **kissa** / **kissassa** | **kesaṃ** / **kesānaṃ** | **kassā** / **kāya** / **kissā** | **kāsaṃ** / **kāsānaṃ** | **kassa** / **kissa** / **kissassa** | **kesaṃ** / **kesānaṃ** |
+| **abl** | **kamhā** / **kasmā** / **kismā** | **kehi** | **kāya** | **kāhi** | **kamhā** / **kasmā** / **kismā** | **kehi** |
+| **gen** | **kassa** / **kissa** / **kissassa** | **kesaṃ** / **kesānaṃ** | **kassā** / **kāya** / **kissā** | **kāsaṃ** / **kāsānaṃ** | **kassa** / **kissa** / **kissassa** | **kesaṃ** / **kesānaṃ** |
+| **loc** | **kamhi** / **kasmiṃ** / **kimhi** / **kismiṃ** | **kesu** | **kassaṃ** / **kassā** / **kāya** / **kāyaṃ** / **kissaṃ** | **kāsu** | **kamhi** / **kasmiṃ** / **kimhi** / **kismiṃ** | **kesu** |
+| **in comps** | **ka** / **ky** | | | | | |
 
 ***
 
@@ -1087,13 +1087,13 @@ ka - pron - who?; what?; which?
 
 | | **masc sg** | **masc pl** | **fem sg** | **fem pl** | **neut sg** | **neut pl** |
 | --- | --- | --- | --- | --- | --- | --- |
-| **nom** | **koci** | **kecana**<br>**keci** | **kāci** | **kāci** | **kiñci** | **kānici** |
-| **acc** | **kañci**<br>**kiñcanaṃ**<br>**kiñci** | **kecana**<br>**keci** | **kañci** | **kāci** | **kiñci** | **kānici** |
+| **nom** | **koci** | **kecana** / **keci** | **kāci** | **kāci** | **kiñci** | **kānici** |
+| **acc** | **kañci** / **kiñcanaṃ** / **kiñci** | **kecana** / **keci** | **kañci** | **kāci** | **kiñci** | **kānici** |
 | **instr** | **kenaci** | **kehici** | **kāyaci** | **kāhici** | **kenaci** | **kehici** |
-| **dat** | **kassaci** | **kesañci** | **kassāci**<br>**kāyaci** | **kāsañci** | **kassaci** | **kesañci** |
+| **dat** | **kassaci** | **kesañci** | **kassāci** / **kāyaci** | **kāsañci** | **kassaci** | **kesañci** |
 | **abl** | | **kehici** | **kāyaci** | **kāhici** | | **kehici** |
-| **gen** | **kassaci** | **kesañci** | **kassāci**<br>**kāyaci** | **kāsañci** | **kassaci** | **kesañci** |
-| **loc** | **kasmiñci**<br>**kimhici**<br>**kismici**<br>**kismiñci** | **kesuci** | **kāyaci** | **kāsuci** | **kasmiñci**<br>**kimhici**<br>**kismici**<br>**kismiñci** | **kesuci** |
+| **gen** | **kassaci** | **kesañci** | **kassāci** / **kāyaci** | **kāsañci** | **kassaci** | **kesañci** |
+| **loc** | **kasmiñci** / **kimhici** / **kismici** / **kismiñci** | **kesuci** | **kāyaci** | **kāsuci** | **kasmiñci** / **kimhici** / **kismici** / **kismiñci** | **kesuci** |
 
 ***
 
@@ -1109,15 +1109,15 @@ Being of the 5th conjugation, kiyādigaṇa, this root takes the conjugational s
 
 | | **sg** | **pl** | **reflexive sg** | **reflexive pl** |
 | --- | --- | --- | --- | --- |
-| **pr 3rd** | jān**āti** | jān**anti** | jān**āte** | jān**ante**<br>jān**are** |
-| **pr 2nd** | jān**asi**<br>jān**āsi** | jān**ātha** | jān**āse** | jān**avhe** |
-| **pr 1st** | jān**āmi** | jān**āma** | jān**e** | jān**amhase**<br>jān**āmhe** |
-| **imp 3rd** | jān**atu**<br>jān**ātu** | jān**antu** | jān**ataṃ** | jān**antaṃ** |
-| **imp 2nd** | jān**ahi**<br>jān**āhi** | jān**atha**<br>jān**ātha** | jān**assu** | jān**avho** |
+| **pr 3rd** | jān**āti** | jān**anti** | jān**āte** | jān**ante** / jān**are** |
+| **pr 2nd** | jān**asi** / jān**āsi** | jān**ātha** | jān**āse** | jān**avhe** |
+| **pr 1st** | jān**āmi** | jān**āma** | jān**e** | jān**amhase** / jān**āmhe** |
+| **imp 3rd** | jān**atu** / jān**ātu** | jān**antu** | jān**ataṃ** | jān**antaṃ** |
+| **imp 2nd** | jān**ahi** / jān**āhi** | jān**atha** / jān**ātha** | jān**assu** | jān**avho** |
 | **imp 1st** | jān**āmi** | jān**āma** | jān**e** | jān**āmase** |
-| **opt 3rd** | jān**e**<br>jān**eyya** | jān**eyyuṃ** | jān**etha** | jān**eraṃ** |
-| **opt 2nd** | jān**e**<br>jān**eyyāsi** | jān**etha**<br>jān**eyyātha** | jān**etho** | jān**eyyavho**<br>jān**eyyāvho** |
-| **opt 1st** | jān**e**<br>jān**eyyāmi** | jān**ema**<br>jān**emu**<br>jān**eyyāma** | jān**eyyaṃ** | jān**eyyāmhe** |
+| **opt 3rd** | jān**e** / jān**eyya** | jān**eyyuṃ** | jān**etha** | jān**eraṃ** |
+| **opt 2nd** | jān**e** / jān**eyyāsi** | jān**etha** / jān**eyyātha** | jān**etho** | jān**eyyavho** / jān**eyyāvho** |
+| **opt 1st** | jān**e** / jān**eyyāmi** | jān**ema** / jān**emu** / jān**eyyāma** | jān**eyyaṃ** | jān**eyyāmhe** |
 | **fut 3rd** | jān**issati** | jān**issanti** | jān**issate** | jān**issante** |
 | **fut 2nd** | jān**issasi** | jān**issatha** | jān**issase** | jān**issavhe** |
 | **fut 1st** | jān**issāmi** | jān**issāma** | jān**issaṃ** | jān**issāmhe** |
@@ -1126,7 +1126,7 @@ Being of the 5th conjugation, kiyādigaṇa, this root takes the conjugational s
 
 | | **sg** | **pl** | **reflexive sg** | **reflexive pl** |
 | --- | --- | --- | --- | --- |
-| **opt 3rd** | **jaññā**<br>**jāniyā** | | | |
+| **opt 3rd** | **jaññā** / **jāniyā** | | | |
 | **opt 2nd** | **jaññā** | | | |
 | **opt 1st** | | **jāniyāma** | **jaññaṃ** | **jāniyāmase** |
 
@@ -1138,9 +1138,9 @@ in aorist conjugational sigh nā is sometimes dropped
 
 | | **sg** | **pl** | **reflexive sg** | **reflexive pl** |
 | --- | --- | --- | --- | --- |
-| **aor 3rd** | jān**i**<br>jān**ī** | jān**iṃsu**<br>jān**uṃ** | jān**atha**<br>jān**ā**<br>jān**ittha** | jān**ū** |
-| **aor 2nd** | jān**i**<br>jān**o** | jān**ittha** | jān**ittho**<br>jān**ise** | jān**ivhaṃ** |
-| **aor 1st** | jān**iṃ** | jān**imha**<br>jān**imhā** | jān**a**<br>jān**aṃ**<br>jān**itthaṃ** | jān**imhase**<br>jān**imhe** |
+| **aor 3rd** | jān**i** / jān**ī** | jān**iṃsu** / jān**uṃ** | jān**atha** / jān**ā** / jān**ittha** | jān**ū** |
+| **aor 2nd** | jān**i** / jān**o** | jān**ittha** | jān**ittho** / jān**ise** | jān**ivhaṃ** |
+| **aor 1st** | jān**iṃ** | jān**imha** / jān**imhā** | jān**a** / jān**aṃ** / jān**itthaṃ** | jān**imhase** / jān**imhe** |
 
 ***
 
@@ -1160,13 +1160,13 @@ in aorist conjugational sigh nā is sometimes dropped
 
 | | **sg** | **pl** | **reflexive sg** | **reflexive pl** |
 | --- | --- | --- | --- | --- |
-| **pr 3rd** | **bravīti**<br>**brūti** | **brunti**<br>**bruvanti** | **brūte** | **bruvante** |
+| **pr 3rd** | **bravīti** / **brūti** | **brunti** / **bruvanti** | **brūte** | **bruvante** |
 | **pr 2nd** | **brūsi** | **brūtha** | **brūse** | **bruvhe** |
 | **pr 1st** | **brūmi** | **brūma** | **bruve** | **brumhe** |
-| **imp 3rd** | **bravitu**<br>**brūtu** | **bruvantu** | **brūte** | **bruvante** |
+| **imp 3rd** | **bravitu** / **brūtu** | **bruvantu** | **brūte** | **bruvante** |
 | **imp 2nd** | **brūhi** | **brūtha** | **brūse** | **brūvhe** |
 | **imp 1st** | **brūmi** | **brūma** | **brūve** | **brumhe** |
-| **opt 3rd** | **bruve**<br>**bruveyya** | **bruveyyuṃ** | **bruvetha** | **bruveraṃ** |
+| **opt 3rd** | **bruve** / **bruveyya** | **bruveyyuṃ** | **bruvetha** | **bruveraṃ** |
 | **opt 2nd** | **bruveyyāsi** | **bruveyyātha** | **bruvetho** | **bruveyyavho** |
 | **opt 1st** | **bruveyyāmi** | **bruveyyāma** | **bruveyyaṃ** | **bruveyyāmhe** |
 | **fut 3rd** | **bravissati** | **bravissanti** | **bravissate** | **bravissante** |
@@ -1183,7 +1183,7 @@ Traditionally considered that sometimes √brū \> √āh (Kacc)
 
 | | **sg** | **pl** |
 | --- | --- | --- |
-| **perf 3rd** | **āha** | **āhaṃsu**<br>**āhu** |
+| **perf 3rd** | **āha** | **āhaṃsu** / **āhu** |
 | **perf 2nd** | | |
 | **perf 1st** | | |
 
@@ -1191,17 +1191,17 @@ Traditionally considered that sometimes √brū \> √āh (Kacc)
 
 | | **sg** | **pl** | **reflexive sg** | **reflexive pl** |
 | --- | --- | --- | --- | --- |
-| **aor 3rd** | brav**i**<br>brav**ī** | brav**iṃsu**<br>brav**uṃ** | brav**atha**<br>brav**ā**<br>brav**ittha** | brav**ū** |
-| **aor 2nd** | brav**i**<br>brav**o** | brav**ittha** | brav**ittho**<br>brav**ise** | brav**ivhaṃ** |
-| **aor 1st** | brav**iṃ** | brav**imha**<br>brav**imhā** | brav**a**<br>brav**aṃ**<br>brav**itthaṃ** | brav**imhase**<br>brav**imhe** |
+| **aor 3rd** | brav**i** / brav**ī** | brav**iṃsu** / brav**uṃ** | brav**atha** / brav**ā** / brav**ittha** | brav**ū** |
+| **aor 2nd** | brav**i** / brav**o** | brav**ittha** | brav**ittho** / brav**ise** | brav**ivhaṃ** |
+| **aor 1st** | brav**iṃ** | brav**imha** / brav**imhā** | brav**a** / brav**aṃ** / brav**itthaṃ** | brav**imhase** / brav**imhe** |
 
 
 
 | | sg | pl | reflexive sg | reflexive pl |
 | --- | --- | --- | --- | --- |
-| aor 3rd | abravi<br>abravī | abraviṃsu<br>abravuṃ | abravatha<br>abravā<br>abravittha | abravū |
-| aor 2nd | abravi<br>abravo | abravittha | abravittho<br>abravise | abravivhaṃ |
-| aor 1st | abraviṃ | abravimha<br>abravimhā | abrava<br>abravaṃ<br>abravitthaṃ | abravimhase<br>abravimhe |
+| aor 3rd | abravi / abravī | abraviṃsu / abravuṃ | abravatha / abravā / abravittha | abravū |
+| aor 2nd | abravi / abravo | abravittha | abravittho / abravise | abravivhaṃ |
+| aor 1st | abraviṃ | abravimha / abravimhā | abrava / abravaṃ / abravitthaṃ | abravimhase / abravimhe |
 
 # Class 37
 
@@ -1229,14 +1229,14 @@ Traditionally considered that sometimes √brū \> √āh (Kacc)
 
 | | **fem sg** | **fem pl** |
 | --- | --- | --- |
-| **nom** | vīsat**i** | vīsat**iyo**<br>vīsat**ī** |
-| **acc** | vīsat**iṃ** | vīsat**iyo**<br>vīsat**ī** |
-| **instr** | vīsat**iyā** | vīsat**ibhi**<br>vīsat**ībhi**<br>vīsat**īhi** |
+| **nom** | vīsat**i** | vīsat**iyo** / vīsat**ī** |
+| **acc** | vīsat**iṃ** | vīsat**iyo** / vīsat**ī** |
+| **instr** | vīsat**iyā** | vīsat**ibhi** / vīsat**ībhi** / vīsat**īhi** |
 | **dat** | vīsat**iyā** | vīsat**īnaṃ** |
-| **abl** | vīsat**ito**<br>vīsat**iyā** | vīsat**ibhi**<br>vīsat**ībhi**<br>vīsat**īhi** |
+| **abl** | vīsat**ito** / vīsat**iyā** | vīsat**ibhi** / vīsat**ībhi** / vīsat**īhi** |
 | **gen** | vīsat**iyā** | vīsat**īnaṃ** |
-| **loc** | vīsat**iyaṃ**<br>vīsat**iyā** | vīsat**isu**<br>vīsat**īsu** |
-| **in comps** | vīsat**i**<br>vīsat**ī** | |
+| **loc** | vīsat**iyaṃ** / vīsat**iyā** | vīsat**isu** / vīsat**īsu** |
+| **in comps** | vīsat**i** / vīsat**ī** | |
 
 ***
 
@@ -1252,13 +1252,13 @@ When the first four of these end in ā or ṃ they are to be declined as follows
 
 | | **fem sg** |
 | --- | --- |
-| **nom** | vīs**a**<br>vīs**aṃ**<br>vīs**ā**<br>vīs**e** |
+| **nom** | vīs**a** / vīs**aṃ** / vīs**ā** / vīs**e** |
 | **acc** | vīs**aṃ** |
 | **instr** | vīs**āya** |
 | **dat** | vīs**āya** |
 | **abl** | vīs**āya** |
 | **gen** | vīs**āya** |
-| **loc** | vīs**āya**<br>vīs**āyaṃ** |
+| **loc** | vīs**āya** / vīs**āyaṃ** |
 | **in comps** | vīs**a** |
 
 ***
@@ -1269,13 +1269,13 @@ sata, sahassa, lakkha (hundred thousand) and the compounds ending with them are 
 
 | | **neut sg** | **neut pl** |
 | --- | --- | --- |
-| **nom** | sat**aṃ**<br>sat**e** | sat**ā**<br>sat**āni** |
-| **acc** | sat**aṃ** | sat**āni**<br>sat**e** |
+| **nom** | sat**aṃ** / sat**e** | sat**ā** / sat**āni** |
+| **acc** | sat**aṃ** | sat**āni** / sat**e** |
 | **instr** | sat**ena** | sat**ehi** |
-| **dat** | sat**assa**<br>sat**āya** | sat**ānaṃ** |
-| **abl** | sat**ato**<br>sat**amhā**<br>sat**asmā**<br>sat**ā** | sat**ehi** |
+| **dat** | sat**assa** / sat**āya** | sat**ānaṃ** |
+| **abl** | sat**ato** / sat**amhā** / sat**asmā** / sat**ā** | sat**ehi** |
 | **gen** | sat**assa** | sat**ānaṃ** |
-| **loc** | sat**amhi**<br>sat**asmiṃ**<br>sat**e** | sat**esu** |
+| **loc** | sat**amhi** / sat**asmiṃ** / sat**e** | sat**esu** |
 | **in comps** | sat**a** | |
 
 ***
@@ -1476,15 +1476,15 @@ This is often changed to tiṭṭha; but this change does not occur in Past and 
 
 | | **sg** | **pl** | **reflexive sg** | **reflexive pl** |
 | --- | --- | --- | --- | --- |
-| **pr 3rd** | ṭh**āti** | ṭh**anti** | ṭh**āte** | ṭh**ante**<br>ṭh**are** |
-| **pr 2nd** | ṭh**asi**<br>ṭh**āsi** | ṭh**ātha** | ṭh**āse** | ṭh**avhe** |
-| **pr 1st** | ṭh**āmi** | ṭh**āma** | ṭh**e** | ṭh**amhase**<br>ṭh**āmhe** |
-| **imp 3rd** | ṭh**atu**<br>ṭh**ātu** | ṭh**antu** | ṭh**ataṃ** | ṭh**antaṃ** |
-| **imp 2nd** | ṭh**ahi**<br>ṭh**āhi** | ṭh**atha**<br>ṭh**ātha** | ṭh**assu** | ṭh**avho** |
+| **pr 3rd** | ṭh**āti** | ṭh**anti** | ṭh**āte** | ṭh**ante** / ṭh**are** |
+| **pr 2nd** | ṭh**asi** / ṭh**āsi** | ṭh**ātha** | ṭh**āse** | ṭh**avhe** |
+| **pr 1st** | ṭh**āmi** | ṭh**āma** | ṭh**e** | ṭh**amhase** / ṭh**āmhe** |
+| **imp 3rd** | ṭh**atu** / ṭh**ātu** | ṭh**antu** | ṭh**ataṃ** | ṭh**antaṃ** |
+| **imp 2nd** | ṭh**ahi** / ṭh**āhi** | ṭh**atha** / ṭh**ātha** | ṭh**assu** | ṭh**avho** |
 | **imp 1st** | ṭh**āmi** | ṭh**āma** | ṭh**e** | ṭh**āmase** |
-| **opt 3rd** | ṭh**e**<br>ṭh**eyya** | ṭh**eyyuṃ** | ṭh**etha** | ṭh**eraṃ** |
-| **opt 2nd** | ṭh**e**<br>ṭh**eyyāsi** | ṭh**etha**<br>ṭh**eyyātha** | ṭh**etho** | ṭh**eyyavho**<br>ṭh**eyyāvho** |
-| **opt 1st** | ṭh**e**<br>ṭh**eyyāmi** | ṭh**ema**<br>ṭh**emu**<br>ṭh**eyyāma** | ṭh**eyyaṃ** | ṭh**eyyāmhe** |
+| **opt 3rd** | ṭh**e** / ṭh**eyya** | ṭh**eyyuṃ** | ṭh**etha** | ṭh**eraṃ** |
+| **opt 2nd** | ṭh**e** / ṭh**eyyāsi** | ṭh**etha** / ṭh**eyyātha** | ṭh**etho** | ṭh**eyyavho** / ṭh**eyyāvho** |
+| **opt 1st** | ṭh**e** / ṭh**eyyāmi** | ṭh**ema** / ṭh**emu** / ṭh**eyyāma** | ṭh**eyyaṃ** | ṭh**eyyāmhe** |
 | **fut 3rd** | ṭh**issati** | ṭh**issanti** | ṭh**issate** | ṭh**issante** |
 | **fut 2nd** | ṭh**issasi** | ṭh**issatha** | ṭh**issase** | ṭh**issavhe** |
 | **fut 1st** | ṭh**issāmi** | ṭh**issāma** | ṭh**issaṃ** | ṭh**issāmhe** |
@@ -1493,24 +1493,24 @@ This is often changed to tiṭṭha; but this change does not occur in Past and 
 
 | | **sg** | **pl** | **reflexive sg** | **reflexive pl** |
 | --- | --- | --- | --- | --- |
-| **pr 3rd** | tiṭṭh**ati** | tiṭṭh**anti** | tiṭṭh**ate** | tiṭṭh**ante**<br>tiṭṭh**are** |
+| **pr 3rd** | tiṭṭh**ati** | tiṭṭh**anti** | tiṭṭh**ate** | tiṭṭh**ante** / tiṭṭh**are** |
 | **pr 2nd** | tiṭṭh**asi** | tiṭṭh**atha** | tiṭṭh**ase** | tiṭṭh**avhe** |
-| **pr 1st** | tiṭṭh**āmi** | tiṭṭh**āma** | tiṭṭh**e** | tiṭṭh**amhase**<br>tiṭṭh**āmhe** |
+| **pr 1st** | tiṭṭh**āmi** | tiṭṭh**āma** | tiṭṭh**e** | tiṭṭh**amhase** / tiṭṭh**āmhe** |
 | **imp 3rd** | tiṭṭh**atu** | tiṭṭh**antu** | tiṭṭh**ataṃ** | tiṭṭh**antaṃ** |
-| **imp 2nd** | tiṭṭh**a**<br>tiṭṭh**āsi**<br>tiṭṭh**āhi** | tiṭṭh**atha** | tiṭṭh**assu** | tiṭṭh**avho** |
+| **imp 2nd** | tiṭṭh**a** / tiṭṭh**āsi** / tiṭṭh**āhi** | tiṭṭh**atha** | tiṭṭh**assu** | tiṭṭh**avho** |
 | **imp 1st** | tiṭṭh**āmi** | tiṭṭh**āma** | tiṭṭh**e** | tiṭṭh**āmase** |
-| **opt 3rd** | tiṭṭh**e**<br>tiṭṭh**eyya** | tiṭṭh**eyyu**<br>tiṭṭh**eyyuṃ** | tiṭṭh**etha** | tiṭṭh**eraṃ** |
-| **opt 2nd** | tiṭṭh**e**<br>tiṭṭh**eyyāsi** | tiṭṭh**etha**<br>tiṭṭh**eyyātha** | tiṭṭh**etho**<br>tiṭṭh**eyyātho** | tiṭṭh**eyyavho**<br>tiṭṭh**eyyāvho** |
-| **opt 1st** | tiṭṭh**e**<br>tiṭṭh**eyyāmi** | tiṭṭh**ema**<br>tiṭṭh**emu**<br>tiṭṭh**eyyāma** | tiṭṭh**eyyaṃ** | tiṭṭh**emase**<br>tiṭṭh**eyyāmhe** |
+| **opt 3rd** | tiṭṭh**e** / tiṭṭh**eyya** | tiṭṭh**eyyu** / tiṭṭh**eyyuṃ** | tiṭṭh**etha** | tiṭṭh**eraṃ** |
+| **opt 2nd** | tiṭṭh**e** / tiṭṭh**eyyāsi** | tiṭṭh**etha** / tiṭṭh**eyyātha** | tiṭṭh**etho** / tiṭṭh**eyyātho** | tiṭṭh**eyyavho** / tiṭṭh**eyyāvho** |
+| **opt 1st** | tiṭṭh**e** / tiṭṭh**eyyāmi** | tiṭṭh**ema** / tiṭṭh**emu** / tiṭṭh**eyyāma** | tiṭṭh**eyyaṃ** | tiṭṭh**emase** / tiṭṭh**eyyāmhe** |
 | **fut 3rd** | tiṭṭh**issati** | tiṭṭh**issanti** | tiṭṭh**issate** | tiṭṭh**issante** |
 | **fut 2nd** | tiṭṭh**issasi** | tiṭṭh**issatha** | tiṭṭh**issase** | tiṭṭh**issavhe** |
-| **fut 1st** | tiṭṭh**issāmi** | tiṭṭh**issāma** | tiṭṭh**issaṃ** | tiṭṭh**issāmase**<br>tiṭṭh**issāmhe** |
+| **fut 1st** | tiṭṭh**issāmi** | tiṭṭh**issāma** | tiṭṭh**issaṃ** | tiṭṭh**issāmase** / tiṭṭh**issāmhe** |
 
 ***
 
 | | **sg** | **pl** | **reflexive sg** | **reflexive pl** |
 | --- | --- | --- | --- | --- |
-| **aor 3rd** | aṭṭh**āsi** | aṭṭh**aṃsu**<br>aṭṭh**iṃsu** | aṭṭh**āsatha**<br>aṭṭh**āsittha** | |
+| **aor 3rd** | aṭṭh**āsi** | aṭṭh**aṃsu** / aṭṭh**iṃsu** | aṭṭh**āsatha** / aṭṭh**āsittha** | |
 | **aor 2nd** | aṭṭh**āsi** | aṭṭh**attha** | aṭṭh**āsittho** | |
 | **aor 1st** | aṭṭh**āsiṃ** | aṭṭh**amhā** | aṭṭh**āsitthaṃ** | |
 
@@ -1526,15 +1526,15 @@ Being in the fourth conjugation its conjugationals signs are ṇā and ṇo.
 
 | | **sg** | **pl** | **reflexive sg** | **reflexive pl** |
 | --- | --- | --- | --- | --- |
-| **pr 3rd** | suṇ**āti** | suṇ**anti** | suṇ**āte** | suṇ**ante**<br>suṇ**are** |
-| **pr 2nd** | suṇ**asi**<br>suṇ**āsi** | suṇ**ātha** | suṇ**āse** | suṇ**avhe** |
-| **pr 1st** | suṇ**āmi** | suṇ**āma** | suṇ**e** | suṇ**amhase**<br>suṇ**āmhe** |
-| **imp 3rd** | suṇ**atu**<br>suṇ**ātu** | suṇ**antu** | suṇ**ataṃ** | suṇ**antaṃ** |
-| **imp 2nd** | suṇ**ahi**<br>suṇ**āhi** | suṇ**atha**<br>suṇ**ātha** | suṇ**assu** | suṇ**avho** |
+| **pr 3rd** | suṇ**āti** | suṇ**anti** | suṇ**āte** | suṇ**ante** / suṇ**are** |
+| **pr 2nd** | suṇ**asi** / suṇ**āsi** | suṇ**ātha** | suṇ**āse** | suṇ**avhe** |
+| **pr 1st** | suṇ**āmi** | suṇ**āma** | suṇ**e** | suṇ**amhase** / suṇ**āmhe** |
+| **imp 3rd** | suṇ**atu** / suṇ**ātu** | suṇ**antu** | suṇ**ataṃ** | suṇ**antaṃ** |
+| **imp 2nd** | suṇ**ahi** / suṇ**āhi** | suṇ**atha** / suṇ**ātha** | suṇ**assu** | suṇ**avho** |
 | **imp 1st** | suṇ**āmi** | suṇ**āma** | suṇ**e** | suṇ**āmase** |
-| **opt 3rd** | suṇ**e**<br>suṇ**eyya** | suṇ**eyyuṃ** | suṇ**etha** | suṇ**eraṃ** |
-| **opt 2nd** | suṇ**e**<br>suṇ**eyyāsi** | suṇ**etha**<br>suṇ**eyyātha** | suṇ**etho** | suṇ**eyyavho**<br>suṇ**eyyāvho** |
-| **opt 1st** | suṇ**e**<br>suṇ**eyyāmi** | suṇ**ema**<br>suṇ**emu**<br>suṇ**eyyāma** | suṇ**eyyaṃ** | suṇ**eyyāmhe** |
+| **opt 3rd** | suṇ**e** / suṇ**eyya** | suṇ**eyyuṃ** | suṇ**etha** | suṇ**eraṃ** |
+| **opt 2nd** | suṇ**e** / suṇ**eyyāsi** | suṇ**etha** / suṇ**eyyātha** | suṇ**etho** | suṇ**eyyavho** / suṇ**eyyāvho** |
+| **opt 1st** | suṇ**e** / suṇ**eyyāmi** | suṇ**ema** / suṇ**emu** / suṇ**eyyāma** | suṇ**eyyaṃ** | suṇ**eyyāmhe** |
 | **fut 3rd** | suṇ**issati** | suṇ**issanti** | suṇ**issate** | suṇ**issante** |
 | **fut 2nd** | suṇ**issasi** | suṇ**issatha** | suṇ**issase** | suṇ**issavhe** |
 | **fut 1st** | suṇ**issāmi** | suṇ**issāma** | suṇ**issaṃ** | suṇ**issāmhe** |
@@ -1547,11 +1547,11 @@ Being in the fourth conjugation its conjugationals signs are ṇā and ṇo.
 | **pr 2nd** | suṇ**osi** | suṇ**otha** | | |
 | **pr 1st** | suṇ**omi** | suṇ**oma** | | |
 | **imp 3rd** | suṇ**otu** | suṇ**ontu** | | |
-| **imp 2nd** | suṇ**a**<br>suṇ**ohi** | suṇ**otha** | | |
+| **imp 2nd** | suṇ**a** / suṇ**ohi** | suṇ**otha** | | |
 | **imp 1st** | suṇ**omi** | suṇ**oma** | | |
-| **opt 3rd** | suṇ**e**<br>suṇ**eyya** | suṇ**eyyuṃ** | suṇ**etha** | suṇ**eraṃ** |
-| **opt 2nd** | suṇ**e**<br>suṇ**eyyāsi** | suṇ**etha**<br>suṇ**eyyātha** | suṇ**etho**<br>suṇ**eyyātho** | suṇ**eyyavho**<br>suṇ**eyyāvho** |
-| **opt 1st** | suṇ**e**<br>suṇ**eyyaṃ**<br>suṇ**eyyāmi** | suṇ**ema**<br>suṇ**emu**<br>suṇ**eyyāma** | suṇ**eyyaṃ** | suṇ**eyyāmhe** |
+| **opt 3rd** | suṇ**e** / suṇ**eyya** | suṇ**eyyuṃ** | suṇ**etha** | suṇ**eraṃ** |
+| **opt 2nd** | suṇ**e** / suṇ**eyyāsi** | suṇ**etha** / suṇ**eyyātha** | suṇ**etho** / suṇ**eyyātho** | suṇ**eyyavho** / suṇ**eyyāvho** |
+| **opt 1st** | suṇ**e** / suṇ**eyyaṃ** / suṇ**eyyāmi** | suṇ**ema** / suṇ**emu** / suṇ**eyyāma** | suṇ**eyyaṃ** | suṇ**eyyāmhe** |
 | **fut 3rd** | suṇ**issati** | suṇ**issanti** | suṇ**issate** | suṇ**issante** |
 | **fut 2nd** | suṇ**issasi** | suṇ**issatha** | suṇ**issase** | suṇ**issavhe** |
 | **fut 1st** | suṇ**issāmi** | suṇ**issāma** | suṇ**issaṃ** | suṇ**issāmhe** |
@@ -1560,17 +1560,17 @@ Being in the fourth conjugation its conjugationals signs are ṇā and ṇo.
 
 | | **sg** | **pl** | **reflexive sg** | **reflexive pl** |
 | --- | --- | --- | --- | --- |
-| **aor 3rd** | suṇ**i**<br>suṇ**ī** | suṇ**iṃsu**<br>suṇ**uṃ** | suṇ**atha**<br>suṇ**ā**<br>suṇ**ittha** | suṇ**ū** |
-| **aor 2nd** | suṇ**i**<br>suṇ**o** | suṇ**ittha** | suṇ**ittho**<br>suṇ**ise** | suṇ**ivhaṃ** |
-| **aor 1st** | suṇ**iṃ** | suṇ**imha**<br>suṇ**imhā** | suṇ**a**<br>suṇ**aṃ**<br>suṇ**itthaṃ** | suṇ**imhase**<br>suṇ**imhe** |
+| **aor 3rd** | suṇ**i** / suṇ**ī** | suṇ**iṃsu** / suṇ**uṃ** | suṇ**atha** / suṇ**ā** / suṇ**ittha** | suṇ**ū** |
+| **aor 2nd** | suṇ**i** / suṇ**o** | suṇ**ittha** | suṇ**ittho** / suṇ**ise** | suṇ**ivhaṃ** |
+| **aor 1st** | suṇ**iṃ** | suṇ**imha** / suṇ**imhā** | suṇ**a** / suṇ**aṃ** / suṇ**itthaṃ** | suṇ**imhase** / suṇ**imhe** |
 
 ***
 
 | | **sg** | **pl** |
 | --- | --- | --- |
 | **aor 3rd** | **assosi** | **assosuṃ** |
-| **aor 2nd** | **assu**<br>**assosi** | **assuttha**<br>**assosittha** |
-| **aor 1st** | **assumhi**<br>**assosiṃ** | **assumha**<br>**assumhā**<br>**assosimhā** |
+| **aor 2nd** | **assu** / **assosi** | **assuttha** / **assosittha** |
+| **aor 1st** | **assumhi** / **assosiṃ** | **assumha** / **assumhā** / **assosimhā** |
 
 ***
 
@@ -1588,15 +1588,15 @@ Some state this to be in fifth group with conjugational sign ṇā, and explain 
 
 | | **sg** | **pl** | **reflexive sg** | **reflexive pl** |
 | --- | --- | --- | --- | --- |
-| **pr 3rd** | gaṇh**āti** | gaṇh**anti** | gaṇh**āte** | gaṇh**ante**<br>gaṇh**are** |
-| **pr 2nd** | gaṇh**asi**<br>gaṇh**āsi** | gaṇh**ātha** | gaṇh**āse** | gaṇh**avhe** |
-| **pr 1st** | gaṇh**āmi** | gaṇh**āma** | gaṇh**e** | gaṇh**amhase**<br>gaṇh**āmhe** |
-| **imp 3rd** | gaṇh**atu**<br>gaṇh**ātu** | gaṇh**antu** | gaṇh**ataṃ** | gaṇh**antaṃ** |
-| **imp 2nd** | gaṇh**ahi**<br>gaṇh**āhi** | gaṇh**atha**<br>gaṇh**ātha** | gaṇh**assu** | gaṇh**avho** |
+| **pr 3rd** | gaṇh**āti** | gaṇh**anti** | gaṇh**āte** | gaṇh**ante** / gaṇh**are** |
+| **pr 2nd** | gaṇh**asi** / gaṇh**āsi** | gaṇh**ātha** | gaṇh**āse** | gaṇh**avhe** |
+| **pr 1st** | gaṇh**āmi** | gaṇh**āma** | gaṇh**e** | gaṇh**amhase** / gaṇh**āmhe** |
+| **imp 3rd** | gaṇh**atu** / gaṇh**ātu** | gaṇh**antu** | gaṇh**ataṃ** | gaṇh**antaṃ** |
+| **imp 2nd** | gaṇh**ahi** / gaṇh**āhi** | gaṇh**atha** / gaṇh**ātha** | gaṇh**assu** | gaṇh**avho** |
 | **imp 1st** | gaṇh**āmi** | gaṇh**āma** | gaṇh**e** | gaṇh**āmase** |
-| **opt 3rd** | gaṇh**e**<br>gaṇh**eyya** | gaṇh**eyyuṃ** | gaṇh**etha** | gaṇh**eraṃ** |
-| **opt 2nd** | gaṇh**e**<br>gaṇh**eyyāsi** | gaṇh**etha**<br>gaṇh**eyyātha** | gaṇh**etho** | gaṇh**eyyavho**<br>gaṇh**eyyāvho** |
-| **opt 1st** | gaṇh**e**<br>gaṇh**eyyāmi** | gaṇh**ema**<br>gaṇh**emu**<br>gaṇh**eyyāma** | gaṇh**eyyaṃ** | gaṇh**eyyāmhe** |
+| **opt 3rd** | gaṇh**e** / gaṇh**eyya** | gaṇh**eyyuṃ** | gaṇh**etha** | gaṇh**eraṃ** |
+| **opt 2nd** | gaṇh**e** / gaṇh**eyyāsi** | gaṇh**etha** / gaṇh**eyyātha** | gaṇh**etho** | gaṇh**eyyavho** / gaṇh**eyyāvho** |
+| **opt 1st** | gaṇh**e** / gaṇh**eyyāmi** | gaṇh**ema** / gaṇh**emu** / gaṇh**eyyāma** | gaṇh**eyyaṃ** | gaṇh**eyyāmhe** |
 | **fut 3rd** | gaṇh**issati** | gaṇh**issanti** | gaṇh**issate** | gaṇh**issante** |
 | **fut 2nd** | gaṇh**issasi** | gaṇh**issatha** | gaṇh**issase** | gaṇh**issavhe** |
 | **fut 1st** | gaṇh**issāmi** | gaṇh**issāma** | gaṇh**issaṃ** | gaṇh**issāmhe** |
@@ -1605,17 +1605,17 @@ Some state this to be in fifth group with conjugational sign ṇā, and explain 
 
 | | **sg** | **pl** | **reflexive sg** | **reflexive pl** |
 | --- | --- | --- | --- | --- |
-| **aor 3rd** | gaṇh**i**<br>gaṇh**ī** | gaṇh**iṃsu**<br>gaṇh**uṃ** | gaṇh**atha**<br>gaṇh**ā**<br>gaṇh**ittha** | gaṇh**ū** |
-| **aor 2nd** | gaṇh**i**<br>gaṇh**o** | gaṇh**ittha** | gaṇh**ittho**<br>gaṇh**ise** | gaṇh**ivhaṃ** |
-| **aor 1st** | gaṇh**iṃ** | gaṇh**imha**<br>gaṇh**imhā** | gaṇh**a**<br>gaṇh**aṃ**<br>gaṇh**itthaṃ** | gaṇh**imhase**<br>gaṇh**imhe** |
+| **aor 3rd** | gaṇh**i** / gaṇh**ī** | gaṇh**iṃsu** / gaṇh**uṃ** | gaṇh**atha** / gaṇh**ā** / gaṇh**ittha** | gaṇh**ū** |
+| **aor 2nd** | gaṇh**i** / gaṇh**o** | gaṇh**ittha** | gaṇh**ittho** / gaṇh**ise** | gaṇh**ivhaṃ** |
+| **aor 1st** | gaṇh**iṃ** | gaṇh**imha** / gaṇh**imhā** | gaṇh**a** / gaṇh**aṃ** / gaṇh**itthaṃ** | gaṇh**imhase** / gaṇh**imhe** |
 
 ***
 
 | | **sg** | **pl** |
 | --- | --- | --- |
 | **aor 3rd** | aggah**esi** | aggah**esuṃ** |
-| **aor 2nd** | aggah**esi** | aggah**ittha**<br>aggah**ettha** |
-| **aor 1st** | aggah**esiṃ** | aggah**imha**<br>aggah**imhā** |
+| **aor 2nd** | aggah**esi** | aggah**ittha** / aggah**ettha** |
+| **aor 1st** | aggah**esiṃ** | aggah**imha** / aggah**imhā** |
 
 ***
 
@@ -1706,11 +1706,11 @@ abhi + saṃ + √i + a + ti = abhisameti, completely realises; fully understand
 | **imp 2nd** | **ehi** | **etha** | **essu** | **evho** |
 | **imp 1st** | **emi** | **ema** | **e** | **emase** |
 | **opt 3rd** | **eyya** | **eyyuṃ** | **etha** | **eraṃ** |
-| **opt 2nd** | **eyyāsi** | **eyyātha** | **etho** | **eyyavho**<br>**eyyāvho** |
+| **opt 2nd** | **eyyāsi** | **eyyātha** | **etho** | **eyyavho** / **eyyāvho** |
 | **opt 1st** | **eyyāmi** | **eyyāma** | **eyyaṃ** | **eyyāmhe** |
-| **fut 3rd** | **essati**<br>**ehiti** | **essanti**<br>**ehinti** | **essate**<br>**ehite** | **essante**<br>**ehinte** |
-| **fut 2nd** | **essasi**<br>**ehisi** | **essatha**<br>**ehitha** | **essase**<br>**ehise** | **essavhe**<br>**ehivhe** |
-| **fut 1st** | **essāmi**<br>**ehimi** | **essāma**<br>**ehima** | **essaṃ**<br>**ehissaṃ** | **essāmhe**<br>**ehissāmhe** |
+| **fut 3rd** | **essati** / **ehiti** | **essanti** / **ehinti** | **essate** / **ehite** | **essante** / **ehinte** |
+| **fut 2nd** | **essasi** / **ehisi** | **essatha** / **ehitha** | **essase** / **ehise** | **essavhe** / **ehivhe** |
+| **fut 1st** | **essāmi** / **ehimi** | **essāma** / **ehima** | **essaṃ** / **ehissaṃ** | **essāmhe** / **ehissāmhe** |
 
 ***
 
@@ -1754,25 +1754,25 @@ In the Imperfect the base upapajja is changed as udapajja. An additional base ud
 
 | | **sg** | **pl** | **reflexive sg** | **reflexive pl** |
 | --- | --- | --- | --- | --- |
-| **imperf 3rd** | udapajj**ā** | udapajj**u**<br>udapajj**uṃ**<br>udapajj**ū** | udapajj**attha**<br>udapajj**atthu** | udapajj**atthuṃ** |
-| **imperf 2nd** | udapajj**a**<br>udapajj**o** | udapajj**attha** | udapajj**ase** | udapajj**avhaṃ** |
-| **imperf 1st** | udapajj**a**<br>udapajj**aṃ** | udapajj**amha**<br>udapajj**amhā** | udapajj**iṃ** | udapajj**amhase** |
+| **imperf 3rd** | udapajj**ā** | udapajj**u** / udapajj**uṃ** / udapajj**ū** | udapajj**attha** / udapajj**atthu** | udapajj**atthuṃ** |
+| **imperf 2nd** | udapajj**a** / udapajj**o** | udapajj**attha** | udapajj**ase** | udapajj**avhaṃ** |
+| **imperf 1st** | udapajj**a** / udapajj**aṃ** | udapajj**amha** / udapajj**amhā** | udapajj**iṃ** | udapajj**amhase** |
 
 ***
 
 | | **sg** | **pl** | **reflexive sg** | **reflexive pl** |
 | --- | --- | --- | --- | --- |
-| **aor 3rd** | udapajj**i**<br>udapajj**ī** | udapajj**isuṃ**<br>udapajj**iṃsu**<br>udapajj**uṃ** | udapajj**ā** | udapajj**ū** |
-| **aor 2nd** | udapajj**i**<br>udapajj**o** | udapajj**ittha** | udapajj**ā**<br>udapajj**ise** | udapajj**ivhaṃ** |
-| **aor 1st** | udapajj**iṃ** | udapajj**imha**<br>udapajj**imhā** | udapajj**a**<br>udapajj**aṃ** | udapajj**imhe** |
+| **aor 3rd** | udapajj**i** / udapajj**ī** | udapajj**isuṃ** / udapajj**iṃsu** / udapajj**uṃ** | udapajj**ā** | udapajj**ū** |
+| **aor 2nd** | udapajj**i** / udapajj**o** | udapajj**ittha** | udapajj**ā** / udapajj**ise** | udapajj**ivhaṃ** |
+| **aor 1st** | udapajj**iṃ** | udapajj**imha** / udapajj**imhā** | udapajj**a** / udapajj**aṃ** | udapajj**imhe** |
 
 ***
 
 | | **sg** | **pl** | **reflexive sg** | **reflexive pl** |
 | --- | --- | --- | --- | --- |
-| **aor 3rd** | udapād**i**<br>udapād**ī** | udapād**iṃsu**<br>udapād**uṃ** | udapād**atha**<br>udapād**ā**<br>udapād**ittha** | udapād**ū** |
-| **aor 2nd** | udapād**i**<br>udapād**o** | udapād**ittha** | udapād**ittho**<br>udapād**ise** | udapād**ivhaṃ** |
-| **aor 1st** | udapād**iṃ** | udapād**imha**<br>udapād**imhā** | udapād**a**<br>udapād**aṃ**<br>udapād**itthaṃ** | udapād**imhase**<br>udapād**imhe** |
+| **aor 3rd** | udapād**i** / udapād**ī** | udapād**iṃsu** / udapād**uṃ** | udapād**atha** / udapād**ā** / udapād**ittha** | udapād**ū** |
+| **aor 2nd** | udapād**i** / udapād**o** | udapād**ittha** | udapād**ittho** / udapād**ise** | udapād**ivhaṃ** |
+| **aor 1st** | udapād**iṃ** | udapād**imha** / udapād**imhā** | udapād**a** / udapād**aṃ** / udapād**itthaṃ** | udapād**imhase** / udapād**imhe** |
 
 ***
 
@@ -1780,18 +1780,18 @@ In the Imperfect the base upapajja is changed as udapajja. An additional base ud
 
 | | **sg** | **pl** | **reflexive sg** | **reflexive pl** |
 | --- | --- | --- | --- | --- |
-| **pr 3rd** | labh**ati** | labh**anti** | labh**ate** | labh**ante**<br>labh**are** |
+| **pr 3rd** | labh**ati** | labh**anti** | labh**ate** | labh**ante** / labh**are** |
 | **pr 2nd** | labh**asi** | labh**atha** | labh**ase** | labh**avhe** |
-| **pr 1st** | labh**āmi** | labh**āma** | labh**e** | labh**amhase**<br>labh**āmhe** |
+| **pr 1st** | labh**āmi** | labh**āma** | labh**e** | labh**amhase** / labh**āmhe** |
 | **imp 3rd** | labh**atu** | labh**antu** | labh**ataṃ** | labh**antaṃ** |
-| **imp 2nd** | labh**a**<br>labh**āsi**<br>labh**āhi** | labh**atha** | labh**assu** | labh**avho** |
+| **imp 2nd** | labh**a** / labh**āsi** / labh**āhi** | labh**atha** | labh**assu** | labh**avho** |
 | **imp 1st** | labh**āmi** | labh**āma** | labh**e** | labh**āmase** |
-| **opt 3rd** | labh**e**<br>labh**eyya** | labh**eyyu**<br>labh**eyyuṃ** | labh**etha** | labh**eraṃ** |
-| **opt 2nd** | labh**e**<br>labh**eyyāsi** | labh**etha**<br>labh**eyyātha** | labh**etho**<br>labh**eyyātho** | labh**eyyavho**<br>labh**eyyāvho** |
-| **opt 1st** | labh**e**<br>labh**eyyāmi** | labh**ema**<br>labh**emu**<br>labh**eyyāma** | labh**eyyaṃ** | labh**emase**<br>labh**eyyāmhe** |
+| **opt 3rd** | labh**e** / labh**eyya** | labh**eyyu** / labh**eyyuṃ** | labh**etha** | labh**eraṃ** |
+| **opt 2nd** | labh**e** / labh**eyyāsi** | labh**etha** / labh**eyyātha** | labh**etho** / labh**eyyātho** | labh**eyyavho** / labh**eyyāvho** |
+| **opt 1st** | labh**e** / labh**eyyāmi** | labh**ema** / labh**emu** / labh**eyyāma** | labh**eyyaṃ** | labh**emase** / labh**eyyāmhe** |
 | **fut 3rd** | labh**issati** | labh**issanti** | labh**issate** | labh**issante** |
 | **fut 2nd** | labh**issasi** | labh**issatha** | labh**issase** | labh**issavhe** |
-| **fut 1st** | labh**issāmi** | labh**issāma** | labh**issaṃ** | labh**issāmase**<br>labh**issāmhe** |
+| **fut 1st** | labh**issāmi** | labh**issāma** | labh**issaṃ** | labh**issāmase** / labh**issāmhe** |
 
 ***
 
@@ -1799,23 +1799,23 @@ In the Imperfect the base upapajja is changed as udapajja. An additional base ud
 | --- | --- | --- | --- | --- |
 | **fut 3rd** | lacch**ati** | lacch**anti** | lacch**ate** | lacch**ante** |
 | **fut 2nd** | lacch**asi** | lacch**atha** | lacch**ase** | lacch**avhe** |
-| **fut 1st** | lacch**āmi** | lacch**āma** | lacch**aṃ** | lacch**āmase**<br>lacch**āmhe** |
+| **fut 1st** | lacch**āmi** | lacch**āma** | lacch**aṃ** | lacch**āmase** / lacch**āmhe** |
 
 ***
 
 | | **sg** | **pl** | **reflexive sg** | **reflexive pl** |
 | --- | --- | --- | --- | --- |
-| **aor 3rd** | labh**i**<br>labh**ī** | labh**iṃsu**<br>labh**uṃ** | labh**atha**<br>labh**ā**<br>labh**ittha** | labh**ū** |
-| **aor 2nd** | labh**i**<br>labh**o** | labh**ittha** | labh**ittho**<br>labh**ise** | labh**ivhaṃ** |
-| **aor 1st** | labh**iṃ** | labh**imha**<br>labh**imhā** | labh**a**<br>labh**aṃ**<br>labh**itthaṃ** | labh**imhase**<br>labh**imhe** |
+| **aor 3rd** | labh**i** / labh**ī** | labh**iṃsu** / labh**uṃ** | labh**atha** / labh**ā** / labh**ittha** | labh**ū** |
+| **aor 2nd** | labh**i** / labh**o** | labh**ittha** | labh**ittho** / labh**ise** | labh**ivhaṃ** |
+| **aor 1st** | labh**iṃ** | labh**imha** / labh**imhā** | labh**a** / labh**aṃ** / labh**itthaṃ** | labh**imhase** / labh**imhe** |
 
 ***
 
 | | **sg** | **pl** |
 | --- | --- | --- |
-| **aor 3rd** | a**lattha** | a**latthaṃsu**<br>a**latthuṃ** |
+| **aor 3rd** | a**lattha** | a**latthaṃsu** / a**latthuṃ** |
 | **aor 2nd** | a**lattha** | |
-| **aor 1st** | a**latthaṃ** | a**latthamha**<br>a**latthamhā** |
+| **aor 1st** | a**latthaṃ** | a**latthamha** / a**latthamhā** |
 
 ***
 
@@ -1831,7 +1831,7 @@ ssa of the Future inflections after √vas (to live) is sometimes changed to cha
 | --- | --- | --- | --- | --- |
 | **fut 3rd** | vacch**ati** | vacch**anti** | vacch**ate** | vacch**ante** |
 | **fut 2nd** | vacch**asi** | vacch**atha** | vacch**ase** | vacch**avhe** |
-| **fut 1st** | vacch**āmi** | vacch**āma** | vacch**aṃ** | vacch**āmase**<br>vacch**āmhe** |
+| **fut 1st** | vacch**āmi** | vacch**āma** | vacch**aṃ** | vacch**āmase** / vacch**āmhe** |
 
 ***
 
@@ -1845,18 +1845,18 @@ ssa of the Future inflections after √vas (to live) is sometimes changed to cha
 
 | | **sg** | **pl** | **reflexive sg** | **reflexive pl** |
 | --- | --- | --- | --- | --- |
-| **pr 3rd** | acch**ati** | acch**anti** | acch**ate** | acch**ante**<br>acch**are** |
+| **pr 3rd** | acch**ati** | acch**anti** | acch**ate** | acch**ante** / acch**are** |
 | **pr 2nd** | acch**asi** | acch**atha** | acch**ase** | acch**avhe** |
-| **pr 1st** | acch**āmi** | acch**āma** | acch**e** | acch**amhase**<br>acch**āmhe** |
+| **pr 1st** | acch**āmi** | acch**āma** | acch**e** | acch**amhase** / acch**āmhe** |
 | **imp 3rd** | acch**atu** | acch**antu** | acch**ataṃ** | acch**antaṃ** |
-| **imp 2nd** | acch**a**<br>acch**āsi**<br>acch**āhi** | acch**atha** | acch**assu** | acch**avho** |
+| **imp 2nd** | acch**a** / acch**āsi** / acch**āhi** | acch**atha** | acch**assu** | acch**avho** |
 | **imp 1st** | acch**āmi** | acch**āma** | acch**e** | acch**āmase** |
-| **opt 3rd** | acch**e**<br>acch**eyya** | acch**eyyu**<br>acch**eyyuṃ** | acch**etha** | acch**eraṃ** |
-| **opt 2nd** | acch**e**<br>acch**eyyāsi** | acch**etha**<br>acch**eyyātha** | acch**etho**<br>acch**eyyātho** | acch**eyyavho**<br>acch**eyyāvho** |
-| **opt 1st** | acch**e**<br>acch**eyyāmi** | acch**ema**<br>acch**emu**<br>acch**eyyāma** | acch**eyyaṃ** | acch**emase**<br>acch**eyyāmhe** |
+| **opt 3rd** | acch**e** / acch**eyya** | acch**eyyu** / acch**eyyuṃ** | acch**etha** | acch**eraṃ** |
+| **opt 2nd** | acch**e** / acch**eyyāsi** | acch**etha** / acch**eyyātha** | acch**etho** / acch**eyyātho** | acch**eyyavho** / acch**eyyāvho** |
+| **opt 1st** | acch**e** / acch**eyyāmi** | acch**ema** / acch**emu** / acch**eyyāma** | acch**eyyaṃ** | acch**emase** / acch**eyyāmhe** |
 | **fut 3rd** | acch**issati** | acch**issanti** | acch**issate** | acch**issante** |
 | **fut 2nd** | acch**issasi** | acch**issatha** | acch**issase** | acch**issavhe** |
-| **fut 1st** | acch**issāmi** | acch**issāma** | acch**issaṃ** | acch**issāmase**<br>acch**issāmhe** |
+| **fut 1st** | acch**issāmi** | acch**issāma** | acch**issaṃ** | acch**issāmase** / acch**issāmhe** |
 
 ***
 
@@ -1872,15 +1872,15 @@ The root √han (to strike, kill) has two other substitutes: vadha and ghāta. (
 
 | | **sg** | **pl** | **reflexive sg** | **reflexive pl** |
 | --- | --- | --- | --- | --- |
-| **pr 3rd** | **hanati**<br>**hanti** | **hananti** | **hanate** | **hanante**<br>**hanare** |
+| **pr 3rd** | **hanati** / **hanti** | **hananti** | **hanate** | **hanante** / **hanare** |
 | **pr 2nd** | **hanasi** | **hanatha** | **hanase** | **hanavhe** |
 | **pr 1st** | **hanāmi** | **hanāma** | **hane** | **hanāmhe** |
 | **imp 3rd** | **hanatu** | **hanantu** | | |
-| **imp 2nd** | **hana**<br>**hanāhi** | **hanatha** | **hanassu** | |
+| **imp 2nd** | **hana** / **hanāhi** | **hanatha** | **hanassu** | |
 | **imp 1st** | **hanāmi** | **hanāma** | **hane** | **hanāmase** |
-| **opt 3rd** | **hane**<br>**haneyya** | **haneyyuṃ** | | |
-| **opt 2nd** | **hane**<br>**haneyyāsi** | **haneyyātha** | | |
-| **opt 1st** | **hane**<br>**haneyyāmi** | **haneyyāma** | | |
+| **opt 3rd** | **hane** / **haneyya** | **haneyyuṃ** | | |
+| **opt 2nd** | **hane** / **haneyyāsi** | **haneyyātha** | | |
+| **opt 1st** | **hane** / **haneyyāmi** | **haneyyāma** | | |
 | **fut 3rd** | **hanissati** | **hanissanti** | | |
 | **fut 2nd** | **hanissasi** | **hanissatha** | | |
 | **fut 1st** | **hanissāmi** | **hanissāma** | | |
@@ -1889,9 +1889,9 @@ The root √han (to strike, kill) has two other substitutes: vadha and ghāta. (
 
 | | **sg** | **pl** | **reflexive sg** | **reflexive pl** |
 | --- | --- | --- | --- | --- |
-| **aor 3rd** | han**i**<br>han**ī** | han**iṃsu**<br>han**uṃ** | han**atha**<br>han**ā**<br>han**ittha** | han**ū** |
-| **aor 2nd** | han**i**<br>han**o** | han**ittha** | han**ittho**<br>han**ise** | han**ivhaṃ** |
-| **aor 1st** | han**iṃ** | han**imha**<br>han**imhā** | han**a**<br>han**aṃ**<br>han**itthaṃ** | han**imhase**<br>han**imhe** |
+| **aor 3rd** | han**i** / han**ī** | han**iṃsu** / han**uṃ** | han**atha** / han**ā** / han**ittha** | han**ū** |
+| **aor 2nd** | han**i** / han**o** | han**ittha** | han**ittho** / han**ise** | han**ivhaṃ** |
+| **aor 1st** | han**iṃ** | han**imha** / han**imhā** | han**a** / han**aṃ** / han**itthaṃ** | han**imhase** / han**imhe** |
 
 ***
 
@@ -1905,22 +1905,22 @@ The root √han (to strike, kill) has two other substitutes: vadha and ghāta. (
 | **pr 2nd** | vadh**esi** | vadh**etha** | | |
 | **pr 1st** | vadh**emi** | vadh**ema** | | |
 | **imp 3rd** | vadh**etu** | vadh**entu** | vadh**etaṃ** | vadh**entaṃ** |
-| **imp 2nd** | vadh**ehi** | vadh**etha** | vadh**assu**<br>vadh**essu** | vadh**avho**<br>vadh**evho** |
-| **imp 1st** | vadh**emi** | vadh**ema** | vadh**e** | vadh**amase**<br>vadh**emase** |
-| **opt 3rd** | vadh**e**<br>vadh**eyya** | vadh**eyyuṃ** | vadh**etha** | vadh**eraṃ** |
-| **opt 2nd** | vadh**e**<br>vadh**eyyāsi** | vadh**etha**<br>vadh**eyyātha** | vadh**etho**<br>vadh**eyyātho** | vadh**eyyavho**<br>vadh**eyyāvho** |
-| **opt 1st** | vadh**e**<br>vadh**eyyāmi** | vadh**ema**<br>vadh**emu**<br>vadh**eyyāma** | vadh**eyyaṃ** | vadh**eyyāmhe** |
-| **fut 3rd** | vadh**issati**<br>vadh**essati** | vadh**issanti**<br>vadh**essanti** | vadh**essate** | vadh**essante** |
-| **fut 2nd** | vadh**issasi**<br>vadh**essasi** | vadh**issatha**<br>vadh**essatha** | vadh**essase** | vadh**essavhe** |
-| **fut 1st** | vadh**issāmi**<br>vadh**essāmi** | vadh**issāma**<br>vadh**essāma** | vadh**essaṃ** | vadh**essāmhe** |
+| **imp 2nd** | vadh**ehi** | vadh**etha** | vadh**assu** / vadh**essu** | vadh**avho** / vadh**evho** |
+| **imp 1st** | vadh**emi** | vadh**ema** | vadh**e** | vadh**amase** / vadh**emase** |
+| **opt 3rd** | vadh**e** / vadh**eyya** | vadh**eyyuṃ** | vadh**etha** | vadh**eraṃ** |
+| **opt 2nd** | vadh**e** / vadh**eyyāsi** | vadh**etha** / vadh**eyyātha** | vadh**etho** / vadh**eyyātho** | vadh**eyyavho** / vadh**eyyāvho** |
+| **opt 1st** | vadh**e** / vadh**eyyāmi** | vadh**ema** / vadh**emu** / vadh**eyyāma** | vadh**eyyaṃ** | vadh**eyyāmhe** |
+| **fut 3rd** | vadh**issati** / vadh**essati** | vadh**issanti** / vadh**essanti** | vadh**essate** | vadh**essante** |
+| **fut 2nd** | vadh**issasi** / vadh**essasi** | vadh**issatha** / vadh**essatha** | vadh**essase** | vadh**essavhe** |
+| **fut 1st** | vadh**issāmi** / vadh**essāmi** | vadh**issāma** / vadh**essāma** | vadh**essaṃ** | vadh**essāmhe** |
 
 ***
 
 | | **sg** | **pl** | **reflexive sg** | **reflexive pl** |
 | --- | --- | --- | --- | --- |
-| **aor 3rd** | vadh**i**<br>vadh**ī** | vadh**iṃsu**<br>vadh**uṃ** | vadh**atha**<br>vadh**ā**<br>vadh**ittha** | vadh**ū** |
-| **aor 2nd** | vadh**i**<br>vadh**o** | vadh**ittha** | vadh**ittho**<br>vadh**ise** | vadh**ivhaṃ** |
-| **aor 1st** | vadh**iṃ** | vadh**imha**<br>vadh**imhā** | vadh**a**<br>vadh**aṃ**<br>vadh**itthaṃ** | vadh**imhase**<br>vadh**imhe** |
+| **aor 3rd** | vadh**i** / vadh**ī** | vadh**iṃsu** / vadh**uṃ** | vadh**atha** / vadh**ā** / vadh**ittha** | vadh**ū** |
+| **aor 2nd** | vadh**i** / vadh**o** | vadh**ittha** | vadh**ittho** / vadh**ise** | vadh**ivhaṃ** |
+| **aor 1st** | vadh**iṃ** | vadh**imha** / vadh**imhā** | vadh**a** / vadh**aṃ** / vadh**itthaṃ** | vadh**imhase** / vadh**imhe** |
 
 ***
 
@@ -1930,14 +1930,14 @@ The root √han (to strike, kill) has two other substitutes: vadha and ghāta. (
 | **pr 2nd** | ghāt**esi** | ghāt**etha** | | |
 | **pr 1st** | ghāt**emi** | ghāt**ema** | | |
 | **imp 3rd** | ghāt**etu** | ghāt**entu** | ghāt**etaṃ** | ghāt**entaṃ** |
-| **imp 2nd** | ghāt**ehi** | ghāt**etha** | ghāt**assu**<br>ghāt**essu** | ghāt**avho**<br>ghāt**evho** |
-| **imp 1st** | ghāt**emi** | ghāt**ema** | ghāt**e** | ghāt**amase**<br>ghāt**emase** |
-| **opt 3rd** | ghāt**e**<br>ghāt**eyya** | ghāt**eyyuṃ** | ghāt**etha** | ghāt**eraṃ** |
-| **opt 2nd** | ghāt**e**<br>ghāt**eyyāsi** | ghāt**etha**<br>ghāt**eyyātha** | ghāt**etho**<br>ghāt**eyyātho** | ghāt**eyyavho**<br>ghāt**eyyāvho** |
-| **opt 1st** | ghāt**e**<br>ghāt**eyyāmi** | ghāt**ema**<br>ghāt**emu**<br>ghāt**eyyāma** | ghāt**eyyaṃ** | ghāt**eyyāmhe** |
-| **fut 3rd** | ghāt**issati**<br>ghāt**essati** | ghāt**issanti**<br>ghāt**essanti** | ghāt**essate** | ghāt**essante** |
-| **fut 2nd** | ghāt**issasi**<br>ghāt**essasi** | ghāt**issatha**<br>ghāt**essatha** | ghāt**essase** | ghāt**essavhe** |
-| **fut 1st** | ghāt**issāmi**<br>ghāt**essāmi** | ghāt**issāma**<br>ghāt**essāma** | ghāt**essaṃ** | ghāt**essāmhe** |
+| **imp 2nd** | ghāt**ehi** | ghāt**etha** | ghāt**assu** / ghāt**essu** | ghāt**avho** / ghāt**evho** |
+| **imp 1st** | ghāt**emi** | ghāt**ema** | ghāt**e** | ghāt**amase** / ghāt**emase** |
+| **opt 3rd** | ghāt**e** / ghāt**eyya** | ghāt**eyyuṃ** | ghāt**etha** | ghāt**eraṃ** |
+| **opt 2nd** | ghāt**e** / ghāt**eyyāsi** | ghāt**etha** / ghāt**eyyātha** | ghāt**etho** / ghāt**eyyātho** | ghāt**eyyavho** / ghāt**eyyāvho** |
+| **opt 1st** | ghāt**e** / ghāt**eyyāmi** | ghāt**ema** / ghāt**emu** / ghāt**eyyāma** | ghāt**eyyaṃ** | ghāt**eyyāmhe** |
+| **fut 3rd** | ghāt**issati** / ghāt**essati** | ghāt**issanti** / ghāt**essanti** | ghāt**essate** | ghāt**essante** |
+| **fut 2nd** | ghāt**issasi** / ghāt**essasi** | ghāt**issatha** / ghāt**essatha** | ghāt**essase** | ghāt**essavhe** |
+| **fut 1st** | ghāt**issāmi** / ghāt**essāmi** | ghāt**issāma** / ghāt**essāma** | ghāt**essaṃ** | ghāt**essāmhe** |
 
 ***
 
@@ -1946,8 +1946,8 @@ The root √han (to strike, kill) has two other substitutes: vadha and ghāta. (
 | | **sg** | **pl** |
 | --- | --- | --- |
 | **aor 3rd** | ghāt**esi** | ghāt**esuṃ** |
-| **aor 2nd** | ghāt**esi** | ghāt**ittha**<br>ghāt**ettha** |
-| **aor 1st** | ghāt**esiṃ** | ghāt**imha**<br>ghāt**imhā** |
+| **aor 2nd** | ghāt**esi** | ghāt**ittha** / ghāt**ettha** |
+| **aor 1st** | ghāt**esiṃ** | ghāt**imha** / ghāt**imhā** |
 
 ***
 
@@ -1967,15 +1967,15 @@ The root √han (to strike, kill) has two other substitutes: vadha and ghāta. (
 
 | | **sg** | **pl** |
 | --- | --- | --- |
-| **aor 3rd** | a**hari**<br>a**hāsi** | a**hariṃsu**<br>a**haruṃ**<br>a**haṃsu**<br>a**hāsuṃ** |
-| **aor 2nd** | a**hari**<br>a**haro**<br>a**hāsi** | a**harittha**<br>a**hāsittha** |
-| **aor 1st** | a**hariṃ**<br>a**hāsiṃ** | a**harimha**<br>a**harimhā**<br>a**hāsimha** |
+| **aor 3rd** | a**hari** / a**hāsi** | a**hariṃsu** / a**haruṃ** / a**haṃsu** / a**hāsuṃ** |
+| **aor 2nd** | a**hari** / a**haro** / a**hāsi** | a**harittha** / a**hāsittha** |
+| **aor 1st** | a**hariṃ** / a**hāsiṃ** | a**harimha** / a**harimhā** / a**hāsimha** |
 
 | | **sg** | **pl** |
 | --- | --- | --- |
-| **aor 3rd** | **hari**<br>**hāsi** | **hariṃsu**<br>**haruṃ**<br>**haṃsu**<br>**hāsuṃ** |
-| **aor 2nd** | **hari**<br>**haro**<br>**hāsi** | **harittha**<br>**hāsittha** |
-| **aor 1st** | **hariṃ**<br>**hāsiṃ** | **harimha**<br>**harimhā**<br>**hāsimha** |
+| **aor 3rd** | **hari** / **hāsi** | **hariṃsu** / **haruṃ** / **haṃsu** / **hāsuṃ** |
+| **aor 2nd** | **hari** / **haro** / **hāsi** | **harittha** / **hāsittha** |
+| **aor 1st** | **hariṃ** / **hāsiṃ** | **harimha** / **harimhā** / **hāsimha** |
 
 ***
 
@@ -1985,9 +1985,9 @@ The root √han (to strike, kill) has two other substitutes: vadha and ghāta. (
 
 | | **sg** | **pl** |
 | --- | --- | --- |
-| **aor 3rd** | vi**hari**<br>vi**hāsi** | vi**hariṃsu**<br>vi**haruṃ**<br>vi**haṃsu**<br>vi**hāsuṃ** |
-| **aor 2nd** | vi**hari**<br>vi**haro**<br>vi**hāsi** | vi**harittha**<br>vi**hāsittha** |
-| **aor 1st** | vi**hariṃ**<br>vi**hāsiṃ** | vi**harimha**<br>vi**harimhā**<br>vi**hāsimha** |
+| **aor 3rd** | vi**hari** / vi**hāsi** | vi**hariṃsu** / vi**haruṃ** / vi**haṃsu** / vi**hāsuṃ** |
+| **aor 2nd** | vi**hari** / vi**haro** / vi**hāsi** | vi**harittha** / vi**hāsittha** |
+| **aor 1st** | vi**hariṃ** / vi**hāsiṃ** | vi**harimha** / vi**harimhā** / vi**hāsimha** |
 
 ***
 
@@ -1999,18 +1999,18 @@ Potential 1st per. plural, has the peculiar form viharemu.
 
 | | **sg** | **pl** | **reflexive sg** | **reflexive pl** |
 | --- | --- | --- | --- | --- |
-| **pr 3rd** | vihar**ati** | vihar**anti** | vihar**ate** | vihar**ante**<br>vihar**are** |
+| **pr 3rd** | vihar**ati** | vihar**anti** | vihar**ate** | vihar**ante** / vihar**are** |
 | **pr 2nd** | vihar**asi** | vihar**atha** | vihar**ase** | vihar**avhe** |
-| **pr 1st** | vihar**āmi** | vihar**āma** | vihar**e** | vihar**amhase**<br>vihar**āmhe** |
+| **pr 1st** | vihar**āmi** | vihar**āma** | vihar**e** | vihar**amhase** / vihar**āmhe** |
 | **imp 3rd** | vihar**atu** | vihar**antu** | vihar**ataṃ** | vihar**antaṃ** |
-| **imp 2nd** | vihar**a**<br>vihar**āsi**<br>vihar**āhi** | vihar**atha** | vihar**assu** | vihar**avho** |
+| **imp 2nd** | vihar**a** / vihar**āsi** / vihar**āhi** | vihar**atha** | vihar**assu** | vihar**avho** |
 | **imp 1st** | vihar**āmi** | vihar**āma** | vihar**e** | vihar**āmase** |
-| **opt 3rd** | vihar**e**<br>vihar**eyya** | vihar**eyyu**<br>vihar**eyyuṃ** | vihar**etha** | vihar**eraṃ** |
-| **opt 2nd** | vihar**e**<br>vihar**eyyāsi** | vihar**etha**<br>vihar**eyyātha** | vihar**etho**<br>vihar**eyyātho** | vihar**eyyavho**<br>vihar**eyyāvho** |
-| **opt 1st** | vihar**e**<br>vihar**eyyāmi** | vihar**ema**<br>vihar**emu**<br>vihar**eyyāma** | vihar**eyyaṃ** | vihar**emase**<br>vihar**eyyāmhe** |
+| **opt 3rd** | vihar**e** / vihar**eyya** | vihar**eyyu** / vihar**eyyuṃ** | vihar**etha** | vihar**eraṃ** |
+| **opt 2nd** | vihar**e** / vihar**eyyāsi** | vihar**etha** / vihar**eyyātha** | vihar**etho** / vihar**eyyātho** | vihar**eyyavho** / vihar**eyyāvho** |
+| **opt 1st** | vihar**e** / vihar**eyyāmi** | vihar**ema** / vihar**emu** / vihar**eyyāma** | vihar**eyyaṃ** | vihar**emase** / vihar**eyyāmhe** |
 | **fut 3rd** | vihar**issati** | vihar**issanti** | vihar**issate** | vihar**issante** |
 | **fut 2nd** | vihar**issasi** | vihar**issatha** | vihar**issase** | vihar**issavhe** |
-| **fut 1st** | vihar**issāmi** | vihar**issāma** | vihar**issaṃ** | vihar**issāmase**<br>vihar**issāmhe** |
+| **fut 1st** | vihar**issāmi** | vihar**issāma** | vihar**issaṃ** | vihar**issāmase** / vihar**issāmhe** |
 
 ***
 
@@ -2348,26 +2348,26 @@ wi
 
 | | **sg** | **pl** | **reflexive sg** | **reflexive pl** |
 | --- | --- | --- | --- | --- |
-| **pr 3rd** | vimucc**ati** | vimucc**anti** | vimucc**ate** | vimucc**ante**<br>vimucc**are** |
+| **pr 3rd** | vimucc**ati** | vimucc**anti** | vimucc**ate** | vimucc**ante** / vimucc**are** |
 | **pr 2nd** | vimucc**asi** | vimucc**atha** | vimucc**ase** | vimucc**avhe** |
-| **pr 1st** | vimucc**āmi** | vimucc**āma** | vimucc**e** | vimucc**amhase**<br>vimucc**āmhe** |
+| **pr 1st** | vimucc**āmi** | vimucc**āma** | vimucc**e** | vimucc**amhase** / vimucc**āmhe** |
 | **imp 3rd** | vimucc**atu** | vimucc**antu** | vimucc**ataṃ** | vimucc**antaṃ** |
-| **imp 2nd** | vimucc**a**<br>vimucc**āsi**<br>vimucc**āhi** | vimucc**atha** | vimucc**assu** | vimucc**avho** |
+| **imp 2nd** | vimucc**a** / vimucc**āsi** / vimucc**āhi** | vimucc**atha** | vimucc**assu** | vimucc**avho** |
 | **imp 1st** | vimucc**āmi** | vimucc**āma** | vimucc**e** | vimucc**āmase** |
-| **opt 3rd** | vimucc**e**<br>vimucc**eyya** | vimucc**eyyu**<br>vimucc**eyyuṃ** | vimucc**etha** | vimucc**eraṃ** |
-| **opt 2nd** | vimucc**e**<br>vimucc**eyyāsi** | vimucc**etha**<br>vimucc**eyyātha** | vimucc**etho**<br>vimucc**eyyātho** | vimucc**eyyavho**<br>vimucc**eyyāvho** |
-| **opt 1st** | vimucc**e**<br>vimucc**eyyāmi** | vimucc**ema**<br>vimucc**emu**<br>vimucc**eyyāma** | vimucc**eyyaṃ** | vimucc**emase**<br>vimucc**eyyāmhe** |
+| **opt 3rd** | vimucc**e** / vimucc**eyya** | vimucc**eyyu** / vimucc**eyyuṃ** | vimucc**etha** | vimucc**eraṃ** |
+| **opt 2nd** | vimucc**e** / vimucc**eyyāsi** | vimucc**etha** / vimucc**eyyātha** | vimucc**etho** / vimucc**eyyātho** | vimucc**eyyavho** / vimucc**eyyāvho** |
+| **opt 1st** | vimucc**e** / vimucc**eyyāmi** | vimucc**ema** / vimucc**emu** / vimucc**eyyāma** | vimucc**eyyaṃ** | vimucc**emase** / vimucc**eyyāmhe** |
 | **fut 3rd** | vimucc**issati** | vimucc**issanti** | vimucc**issate** | vimucc**issante** |
 | **fut 2nd** | vimucc**issasi** | vimucc**issatha** | vimucc**issase** | vimucc**issavhe** |
-| **fut 1st** | vimucc**issāmi** | vimucc**issāma** | vimucc**issaṃ** | vimucc**issāmase**<br>vimucc**issāmhe** |
+| **fut 1st** | vimucc**issāmi** | vimucc**issāma** | vimucc**issaṃ** | vimucc**issāmase** / vimucc**issāmhe** |
 
 ***
 
 | | **sg** | **pl** | **reflexive sg** | **reflexive pl** |
 | --- | --- | --- | --- | --- |
-| **aor 3rd** | vimucc**i**<br>vimucc**ī** | vimucc**iṃsu**<br>vimucc**uṃ** | vimucc**atha**<br>vimucc**ā**<br>vimucc**ittha** | vimucc**ū** |
-| **aor 2nd** | vimucc**i**<br>vimucc**o** | vimucc**ittha** | vimucc**ittho**<br>vimucc**ise** | vimucc**ivhaṃ** |
-| **aor 1st** | vimucc**iṃ** | vimucc**imha**<br>vimucc**imhā** | vimucc**a**<br>vimucc**aṃ**<br>vimucc**itthaṃ** | vimucc**imhase**<br>vimucc**imhe** |
+| **aor 3rd** | vimucc**i** / vimucc**ī** | vimucc**iṃsu** / vimucc**uṃ** | vimucc**atha** / vimucc**ā** / vimucc**ittha** | vimucc**ū** |
+| **aor 2nd** | vimucc**i** / vimucc**o** | vimucc**ittha** | vimucc**ittho** / vimucc**ise** | vimucc**ivhaṃ** |
+| **aor 1st** | vimucc**iṃ** | vimucc**imha** / vimucc**imhā** | vimucc**a** / vimucc**aṃ** / vimucc**itthaṃ** | vimucc**imhase** / vimucc**imhe** |
 
 ***
 

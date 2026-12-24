@@ -54,6 +54,7 @@ hooks:
   - tools/patimokkha_hook.py
   - tools/home_hook.py
   - tools/dark_image_hook.py
+  - tools/markup_hook.py
 copyright: Sāsanārakkha Buddhist Sanctuary · <a href="https://sasanarakkha.org/">sasanarakkha.org</a>
   · <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a>
 extra:

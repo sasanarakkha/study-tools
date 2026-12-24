@@ -143,7 +143,7 @@ lolappahīno ariyo sumedhaso
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
-| lola- | adj | | restless, hyperactive, agitated, (or)<br>longing, eager, greedy |
+| lola- | adj | | restless, hyperactive, agitated, (or) / longing, eager, greedy |
 | pahīno | pp | masc.nom.sg | abandoned, dispelled, eliminated, removed, given up |
 | ariyo | adj | masc.nom.sg | noble, distinguished |
 | sumedhaso | adj | masc.nom.sg | wise |
@@ -172,7 +172,7 @@ vandāmi saṅghaṃ aham-ādarena taṃ
 | --- | --- | --- | --- |
 | icc' = iti | ind | | thus |
 | evaṃ- | ind | | thus, this, like this, just as, such |
-| ekanta- | adj | | absolute, total, perfect, complete<br>(or)<br>only; merely; just |
+| ekanta- | adj | | absolute, total, perfect, complete / (or) / only; merely; just |
 | abhipūjaneyyakaṃ | adj | nt.acc.sg | to be highly worshiped, strongly venerated |
 | vatthu-ttayaṃ | noun | nt.acc.sg | Triple Gem (the Buddha, the Dhamma and the Saṅgha); lit. three things |
 | vandayatā | prp | masc.ins.sg | by respected; revered; honoured |

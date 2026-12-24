@@ -395,14 +395,14 @@ niṭṭhite ca pubbakicce: sace so divaso cātuddasī-paṇṇarasī-sāmaggīn
 | \#sāmaggīnaṃ | noun | fem.gen.pl | concord; unity; harmony | |
 | \#aññataro | pron | masc.nom.sg | a certain one (of) | |
 | yath'ājja | sandhi | | since today | |
-| \#yathā | ind | adv | like; as; as per<br>or<br>since; because | |
+| \#yathā | ind | adv | like; as; as per / or / since; because | |
 | \#ajja | ind | adv | today | |
 | uposatho | noun | masc.nom.sg | observance day | |
 | paṇṇaraso | noun | masc.nom.sg | fifteenth day of the lunar fortnight | |
 | cātuddaso | noun | masc.nom.sg | fourteenth day of the lunar fortnight | |
 | sāmaggo | noun | masc.nom.sg | [of the community] all present | |
 
-**When the preliminary duty has been completed, if the day is either one of the fourteenth, fifteenth lunar fortnight, or of unity; as per today, the fifteenth day Uposatha;<br>(or)<br>since today is the fifteenth day of the lunar fortnight (then) there is Uposatha;**
+**When the preliminary duty has been completed, if the day is either one of the fourteenth, fifteenth lunar fortnight, or of unity; as per today, the fifteenth day Uposatha; (or) since today is the fifteenth day of the lunar fortnight (then) there is Uposatha;**
 
 *when the preliminary duty has been finished: if the day is a certain one of the fourteenth, fifteenth or the unity, like today is the fifteenth day uposatha.*
 

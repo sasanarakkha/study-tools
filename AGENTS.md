@@ -10,6 +10,7 @@ This project contains materials for Pāḷi language study.
 
 ## Project Principles
 - **Clean Markdown Sources:** Keep `.md` files extremely user-friendly and focused on content. NEVER use raw HTML, special symbols like `&nbsp;`, or complex `<div>` wraps in the source files. All necessary formatting fixes or UI elements (like navigation buttons or table adjustments) MUST be implemented via scripts or build hooks.
+- **Reserved ` / ` (stacked table cell):** in `docs/6-pali-class/`, except `bhikkhu-patimokkha/`, a spaced slash `A / B` in a table cell is a line break: the build shows it as two lines on the web, in PDF and in DOCX. A tight slash (`of/when`) stays inline. So a spaced slash in a cell is never an inline separator. Alternatives in a cell are written ` / or / `. Implementation: `kamma/tech.md` → Clean markup conventions.
 - **Data Integrity:** All automated changes must be verified against original meaning and structure.
 - **Python Imports:** Prefer using a Hatch-based package structure (configured in `pyproject.toml`) for internal script and tool imports. Avoid `sys.path` hacks or `PYTHONPATH` exports in shell scripts.
 - **No line numbers in lasting documents:** pali-class files change all the time, so guides, rules, skills and other kept documents never cite `file.md:123`. Name the file and, if needed, the chant or sutta, word or quoted text.
@@ -67,5 +68,6 @@ For a script-only change, run the verification commands yourself and report the 
 
 **Do NOT report completion until all checks pass.** This is non-negotiable. Do not skip or defer these. Pyrefly warnings count as failures unless explicitly approved by the user. Type safety is mandatory, not optional.
 - **Verification:** Write tests for accurate data output (not UI components). Update the README when a regularly run script is added or changed (see Script Registry).
+- **New tests are ignored by git:** `tests/` is in `.gitignore`, so add a new test file with `git add -f` and say so when handing over.
 - **Research:** Search the web for framework/OS quirks.
 - **Pāli chant names never contain spaces:** write them hyphenated, e.g. `Cha-sāraṇīya-dhammā`, in the per pages, `sbs_index.csv` and the SBS table (`sbs_chant_pali_1/2`). Do not follow an epub spelling that has a space (`epub_check.py` still reports chant 27 as a `NAME` finding; it is intended).

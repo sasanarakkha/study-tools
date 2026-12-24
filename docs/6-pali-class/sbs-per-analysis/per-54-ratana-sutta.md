@@ -92,7 +92,7 @@ na no samaṃ atthi tathāgatena,
 | no | pron | 1.dat.pl | for us, to us |
 | samaṃ | adj | nt.nom.sg | even; equal |
 | atthi | verb | pr.3.sg | there is, it is, it does |
-| tathāgatena | noun | masc.ins.sg | with / by the Tathāgata, Thus-Gone One. |
+| tathāgatena | noun | masc.ins.sg | with/by the Tathāgata, Thus-Gone One. |
 
 **whatever any wealth, here or in the other world, — whatever superior treasure in the heavens, does not, for us, equal to the Thus-Gone One**
 

@@ -11,7 +11,7 @@ passa cittakataṃ bimbaṃ – arukāyaṃ samussitaṃ
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
 | passa | verb | imp.2.sg | see! look (at)! |
-| cittakataṃ | adj | nt.acc.sg | made by the mind (or) adorned; painted;<br>decorated |
+| cittakataṃ | adj | nt.acc.sg | made by the mind (or) adorned; painted; / decorated |
 | bimbaṃ | noun | nt.acc.sg | form, image, doll, puppet, i.e. body |
 | arukāyaṃ | noun | masc.acc.sg | collection of wounds, mass of sores |
 | samussitaṃ | pp | masc.acc.sg | elevated, propped up, lit. supported up together |

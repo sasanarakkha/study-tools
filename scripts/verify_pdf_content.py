@@ -1,0 +1,1 @@
+../../../dpd-pali-courses/scripts/verify_pdf_content.py

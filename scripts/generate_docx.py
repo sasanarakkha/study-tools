@@ -7,6 +7,8 @@ import pypandoc
 from docx import Document
 from docx.oxml import OxmlElement
 from docx.oxml.ns import qn
+from tools.clean_markup import stack_table_cells
+from tools.markup_hook import in_scope
 from tools.printer import printer as pr
 
 # Ensure pandoc is available
@@ -36,6 +38,7 @@ FOLDER_DIRS = {
 
 SBS_FOLDERS = frozenset(FOLDER_NAMES.keys())
 
+OPENXML_BR = "`<w:r><w:br/></w:r>`{=openxml}"
 PAGEBREAK = '\n\n```{=openxml}\n<w:p><w:r><w:br w:type="page"/></w:r></w:p>\n```\n\n'
 
 
@@ -159,6 +162,8 @@ def aggregate_markdown(
 
     for i, (file_path, content) in enumerate(files_data):
         c = clean_markdown_content(content)
+        if in_scope(os.path.relpath(file_path)):
+            c = stack_table_cells(c, OPENXML_BR)
         c = fix_internal_links(c)
         c = preprocess_inline_images(c)
 

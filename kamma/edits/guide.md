@@ -38,6 +38,7 @@ AGENTS.md is always loaded; these rules apply to every edit. Read them there:
 
 - **Data preservation**: AGENTS.md → Project Overview
 - **Clean Markdown**: AGENTS.md → Project Principles → Clean Markdown Sources
+- **Reserved ` / ` (stacked table cell)**: AGENTS.md → Project Principles
 - **No line numbers in lasting documents**: AGENTS.md → Project Principles
 - **Chant names without spaces**: AGENTS.md → Pre-Completion Validation → Pāli chant names never contain spaces
 

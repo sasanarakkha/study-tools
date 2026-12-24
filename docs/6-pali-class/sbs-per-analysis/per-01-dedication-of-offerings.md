@@ -74,7 +74,7 @@ sādhu no bhante bhagavā sucira-parinibbuto'pi
 | no | pron | 1.dat.pl | for us |
 | bhante | noun | masc.voc.sg | o sir, lord, reverend! |
 | bhagavā | noun | masc.nom.sg | Sublime One, Blessed One, Fortunate One, the Buddha |
-| sucira-<br>(or)<br>suciraṃ | adj | | very long, long time ago<br>(or)<br>after a very long time; eventually |
+| sucira- / (or) / suciraṃ | adj | | very long, long time ago / (or) / after a very long time; eventually |
 | parinibbuto- | pp | masc.nom.sg | who is completely extinguished, whose fire is out; gone out, attained liberation |
 | api | ind | emphat | even, even though |
 

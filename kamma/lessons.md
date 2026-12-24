@@ -38,3 +38,6 @@
 - 2026-11-28 [WORKFLOW] Archiving a one-time script broke its gitignored test's import; the test now loads it from scripts/archive/ by path.
 - 2026-11-28 [POSITIVE] The review replayed all 828 approved DB commands on the backup and compared 30,932 cells with live dpd.db, which proved the apply without re-running it.
 - 2026-11-28 [WORKFLOW] An owner follow-up (#53 POS change) after apply left the proposals JSON stale; the review caught it, so update the source-of-truth record in the same step as the page edit.
+- 2026-12-24 [WORKFLOW] `verify_pdf_content.py` reported no missing words because its fallback accepted any word in a long PDF; I reported that result without feeding it a missing word first.
+- 2026-12-24 [WORKFLOW] `tests/` is gitignored, so three new tests did not appear in `git status`.
+- 2026-12-24 [POSITIVE] The independent review proved the checker could not fail by testing it with invented words.

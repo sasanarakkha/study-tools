@@ -4372,11 +4372,11 @@ ekassa paccekabuddhassa jātassaraṃ oruyha nhāyantassa tīre ṭhapitesu kās
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
-| ekassa | adj | masc.gen.sg | of / when a certain, a single |
-| paccekabuddhassa | noun | masc.gen.sg | of / when Solitary Buddha |
+| ekassa | adj | masc.gen.sg | of/when a certain, a single |
+| paccekabuddhassa | noun | masc.gen.sg | of/when Solitary Buddha |
 | jātassaraṃ | noun | masc.acc.sg | natural lake, naturally occurring pool |
 | oruyha | verb | ger | descending, going down |
-| nhāyantassa | prp | masc.gen.sg | of / when bathing, taking a bath |
+| nhāyantassa | prp | masc.gen.sg | of/when bathing, taking a bath |
 | tīre | noun | nt.loc.sg | in shore, riverbank, beach |
 | ṭhapitesu | pp | nom.loc.pl | among placed, put down, lit. caused to stand |
 | kāsāvesu | noun | nom.loc.pl | among brown red robes, yellow brown robes |

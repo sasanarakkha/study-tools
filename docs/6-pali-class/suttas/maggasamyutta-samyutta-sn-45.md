@@ -171,7 +171,7 @@ katamā ca, bhikkhave, sammāpaṭipadā? seyyathidaṃ , sammādiṭṭhi ... s
 | 52613 | \#micchāpaṭipatti | | | | |
 | | \#\#micchā | | | | |
 | 40537 | \#\#paṭipatti | | | | |
-| 3105 or<br>3106 | \#adhikaraṇa | | | | |
+| 3105 or / 3106 | \#adhikaraṇa | | | | |
 | | \#hetu | | | | |
 | 36509 | nārādhako | | | | |
 | 52591 | micchādiṭṭhi | | | | |

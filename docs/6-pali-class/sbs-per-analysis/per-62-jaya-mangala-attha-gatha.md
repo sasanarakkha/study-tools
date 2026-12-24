@@ -148,7 +148,7 @@ saccaṃ vihāya mati-saccaka-vāda-ketuṃ, vād’ābhiropita-manaṃ ati-andh
 | mati- | noun | fem | intelligence; mind |
 | saccaka- | noun | | Saccaka |
 | vāda- | noun | | speech, statement, assertion, what is said |
-| ketuṃ | noun | masc.acc.sg | pride, arrogance. (or)<br>wisdom; discernment |
+| ketuṃ | noun | masc.acc.sg | pride, arrogance. (or) / wisdom; discernment |
 | vāda- | noun | | debate, argument, disputation |
 | abhiropita- | pp | | put on top, placed, (of an argument) refuted, debunked, disproved |
 | manaṃ | noun | | mind, mental faculty, intellect |

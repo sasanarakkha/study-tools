@@ -24,6 +24,8 @@ The site is built using [MkDocs](https://www.mkdocs.org/) with the [Material the
   - Add `OPENROUTER_API_KEY=your_key_here` to a `.env` file in the project root.
 
 #### Installation
+`tools/clean_markup.py` is a symlink into dpd-pali-courses, and the site build fails without it: keep that repo at `../../dpd-pali-courses`, or replace the link with the file, using the `Fetch clean_markup.py` step in `.github/workflows/deploy_site.yaml`.
+
 1. Install dependencies using [uv](https://docs.astral.sh/uv/):
    ```bash
    uv sync
@@ -79,6 +81,10 @@ These scripts are used for content generation, maintenance, and data integrity:
 - `kamma/edits/`: the `edit-all` skill for owner-requested changes to pali-class material: local `guide.md`; `common.md`, `learnings.md`, `improvements.md` are symlinked from dpd-pali-courses (edit them there). Audits live in `kamma/audit/`.
 - `scripts/verify_key.py`: Verifies the word-by-word tables in `sbs-per-analysis/`, `suttas/`, `bhikkhu-patimokkha/` and the Pātimokkha TSV (table shape, POS/Grammar/root/compound vocabulary, empty/English word cells, stray characters). Exits 1 on any finding.
   - Usage: `uv run python scripts/verify_key.py` (all) or `--folder per|sutta|pat|tsv|all`; `--dpd` adds an advisory DPD check (buckets IMPOSSIBLE, AMBIGUOUS, NOT-FOUND, ROOT-MISMATCH and EXAMPLE-CONFLICT) from the shared `dpd_check.py`; stub rows (POS, Grammar and English all empty, analysis still to do) are skipped.
+- `kamma/edits/scripts/verify_roots.py`: Compares the root meanings in the tables with DPD (shared from dpd-pali-courses; read-only).
+  - Usage: `uv run python kamma/edits/scripts/verify_roots.py --folder docs/6-pali-class/<name> --report temp/<name>_roots.tsv`, with `<name>` one of `suttas`, `sbs-per-analysis`, `bhikkhu-patimokkha`. Always pass `--folder`: the default folders are the courses'.
+- `scripts/verify_pdf_content.py`: Lists source words missing from a generated PDF (words under 6 letters and link URLs are ignored); exits 1 if any are missing. For `sbs-per-analysis` it reports the words of `pubbakicca-analysis.md`, which the generator leaves out of that PDF. For `bhikkhu-patimokkha` it reports `closing` from the folder's `index.md`, which is also left out. Shared from dpd-pali-courses.
+  - Usage: `uv run python scripts/verify_pdf_content.py --pdf output/pdf/<name>.pdf --md docs/6-pali-class/<name>`
 - `scripts/sbs_check.py`: Read-only check of the `sbs-per-analysis/` and `suttas/` pages against the SBS table in dpd-db (`sbs_1`/`sbs_2` for per, `discourses` for suttas). Reports `PALI`, `POS`, `ORPHAN`, `NO-SBS` and `META` (chapter/title/citation) issues; counts are lower bounds. It never writes to the DB.
   - Usage: `uv run python scripts/sbs_check.py <page or folder> [--since <git rev>] [--only PALI POS META ORPHAN NO-SBS] [--index <sbs_index.csv>]`. Pairing is the shared `sbs_sync.compare` (edit it in dpd-pali-courses); the Pātimokkha data is refused.
 - `scripts/epub_check.py`: Read-only check that the per pages, the SBS rows in dpd-db and `sbs_index.csv` agree with the source epub `sources/SBS_Pali-English_Recitations.epub` (the epub is the source of truth; chants 75–77 also use `sources/Nanatusita_Bhikkhupatimokkha.epub`). Kinds: `PAGE-PALI`, `SBS-PALI`, `WRONG-CHANT` (text found only in another chant), `NAME`, `PAGE-CITE`, `SBS-CITE`. Citations are looked up in the bilara corpus only when the page citation differs from the epub. It never writes to `docs/`, the DB, the index or the epub.

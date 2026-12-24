@@ -3,7 +3,7 @@
 ## Tools & Platforms
 
 - **Static site generator:** MkDocs with Material theme
-- **Python:** 3.12+ with uv, pandas, openpyxl, tabulate, beautifulsoup4, pillow
+- **Python:** 3.12+ with uv, pandas, openpyxl, tabulate, beautifulsoup4, pillow, pdfminer-six
 - **Hosting:** GitHub Pages
 - **CI/CD:** GitHub Actions
 
@@ -11,6 +11,13 @@
 
 1. Run `bash scripts/web_preprocessing.sh` to generate indices, update navigation, and localize assets.
 2. Run `uv run mkdocs build` to generate the static site.
+
+## Clean markup conventions
+
+- In `docs/6-pali-class/`, except `bhikkhu-patimokkha/`, a spaced slash `A / B` in a table cell is a line break. A tight slash stays inline. The sources hold no `<br>`.
+- `tools/clean_markup.py` does the replacement. `tools/markup_hook.py` applies it on the web and holds the one scope check, `in_scope`. `scripts/generate_pdfs.py` and `scripts/generate_docx.py` use both.
+- `tools/clean_markup.py` is a symlink into dpd-pali-courses. CI checks out only this repo, so `deploy_site.yaml` and `generate_documents.yaml` download the file from the courses' `main` before building. A courses change reaches the next build here without review.
+- Any symlinked module used by a CI build needs a download step like this in that workflow.
 
 ## Pātimokkha Data
 

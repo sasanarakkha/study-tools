@@ -1,0 +1,1 @@
+../../../dpd-pali-courses/tools/clean_markup.py

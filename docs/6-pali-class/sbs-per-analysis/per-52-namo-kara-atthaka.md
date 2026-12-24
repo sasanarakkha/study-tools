@@ -32,7 +32,7 @@ namo mahā-saṅghass'āpi visuddha-sīla-diṭṭhino, namo omāty'āraddhassa 
 | sīla- | noun | | behaviour, conduct, integrity |
 | diṭṭhino | adj | masc.dat.sg | with a view, having a belief |
 | namo | ind | | reverence (to), veneration (of), homage (to) |
-| omāty'āraddhassa | adj | masc.dat.sg | which is able of success<br>(or)<br>which (help one become) able of success |
+| omāty'āraddhassa | adj | masc.dat.sg | which is able of success / (or) / which (help one become) able of success |
 | omāti- | verb | pr.3rd.sg | measures up to; is able, is capable (of) |
 | āraddhassa | pp | masc.dat.sg | won; accomplished; succeeded |
 | ratanattayassa | noun | nt.dat.sg | to the triple gem |

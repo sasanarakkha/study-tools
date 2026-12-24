@@ -19,6 +19,10 @@ jobs:
         run: |
           rm -f tools/printer.py
           curl -fsSL "https://raw.githubusercontent.com/sasanarakkha/dpd-db-sbs/main/tools/printer.py" -o tools/printer.py
+      - name: Fetch clean_markup.py from dpd-pali-courses
+        run: |
+          rm -f tools/clean_markup.py
+          curl -fsSL "https://raw.githubusercontent.com/digitalpalidictionary/dpd-pali-courses/main/tools/clean_markup.py" -o tools/clean_markup.py
       - uses: astral-sh/setup-uv@v5
         with:
           enable-cache: true

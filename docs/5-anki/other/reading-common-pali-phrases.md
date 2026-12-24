@@ -20,7 +20,7 @@ You can download ODS file of analysis [here](https://github.com/sasanarakkha/stu
 
 It is available for testing and [feedback](https://docs.google.com/forms/d/1Z8Jjt0-E0HNX7ygABIzAcrChG23M3IOyoZGQ-EDRzXY/viewform?).
 
-Spot a mistake? <a class="link" href="">Fix it here</a>
+Spot a mistake? [Fix it here](https://docs.google.com/forms/d/1Z8Jjt0-E0HNX7ygABIzAcrChG23M3IOyoZGQ-EDRzXY/viewform?)
 
 - [Download the latest update](https://github.com/sasanarakkha/study-tools/releases/latest/download/reading-common-pali-phrases.apkg)
 

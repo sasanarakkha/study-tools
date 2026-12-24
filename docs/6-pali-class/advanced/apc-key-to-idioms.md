@@ -752,7 +752,7 @@ sac’āyaṃ kulaputto app’āyo samāno uḷāraṃ jīvikaṃ kappeti, tassa
 | tassa | pron | masc.gen.sg | of him |
 | bhavanti | verb | pr.3.pl | there are, are being, they become |
 | vattāro | noun | masc.nom.pl | who say, who speak, who comment |
-| udumbarakhādī-<br>(or)<br>udumbarakhādakaṃ<br>(or)<br>udumbarakhādikaṃ | noun<br>ind | masc.nom.sg<br>adv | squanderer; who wastes resources; lit. cluster fig eater<br>(or)<br>in the way of eating of figs (as adv. of manner. SCPN §52) |
+| udumbarakhādī- / (or) / udumbarakhādakaṃ / (or) / udumbarakhādikaṃ | noun / ind | masc.nom.sg / adv | squanderer; who wastes resources; lit. cluster fig eater / (or) / in the way of eating of figs (as adv. of manner. SCPN §52) |
 | va- | ind | | like, as |
 | ayaṃ | pron | masc.nom.sg | this |
 | kulaputto | noun | masc.nom.sg | son of a good family, respectable young man |

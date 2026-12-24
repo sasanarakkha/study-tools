@@ -57,7 +57,7 @@ evaṃ me sutaṃ, ekaṃ samayaṃ bhagavā sāvatthiyaṃ viharati pubb’ār�
 | sammodanīyaṃ | adj | fem.acc.sg | friendly; pleasant | |
 | kathaṃ | noun | fem.acc.sg | speech; story; talk | |
 | sāraṇīyaṃ | adj | fem.acc.sg | polite, pleasant, charming | saṃ + √raj･3 ya (desire, attach) + aṇīya+aṃ |
-| vītisāretvā | verb | abs | having concluded the conversation<br> | vi ati√sar･1 \*e (go, flow)+ \*e \> sāre (caus)+ tvā |
+| vītisāretvā | verb | abs | having concluded the conversation | vi ati√sar･1 \*e (go, flow)+ \*e \> sāre (caus)+ tvā |
 | ekamantaṃ | ind | adv | on one side; aside | |
 | nisīdi. | verb | aor.3rd.sg | sat down | ni√sad･1 a (sink, sit, settle)+a \> sada \> sīda (irreg)+i |
 
@@ -1242,7 +1242,7 @@ ye pana te bhikkhū arahanto khīṇāsavā vusitavanto katakaraṇīyā ohitabh
 | \#bhāraṃ | noun | masc.acc.sg | the burden; the load | √bhar･1 a (carry, support)\> bhār + \*a+aṃ |
 | anuppattasadatthā | adj | masc.nom.pl | who have achieved the highest goal; who have attained their purpose | dutiyā tappurisa as bahubbīhi |
 | \#anuppatta | pp | masc. | attained; achieved | anu+pa√ap･4 uṇā (reach, attain)+ta |
-| \#sadatthaṃ | noun | masc.acc.sg | highest good; true welfare OR one’s own benefit; personal welfare | sat \> sad + attha<br>or<br>sa + attha |
+| \#sadatthaṃ | noun | masc.acc.sg | highest good; true welfare OR one’s own benefit; personal welfare | sat \> sad + attha / or / sa + attha |
 | parikkhīṇabhavasaṃyojanā | adj | masc.nom.pl | who have worn away the bonds of being; who have exhausted the fetter of existence | dutiyā tappurisa as bahubbīhi |
 | \#parikkhīṇa | pp | masc. | exhausted; extinguished | pari√khī･1 a (exhaust, destroy)+na |
 | \#bhavasaṃyojanaṃ | noun | nt.acc.sg | the bond of existence; bondage to being | chaṭṭhī tappurisa |
@@ -1662,7 +1662,7 @@ ko nu kho, brāhmaṇa, hetu ko paccayo yaṃ tiṭṭhateva rājagahaṃ, tiṭ
 | puriso | noun | masc.nom.sg | man; person | |
 | ummaggaṃ | noun | masc.acc.sg | the wrong way; the wrong road | |
 | gahetvā | verb | abs | having taken | |
-| pacchāmukho | adj | masc.nom.sg | facing backwards; facing westward | kammādhāraya<br>as bahubbīhi |
+| pacchāmukho | adj | masc.nom.sg | facing backwards; facing westward | kammādhāraya / as bahubbīhi |
 | gaccheyya | verb | opt.3rd.sg | would go | |
 | eko | card | masc.nom.sg | one | |
 | sotthinā | ind | adv | safely | |
@@ -1795,7 +1795,7 @@ evaṃ vutte, gaṇakamoggallāno brāhmaṇo bhagavantaṃ etadavoca —
 | mukharā | adj | masc.nom.pl | talkative; garrulous | |
 | vikiṇṇavācā | adj | masc.nom.pl | chatty | |
 | indriyesu | noun | nt.loc.pl | regarding the sense faculties | |
-| aguttadvārā | adj | masc.nom.pl | not guarding the doors; with no self-restraint | kammadhāraya<br>as bahubbīhi |
+| aguttadvārā | adj | masc.nom.pl | not guarding the doors; with no self-restraint | kammadhāraya / as bahubbīhi |
 | \#na | ind | neg | not | |
 | \#guttadvārā | adj | masc.nom.pl | guarding the doors | kammadhāraya |
 | \#\#gutta | pp | masc. | guarded; protected | √gup + ta |
@@ -1834,7 +1834,7 @@ evaṃ vutte, gaṇakamoggallāno brāhmaṇo bhagavantaṃ etadavoca —
 | vibbhantacittā | adj | masc.nom.pl | with a wandering mind | kammadhāraya as bahubbīhi |
 | \#vibbhanta | adj (pp) | masc. | wandering; strayed | vi + √bham + ta |
 | \#cittā | noun | nt.nom.pl | minds | |
-| duppaññā | adj | masc.nom.pl | foolish; unintelligent | kammadhāraya<br>dur + pa + √ñā + a |
+| duppaññā | adj | masc.nom.pl | foolish; unintelligent | kammadhāraya / dur + pa + √ñā + a |
 | \#dur | ind | prefix | bad; wrong | |
 | \#paññā | noun | fem.nom.sg | knowledge; understanding | |
 | eḷamūgā | adj | masc.nom.pl | stupid as sheep | kammadhāraya |
@@ -1862,14 +1862,14 @@ evaṃ vutte, gaṇakamoggallāno brāhmaṇo bhagavantaṃ etadavoca —
 | agārasmā | noun | nt.abl.sg | from home | |
 | anagāriyaṃ | noun | nt.acc.sg | to homelessness | |
 | pabbajitā | pp | masc.nom.pl | have gone forth | |
-| asaṭhā | adj | masc.nom.pl | honest; sincere | kammadhāraya<br>na + saṭha |
-| amāyāvino | adj | masc.nom.pl | not deceitful; not hypocritical | kammadhāraya<br>na + māyāvī |
-| aketabino | adj | masc.nom.pl | not treacherous; not fraudulent | kammadhāraya<br>na + ketabī |
-| anuddhatā | adj | masc.nom.pl | not arrogant; not pompous | kammadhāraya<br>na + uddhata |
-| anunnaḷā | adj | masc.nom.pl | not haughty; not conceited | kammadhāraya<br>na + unnaḷa |
-| acapalā | adj | masc.nom.pl | steady; steadfast | kammadhāraya<br>na + capala |
-| amukharā | adj | masc.nom.pl | not talkative; not garrulous | kammadhāraya<br>na + mukhara |
-| avikiṇṇavācā | adj | masc.nom.pl | not chatty | kammadhāraya<br>as bahubbīhi (na + vikiṇṇa + vāca) |
+| asaṭhā | adj | masc.nom.pl | honest; sincere | kammadhāraya / na + saṭha |
+| amāyāvino | adj | masc.nom.pl | not deceitful; not hypocritical | kammadhāraya / na + māyāvī |
+| aketabino | adj | masc.nom.pl | not treacherous; not fraudulent | kammadhāraya / na + ketabī |
+| anuddhatā | adj | masc.nom.pl | not arrogant; not pompous | kammadhāraya / na + uddhata |
+| anunnaḷā | adj | masc.nom.pl | not haughty; not conceited | kammadhāraya / na + unnaḷa |
+| acapalā | adj | masc.nom.pl | steady; steadfast | kammadhāraya / na + capala |
+| amukharā | adj | masc.nom.pl | not talkative; not garrulous | kammadhāraya / na + mukhara |
+| avikiṇṇavācā | adj | masc.nom.pl | not chatty | kammadhāraya / as bahubbīhi (na + vikiṇṇa + vāca) |
 | indriyesu | noun | nt.loc.pl | regarding the sense faculties | |
 | guttadvārā | adj | masc.nom.pl | guarding the doors; who are well-guarded | kammadhāraya as bahubbīhi |
 
@@ -1889,8 +1889,8 @@ evaṃ vutte, gaṇakamoggallāno brāhmaṇo bhagavantaṃ etadavoca —
 | tibbagāravā | adj | masc.nom.pl (+loc) | with keen respect (for); who highly value | kammadhāraya |
 | \#tibba | adj | masc. | intense; acute (lit: sharp) | |
 | \#gāravā | noun | masc.nom.pl | respect(s) | |
-| nabāhulikā | adj | masc.nom.pl | not excessive; not living luxuriously | kammadhāraya<br>na + bāhulika |
-| nasāthalikā | adj | masc.nom.pl | not lax; not lethargic | kammadhāraya<br>na + sāthalika |
+| nabāhulikā | adj | masc.nom.pl | not excessive; not living luxuriously | kammadhāraya / na + bāhulika |
+| nasāthalikā | adj | masc.nom.pl | not lax; not lethargic | kammadhāraya / na + sāthalika |
 | okkamane | noun | nt.loc.sg | decline; backsliding | |
 | nikkhittadhurā | adj | masc.nom.pl | shirking responsibility (towards); discarded responsibility | dutiyā tappurisa as bahubbīhi |
 | \#nikkhitta | pp | masc. | discarded; rejected | ni + √khip + ta |
