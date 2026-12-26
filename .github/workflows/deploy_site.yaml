@@ -6,6 +6,10 @@ on:
       - 'docs/**'
       - 'mkdocs.yaml'
       - 'identity/**'
+      - 'tools/**'
+      - 'scripts/**'
+      - 'pyproject.toml'
+      - 'uv.lock'
       - '.github/workflows/deploy_site.yaml'
   workflow_dispatch:
 permissions:
@@ -15,21 +19,17 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Fetch printer.py from dpd-db
-        run: |
-          rm -f tools/printer.py
-          curl -fsSL "https://raw.githubusercontent.com/sasanarakkha/dpd-db-sbs/main/tools/printer.py" -o tools/printer.py
       - name: Fetch clean_markup.py from dpd-pali-courses
         run: |
           rm -f tools/clean_markup.py
-          curl -fsSL "https://raw.githubusercontent.com/digitalpalidictionary/dpd-pali-courses/main/tools/clean_markup.py" -o tools/clean_markup.py
+          curl -fsSL "https://raw.githubusercontent.com/digitalpalidictionary/dpd-pali-courses/94fbacdc61a21e31531d108bfee5331c6c4211ea/tools/clean_markup.py" -o tools/clean_markup.py
       - uses: astral-sh/setup-uv@v5
         with:
           enable-cache: true
           python-version: "3.12"
       - run: uv sync --frozen
       - run: bash scripts/web_preprocessing.sh
-      - run: uv run mkdocs build
+      - run: uv run mkdocs build --strict
       - uses: peaceiris/actions-gh-pages@v4
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}

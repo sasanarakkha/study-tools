@@ -19,11 +19,6 @@ jobs:
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
 
-      - name: Fetch printer.py from dpd-db
-        run: |
-          rm -f tools/printer.py
-          curl -fsSL "https://raw.githubusercontent.com/sasanarakkha/dpd-db-sbs/main/tools/printer.py" -o tools/printer.py
-
       - uses: astral-sh/setup-uv@v5
         with:
           enable-cache: true
@@ -52,8 +47,6 @@ jobs:
             exit 0
           fi
           git commit -m "regen: patimokkha pages"
-          # printer.py was overwritten above; keep the rebase from tripping over it
-          git checkout -- tools/printer.py
           git pull --rebase origin main
           git push
           echo "changed=true" >> "$GITHUB_OUTPUT"
