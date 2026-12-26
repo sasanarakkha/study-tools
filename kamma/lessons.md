@@ -41,3 +41,4 @@
 - 2026-12-24 [WORKFLOW] `verify_pdf_content.py` reported no missing words because its fallback accepted any word in a long PDF; I reported that result without feeding it a missing word first.
 - 2026-12-24 [WORKFLOW] `tests/` is gitignored, so three new tests did not appear in `git status`.
 - 2026-12-24 [POSITIVE] The independent review proved the checker could not fail by testing it with invented words.
+- 2026-12-26 [WORKFLOW] Ignored files brought into Git were checked with ruff only, but pre-commit also runs pyright on `tests/`; review found 3 errors that would have blocked the commit. Run every commit hook on such files (`pre-commit run --files …`) while planning.

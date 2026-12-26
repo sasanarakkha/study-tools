@@ -1,0 +1,17 @@
+# Handoff — epub alignment (updated 2026-11-28 after Phase 8; all plan tasks `[x]`)
+
+**Phase 8 done 2026-11-28 (Opus):** 3 epub typos (ch24 `domanss’`, ch39 `bhikkhu`, ch19 `sankhalikhitaṁ`) posted after owner approval: https://github.com/sasanarakkha/pali-english-recitations/issues/32. The Nanatusita epub has no typo, so no issue. `paṭīgha` was left out: a Thai chanting spelling. List: `temp/epub-typos.md`; body: `temp/epub-typos-issue-pali-english-recitations.md`; repo clone `temp/pali-english-recitations` (scratch, can be deleted). Possible dpd-db follow-up for the owner: DPS stub `sankhalikhita` (58150, no meaning). **Next:** the owner skims `git diff docs`, then `/kamma:3-review` in a fresh session. The sections below are older context.
+
+**State:** Phases 1–7 done (6.1 now `[x]`). Round 2 applied 2026-11-28 (Fast/Sonnet): db 34 rows written, 15 page edits in 9 files (per-17/31/53/55 −1 line each), audit 1 row removed (17-20), 2 shifted; backups in `kamma/edits/backups/round2/` (gitignored); verification in plan 7.4, re-check in plan 7.5 (274 items left, all `leave`/expected; per sbs_check now PALI 90 · POS 226 · ORPHAN 148 · NO-SBS 103 · META 30 = 597; handoff 5's counts refreshed). Plan `[ ]`: 8.1–8.3 (Pro).
+
+**Next:** `/kamma:2-do 20261127_epub_alignment` with the **Pro** model, Phase 8 (report epub Pāli typos upstream; nothing is posted before the owner approves the text). After Phase 8: the smoke gate was targeted pytest only (62 passed); then ask the owner to skim `git diff docs`, then `/kamma:3-review` in a fresh session.
+
+**Uncommitted files touched by round 2:** 9 `docs/6-pali-class/sbs-per-analysis/*.md` pages (per-17, 21, 24, 26, 31, 36, 48, 53, 55), `kamma/audit/sbs-per-audit/sbs-per-analysis-review-by-chant.md`, `kamma/draft/5-sbs-sync-preexisting.md`, the thread's `plan.md`/`handoff.md`; outside the repo `dpd.db` (34 rows; the owner commits in dpd-db). Scratch: `temp/epub_verify_apply_r2.py`, `temp/epub_r2_*`, `temp/epub-proposals-round2-recheck.*`. Ready to commit (the owner commits).
+
+**Known issues (unchanged):** stale audit references at audit lines 1551, 1652 (per-24), 823 (row 53-55 says line 298 but `sotthiṃ` is on per-53:292, pre-existing) and row 53-56 → per-53:304; stray commas in per-55 table cells; audit row L1659 open. Not a typo: `oḷāro` (owner ruling E0518); excluded from Phase 8. Three expected leaves remain from round 2 (E0007 epub typo, E0266/E0267 Thai leaders); E0007 is an epub typo candidate for Phase 8.
+
+**Finalize reminders:** move `scripts/epub_apply.py` to `scripts/archive/`; the owner skims `git diff docs` before archiving; targeted pytest paths only. Unrelated dirty files, not touched: `.gitignore`, `mkdocs.yaml`, `kamma/draft/3-dpd-example-rule.md`.
+
+**Phase 8 (Pro):** one GitHub issue per repo (`sasanarakkha/pali-english-recitations`, `sasanarakkha/nanatusita-patimokkha`), body starting "In case there ever be second edition...", with the four-test reasoning for typo vs variant (spec section 5, plan 8.1–8.3). It does not depend on round 2.
+
+**Earlier context:** Round 1 applied 2026-11-27/28: backups `kamma/edits/backups/2026-11-27-epub-sync*.json/csv`; round-1 record `temp/epub-proposals-round1.json`, script `temp/epub-recommend-round1.py`; round-2 JSON `temp/epub-proposals-round2.json`, decisions script `kamma/audit/scratch/epub-recommend-r2.py` (gitignored). Do not edit `kamma/audit/scratch/epub-proposals.json` or `epub-recommend.py`.
