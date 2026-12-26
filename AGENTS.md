@@ -68,6 +68,5 @@ For a script-only change, run the verification commands yourself and report the 
 
 **Do NOT report completion until all checks pass.** This is non-negotiable. Do not skip or defer these. Pyrefly warnings count as failures unless explicitly approved by the user. Type safety is mandatory, not optional.
 - **Verification:** Write tests for accurate data output (not UI components). Update the README when a regularly run script is added or changed (see Script Registry).
-- **New tests are ignored by git:** `tests/` is in `.gitignore`, so add a new test file with `git add -f` and say so when handing over.
 - **Research:** Search the web for framework/OS quirks.
 - **Pāli chant names never contain spaces:** write them hyphenated, e.g. `Cha-sāraṇīya-dhammā`, in the per pages, `sbs_index.csv` and the SBS table (`sbs_chant_pali_1/2`). Do not follow an epub spelling that has a space (`epub_check.py` still reports chant 27 as a `NAME` finding; it is intended).

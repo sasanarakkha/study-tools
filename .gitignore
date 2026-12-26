@@ -3,7 +3,6 @@ temp-push
 .claude
 .opencode/
 GEMINI.md
-ClAUDE.md
 NOTES.md
 site/
 .venv/
@@ -13,7 +12,7 @@ __init__.py
 build/
 dist/
 temp/
-archive
+/archive/
 dpd_operations.log
 .env
 output/pdf/
@@ -27,6 +26,4 @@ kamma/edits/handoff.md
 kamma/edits/history/
 kamma/edits/backups/
 
-# Local tests (this repo keeps its tests untracked)
-tests/
 sources/
