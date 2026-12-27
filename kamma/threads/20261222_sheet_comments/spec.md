@@ -54,7 +54,7 @@ The sheet has been frozen since 2026-11-11. The source of truth is `data/patimok
 
 - Applying the audit `kamma/audit/pat-audit/pat-audit-tsv.md`: separate thread under issue #24, after this one.
 - Google API login or a permanent extraction script.
-- The hyphen-notation change (`kamma/draft/sandhi-comp-parts-marking.md`).
+- The hyphen-notation change (`kamma/drafts/sandhi-comp-parts-marking.md`).
 - SBS sync: not needed for Pātimokkha changes.
 
 ## Notes for the later #24 thread
