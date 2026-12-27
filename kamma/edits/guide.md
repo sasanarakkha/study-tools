@@ -23,6 +23,7 @@ Check every place for every edit.
 
 - Stub pages (SN 12, 43, 45, 46, 47 in `suttas/`) have only the `ID` and word rows with an empty analysis. That is future work, not an error. When a stub row gets its analysis, the `ID` headword and its DPD example settle POS and gloss.
 - Pātimokkha: the TSV is the source. dpd-db reads the TSV directly, so a Pātimokkha change is complete after the TSV edit and the regeneration; there is no SBS sync. `pat_*` fields of the SBS table are not this repo's data: never touch them. Details: `kamma/tech.md` → Pātimokkha Data.
+- `class_*` fields of the SBS table hold the dpd-pali-courses key sentences. They are synced from that repo's edits, not from an edit here.
 
 ## Rules
 
