@@ -159,7 +159,7 @@ Also add `verify_key.py` as a pre-commit hook for `docs/6-pali-class/` and the T
 
 ## Step 9: black boxes in the PDFs
 
-**Status: fixed (2026-12-27); awaiting the check on the GitHub-built PDF.** `read_source` in `scripts/generate_pdfs.py` replaces `･` with `·`, with a test, and the HTML built for the suttas PDF has no `･` left. Only `suttas.pdf` was affected: `pubbakicca-analysis.md` is in none of the three PDFs. The text below is the original finding.
+**Status: complete (2026-12-27).** Commit `b8808088`; no thread (quick run). The PDF and site workflows passed, and the `suttas.pdf` built on GitHub has 222 `·` in Inter and no `･`; the owner confirmed the look. `read_source` in `scripts/generate_pdfs.py` replaces `･` with `·`, with a test. Only `suttas.pdf` was affected: `pubbakicca-analysis.md` is in none of the three PDFs. The text below is the original finding.
 
 Found on 2026-12-27, while testing step 2.
 
