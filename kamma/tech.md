@@ -18,6 +18,7 @@
 - `tools/clean_markup.py` does the replacement. `tools/markup_hook.py` applies it on the web and holds the one scope check, `in_scope`. `scripts/generate_pdfs.py` and `scripts/generate_docx.py` use both.
 - `tools/clean_markup.py` is a symlink into dpd-pali-courses. CI checks out only this repo, so `deploy_site.yaml` and `generate_documents.yaml` download the file at a fixed courses commit before building. A courses change reaches the build only when the commit number is raised in both workflows.
 - Any symlinked module used by a CI build needs a download step like this in that workflow.
+- The PDF font, Inter, lacks `･` (U+FF65), and the GitHub runner has no other font for it, so `scripts/generate_pdfs.py` prints it as `·`. A PDF made on a Mac does not show such a gap, because macOS has a fallback font.
 
 ## Pātimokkha Data
 

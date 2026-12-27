@@ -68,3 +68,10 @@ def test_pdf_source_stacks_only_in_scope() -> None:
     page = os.path.abspath("docs/6-pali-class/suttas/sn-35/35-247.md")
     assert "<br>" in read_source(page)
     assert "<br>" not in read_source("docs/6-pali-class/bhikkhu-patimokkha/index.md")
+
+
+def test_pdf_source_replaces_dot_missing_from_font() -> None:
+    page = "docs/6-pali-class/suttas/mn-107-ganakamoggallanasuttam.md"
+    content = read_source(page)
+    assert "\uff65" not in content
+    assert "\u00b7" in content

@@ -159,6 +159,8 @@ Also add `verify_key.py` as a pre-commit hook for `docs/6-pali-class/` and the T
 
 ## Step 9: black boxes in the PDFs
 
+**Status: fixed (2026-12-27); awaiting the check on the GitHub-built PDF.** `read_source` in `scripts/generate_pdfs.py` replaces `･` with `·`, with a test, and the HTML built for the suttas PDF has no `･` left. Only `suttas.pdf` was affected: `pubbakicca-analysis.md` is in none of the three PDFs. The text below is the original finding.
+
 Found on 2026-12-27, while testing step 2.
 
 **Problem.** The character `･` (U+FF65), as in `√bhū･1`, shows as a black box in the public `suttas.pdf`. The PDF font Inter lacks it, and GitHub has no other font for it. Macs have one, so PDFs made there look right. It is the only character in the `docs/6-pali-class/` sources that the font lacks: 222 times in `mn-107-ganakamoggallanasuttam.md` and 25 times in `pubbakicca-analysis.md`.
