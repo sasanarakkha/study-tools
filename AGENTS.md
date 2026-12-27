@@ -38,7 +38,7 @@ Scripts that run once (like data migrations or one-time transformations) MUST be
 
 ## Pali-class Edits
 - Any owner-requested change to pali-class material (`docs/6-pali-class/sbs-per-analysis`, `suttas`, the Pātimokkha TSV `data/patimokkha_word_by_word.tsv`): a table row, Pāli line, translation, SBS sync of a change, or applying approved audit fixes: use the `edit-all` skill, i.e. follow `kamma/edits/guide.md`.
-- `kamma/edits/common.md`, `learnings.md` and `improvements.md` are symlinks into `../../dpd-pali-courses/kamma/edits/`; edit them there. `kamma/edits/guide.md` and the `edit-all` skill (`.claude/skills/`, gitignored) are local.
+- `kamma/edits/common.md` and `improvements.md` are symlinks into `../../dpd-pali-courses/kamma/edits/`; edit them there. `kamma/edits/guide.md` and the `edit-all` skill (`.claude/skills/`, gitignored) are local.
 - When you improve this skill, check whether the sibling skill in dpd-pali-courses needs the same change (see `kamma/edits/common.md`).
 - The guide links to rules in this file by name and section (guide → Rules in AGENTS.md): data preservation, clean Markdown, no line numbers, chant names without spaces. When you rename, move, add or remove one of these rules, update those links.
 

@@ -78,7 +78,7 @@ These scripts are used for content generation, maintenance, and data integrity:
   - Usage: `uv run python kamma/edits/scripts/dpd_lookup.py <lemma> [--sentence "<text>"]`
 - `kamma/edits/scripts/sbs_sync.py`: SBS sheet sync helper (`show`/`find`/`set`/…). Shared code (`sbs_sync`, `dpd_check`) is imported as `kamma.edits.scripts.<module>` through the folder link; edit it in dpd-pali-courses.
   - Usage: `uv run python kamma/edits/scripts/sbs_sync.py show <id> --group discourses`
-- `kamma/edits/`: the `edit-all` skill for owner-requested changes to pali-class material: local `guide.md`; `common.md`, `learnings.md`, `improvements.md` are symlinked from dpd-pali-courses (edit them there). Audits live in `kamma/audit/`.
+- `kamma/edits/`: the `edit-all` skill for owner-requested changes to pali-class material: local `guide.md`; `common.md` and `improvements.md` are symlinked from dpd-pali-courses (edit them there). Audits live in `kamma/audit/`.
 - `scripts/verify_key.py`: Verifies the word-by-word tables in `sbs-per-analysis/`, `suttas/`, `bhikkhu-patimokkha/` and the Pātimokkha TSV (table shape, POS/Grammar/root/compound vocabulary, empty/English word cells, stray characters). Exits 1 on any finding.
   - Usage: `uv run python scripts/verify_key.py` (all) or `--folder per|sutta|pat|tsv|all`; `--dpd` adds an advisory DPD check (buckets IMPOSSIBLE, AMBIGUOUS, NOT-FOUND, ROOT-MISMATCH and EXAMPLE-CONFLICT) from the shared `dpd_check.py`; stub rows (POS, Grammar and English all empty, analysis still to do) are skipped.
 - `kamma/edits/scripts/verify_roots.py`: Compares the root meanings in the tables with DPD (shared from dpd-pali-courses; read-only).

@@ -1,6 +1,6 @@
 # Pali-class edit guide
 
-Read `kamma/edits/common.md` first; this file adds what is specific to this repo. Entry point for agents: the `edit-all` skill (`.claude/skills/edit-all/SKILL.md`, local) and AGENTS.md → Pali-class Edits. `common.md`, `learnings.md`, `improvements.md` and `kamma/edits/scripts/` are symlinks into `../../dpd-pali-courses/kamma/edits/`; edit them there.
+Read `kamma/edits/common.md` first; this file adds what is specific to this repo. Entry point for agents: the `edit-all` skill (`.claude/skills/edit-all/SKILL.md`, local) and AGENTS.md → Pali-class Edits. `common.md`, `improvements.md` and `kamma/edits/scripts/` are symlinks into `../../dpd-pali-courses/kamma/edits/`; edit them there.
 
 ## Scope
 
