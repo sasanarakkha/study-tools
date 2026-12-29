@@ -1,6 +1,8 @@
 .DS_Store
 temp-push
-.claude
+.claude/*
+!.claude/skills/
+!.claude/agents/
 .opencode/
 GEMINI.md
 NOTES.md

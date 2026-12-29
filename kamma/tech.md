@@ -52,7 +52,7 @@ Developers maintaining the study-tools website.
 - **Automation First:** Prefer scripts over manual edits for large-scale formatting changes to ensure consistency and repeatability.
 - **Prose Improvement:** Use `scripts/rewrite_english.py` for AI-assisted interactive rewriting of English prose with Pāḷi term preservation.
 - **Grammar Validation:** Use `scripts/grammar_check.py` for offline LanguageTool-based grammar and spelling checks.
-- **Audit findings live in `kamma/audit/`** (`pat-audit/`, `sutta-audit/`, `sbs-per-audit/`), each following `audit-guide.md`. Rows still to apply or decide keep a status (`owner-reviewed`, `keep (n)`, `adjust: <fix>`, `undecided`); an `adjust` status overrides the original suggestion, and `undecided` rows wait for the owner. `drop` / `gone` rows are removed (AGENTS.md → Material Audits).
+- **Audit findings live in `kamma/audit/units/`**, one file per unit with an `index.md`, written by the `audit` skill (`kamma/audit/guide.md`). The old audits (`pat-audit/`, `sutta-audit/`, `sbs-per-audit/`) keep their open rows, with the status words `owner-reviewed`, `keep (n)`, `adjust: <fix>` and `undecided`, until their unit is audited again (`kamma/audit/guide.md` → Old audits).
 
 ## Website Styling (`identity/sbs.css`)
 

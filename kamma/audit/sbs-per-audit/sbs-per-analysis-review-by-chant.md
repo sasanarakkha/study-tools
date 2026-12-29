@@ -29,7 +29,7 @@ Date: 2026-11-09. Source of every suggestion: (1) the original audit `kamma/arch
 
 | Policy | From | Rule | Rows | Re-check |
 |---|---|---|---| --- |
-| **A5.1** | Audit 5.1 | `1st`/`2nd`/`3rd` → `1`/`2`/`3` in Grammar | 19 | undecided |
+| **A5.1** | Audit 5.1 | `1st`/`2nd`/`3rd` → `1`/`2`/`3` in Grammar | 18 | undecided |
 | **A5.2** | Audit 5.2 | `instr`/`inst` → `ins` | 17 | undecided |
 | **A5.3** | Audit 5.3 | reflexive notation → `refl`, mood first (`imp.refl.1.pl`). **Pair with B-11.2 — keep one.** | 14 | undecided |
 | **A5.4** | Audit 5.4 | `emphat`/`emph.`/`emp` → `emph` | 0 | undecided |
@@ -41,17 +41,17 @@ Date: 2026-11-09. Source of every suggestion: (1) the original audit `kamma/arch
 | **A5.10** | Audit 5.10 | `neg`/`conj`/`interr`/`prep`/`adv` in the POS column → POS `ind`, word moved to Grammar. *Caveat: the audit text also lists `card`; I did not compute `card` rows because audit D4 and B-P8 want POS `card` — confirm.* | 9 | undecided |
 | **A5.11** | Audit 5.11 | `from loc.sg` → `adv`; `from ger` → `ger` | 0 | undecided |
 | **A5.12** | Audit 5.12 | `fem nom pl` → `fem.nom.pl` | 0 | undecided |
-| **D3** | Audit D3 | `<br>` inside tables: keep (document exception) or convert `A<br>(or)<br>B` → `A (or) B` | 6 | undecided |
+| **D3** | Audit D3 | `<br>` inside tables: keep (document exception) or convert `A<br>(or)<br>B` → `A (or) B` | 5 | undecided |
 | **D4** | Audit D4 | unify composite POS values (`pp as adj`, `adj (as noun)`, `v + pn`, …) — **decision needed which form**; Reviewer B's rows (B-N…) already propose one form for the `pp as adj` / `adj (as noun)` family | 17 | undecided |
 | **D5** | Audit D5 | unbold Pāḷi chant lines that are bolded like translations | 19 | undecided |
 | **D8** | Audit D8 | quote-style sweep (straight apostrophes, balanced pairs) | 22 | undecided |
 | **B11.2** | Reviewer B 11.2 | **drop `refl`** (`imp.1.pl`) — *alternative to A5.3, keep one* | 7 | undecided |
 | **B11.3** | Reviewer B 11.3 | **blank** Grammar of compound members (`word-`) that carry a bare gender — *alternative to the A5.7 keep-bare-gender stance; 531 of ~700 compound rows are already empty* | 34 | undecided |
 | **B11.4** | Reviewer B 11.4 | POS `ger`/`abs` with empty Grammar instead of `verb`+`ger`/`abs` — *alternative to the corpus convention (130 rows keep `verb`); if chosen, extend to all rows* | 20 | undecided |
-| **BP1** | Reviewer B P1 | `ind` rows: Grammar ∅ → `adv` (DPD sub-type) | 128 | undecided |
+| **BP1** | Reviewer B P1 | `ind` rows: Grammar ∅ → `adv` (DPD sub-type) | 124 | undecided |
 | **BP2** | Reviewer B P2 | `ca` etc: Grammar ∅ → `conj` | 114 | undecided |
 | **BP3** | Reviewer B P3 | Grammar ∅ → `emph` | 44 | undecided |
-| **BP4** | Reviewer B P4 | Grammar ∅ → `excl` (`handa`, `namo`, `vata`, `addhā`) | 21 | undecided |
+| **BP4** | Reviewer B P4 | Grammar ∅ → `excl` (`handa`, `namo`, `vata`, `addhā`) | 13 | undecided |
 | **BP5** | Reviewer B P5 | Grammar ∅ → `prep` | 5 | undecided |
 | **BP6** | Reviewer B P6 | Grammar ∅ → `interr` | 8 | undecided |
 | **BP7** | Reviewer B P7 | POS `ind` → `sandhi` for fused words (`kiñcāpi`, `yadidaṃ`, `n'eva` …); leave Grammar empty | 17 | undecided |
@@ -746,27 +746,6 @@ Note: P-tagged rows of the **BP** policies are written in the tables with source
 | 51-07 | 67 | `visuddhi-` | Grammar `fem` → ∅ (reviewer blanks bare gender on compound member; audit 5.7 keeps it) — policy 11.3 | B-11.3 | undecided — owner decision B11.3/A5.7 (blank or keep bare gender on compound members); DPD visuddhi = fem |
 | 51-09 | 105 | `sayaṃ` | Grammar ∅ → `adv` | B-P1 | keep (9) |
 | 51-10 | 108 | `ca` | Grammar ∅ → `conj` | B-P2 | keep (9) |
-
-## 52 — Namo-Kāra-Aṭṭhaka
-
-`per-52-namo-kara-atthaka.md` — 14 suggestion(s)
-
-| ID | Line | Word | Suggestion | Source | Re-check |
-|---|---|---|---|---| --- |
-| 52-01 | 10 | `namo` | Grammar ∅ → `excl` | B-P4 | keep (9) |
-| 52-02 | 12 | `sammā-` | Grammar ∅ → `adv` | B-P1 | keep (9) |
-| 52-03 | 15 | `namo` | Grammar ∅ → `excl` | B-P4 | keep (9) |
-| 52-04 | 20 | `idha` | Grammar ∅ → `adv` | B-P1 | keep (9) |
-| 52-05 | 28 | `namo` | Grammar ∅ → `excl` | B-P4 | keep (9) |
-| 52-06 | 34 | `namo` | Grammar ∅ → `excl` | B-P4 | keep (9) |
-| 52-07 | 35 |  | **D3** `<br>` inside table cells (lines 35). Policy: keep (note the exception) or convert `A<br>(or)<br>B` → `A (or) B`. | A8-D3 | undecided — owner decision D3 (`<br>` in table cells); `<br>(or)<br>` is still at per-52:35 although mech says gone |
-| 52-08 | 36 | `omāti-` | Grammar `pr.3rd.sg` → `pr.3.sg` | A5.1 | keep (8) |
-| 52-11 | 39 | `sādhukaṃ` | Grammar ∅ → `adv` | B-P1 | keep (9) |
-| 52-13 | 47 | `namo` | Grammar ∅ → `excl` | B-P4 | keep (9) |
-| 52-15 | 51 | `namo-` | Grammar ∅ → `excl` | B-P4 | keep (8) |
-| 52-16 | 63 | `namo-` | Grammar ∅ → `excl` | B-P4 | keep (8) |
-| 52-18 | 68 | `sabbadā` | Grammar ∅ → `adv` | B-P1 | keep (9) |
-| 52-19 | 69 | `namo-` | Grammar ∅ → `excl` | B-P4 | keep (8) |
 
 ## 53 — Maṅgala-Sutta
 

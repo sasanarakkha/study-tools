@@ -27,6 +27,7 @@ from scripts.verify_key import (
     check_root,
     check_stray,
     check_word,
+    clean_word,
     compound_problems,
     dpd_grammar_problems,
     grammar_problems,
@@ -773,3 +774,21 @@ def test_is_stub_pat_page_reads_meaning_not_case() -> None:
     meaning_only, stub = doc.rows
     assert not is_stub(meaning_only)
     assert is_stub(stub)
+
+
+@pytest.mark.parametrize(
+    ("cell", "word"),
+    [
+        ("na-", "na"),
+        ("-atthi", "atthi"),
+        ("--cariyassa", "cariyassa"),
+        ("brahma---", "brahma"),
+        ("**-atthi** [ca]", "atthi"),
+        ("sīla-bbata", "sīla-bbata"),
+        ("- sammā", "- sammā"),
+        ("-", "-"),
+        ("---", "---"),
+    ],
+)
+def test_clean_word_drops_the_part_marks(cell: str, word: str) -> None:
+    assert clean_word(cell) == word

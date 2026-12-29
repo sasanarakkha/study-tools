@@ -327,11 +327,18 @@ def page_rows(doc: Doc, text: str) -> None:
         )
 
 
+# The hyphens of a sandhi or compound part (`na-`, `-atthi`, `--cariyassa`): only where they touch
+# the word, so a cell of hyphens alone and a TSV part `- sammā` stay as they are.
+PART_HYPHENS = re.compile(r"^-+(?=[^\s-])|(?<=[^\s-])-+$")
+
+
 def clean_word(cell: str) -> str:
     w = FOOTNOTE_RE.sub("", cell)
     w = w.replace("**", "").replace("\\#", "").replace("\\>", "")
     w = w.replace("ṁ", "ṃ")
-    return w.strip().strip('.,;:!?"“”').strip()
+    w = w.strip().strip('.,;:!?"“”').strip()
+    w = w.removesuffix("[ca]").rstrip()
+    return PART_HYPHENS.sub("", w)
 
 
 def tsv_rows(doc: Doc, path: Path) -> None:

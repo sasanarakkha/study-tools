@@ -43,3 +43,5 @@
 - 2026-12-24 [POSITIVE] The independent review proved the checker could not fail by testing it with invented words.
 - 2026-12-26 [WORKFLOW] Ignored files brought into Git were checked with ruff only, but pre-commit also runs pyright on `tests/`; review found 3 errors that would have blocked the commit. Run every commit hook on such files (`pre-commit run --files …`) while planning.
 - 2026-12-27 [WORKFLOW] The pytest hook also blocks test loops and `$(git ls-files …)`, so list every test file literally in one command.
+- 2026-12-29 [BEHAVIOR] A function copied from the sibling repo passed its small test but broke 499 table separator rows here (all 236 Pātimokkha pages); it had never been run over this repo's real pages. Review caught it.
+- 2026-12-29 [CONFUSION] A spec stated that a build rule of the sibling repo also holds here without checking the hooks of this repo; the rule was false here and had to be dropped.
