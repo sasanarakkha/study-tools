@@ -50,7 +50,7 @@ bash scripts/web_preprocessing.sh && uv run mkdocs build
 
 These scripts are used for content generation, maintenance, and data integrity:
 
-- `scripts/web_preprocessing.sh`: Main entry point for site generation prep — runs localization, heading normalization, and index generation.
+- `scripts/web_preprocessing.sh`: Main entry point for site generation prep — runs heading normalization, table fixes, index and `mkdocs.yaml` generation, and image checks.
   - Usage: `bash scripts/web_preprocessing.sh`
 - `scripts/verify_assets.py`: Verifies that all image references in documentation point to existing files.
   - Usage: `uv run python scripts/verify_assets.py`

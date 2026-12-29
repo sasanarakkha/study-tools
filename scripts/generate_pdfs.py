@@ -105,32 +105,6 @@ def resolve_image_paths(content: str, file_path: str) -> str:
     return re.sub(r"!\[([^\]]*)\]\(([^)]+)\)", replacer, content)
 
 
-def mark_wide_tables(
-    html_content: str, col_threshold: int = 7, row_threshold: int = 12
-) -> str:
-    """Add sizing and layout classes to tables based on column count and row count."""
-    soup = BeautifulSoup(html_content, "html.parser")
-    for table in soup.find_all("table"):
-        first_row = table.find("tr")
-        if not first_row:
-            continue
-        cols = len(first_row.find_all(["td", "th"]))
-        rows = len(table.find_all("tr"))
-        classes = list(table.get("class") or [])
-        if cols >= col_threshold:
-            text_len = len(table.get_text())
-            effective_cols = cols
-            if text_len > 800 and cols < 10:
-                effective_cols = cols + 1
-            capped = min(effective_cols, 10)
-            classes += ["wide-table", f"cols-{capped}"]
-        if rows > row_threshold:
-            classes.append("long-table")
-        if classes:
-            table["class"] = " ".join(classes)
-    return str(soup)
-
-
 def equalize_table_columns(html_content: str) -> str:
     """Set explicit equal-width on every cell so WeasyPrint renders truly equal columns."""
     soup = BeautifulSoup(html_content, "html.parser")
@@ -144,64 +118,6 @@ def equalize_table_columns(html_content: str) -> str:
         col_width = f"{100 / n:.4f}%"
         for cell in table.find_all(["td", "th"]):
             cell["style"] = f"width: {col_width};"
-    return str(soup)
-
-
-def remove_empty_thead(html_content):
-    """Removes thead elements where all th cells are empty, preventing double borders."""
-    soup = BeautifulSoup(html_content, "html.parser")
-    for thead in soup.find_all("thead"):
-        th_cells = thead.find_all("th")
-        if th_cells and all(not th.get_text(strip=True) for th in th_cells):
-            thead.decompose()
-    return str(soup)
-
-
-def process_footnotes_for_pdf(html_content):
-    """Moves manual footnote definitions into WeasyPrint-compatible floats with bidirectional links.
-    Also marks standalone image paragraphs in the same pass to avoid an extra parse cycle."""
-    soup = BeautifulSoup(html_content, "html.parser")
-    for p in soup.find_all("p"):
-        meaningful = [
-            c for c in p.children if getattr(c, "name", None) or str(c).strip()
-        ]
-        if len(meaningful) == 1 and getattr(meaningful[0], "name", None) == "img":
-            existing = p.get("class") or []
-            if isinstance(existing, list):
-                existing = " ".join(str(c) for c in existing)
-            p["class"] = f"{existing} standalone-image".strip()
-    defs = {d["data-fn"]: d for d in soup.find_all("div", class_="manual-fn-def")}
-    for ref in soup.find_all("sup", class_="manual-fn-ref"):
-        fn_num = ref["data-fn"]
-        ref["id"] = f"fnref-{fn_num}"
-        a_link = soup.new_tag("a", href=f"#fn-{fn_num}")
-        a_link.string = str(fn_num)
-        ref.clear()
-        ref.append(a_link)
-        if fn_num in defs:
-            new_span = soup.new_tag(
-                "span", attrs={"class": "pdf-footnote", "id": f"fn-{fn_num}"}
-            )
-            label = soup.new_tag("b", attrs={"class": "pdf-footnote-label"})
-            label.string = f"{fn_num}. "
-            new_span.append(label)
-            fn_soup = BeautifulSoup(defs[fn_num].decode_contents(), "html.parser")
-            for p in fn_soup.find_all("p"):
-                p.unwrap()
-            new_span.append(fn_soup)
-            backref = soup.new_tag(
-                "a", href=f"#fnref-{fn_num}", attrs={"class": "pdf-footnote-backref"}
-            )
-            backref.string = " ↩"
-            new_span.append(backref)
-            ref.insert_after(new_span)
-    for d in defs.values():
-        d.decompose()
-    for strong in soup.find_all("strong"):
-        fn_spans = strong.find_all("span", class_="pdf-footnote")
-        for fn_span in reversed(fn_spans):
-            fn_span.extract()
-            strong.insert_after(fn_span)
     return str(soup)
 
 

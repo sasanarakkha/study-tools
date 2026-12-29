@@ -9,7 +9,7 @@
 
 ## Build Workflow
 
-1. Run `bash scripts/web_preprocessing.sh` to generate indices, update navigation, and localize assets.
+1. Run `bash scripts/web_preprocessing.sh` to fix headings and tables, generate indices, update navigation, and verify image assets.
 2. Run `uv run mkdocs build` to generate the static site.
 
 ## Clean markup conventions

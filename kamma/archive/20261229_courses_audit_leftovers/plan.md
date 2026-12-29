@@ -36,8 +36,8 @@ No GitHub issue. Spec: `spec.md` in this folder. "courses" = `../../dpd-pali-cou
 
 ## Leftovers
 
-- README.md, `web_preprocessing.sh` entry, and `kamma/tech.md`, build step 1: both say the script localizes assets, but it has no such step. (Review nit 1.) **Saved:** `kamma/threads/20261229_courses_audit_leftovers_leftovers/`, item 1.
-- `scripts/generate_pdfs.py`: `mark_wide_tables`, `remove_empty_thead` and `process_footnotes_for_pdf` have no callers. **Saved:** `kamma/threads/20261229_courses_audit_leftovers_leftovers/`, item 2.
+- README.md, `web_preprocessing.sh` entry, and `kamma/tech.md`, build step 1: both say the script localizes assets, but it has no such step. (Review nit 1.) **Done:** README.md and `kamma/tech.md` corrected, in the follow-up to this thread.
+- `scripts/generate_pdfs.py`: `mark_wide_tables`, `remove_empty_thead` and `process_footnotes_for_pdf` have no callers. **Done:** the three functions deleted; the HTML for all three PDFs is identical before and after, in the follow-up to this thread.
 - The PDFs have no footer or page numbers. **Dropped:** a new feature the owner has not asked for.
 - Review nit 2: no test covers the call of `check_font_files` in `main()`. **Dropped:** a one-line call, tried by hand in the review.
 - Not verified: the deploy on GitHub. **Dropped:** it runs the same commands, which pass locally, and shows its own result on the next push.
