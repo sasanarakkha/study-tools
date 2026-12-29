@@ -127,5 +127,4 @@ If the thread references a GitHub issue, the suggested commit message must also 
 
 These rules and the Kamma section of the global `AGENTS.md` win over the text above.
 
-- **Archive:** `kamma/archive/` is committed. Commit a finished thread's folder together with its changes.
 - **Visual sign-off (mandatory):** **Never finalize or archive a thread that changes appearance (CSS, theme, layout, colours) or produces an owner-facing generated file (DOCX, PDF), until the owner has explicitly confirmed the look.** Programmatic checks (contrast ratios, computed styles, screenshots inspected by the agent, paragraph-text comparisons) are evidence, not sign-off. Ask, wait for a yes, then archive.
