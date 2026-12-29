@@ -6,7 +6,7 @@ Read `kamma/edits/common.md` first; this file adds what is specific to this repo
 
 - `docs/6-pali-class/sbs-per-analysis/`, `docs/6-pali-class/suttas/` and `data/patimokkha_word_by_word.tsv` (and through it `docs/6-pali-class/bhikkhu-patimokkha/`).
 - Other `docs/` folders are out of scope: do not edit them in an edit.
-- Use this guide for: a table row, a Pāli line, a translation, the SBS sync of any such change, and applying approved audit fixes.
+- Use this guide for: a table row, a Pāli line, a translation, the SBS sync of any such change, a feedback row (→ Feedback rows of this repo), and applying approved audit fixes.
 
 ## Places a change can touch
 
@@ -48,6 +48,15 @@ AGENTS.md is always loaded; these rules apply to every edit. Read them there:
 - **Reserved ` / ` (stacked table cell)**: AGENTS.md → Project Principles
 - **No line numbers in lasting documents**: AGENTS.md → Project Principles
 - **Chant names without spaces**: AGENTS.md → Pre-Completion Validation → Pāli chant names never contain spaces
+
+## Feedback rows of this repo
+
+The process is in `common.md` → Feedback from the forms; the own repo is `sbs`. The start of the id says where a row comes from.
+
+- **`vocab-…`, a card of the SBS or the sutta deck.** The place is the headword: `uv run python kamma/edits/scripts/sbs_sync.py show "<headword>" --group <group>`, with `sbs_1` and `sbs_2` for the type `SBS` in the details, `discourses` for `SUTTAS`. The page and SBS change together.
+- **`pat-…`, the Pātimokkha pages and deck.** The place is the word in the `pali` column of `data/patimokkha_word_by_word.tsv`, sometimes with the rule (`iti (PC 57)`). The same word can stand in many rows: show all hits and ask, unless the row names the rule. Then change it as any Pātimokkha row (→ Places a change can touch).
+- **`sbs-…`, the website.** Outside the scope of this skill: it goes to the owner.
+- **`note-…`, a quick note of the owner.** The place is what the note or its picture shows; go on as for a row of that kind. How to treat it: `common.md`.
 
 ## Steps, pali-class commands
 
