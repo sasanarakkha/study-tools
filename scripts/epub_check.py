@@ -34,7 +34,7 @@ WINDOW_PAD = 30  # letters of epub text kept either side of the best match when 
 ELLIPSIS = re.compile(r"…|\.\.\.")
 
 EPUB = Path("sources/SBS_Pali-English_Recitations.epub")
-INDEX = Path("/Users/deva/Documents/dpd-db/shared_data/sbs_csvs/sbs_index.csv")
+INDEX = ROOT.parent.parent / "dpd-db/shared_data/sbs_csvs/sbs_index.csv"
 TEXT_DIR = "OEBPS/Text/"
 
 # Whole-chapter files: they hold several chants, so they are not one chant's text (read_epub also splits them into `stem#k` sections).
@@ -950,8 +950,8 @@ def check_cites(
 
 # ---------------------------------------------------------------- corpus lookup (page ≠ epub citations only)
 
-CORPUS = Path(
-    "/Users/deva/Documents/dpd-db/resources/sc-data/sc_bilara_data/root/pli/ms/sutta"
+CORPUS = (
+    ROOT.parent.parent / "dpd-db/resources/sc-data/sc_bilara_data/root/pli/ms/sutta"
 )
 # Citation book -> (folder under the corpus, how many numbers name a file). Books not listed
 # (VIBH, DHS, commentaries, traditions) are outside `sutta/` and resolve to nothing.

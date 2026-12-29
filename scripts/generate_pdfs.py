@@ -4,6 +4,7 @@ import argparse
 import os
 import re
 import sys
+from pathlib import Path
 import markdown
 from bs4 import BeautifulSoup
 from tools.clean_markup import stack_table_cells
@@ -512,6 +513,15 @@ def read_source(file_path: str) -> str:
     return content.replace("\uff65", "\u00b7")
 
 
+def check_font_files(css_path: str) -> None:
+    """Exit with a message when a font file named in the CSS does not exist."""
+    css = Path(css_path)
+    for url in re.findall(r'url\("([^"]+)"\)', css.read_text(encoding="utf-8")):
+        font = css.parent / url
+        if not font.is_file():
+            sys.exit(f"Missing font file: {font}")
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(
         description="Generate PDF documents from Pāli class markdown."
@@ -528,6 +538,9 @@ def main() -> None:
         help="Write intermediate HTML to output/pdf/<folder>_debug.html, skip WeasyPrint",
     )
     args = parser.parse_args()
+
+    if not args.html_only:
+        check_font_files(CSS_PATHS[0])
 
     output_dir = "output/pdf"
     os.makedirs(output_dir, exist_ok=True)

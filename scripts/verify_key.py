@@ -26,8 +26,8 @@ Tag conventions are the ones the content uses: cases `ins`/`instr`, persons as `
 or `3rd`, and modifiers `refl`/`reflex`/`reflx` are all accepted; everything else is
 a finding, because a hand edit that breaks a tag otherwise goes unnoticed.
 
---dpd [PATH] checks every row against the local DPD SQLite DB (default
-/Users/deva/Documents/dpd-db/dpd.db; local-only). Its content findings are advisory and
+--dpd [PATH] checks every row against the local DPD SQLite DB (default $DPD_DB,
+else dpd-db/dpd.db beside the courses repo; local-only). Its content findings are advisory and
 never affect the exit code; a missing database is treated as an error.
 --report defaults to temp/key_dpd_report.tsv (git-ignored). Output is deterministic.
 The DPD layer lives in kamma/edits/scripts/dpd_check.py (shared; edit it in dpd-pali-courses).
@@ -74,7 +74,7 @@ from kamma.edits.scripts.dpd_check import (
     strip_annotations,
     write_tsv,
 )
-from kamma.edits.scripts.sbs_sync import example_matches
+from kamma.edits.scripts.sbs_sync import DB, example_matches
 from tools.printer import printer as pr
 
 ROOT_DIR = Path(__file__).resolve().parent.parent
@@ -634,7 +634,7 @@ def check_word(rows: list[Row]) -> list[Finding]:
 
 # ---------------------------------------------------------------- DPD check
 
-DEFAULT_DPD = Path("/Users/deva/Documents/dpd-db/dpd.db")
+DEFAULT_DPD = Path(DB)
 DEFAULT_REPORT = Path("temp/key_dpd_report.tsv")
 REPORT_COLUMNS = [
     "row_key", "source", "file", "line", "word", "pos", "grammar", "root",

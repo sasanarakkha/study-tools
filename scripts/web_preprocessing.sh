@@ -6,9 +6,6 @@ set -e
 PROJECT_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 cd "$PROJECT_ROOT"
 
-# Clean dead links
-uv run python scripts/clean_dead_links.py
-
 # Fix heading hierarchy
 uv run python scripts/fix_heading_hierarchy.py
 
