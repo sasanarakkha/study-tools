@@ -126,6 +126,7 @@ def post_process_html(html_content: str) -> str:
     """Single-pass HTML post-processor combining link fixing, table marking, footnote processing."""
     soup = BeautifulSoup(html_content, "html.parser")
 
+    ids = {str(tag["id"]) for tag in soup.find_all(id=True)}
     for a in soup.find_all("a", href=True):
         href = str(a["href"])
         if ".md" in href and not href.startswith("http"):
@@ -140,7 +141,10 @@ def post_process_html(html_content: str) -> str:
                 anchor_id = "_".join(parts).replace(".", "_")
             else:
                 anchor_id = basename.replace(".", "_")
-            a["href"] = f"#{anchor_id}"
+            if anchor_id in ids:
+                a["href"] = f"#{anchor_id}"
+            else:
+                a.unwrap()
 
     for marker in soup.find_all("div", class_="manual-list-start"):
         start_val = str(marker.get("data-start") or "1")

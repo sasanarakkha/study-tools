@@ -36,3 +36,12 @@ def test_website_navigation_line_is_removed_and_nothing_else() -> None:
             if "[Feedback](" in body[-1]:
                 body.pop()
             assert cleaned.rstrip() == "\n".join(body).rstrip(), file_path
+
+
+def test_link_to_a_page_outside_the_pdf_becomes_plain_text() -> None:
+    html = (
+        '<div id="two_md">x</div>'
+        '<p><a href="two.md">inside</a> and <a href="gone.md">outside</a></p>'
+    )
+    result = generate_pdfs.post_process_html(html)
+    assert '<a href="#two_md">inside</a> and outside</p>' in result

@@ -793,9 +793,9 @@ Go to GitHub Actions tab → "Generate and Release Documents" → Run workflow.
 
 From the review and finalize of 2026-12-30. The review of 2026-05-20 is in Git history.
 
-- `verify_pdf_content.py` cannot see text cut off at the page edge — saved: `kamma/threads/20261230_pdf_docx_leftovers/`.
-- DOCX broken links, navigation line, never opened in a word processor — saved: `kamma/threads/20261230_pdf_docx_leftovers/`.
-- `sbs-per-analysis.pdf` link to its index page goes nowhere — saved: `kamma/threads/20261230_pdf_docx_leftovers/`.
+- `verify_pdf_content.py` cannot see text cut off at the page edge — saved: `kamma/archive/20261230_pdf_docx_leftovers/`.
+- DOCX broken links, navigation line, never opened in a word processor — saved: `kamma/archive/20261230_pdf_docx_leftovers/`.
+- `sbs-per-analysis.pdf` link to its index page goes nowhere — saved: `kamma/archive/20261230_pdf_docx_leftovers/`.
 - `kamma/drafts/releases-and-docs.md` still listed the `pr.warning` crash — done: removed from the draft.
 - Cycle A record says the 8 repeated files do not affect the output (they added 102 pages) — dropped: historical record, corrected here.
 - `handoff.md` of 2026-05-20 out of date — dropped: the thread is archived.

@@ -1,6 +1,6 @@
 # Spec: PDF and DOCX leftovers
 
-> **Not approved:** confirm with the user before you start.
+> **Approved 2026-12-30:** fix items 1 and 3; item 2 is dropped by the owner.
 
 Open items from `20260520_pdf_docx_pali_class` (review of 2026-12-30) and `20260619_pdf_docx_improvement_loop`, both archived in `kamma/archive/`. Found by that review; not re-checked at finalize.
 
