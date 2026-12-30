@@ -20,6 +20,7 @@ See `kamma/audit/audit-guide.md` → Modes, Start of a run. A unit is one per pa
 - No unit: the index pages `khandha-samyutta-sn-22.md`, `salayatana-samyutta-sn-35.md` and `sacca-samyutta-sn-56.md` in `suttas/`, which hold only links, and `docs/6-pali-class/bhikkhu-patimokkha/`, which is generated from the TSV.
 - Unit file: `kamma/audit/units/<unit>.md`, made when the unit is audited for the first time. It is updated in place and never archived.
 - Index: `kamma/audit/units/index.md`.
+- Old rows that were dropped, with the reasons: `kamma/audit/units/dropped.md`. It is not a unit file.
 - Decisions file: `kamma/audit/decisions.md`. Print what concerns `per-03`, with the general decisions: `awk -v u=per-03 '/^## /{p=($2=="Many"||$2==u)} p' kamma/audit/decisions.md`. Which general decisions hold here: `kamma/edits/common.md` → Record of decisions, What holds where.
 - Improvements: `kamma/edits/improvements.md`, one file for both skills and both repos.
 - State of a run: `kamma/audit/scratch/STATE.md`.
@@ -47,7 +48,7 @@ The pages of SN 12, 43, 45, 46 and 47 hold mostly the `ID` and the words, with a
 ## Pātimokkha
 
 - The whole TSV is one unit, read by section of the rules (columns `abbrev` and `source`), one slice per section or part of a section. Every finding is about the TSV, never about the generated pages.
-- **It waits for #31** (thread `kamma/threads/20261222_sheet_comments`), which changes the same TSV. Do not audit it before that thread is closed.
+- **Applying waits for #31** (thread `kamma/threads/20261222_sheet_comments`), which changes the same TSV, and for the notation scripts (`units/index.md` → Order of the work). The audit itself was done on 2026-12-30.
 
 ## Old audits
 
@@ -57,15 +58,15 @@ The first audit of a unit under this guide takes over what is still open for it 
 | --- | --- | --- |
 | `kamma/audit/sbs-per-audit/sbs-per-analysis-review-by-chant.md` | per pages | the table of the chant (`## 52 — …`), and the rows with the name of the page in "Fresh look" |
 | `kamma/audit/sutta-audit/sutta-audit.md` | sutta pages | every row or line that names the page, in the first part and in "Fresh look" |
-| `kamma/audit/pat-audit/pat-audit-tsv.md` | `patimokkha` | the whole file |
+| `kamma/archive/audit/pat-audit-tsv.md` | `patimokkha` | closed on 2026-12-30: all rows are in `units/patimokkha.md` or dropped |
 
 1. Count the old open rows of the unit.
 2. Find each place again by the quoted word or text, not by the line number: the numbers are old, and many rows have none that `verify_rows.py` can check.
 3. Decide each row against the rules of `common.md`, the general decisions and DPD. A status `undecided` that a rule or decision now settles is not asked again; for the policies see the table "Policies of the old per audit" in the index. A status `keep` or `adjust` is a hint, not an answer of the owner.
 4. A row that is still valid becomes a row of the unit file, with a new number, `(old: 52-08)` at the end of `Problem`, and the exact new text in `Suggested`. Several old rows for one cell become one row.
-5. A row that is not valid any more is dropped. Write it with its reason in `kamma/audit/scratch/<unit>-dropped.md`.
-6. Delete all rows of the unit from the old file, and correct its counts (in the per audit also the numbers in the table "Policies"). A row that concerns several units stays until the last of them is audited; take only this unit out of it.
-7. Prove by count: rows taken over + rows dropped = rows deleted. Count the rows taken over by the `(old: …)` marks: a plain search for `52-08` also finds the new number `per-52-08`. Write the three numbers in the index line of the unit.
+5. A row that is not valid any more is dropped. Write it with its reason in `kamma/audit/units/dropped.md`, in the section of the unit.
+6. Delete all rows of the unit from the old file, and correct its counts (in the per audit also the numbers in the table "Policies"). A row that concerns several units stays until the last of them is audited; take only this unit out of it. If the whole old file is one unit, its rows are not deleted: they stay in the file, with a line "Closed on <date>" under the title, because the `(old: …)` marks point to them.
+7. Prove by count: rows taken over + rows dropped = rows deleted (or closed). Count the rows taken over by the `(old: …)` marks: a plain search for `52-08` also finds the new number `per-52-08`. Write the three numbers in the index line of the unit.
 
 When an old file has no open row left, it goes to `kamma/archive/audit/`.
 

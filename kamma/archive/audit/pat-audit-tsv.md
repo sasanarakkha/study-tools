@@ -1,5 +1,7 @@
 # Pātimokkha word-by-word: audit of the TSV
 
+Closed on 2026-12-30: 660 rows were taken over in `kamma/audit/units/patimokkha.md`, 5 were dropped. The rows stay here because `(old: A-005)` there means category A, fifth row of this file.
+
 Audit of `data/patimokkha_word_by_word.tsv`, reworked on 2026-12-25. Every open row of the earlier list (written 2026-11-10, last changed 2026-11-27) was checked again against the current TSV and DPD, and the whole TSV was compared with DPD for new findings. **Nothing in this list has been applied.**
 
 ## How to read

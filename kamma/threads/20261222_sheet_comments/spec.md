@@ -52,7 +52,7 @@ The sheet has been frozen since 2026-11-11. The source of truth is `data/patimok
 
 ## What's not included
 
-- Applying the audit `kamma/audit/pat-audit/pat-audit-tsv.md`: separate thread under issue #24, after this one.
+- Applying the audit of the Pātimokkha (`kamma/audit/units/patimokkha.md`; the old list is closed, in `kamma/archive/audit/pat-audit-tsv.md`): separate thread under issue #24, after this one.
 - Google API login or a permanent extraction script.
 - The hyphen-notation change (`kamma/threads/20261229_notation_conversion/design.md`).
 - SBS sync: not needed for Pātimokkha changes.

@@ -1,6 +1,6 @@
 # Pali-class audit, unit by unit: overview
 
-The re-audit of all pali-class material (#22 per pages, #23 suttas, #24 Pātimokkha) runs with the `audit` skill. The old audits in `kamma/audit/sbs-per-audit/`, `sutta-audit/` and `pat-audit/` hold the open rows until their unit is audited here (`kamma/audit/guide.md` → Old audits).
+The re-audit of all pali-class material (#22 per pages, #23 suttas, #24 Pātimokkha) runs with the `audit` skill. The old audits in `kamma/audit/sbs-per-audit/` and `sutta-audit/` hold the open rows until their unit is audited here (`kamma/audit/guide.md` → Old audits).
 
 ## How to use it
 
@@ -16,15 +16,22 @@ Row format: `No. + category | Location | Current | Problem | Suggested | Conf.` 
 1. **Notation, by script, for all units:** `\#` parts to hyphens, `ins` to `instr`, persons (`pr.3.sg` to `pr.3rd.sg`), `lit:` to `lit.`. Method for the parts: `kamma/threads/20261229_notation_conversion/design.md`. Curly quotation marks and apostrophes to straight ones. Table header `Pāli` to `Pāḷi`; first change the scripts and tests that look for `Pāli` in the header. Before the parts in the Pātimokkha TSV are converted, `pat_for_anki.py` in dpd-db is changed (the draft, Design 3). After these scripts, the audits no longer list these places one by one.
 2. Suttas (#23).
 3. Per pages (#22). Also look at the `verify_key.py --dpd` findings on hyphenated parts (2026-12-29: per NOT-FOUND 33→46, IMPOSSIBLE 72→76): each new one is a row in a unit file or has a reason why not.
-4. Pātimokkha (#24), only after #31 is closed.
+4. Pātimokkha (#24), only after #31 is closed. The audit itself ran early, on 2026-12-30, on the owner's word; its fixes still wait for #31 and for the scripts of step 1.
 
 Start no new audit before the last one is finished. The website audit (#19) is the shortest open one; it is another kind of audit and runs outside this skill.
 
 ## Decisions for the owner
 
-A new question that concerns many units gets the next free number, 9. An answered question goes to `kamma/audit/decisions.md` → Many classes and leaves this table.
+A new question that concerns many units gets the next free number, 11. An answered question goes to `kamma/audit/decisions.md` → Many classes and leaves this table.
 
-None is open. Questions 1 to 8 were answered on 2026-12-28; the answers are the rows of that date in `kamma/audit/decisions.md` → Many classes.
+| No. | Question | Recommendation |
+| --- | --- | --- |
+| 9 | Do the newer rules on part rows and sandhis also hold for the Pātimokkha TSV? There the `pali` cell is the key of the Anki note: a changed cell makes a new note and loses its review history. It concerns apostrophes in the word cells (none of the 404 sandhi rows has one), parts in their own form (`- etad` → `- etaṃ`), no part row for `na`, part rows for a sandhi that comes again (230 rows have none), and pos `comp` + `sandhi, …` (404 rows) where the other pages have pos `sandhi` and an empty grammar cell. | Leave the `pali` cells and the part rows as they are, and do not split a repeated sandhi again. Change only pos and grammar (`comp` → `sandhi`, grammar empty): they are not part of the key. Rows: the H rows of `patimokkha.md` that name question 9. |
+| 10 | Does the TSV keep its own notation: `masc nom sg of x` (other pages `masc.nom.sg`), English type names such as `genitive tappurisa` (265 rows; the other pages mostly `chaṭṭhī tappurisa`), and the verb after a participle (`, ptp of <verb>`: 83 rows have it, 133 not)? | Keep the format and the English names: the Anki deck is built from these cells, and they are the same through the whole file. Add `, ptp of <verb>` in all rows, as the other participles have it. |
+
+Both can wait until the audit of the Pātimokkha is applied, but answer them before the first fix, 10 first: most suggested grammar texts there are written in the present format of the TSV.
+
+Questions 1 to 8 were answered on 2026-12-28; the answers are the rows of that date in `kamma/audit/decisions.md` → Many classes.
 
 ## Policies of the old per audit
 
@@ -218,10 +225,11 @@ A unit gets its file, and a link here, at its first audit. Open rows per unit: `
 
 | Unit | Source | Last audit (date, model, commit; old rows: taken over + dropped = deleted) | Last applied |
 | --- | --- | --- | --- |
-| patimokkha | [patimokkha_word_by_word.tsv](../../../data/patimokkha_word_by_word.tsv) | — | — |
+| [patimokkha](patimokkha.md) | [patimokkha_word_by_word.tsv](../../../data/patimokkha_word_by_word.tsv) | 2026-12-30, Opus 5.6, 18adc85a; 660 + 5 = 665 | — |
 
 ## What was checked, and what was not
 
 - per-52: the Pāḷi was not compared with a printed edition; the English of the word `omāty'āraddhassa` rests on one published translation (Dhammatalks, *A Chanting Guide*); built site, PDF and DOCX not looked at. The audit ran before the notation scripts, so the unit file lists `ins`, persons and part rows itself.
+- patimokkha: the Pāḷi was not compared with a printed edition; eight disputed readings were looked up in CST, the rest was not. The sentence, commentary and variant columns were checked only by script and for the old rows. The generated pages, the Anki deck, PDF and DOCX were not looked at. The audit ran before the notation scripts and while #31 was open, so its line numbers move when either changes the TSV.
 
 When an audit has run, write here what it did not check (e.g. Pāḷi readings against an edition, the built site, PDF and DOCX).
