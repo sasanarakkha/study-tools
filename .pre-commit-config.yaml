@@ -3,6 +3,13 @@ exclude: ^(archive|scripts/archive)/
 repos:
   - repo: local
     hooks:
+      - id: shared-scripts
+        name: shared scripts are up to date
+        entry: uv run python scripts/sync_shared_files.py
+        language: system
+        always_run: true
+        pass_filenames: false
+
       - id: ruff
         name: ruff lint
         entry: uv run ruff check --fix
@@ -36,3 +43,10 @@ repos:
         files: ^data/patimokkha_word_by_word\.tsv$
         pass_filenames: false
         require_serial: true
+
+      - id: clean-markup-tests
+        name: tests that use clean_markup.py
+        entry: uv run pytest tests/test_markup_hook.py tests/test_generate_pdfs.py tests/test_generate_docx.py tests/test_stacked_cells_output.py -q
+        language: system
+        files: ^tools/clean_markup\.py$
+        pass_filenames: false

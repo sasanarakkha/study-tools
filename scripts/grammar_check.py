@@ -10,6 +10,8 @@ Without --report the check is interactive and can edit files. With --report it r
 without prompts, never edits the sources, and writes every filtered match to a TSV.
 """
 
+# Shared with study-tools. Edit it in dpd-pali-courses; study-tools gets the new version at its next commit.
+
 import argparse
 import csv
 import json
@@ -66,8 +68,9 @@ def save_exception(exceptions: set, rule_id: str, matched_text: str):
 
 def extract_pali_words(text: str) -> list[str]:
     """Find all words containing Pāḷi diacritics."""
-    # This regex matches words containing at least one non-ASCII character (Pāḷi diacritics)
-    diacritic_words = re.findall(r"\b\w*[^\x00-\x7F]\w*\b", text)
+    # Words with at least one non-ASCII character (Pāḷi diacritics); a dash or "…" ends a word
+    words = re.sub("[—–…]", " ", text)
+    diacritic_words = re.findall(r"\b\w*[^\x00-\x7F]\w*\b", words)
     return list(set(diacritic_words + PALI_ASCII_TERMS))
 
 
@@ -87,28 +90,29 @@ def split_into_chunks_lossless(text: str) -> list[dict]:
     """Split markdown text into chunks (paragraphs, headings, code blocks) losslessly."""
     chunks = []
     lines = text.splitlines(keepends=True)
-    in_code_block = False
+    fence = ""  # the marker that opened the current code block
     current_prose = []
 
     for line in lines:
         stripped = line.strip()
 
         # Markdown triple backtick code blocks
-        if stripped.startswith("```"):
-            if in_code_block:
+        marker = stripped[:3]
+        if marker in ("```", "~~~") and fence in ("", marker):
+            if fence:
                 # Ending code block
                 chunks.append({"text": line, "type": "skip"})
-                in_code_block = False
+                fence = ""
             else:
                 # Starting code block
                 if current_prose:
                     chunks.append({"text": "".join(current_prose), "type": "prose"})
                     current_prose = []
                 chunks.append({"text": line, "type": "skip"})
-                in_code_block = True
+                fence = marker
             continue
 
-        if in_code_block:
+        if fence:
             chunks.append({"text": line, "type": "skip"})
             continue
 
@@ -177,14 +181,14 @@ def apply_fix(text: str, match) -> str:
     )
 
 
-def process_file(path: Path, tool, exceptions: set):
-    """Interactively process a single markdown file for grammar/spelling errors."""
+def process_file(path: Path, tool, exceptions: set) -> bool:
+    """Interactively check one markdown file; False means the user quit."""
     pr.cyan_tmr(f"Checking {path}")
     try:
         content = path.read_text()
     except Exception as e:
         pr.red(f"Could not read {path}: {e}")
-        return
+        return True
 
     chunks = split_into_chunks_lossless(content)
     session_skips: set[str] = set()
@@ -241,13 +245,14 @@ def process_file(path: Path, tool, exceptions: set):
                 elif key.lower() == "q":
                     print("quit")
                     pr.amber("Quit — file saved with changes so far.")
-                    return
+                    return False
                 elif key.lower() == "s":
                     print("skip")
                     session_skips.add(f"{match.rule_id}::{matched_text}")
                     break
                 else:
                     print("\r" + " " * 40 + "\r", end="", flush=True)
+    return True
 
 
 def _one_line(text: str) -> str:
@@ -324,6 +329,9 @@ def main():
     args = parser.parse_args()
 
     files = collect_files(args.targets)
+    if args.report and args.report.resolve() in {f.resolve() for f in files}:
+        pr.red(f"--report would overwrite a checked file: {args.report}")
+        sys.exit(1)
     exceptions = load_exceptions()
 
     pr.green("Initializing LanguageTool (en-US)...")
@@ -343,7 +351,8 @@ def main():
         return
 
     for file in files:
-        process_file(file, tool, exceptions)
+        if not process_file(file, tool, exceptions):
+            break
 
 
 if __name__ == "__main__":

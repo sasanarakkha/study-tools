@@ -6,13 +6,11 @@
 
 **Fix.** Add `.github/workflows/checks.yaml` for pull requests and pushes to `main`:
 
-1. Clone dpd-pali-courses at the pinned commit into `../../dpd-pali-courses`. All 8 symlinks should then work. This follows from the link paths and is **not tested on GitHub yet**.
+1. Clone dpd-pali-courses at the pinned commit into `../../dpd-pali-courses`. The symlinks should then work. This follows from the link paths and is **not tested on GitHub yet**.
 2. `uv sync --frozen`, then `ruff check`, `ruff format --check`, and pyright on the tracked files outside `scripts/archive/`.
 3. Run the tests by file name, never bare `pytest`.
 4. Run `web_preprocessing.sh`, then `git diff --exit-code`, then `mkdocs build --strict`.
 5. Run `scripts/verify_key.py` without `--dpd`.
-
-If the clone works, use it in the deploy and PDF workflows too, instead of the `clean_markup.py` download, so there is only one way to get shared code.
 
 Also add `verify_key.py` as a pre-commit hook for `docs/6-pali-class/` and the TSV.
 

@@ -16,8 +16,7 @@
 
 - In `docs/6-pali-class/`, except `bhikkhu-patimokkha/`, a spaced slash `A / B` in a table cell is a line break. A tight slash stays inline. The sources hold no `<br>`.
 - `tools/clean_markup.py` does the replacement. `tools/markup_hook.py` applies it on the web and holds the one scope check, `in_scope`. `scripts/generate_pdfs.py` and `scripts/generate_docx.py` use both.
-- `tools/clean_markup.py` is a symlink into dpd-pali-courses. CI checks out only this repo, so `deploy_site.yaml` and `generate_documents.yaml` download the file at a fixed courses commit before building. A courses change reaches the build only when the commit number is raised in both workflows.
-- Any symlinked module used by a CI build needs a download step like this in that workflow.
+- Scripts shared with dpd-pali-courses are real files in both repos, with their home in courses, because CI and people with one repo have no sibling. The `shared-scripts` pre-commit hook (`scripts/sync_shared_files.py`) compares each copy with the git history of courses and updates it or stops the commit. A module used by a build must never be a symlink into courses; add a new shared one to `SHARED` in that script.
 - The PDF font, Inter, lacks `･` (U+FF65), and the GitHub runner has no other font for it, so `scripts/generate_pdfs.py` prints it as `·`. A PDF made on a Mac does not show such a gap, because macOS has a fallback font.
 - The `bhikkhu-patimokkha` and `suttas` PDFs are A4 landscape (`identity/sbs-pdf-extra.css`), because their tables are cut off at the right edge in portrait. `scripts/verify_pdf_content.py` reports such pages.
 

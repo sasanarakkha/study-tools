@@ -1,5 +1,7 @@
 """Normalize heading hierarchy: convert bold first lines to headings, fix skipped levels."""
 
+# Shared with study-tools. Edit it in dpd-pali-courses; study-tools gets the new version at its next commit.
+
 import re
 import glob
 from tools.printer import printer as pr
@@ -54,7 +56,7 @@ def process_file(filepath: str) -> bool:
 
 
 def main() -> None:
-    pr.green("Fixing heading hierarchy")
+    pr.green_tmr("Fixing heading hierarchy")
     files = sorted(glob.glob("docs/**/*.md", recursive=True))
     count = 0
     for filepath in files:

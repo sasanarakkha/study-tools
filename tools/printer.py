@@ -1,5 +1,7 @@
 """Utilities for colored console output with timing and structured TSV logging."""
 
+# Shared with study-tools. Edit it in dpd-pali-courses; study-tools gets the new version at its next commit.
+
 import logging
 from datetime import datetime
 import time

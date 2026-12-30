@@ -24,7 +24,7 @@ The site is built using [MkDocs](https://www.mkdocs.org/) with the [Material the
   - Add `OPENROUTER_API_KEY=your_key_here` to a `.env` file in the project root.
 
 #### Installation
-`tools/clean_markup.py` is a symlink into dpd-pali-courses, and the site build fails without it: keep that repo at `../../dpd-pali-courses`, or replace the link with the file, using the `Fetch clean_markup.py` step in `.github/workflows/deploy_site.yaml`.
+If you once replaced the `tools/clean_markup.py` link with a file by hand, run `git checkout -- tools/clean_markup.py` before you pull.
 
 1. Install dependencies using [uv](https://docs.astral.sh/uv/):
    ```bash
@@ -52,6 +52,8 @@ These scripts are used for content generation, maintenance, and data integrity:
 
 - `scripts/web_preprocessing.sh`: Main entry point for site generation prep — runs heading normalization, table fixes, index and `mkdocs.yaml` generation, and image checks.
   - Usage: `bash scripts/web_preprocessing.sh`
+- `scripts/sync_shared_files.py`: Keeps this repo's copies of the shared scripts equal to their home, dpd-pali-courses: `tools/clean_markup.py`, `tools/printer.py`, `scripts/fix_heading_hierarchy.py`, `scripts/verify_pdf_content.py`, `scripts/grammar_check.py`, `scripts/rewrite_english.py`. Edit them in dpd-pali-courses. The pre-commit hook runs it at every commit: it updates an old copy and stops the commit once, stops on an edit made only here, and does nothing without dpd-pali-courses.
+  - Usage: `uv run python scripts/sync_shared_files.py`
 - `scripts/verify_assets.py`: Verifies that all image references in documentation point to existing files.
   - Usage: `uv run python scripts/verify_assets.py`
 - `scripts/compare_pali_sources.py`: Identifies data loss between current Markdown files and a past Git commit.
@@ -69,9 +71,9 @@ These scripts are used for content generation, maintenance, and data integrity:
   - Usage: `bash scripts/upload_asset.sh`
 - `scripts/resume_upload.sh`: Resumes an interrupted GitHub release upload.
   - Usage: `bash scripts/resume_upload.sh`
-- `scripts/rewrite_english.py`: Interactive AI-assisted English rewriting for markdown files using OpenRouter, with Pāḷi awareness.
+- `scripts/rewrite_english.py`: Interactive AI-assisted English rewriting for markdown files using OpenRouter, with Pāḷi awareness. Shared script: edit it in dpd-pali-courses.
   - Usage: `uv run scripts/rewrite_english.py [--test] <file_or_folder>`
-- `scripts/grammar_check.py`: Grammar and spelling check for markdown files using LanguageTool (offline, no API key needed).
+- `scripts/grammar_check.py`: Grammar and spelling check for markdown files using LanguageTool (offline, no API key needed). Shared script: edit it in dpd-pali-courses.
   - Usage: `uv run scripts/grammar_check.py <file_or_folder>`
   - Report only, no prompts and no edits: `uv run scripts/grammar_check.py --report temp/<name>.tsv <file_or_folder>`
   - Pāḷi terms with diacritics are automatically ignored.
@@ -85,15 +87,15 @@ These scripts are used for content generation, maintenance, and data integrity:
   - Usage: `uv run python kamma/edits/scripts/feedback.py update` · `… feedback.py list sbs [--count]` · `… feedback.py mark <id> yes|no|open [--note "…"]`
 - `kamma/edits/scripts/decisions.py`: Searches and checks the owner's decisions in `kamma/audit/decisions.md`, one file for both repos (shared from dpd-pali-courses). `find` prints the decisions in which a word occurs, `check` reports broken or conflicting rows, `status` says when maintenance of the audit and edit skills is due.
   - Usage: `uv run python kamma/edits/scripts/decisions.py find <word> [<word> …]` · `… decisions.py check` · `… decisions.py status`
-- `scripts/verify_key.py`: Verifies the word-by-word tables in `sbs-per-analysis/`, `suttas/`, `bhikkhu-patimokkha/` and the Pātimokkha TSV (table shape, POS/Grammar/root/compound vocabulary, empty/English word cells, stray characters). Exits 1 on any finding.
+- `scripts/verify_key.py`: Verifies the word-by-word tables in `sbs-per-analysis/`, `suttas/`, `bhikkhu-patimokkha/` and the Pātimokkha TSV (table shape, POS/Grammar/root/compound vocabulary, empty/English word cells, stray characters). Exits 1 on any finding. Needs dpd-pali-courses at `../../dpd-pali-courses`.
   - Usage: `uv run python scripts/verify_key.py` (all) or `--folder per|sutta|pat|tsv|all`; `--dpd` adds an advisory DPD check (buckets IMPOSSIBLE, AMBIGUOUS, NOT-FOUND, ROOT-MISMATCH and EXAMPLE-CONFLICT) from the shared `dpd_check.py`; stub rows (POS, Grammar and English all empty, analysis still to do) are skipped.
 - `kamma/edits/scripts/verify_roots.py`: Compares the root meanings in the tables with DPD (shared from dpd-pali-courses; read-only).
   - Usage: `uv run python kamma/edits/scripts/verify_roots.py --folder docs/6-pali-class/<name> --report temp/<name>_roots.tsv`, with `<name>` one of `suttas`, `sbs-per-analysis`, `bhikkhu-patimokkha`. Always pass `--folder`: the default folders are the courses'.
-- `scripts/verify_pdf_content.py`: Lists source words missing from a generated PDF (words under 6 letters and link URLs are ignored) and pages with text beyond the page edge; exits 1 if it finds either. For `sbs-per-analysis` it reports the words of `pubbakicca-analysis.md`, which the generator leaves out of that PDF. For `bhikkhu-patimokkha` it reports `closing` from the folder's `index.md`, which is also left out. Shared from dpd-pali-courses.
+- `scripts/verify_pdf_content.py`: Lists source words missing from a generated PDF (words under 6 letters and link URLs are ignored) and pages with text beyond the page edge; exits 1 if it finds either. For `sbs-per-analysis` it reports the words of `pubbakicca-analysis.md`, which the generator leaves out of that PDF. For `bhikkhu-patimokkha` it reports `closing` from the folder's `index.md`, which is also left out. Shared script: edit it in dpd-pali-courses.
   - Usage: `uv run python scripts/verify_pdf_content.py --pdf output/pdf/<name>.pdf --md docs/6-pali-class/<name>`
-- `scripts/sbs_check.py`: Read-only check of the `sbs-per-analysis/` and `suttas/` pages against the SBS table in dpd-db (`sbs_1`/`sbs_2` for per, `discourses` for suttas). Reports `PALI`, `POS`, `ORPHAN`, `NO-SBS` and `META` (chapter/title/citation) issues; counts are lower bounds. It never writes to the DB.
+- `scripts/sbs_check.py`: Read-only check of the `sbs-per-analysis/` and `suttas/` pages against the SBS table in dpd-db (`sbs_1`/`sbs_2` for per, `discourses` for suttas). Reports `PALI`, `POS`, `ORPHAN`, `NO-SBS` and `META` (chapter/title/citation) issues; counts are lower bounds. It never writes to the DB. Needs dpd-pali-courses at `../../dpd-pali-courses`.
   - Usage: `uv run python scripts/sbs_check.py <page or folder> [--since <git rev>] [--only PALI POS META ORPHAN NO-SBS] [--index <sbs_index.csv>]`. Pairing is the shared `sbs_sync.compare` (edit it in dpd-pali-courses); the Pātimokkha data is refused.
-- `scripts/epub_check.py`: Read-only check that the per pages, the SBS rows in dpd-db and `sbs_index.csv` agree with the source epub `sources/SBS_Pali-English_Recitations.epub` (the epub is the source of truth; chants 75–77 also use `sources/Nanatusita_Bhikkhupatimokkha.epub`). Kinds: `PAGE-PALI`, `SBS-PALI`, `WRONG-CHANT` (text found only in another chant), `NAME`, `PAGE-CITE`, `SBS-CITE`. Citations are looked up in the bilara corpus only when the page citation differs from the epub. It never writes to `docs/`, the DB, the index or the epub.
+- `scripts/epub_check.py`: Read-only check that the per pages, the SBS rows in dpd-db and `sbs_index.csv` agree with the source epub `sources/SBS_Pali-English_Recitations.epub` (the epub is the source of truth; chants 75–77 also use `sources/Nanatusita_Bhikkhupatimokkha.epub`). Kinds: `PAGE-PALI`, `SBS-PALI`, `WRONG-CHANT` (text found only in another chant), `NAME`, `PAGE-CITE`, `SBS-CITE`. Citations are looked up in the bilara corpus only when the page citation differs from the epub. It never writes to `docs/`, the DB, the index or the epub. Needs dpd-pali-courses at `../../dpd-pali-courses`.
   - Usage: `uv run python scripts/epub_check.py [--epub PATH] [--index PATH] [--corpus PATH] [--only PAGE-PALI SBS-PALI WRONG-CHANT NAME PAGE-CITE SBS-CITE] [--proposals FILE]`. `--proposals` also writes the RULE/JUDGE proposals (JSON and `.md`); give it a file under `temp/` unless you mean to replace the working proposals. Remaining findings can be intended: SBS hyphen sandhi (`X-Y` for the epub's `X’Y`), `sankha-` and `paṭīgha` (epub typos), `Thai` chant leaders, and the chant 27 name (the epub has a space, we keep `Cha-sāraṇīya-dhammā`).
 - `scripts/check_sutta_links.py`: Checks that every `s.dhamma.gift` link in the two linked folders returns HTTP 200 and that its `#anchor` exists (network; ids cached in `temp/`).
   - Usage: `uv run python scripts/check_sutta_links.py [paths…] [--refresh]`

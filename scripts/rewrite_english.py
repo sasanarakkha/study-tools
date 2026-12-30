@@ -7,6 +7,8 @@ Usage:
     uv run scripts/rewrite_english.py --test <file_or_folder>  (uses free models)
 """
 
+# Shared with study-tools. Edit it in dpd-pali-courses; study-tools gets the new version at its next commit.
+
 import os
 import sys
 import tty
@@ -14,7 +16,7 @@ import termios
 import json
 import hashlib
 from pathlib import Path
-import requests
+import requests  # pyrefly: ignore [untyped-import]
 from dotenv import load_dotenv
 from tools.printer import printer as pr
 
@@ -84,28 +86,29 @@ def split_into_chunks_lossless(text: str) -> list[dict]:
     """Split markdown text into chunks (paragraphs, headings, code blocks) losslessly."""
     chunks = []
     lines = text.splitlines(keepends=True)
-    in_code_block = False
+    fence = ""  # the marker that opened the current code block
     current_prose = []
 
     for line in lines:
         stripped = line.strip()
 
         # Markdown triple backtick code blocks
-        if stripped.startswith("```"):
-            if in_code_block:
+        marker = stripped[:3]
+        if marker in ("```", "~~~") and fence in ("", marker):
+            if fence:
                 # Ending code block
                 chunks.append({"text": line, "type": "skip"})
-                in_code_block = False
+                fence = ""
             else:
                 # Starting code block
                 if current_prose:
                     chunks.append({"text": "".join(current_prose), "type": "prose"})
                     current_prose = []
                 chunks.append({"text": line, "type": "skip"})
-                in_code_block = True
+                fence = marker
             continue
 
-        if in_code_block:
+        if fence:
             chunks.append({"text": line, "type": "skip"})
             continue
 
@@ -136,7 +139,7 @@ def rewrite_paragraph(text: str) -> str:
         "X-Title": "English Rewriter",
     }
 
-    payload = {
+    payload: dict[str, object] = {
         "messages": [
             {"role": "system", "content": SYSTEM_PROMPT},
             {"role": "user", "content": text},
@@ -167,14 +170,14 @@ def rewrite_paragraph(text: str) -> str:
     raise RuntimeError("All models failed to provide a suggestion.")
 
 
-def process_file(path: Path, state: set):
+def process_file(path: Path, state: set) -> bool:
     """Interactively process a single markdown file."""
     pr.cyan_tmr(f"Processing {path}")
     try:
         content = path.read_text()
     except Exception as e:
         pr.red(f"Could not read {path}: {e}")
-        return
+        return True
 
     chunks = split_into_chunks_lossless(content)
     prose_chunks = [c for c in chunks if c["type"] == "prose"]
@@ -188,7 +191,7 @@ def process_file(path: Path, state: set):
 
     if not unreviewed_chunks:
         pr.yes("all paragraphs already reviewed")
-        return
+        return True
 
     pr.yes(f"{len(unreviewed_chunks)} unreviewed paragraphs")
 
@@ -218,7 +221,7 @@ def process_file(path: Path, state: set):
 
         if action == "q":
             pr.amber("Quit — file saved with changes so far.")
-            break
+            return False
 
         if action == "k":
             # Mark as reviewed even if skipped
@@ -259,7 +262,7 @@ def process_file(path: Path, state: set):
 
         if decision == "q":
             pr.amber("Quit — file saved with changes so far.")
-            break
+            return False
 
         # Mark as reviewed regardless of accept/reject
         save_state(state, chunk["text"])
@@ -270,6 +273,7 @@ def process_file(path: Path, state: set):
             pr.yes("accepted")
         else:
             print("  rejected, keeping original")
+    return True
 
 
 def main():
@@ -291,7 +295,8 @@ def main():
     elif target.is_dir():
         files = sorted(target.rglob("*.md"))
         for file in files:
-            process_file(file, state)
+            if not process_file(file, state):
+                break
     else:
         pr.red(f"Target not found: {target}")
         sys.exit(1)
