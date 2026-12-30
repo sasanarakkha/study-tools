@@ -29,15 +29,15 @@
   → verify: the open count matches the website or the difference is explained; every commented row is matched by its frozen content; all Pre-Completion Validation commands in `AGENTS.md` pass, with a small pytest for open/resolved filtering, replies and column mapping.
 - [ ] Add the DPD entry (`uv run python kamma/edits/scripts/dpd_lookup.py <lemma>`) to each comment on grammar, root, construction or meaning.
   → verify: each such comment has a DPD entry or "not found".
-- [ ] Phase check: worklist entries = open comments in the file.
-  → verify: both counts are recorded here.
+- [ ] Phase check: worklist entries = open comments in the file, plus every direct edit.
+  → verify: the comment counts and the number of direct edits are recorded here.
 
 ## Phase 2 — Discuss — *Pro*
 
 ⚠️ MODEL SWITCH REQUIRED (Pro tier): judging each comment with the owner
 
 - [ ] Go through the worklist with the owner. In `decisions.md` in this thread folder, record for each comment: rule, `pali` cell, column, exact old text, exact new text; or "no change" with a reason. Point out where a comment would replace a later fix of ours.
-  → verify: every open comment appears once; no two edits touch the same cell; nothing is left for the Fast model to interpret.
+  → verify: every open comment and every direct edit appears once; no two edits touch the same cell; nothing is left for the Fast model to interpret.
 - [ ] Owner approves `decisions.md`.
   → verify: the approval and its date are recorded in `decisions.md`.
 

@@ -16,8 +16,6 @@ This learning tool consists of:
 - .ods-file with a word-by-word analysis in one sheet and a sentence-by-sentence translation in a second sheet
 - .csv-file for updating Anki in case updating with the .apkg-file does not work
 
-You can download ODS file of analysis [here](https://github.com/sasanarakkha/study-tools/releases/latest/download/reading-common-pali-phrases.ods)
-
 It is available for testing and [feedback](https://docs.google.com/forms/d/1Z8Jjt0-E0HNX7ygABIzAcrChG23M3IOyoZGQ-EDRzXY/viewform?).
 
 Spot a mistake? [Fix it here](https://docs.google.com/forms/d/1Z8Jjt0-E0HNX7ygABIzAcrChG23M3IOyoZGQ-EDRzXY/viewform?)
