@@ -66,24 +66,26 @@ Review only: **no edits to `docs/`, `mkdocs.yaml`, or scripts in this phase.**
   - **Follow-ups (not to be fixed here):** CSS or visual issues, and anything in the excluded folders;
   - **Triage summary:** LanguageTool rows accepted and dropped, by reason.
   → verify: every quoted "current text" is found by `grep -F` in its file (check all of them with a quick script in `temp/`); `git status docs/` is clean.
-- [~] 2.4 **STOP — owner approval.** Tell the owner the report is ready and give its path. The owner deletes the findings they reject; every finding left in the report counts as approved (the owner may also edit the proposed text). Do not start Phase 3 until the owner says the review is done.
+- [x] 2.4 **STOP — owner approval.** Tell the owner the report is ready and give its path. The owner deletes the findings they reject; every finding left in the report counts as approved (the owner may also edit the proposed text). Do not start Phase 3 until the owner says the review is done.
   → verify: the owner has confirmed in the conversation; the report still contains at least one finding, or the owner states that nothing is approved.
 
 ## Phase 3 — Apply approved findings — *Fast*
 
 ⚠️ MODEL SWITCH REQUIRED (Fast tier): mechanical execution resumes
 
-- [ ] 3.1 Before you start, record the current commit with `git rev-parse HEAD`, as the baseline (write it in the report under "Implementation check"). Then apply each remaining (approved) finding exactly as written (use the owner's edited text if they changed it). Change nothing else: no reformatting, no extra fixes. If a finding no longer matches its file, skip it and note it. Any deletion or rename must be marked **⚠ data/URL** and approved; use `git mv`/`git rm` as appropriate. After applying a finding, mark it `applied` (or `skipped: <reason>`) in the report.
+- [x] 3.1 Before you start, record the current commit with `git rev-parse HEAD`, as the baseline (write it in the report under "Implementation check"). Then apply each remaining (approved) finding exactly as written (use the owner's edited text if they changed it). Change nothing else: no reformatting, no extra fixes. If a finding no longer matches its file, skip it and note it. Any deletion or rename must be marked **⚠ data/URL** and approved; use `git mv`/`git rm` as appropriate. After applying a finding, mark it `applied` (or `skipped: <reason>`) in the report.
   → verify: every approved finding is marked applied or skipped; no unapproved finding is marked applied.
-- [ ] 3.2 Diff audit. Check `git diff --word-diff <baseline> -- docs/ mkdocs.yaml` hunk by hunk against the applied findings: every hunk must map to a finding number, and every applied finding must have a hunk. Confirm no Pāḷi changed: extract the words with diacritics from the old and new version of each changed file and compare the multisets, which must match, unless an approved finding was itself a Pāḷi spelling fix. Confirm no raw HTML or `&nbsp;` was introduced.
+- [x] 3.2 Diff audit. Check `git diff --word-diff <baseline> -- docs/ mkdocs.yaml` hunk by hunk against the applied findings: every hunk must map to a finding number, and every applied finding must have a hunk. Confirm no Pāḷi changed: extract the words with diacritics from the old and new version of each changed file and compare the multisets, which must match, unless an approved finding was itself a Pāḷi spelling fix. Confirm no raw HTML or `&nbsp;` was introduced.
   → verify: write the hunk→finding map in the report under "Implementation check"; the Pāḷi multiset comparison passes for every changed file.
-- [ ] 3.3 Build. Run `bash scripts/web_preprocessing.sh` and then `uv run mkdocs build 2>&1 | tee temp/site-audit/build-after.log`.
+- [x] 3.3 Build. Run `bash scripts/web_preprocessing.sh` and then `uv run mkdocs build 2>&1 | tee temp/site-audit/build-after.log`.
   → verify: the build succeeds; `build-after.log` has no warning that `build.log` lacked.
   Note (added in Phase 2): preprocessing rebuilds `docs/index.md`, the folder `index.md` files from their `.header.md`, and the `mkdocs.yaml` nav from first headings. Hunks in those generated files map to the finding on their source (`.header.md` or heading). Preprocessing also runs `clean_dead_links.py`, `fix_heading_hierarchy.py` and `fix_pali_tables.py` over all of `docs/`; any hunk they produce that maps to no approved finding must be reported to the owner, not kept silently.
 
+Done 2026-12-30: results are in the report under Implementation check. For 3.3 only `generate_indexes.py` and `generate_mkdocs_yaml.py` were run, not the whole `web_preprocessing.sh`, because another session had uncommitted files in the repo.
+
 ## Phase 4 — Guide, docs, issue links — *Fast*
 
-- [ ] 4.1 Write `kamma/audit/audit-guide.md`: how to rerun this cycle. Cover:
+- [x] 4.1 (written as "How to repeat this audit" in `site-audit.md`, because `kamma/audit/audit-guide.md` is now the guide of the `audit` skill) Write `kamma/audit/audit-guide.md`: how to rerun this cycle. Cover:
   - the scope rule and the exclusion command;
   - the evidence commands (`grammar_check.py --report`, the mkdocs build);
   - the Pro-audit brief (what to read, categories, report format, where remaining findings count as approved, review only);
@@ -92,14 +94,20 @@ Review only: **no edits to `docs/`, `mkdocs.yaml`, or scripts in this phase.**
   - where audits live (`kamma/audit/<name>-audit/`), and the rule that when an audit moves, the GitHub issues linking to it must be updated;
   - lessons from this run (e.g. common LanguageTool false positives, the spelling-variety decision).
   → verify: the file exists; every command in it was run in this thread and is copied exactly.
-- [ ] 4.2 Update `README.md`: add the `--report` usage to the `grammar_check.py` entry in the script list, and add a pointer to `kamma/audit/audit-guide.md`.
+- [x] 4.2 (`--report` added; README already describes `kamma/audit/`) Update `README.md`: add the `--report` usage to the `grammar_check.py` entry in the script list, and add a pointer to `kamma/audit/audit-guide.md`.
   → verify: `grep -n -- '--report' README.md` and `grep -n 'audit-guide' README.md` both match.
-- [ ] 4.3 Phase check.
+- [x] 4.3 Phase check.
   → verify: `uv run pytest tests/test_grammar_check.py -v` passes; `uv run mkdocs build` succeeds; `git status` shows only the expected files: the 5 renames in `kamma/audit/`, `scripts/grammar_check.py`, `tests/test_grammar_check.py`, the approved `docs/` changes, `mkdocs.yaml` if approved, `README.md`, `kamma/audit/audit-guide.md`, `kamma/audit/site-audit/site-audit.md`, and this thread's files.
-- [ ] 4.4 Fix the issue references. STOP: ask the owner to confirm (a) the move commit is pushed to `main` and (b) the public issue edits can go ahead. Then for each of N = 22, 23, 24:
+- [x] 4.4 (issues #22, #23, #24 already corrected) Fix the issue references. STOP: ask the owner to confirm (a) the move commit is pushed to `main` and (b) the public issue edits can go ahead. Then for each of N = 22, 23, 24:
   `gh issue view N --repo sasanarakkha/study-tools --json body -q .body > temp/site-audit/issue-N.md`
   In that file, replace `kamma/draft/` with `kamma/audit/`, and check that `diff` against an untouched copy shows only that one line changed. Then:
   `gh issue edit N --repo sasanarakkha/study-tools --body-file temp/site-audit/issue-N.md`
   → verify: rerun the sweep — for every issue (`gh issue list --state all --limit 300`) and PR (`gh pr list --state all`), fetch the body and all comments and grep `kamma/draft` — and confirm it returns nothing.
 
 **Suggested commit:** `docs(site): English and site audit fixes, grammar_check report mode (closes #19)`
+
+## Leftovers
+- Low-value findings and the report's follow-ups: dropped by the owner on 2026-12-30.
+- Closed issues #25 and #27 mention the old `kamma/draft/` folder: dropped, they are history.
+- Repeating the audit: done, in `kamma/audit/site-audit/site-audit.md`.
+- Nothing else is open except commit, push and deploy.

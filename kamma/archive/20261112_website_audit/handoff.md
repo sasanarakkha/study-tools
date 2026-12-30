@@ -1,6 +1,6 @@
 # Handoff — 20261112_website_audit (Issue #19)
 
-**State:** Phases 1 and 2 are done except the owner gate: tasks 1.0–1.4 and 2.1–2.3 are `[x]`, and **2.4 (owner approval) is `[~]`**, waiting for the owner. Next: when the owner says the review is done, mark 2.4 `[x]` (check that the report still has at least one finding, or that the owner said nothing is approved). Then start **Phase 3, task 3.1**, on the **Fast** model.
+**State (2026-12-30):** All phases are done; the review passed. The text below describes the state after Phase 2.
 
 ## Phase 2 result
 - Report: `kamma/audit/site-audit/site-audit.md`, with 85 numbered findings. 1–69 are Prose (1–2 are decisions: American English; no blanket Pāli/Pāḷi change), 70–85 are Site, plus Follow-ups and a triage summary. 
@@ -41,10 +41,5 @@
 - `verify_quotes.py`: 85 findings, 0 problems. `triage.py`: 689 of 689 rows assigned.
 - `git status --short docs/ mkdocs.yaml`: clean.
 
-## Not done / known issues
-- Nothing committed. The Phase 1 renames and script change, plus the Phase 2 report, are ready for the owner to commit.
-- `NOTICED — NOT TOUCHING`: the orphaned pages, HTML comments, chant-translation questions and Russian typos are listed under Follow-ups in the report, not as findings.
-
 ## Next
-1. The owner reviews `kamma/audit/site-audit/site-audit.md` and ticks the findings to apply.
-2. A fresh session on the **Fast** model runs `/kamma:2-do 20261112_website_audit`. It marks 2.4 `[x]` after confirming the owner's approval, then starts 3.1.
+Nothing is left. The result is in `kamma/audit/site-audit/site-audit.md`.

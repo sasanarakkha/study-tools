@@ -2,7 +2,7 @@
 
 UNDER DEVELOPMENT
 
-This is a word-by-word analysis of the version of the Bhikkhu Pāṭimokkha that is based on the comparative study by Ñāṇatusita in his book ["The Bhikkhu Patimokkha - Word by Word Translation by Bhikkhu Ñāṇatusita."](https://www.bps.lk/olib/bp/bp626s_Nyanatusita_Analysis-of-Bhikkhu-Patimokkha.pdf)
+This is a word-by-word analysis of the version of the Bhikkhu Pāṭimokkha that is based on the comparative study by Ñāṇatusita in his book ["The Bhikkhu Patimokkha - Word by Word Translation by Bhikkhu Ñāṇatusita."](https://web.archive.org/web/20240528134809/https://www.bps.lk/olib/bp/bp626s_Nyanatusita_Analysis-of-Bhikkhu-Patimokkha.pdf)
 
 It is recommended to study this pack together with the [Bhikkhu Vibhaṅga](https://suttacentral.net/pitaka/vinaya/pli-tv-vi/pli-tv-bu-vb) and The Bhikkhu Patimokkha - Word by Word Translation by Bhikkhu Ñāṇatusita.
 

@@ -73,6 +73,7 @@ These scripts are used for content generation, maintenance, and data integrity:
   - Usage: `uv run scripts/rewrite_english.py [--test] <file_or_folder>`
 - `scripts/grammar_check.py`: Grammar and spelling check for markdown files using LanguageTool (offline, no API key needed).
   - Usage: `uv run scripts/grammar_check.py <file_or_folder>`
+  - Report only, no prompts and no edits: `uv run scripts/grammar_check.py --report temp/<name>.tsv <file_or_folder>`
   - Pāḷi terms with diacritics are automatically ignored.
 - `kamma/edits/scripts/dpd_lookup.py`: Looks up a Pāḷi lemma in DPD (optionally with `--sentence` to flag example matches). Symlinked from dpd-pali-courses; edit it there.
   - Usage: `uv run python kamma/edits/scripts/dpd_lookup.py <lemma> [--sentence "<text>"]`

@@ -4,7 +4,7 @@ Several editions of the Pāṭimokkha are available, formatted for easy recitati
 
 ## Ñāṇatusita Pāṭimokkha
 
-The edition of the Pāṭimokkha is based on the comparative study done by Ven. Ñāṇatusita in his book ["The Bhikkhu Patimokkha - Word by Word Translation by Bhikkhu Ñāṇatusita."](https://www.bps.lk/olib/bp/bp626s_Nyanatusita_Analysis-of-Bhikkhu-Patimokkha.pdf)
+The edition of the Pāṭimokkha is based on the comparative study done by Ven. Ñāṇatusita in his book ["The Bhikkhu Patimokkha - Word by Word Translation by Bhikkhu Ñāṇatusita."](https://web.archive.org/web/20240528134809/https://www.bps.lk/olib/bp/bp626s_Nyanatusita_Analysis-of-Bhikkhu-Patimokkha.pdf)
 
 It is available for downloading in [pdf](https://github.com/sasanarakkha/nanatusita-patimokkha/releases/latest/download/Nanatusita_Bhikkhupatimokkha.pdf) / [epub](https://github.com/sasanarakkha/nanatusita-patimokkha/releases/latest/download/Nanatusita_Bhikkhupatimokkha.epub) / [azw3](https://github.com/sasanarakkha/nanatusita-patimokkha/releases/latest/download/Nanatusita_Bhikkhupatimokkha.azw3) / [mobi](https://github.com/sasanarakkha/nanatusita-patimokkha/releases/latest/download/Nanatusita_Bhikkhupatimokkha.mobi) formats.
 

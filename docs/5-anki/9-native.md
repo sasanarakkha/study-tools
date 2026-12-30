@@ -2,7 +2,7 @@
 
 If English is not your first language, it’s recommended to translate words into your native language. For this, in almost all SBS Anki decks there is an empty field called "native" that you can fill in.
 
-We are delighted to provide additional data for Russian at the moment, and we may potentially expand our language support to include other languages in the future. Artificial intelligence has made significant strides in automatic language translation, achieving quite good quality. For more information on language support, please [contact us](mailto:studytools@sasanarakkha.org). 
+At the moment we provide additional data for Russian, and we may add other languages in the future. Artificial intelligence has made significant strides in automatic language translation, achieving quite good quality. For more information on language support, please [contact us](mailto:studytools@sasanarakkha.org). 
 
 Download the CSV files below and import them into most SBS decks. Note that the deck must have a "native" field:
 
@@ -10,8 +10,8 @@ Download the CSV files below and import them into most SBS decks. Note that the 
 
 For Pāli Class decks:
 
-- [ru-common-roots.csv](https://github.com/sasanarakkha/study-tools/releases/latest/download/ru-common-roots.csv) (Grammar Deck; Grammar Note Type)
-- [ru-grammar-pali-class-gramm.csv](https://github.com/sasanarakkha/study-tools/releases/latest/download/ru-grammar-pali-class-gramm.csv) (Common Roots Deck)
+- [ru-common-roots.csv](https://github.com/sasanarakkha/study-tools/releases/latest/download/ru-common-roots.csv) (Common Roots Deck)
+- [ru-grammar-pali-class-gramm.csv](https://github.com/sasanarakkha/study-tools/releases/latest/download/ru-grammar-pali-class-gramm.csv) (Grammar Deck; Grammar Note Type)
 
 --- 
 

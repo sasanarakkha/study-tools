@@ -24,6 +24,16 @@ This project contains materials for Pāḷi language study.
 ## Script Registry
 If a script is intended to be run regularly (e.g., generators, verifiers, cleanup tools), it MUST be added to the project's root README.md with a brief explanation of how to use it.
 
+## Files Used by dpd-db (check before renaming)
+The Anki decks and CSVs are built in `../../dpd-db` and copied here for release by `../../dpd-db/scripts/bash/update_decks.sh` and the scripts it calls. Before renaming or moving any of these, search dpd-db for the old name and change both repos together:
+- **Release files in `temp-push/`** (e.g. `ru-common-roots.csv`): copied and renamed by dpd-db `scripts/bash/move_class.sh` and `move_decks.sh`. The same names are in `tools/for_release.py` here and in the download links in `docs/`. No script copies `patimokkha-learning.apkg` and `sbs-daily-chanting.apkg`: replace them in `temp-push/` by hand. (dpd-db `stage_study_tools.sh`, `upload_study_tools.sh` and `scripts/export/for_release.py` are an older upload path that `update_decks.sh` does not use; some names there differ.)
+- **`docs/5-anki/field-lists/field-list-*.md`**: written by dpd-db (`scripts/export/anki_csv.py`, `scripts/work_with_csv/anki_class_grammar.py`, `pat_for_anki.py`) and read by its `sbs_anki_fields_check.py`.
+- **`docs/5-anki/templates/`** (the template and styling pages, not `index.md`): written by dpd-db `scripts/export/sbs_anki_templates.py`, headings included, so a manual edit there is overwritten.
+- **`data/patimokkha_word_by_word.tsv`**: edited here, read by dpd-db `pat_for_anki.py`.
+- **`scripts/upload.sh` and `scripts/upload_asset.sh`**: run by `update_decks.sh`.
+
+The paths are set in dpd-db `tools/paths_dps.py` and at the top of the two move scripts.
+
 ## CLI Scripts (`scripts/cl/`)
 All files placed in `scripts/cl/` MUST be made executable with `chmod +x` immediately after creation.
 
@@ -35,7 +45,7 @@ Scripts that run once (like data migrations or one-time transformations) MUST be
 - Audits are read-only (findings lists, never edit the source). Follow `kamma/audit/audit-guide.md` (process, row format, categories, limits). Output: one file per unit in `kamma/audit/units/`, and its `index.md` (decisions for the owner, last audit per unit). The old audits in `sbs-per-audit/`, `sutta-audit/` and `pat-audit/` hold open rows until their unit is audited again. Work in progress and handoff state go in `kamma/audit/scratch/STATE.md` (gitignored).
 - Linked from `../../dpd-pali-courses` (edit them there): `kamma/audit/audit-guide.md`, `kamma/audit/decisions.md`, `kamma/audit/scripts/`, `kamma/edits/common.md`, `kamma/edits/improvements.md`, `kamma/edits/feedback.tsv` (gitignored), `kamma/edits/scripts/`, and the agents `.claude/agents/audit-reader.md` and `audit-checker.md`. A change to one of them is committed in that repo. Local: `kamma/audit/guide.md`, `kamma/audit/units/`, `kamma/edits/guide.md`, and the skills `audit` and `edit-all` in `.claude/skills/`.
 - This repo's code imports shared modules as `kamma.edits.scripts.<module>` (e.g. `sbs_sync`, and `dpd_check`, the DPD layer of `scripts/verify_key.py`). This repo's verifier is `scripts/verify_key.py`, not `kamma/edits/scripts/verify_key.py`; put nothing of this repo's own in `kamma/edits/scripts/`. Run the scripts from this repo's root, e.g. `uv run python kamma/edits/scripts/dpd_lookup.py <lemma> …`.
-- `kamma/audit/site-audit/` is a different kind of audit and does not follow the guide.
+- `kamma/audit/site-audit/` is a different kind of audit and does not follow the guide; how to repeat it is in its `site-audit.md`.
 
 ## Pali-class Edits
 - Any owner-requested change to pali-class material (`docs/6-pali-class/sbs-per-analysis`, `suttas`, the Pātimokkha TSV `data/patimokkha_word_by_word.tsv`): a table row, Pāli line, translation, SBS sync of a change, or applying approved audit fixes: use the `edit-all` skill, i.e. follow `kamma/edits/guide.md`.

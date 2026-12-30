@@ -49,3 +49,5 @@
 - 2026-12-30 [WORKFLOW] Python-Markdown prints a whole table as raw text when the header, delimiter and data rows differ in column count.
 - 2026-12-30 [WORKFLOW] [KAMMA] loop and finalize: loop cycle records can end with no `PASSED` verdict, so finalize cannot clear the loop; the cycle record step should require a verdict line.
 - 2026-12-30 [BEHAVIOR] A quick run recommended applying a draft's dry-run stash although the caller it served was never written; check that a saved change still has a user before recommending it.
+- 2026-12-30 [WORKFLOW] An audit report with 80 findings waited seven weeks because the owner would not read it; one table with only the findings scored 8+ was approved in one message.
+- 2026-12-30 [BEHAVIOR] A rules section said two repos hold the same file names after only comparing the start of the lists; compare the whole lists before writing that they match.

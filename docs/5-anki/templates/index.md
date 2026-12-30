@@ -29,6 +29,8 @@ The names here correspond to the names of the note types in the Anki decks.
 - DHP Vocab: [Front](dhp-front.md)|[Back](dhp-back.md)
 - Vibhanga: [Front](vibhanga-front.md)|[Back](vibhanga-back.md)
 - Advanced Suttas: [Front](suttas-front.md)|[Back](suttas-back.md)
+- Paritta: [Front](paritta-front.md)|[Back](paritta-back.md)
+- Pāli (Russian deck): [Front](dps-front.md)|[Back](dps-back.md)
 
 ---
 

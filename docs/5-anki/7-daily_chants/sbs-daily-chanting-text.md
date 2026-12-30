@@ -1,4 +1,4 @@
-# Text for Anki deck [SBS Daily Chanting Sentences](1-sbs-daily-chanting.md).
+# Text for the Anki deck [SBS Daily Chanting](1-sbs-daily-chanting.md)
 
 ## SBS Anumodana
 
