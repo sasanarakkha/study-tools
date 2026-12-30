@@ -127,4 +127,10 @@ If the thread references a GitHub issue, the suggested commit message must also 
 
 These rules and the Kamma section of the global `AGENTS.md` win over the text above.
 
+- **Pali-class edits and audits** follow their own guides, `kamma/edits/guide.md` and `kamma/audit/guide.md`. Where a guide differs from this file, the guide wins.
+- **Threads that change pali-class material** or its notation follow the rules and decisions of the `edit-all` skill:
+  - **Plan:** read `kamma/edits/common.md`, `kamma/edits/guide.md` and the matching sections of `kamma/audit/decisions.md` (`## Many classes` always). If the spec goes against a rule or a decision, ask the owner.
+  - **Do:** a decisions file inside the thread is only a worksheet.
+  - **Review:** check the changes against these rules and decisions.
+  - **Finalize, before archiving:** move new general rules to `common.md` or `guide.md`, and the owner's decisions to `kamma/audit/decisions.md` (what counts: `common.md` → Record of decisions). `uv run python kamma/edits/scripts/decisions.py check` must exit 0.
 - **Visual sign-off (mandatory):** **Never finalize or archive a thread that changes appearance (CSS, theme, layout, colours) or produces an owner-facing generated file (DOCX, PDF), until the owner has explicitly confirmed the look.** Programmatic checks (contrast ratios, computed styles, screenshots inspected by the agent, paragraph-text comparisons) are evidence, not sign-off. Ask, wait for a yes, then archive.
