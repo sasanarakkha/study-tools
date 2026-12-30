@@ -27,7 +27,7 @@ Check every place for every edit.
 
 ## Rules
 
-**Notation on old pages.** An edit writes the notation of `common.md` (hyphens for parts, `instr`, `pr.3rd.sg`, `lit.`, …) in every row it touches, also when the rest of the page still has the old one (`\#`, `ins`, `pr.3.sg`, `lit:`). If the edit touches one part of a sandhi or compound, all part rows of that word get the hyphens. The other rows of the page wait for the re-audit. Exception until `pat_for_anki.py` in dpd-db reads the hyphens: in `data/patimokkha_word_by_word.tsv` the part marks in the `pali` column stay `- word`, because that cell is the key of the Anki note and a changed key deletes the note with its review history (`kamma/drafts/sandhi-comp-parts-marking.md` → Design, 3).
+**Notation on old pages.** An edit writes the notation of `common.md` (hyphens for parts, `instr`, `pr.3rd.sg`, `lit.`, …) in every row it touches, also when the rest of the page still has the old one (`\#`, `ins`, `pr.3.sg`, `lit:`). If the edit touches one part of a sandhi or compound, all part rows of that word get the hyphens. The other rows of the page wait for the re-audit. Exception until `pat_for_anki.py` in dpd-db reads the hyphens: in `data/patimokkha_word_by_word.tsv` the part marks in the `pali` column stay `- word`, because that cell is the key of the Anki note and a changed key deletes the note with its review history (`kamma/threads/20261229_notation_conversion/design.md` → Design, 3).
 
 **TSV, regenerate, commit together.** After a TSV edit, regenerate the pages (the `patimokkha-regen` hook runs `scripts/pat_preprocessing.sh` when the TSV is committed) and commit the TSV and the regenerated pages together.
 

@@ -13,9 +13,9 @@ Row format: `No. + category | Location | Current | Problem | Suggested | Conf.` 
 
 ## Order of the work
 
-1. **Notation, by script, for all units:** `\#` parts to hyphens, `ins` to `instr`, persons (`pr.3.sg` to `pr.3rd.sg`), `lit:` to `lit.`. Method for the parts: `kamma/drafts/sandhi-comp-parts-marking.md`. Curly quotation marks and apostrophes to straight ones. Table header `Pāli` to `Pāḷi`; first change the scripts and tests that look for `Pāli` in the header. Before the parts in the Pātimokkha TSV are converted, `pat_for_anki.py` in dpd-db is changed (the draft, Design 3). After these scripts, the audits no longer list these places one by one.
+1. **Notation, by script, for all units:** `\#` parts to hyphens, `ins` to `instr`, persons (`pr.3.sg` to `pr.3rd.sg`), `lit:` to `lit.`. Method for the parts: `kamma/threads/20261229_notation_conversion/design.md`. Curly quotation marks and apostrophes to straight ones. Table header `Pāli` to `Pāḷi`; first change the scripts and tests that look for `Pāli` in the header. Before the parts in the Pātimokkha TSV are converted, `pat_for_anki.py` in dpd-db is changed (the draft, Design 3). After these scripts, the audits no longer list these places one by one.
 2. Suttas (#23).
-3. Per pages (#22).
+3. Per pages (#22). Also look at the `verify_key.py --dpd` findings on hyphenated parts (2026-12-29: per NOT-FOUND 33→46, IMPOSSIBLE 72→76): each new one is a row in a unit file or has a reason why not.
 4. Pātimokkha (#24), only after #31 is closed.
 
 Start no new audit before the last one is finished. The website audit (#19) is the shortest open one; it is another kind of audit and runs outside this skill.
