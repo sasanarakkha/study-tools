@@ -7,7 +7,7 @@ import sys
 from pathlib import Path
 import markdown
 from bs4 import BeautifulSoup
-from tools.clean_markup import stack_table_cells
+from tools.clean_markup import mark_underlines, stack_table_cells
 from tools.markup_hook import in_scope
 from tools.printer import printer as pr
 
@@ -432,6 +432,7 @@ def read_source(file_path: str) -> str:
         content = f.read()
     if in_scope(os.path.relpath(file_path)):
         content = stack_table_cells(content, "<br>")
+    content = mark_underlines(content, "<u>", "</u>")
     return content.replace("\uff65", "\u00b7")
 
 

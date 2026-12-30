@@ -7,7 +7,7 @@ import pypandoc
 from docx import Document
 from docx.oxml import OxmlElement
 from docx.oxml.ns import qn
-from tools.clean_markup import stack_table_cells
+from tools.clean_markup import mark_underlines, stack_table_cells
 from tools.markup_hook import in_scope
 from tools.printer import printer as pr
 
@@ -178,6 +178,7 @@ def aggregate_markdown(
         c = clean_markdown_content(content)
         if in_scope(os.path.relpath(file_path)):
             c = stack_table_cells(c, OPENXML_BR)
+        c = mark_underlines(c, "[", "]{.underline}")
         c = escape_part_hyphens(c)
         c = fix_internal_links(c)
         c = preprocess_inline_images(c)

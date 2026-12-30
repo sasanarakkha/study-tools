@@ -35,3 +35,7 @@ def test_pages_outside_pali_class_are_unchanged() -> None:
 def test_scope_ignores_leading_docs() -> None:
     for path in (SUTTA, "5-anki/5-dhp/1-dhp-vocab.md"):
         assert in_scope(path) == in_scope(f"docs/{path}")
+
+
+def test_caret_pair_is_underlined_on_every_page() -> None:
+    assert _render("a ^^b^^ c", "1-intro.md") == "a <u>b</u> c"

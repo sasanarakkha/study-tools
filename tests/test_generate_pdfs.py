@@ -45,3 +45,14 @@ def test_link_to_a_page_outside_the_pdf_becomes_plain_text() -> None:
     )
     result = generate_pdfs.post_process_html(html)
     assert '<a href="#two_md">inside</a> and outside</p>' in result
+
+
+def test_pdf_source_underlines_caret_pairs(tmp_path: Path) -> None:
+    page = tmp_path / "page.md"
+    page.write_text("a ^^b^^ 10^12\n", encoding="utf-8")
+    assert generate_pdfs.read_source(str(page)) == "a <u>b</u> 10^12\n"
+
+
+def test_docx_markdown_underlines_caret_pairs() -> None:
+    out = generate_docx.aggregate_markdown("T", [("page.md", "a ^^b^^ c\n")])
+    assert "a [b]{.underline} c" in out
