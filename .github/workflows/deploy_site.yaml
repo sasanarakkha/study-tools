@@ -22,7 +22,7 @@ jobs:
       - name: Fetch clean_markup.py from dpd-pali-courses
         run: |
           rm -f tools/clean_markup.py
-          curl -fsSL "https://raw.githubusercontent.com/digitalpalidictionary/dpd-pali-courses/94fbacdc61a21e31531d108bfee5331c6c4211ea/tools/clean_markup.py" -o tools/clean_markup.py
+          curl -fsSL "https://raw.githubusercontent.com/digitalpalidictionary/dpd-pali-courses/29f430d01074150e9de6c8c58dc58802f9ecd5b8/tools/clean_markup.py" -o tools/clean_markup.py
       - uses: astral-sh/setup-uv@v5
         with:
           enable-cache: true
