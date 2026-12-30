@@ -9,6 +9,16 @@
         }
     }
 
+    /* The tables of these two are too wide for portrait: text was cut off at the right edge */
+    @page wide {
+        size: A4 landscape;
+    }
+
+    body.bhikkhu-patimokkha,
+    body.suttas {
+        page: wide;
+    }
+
     .pdf-footnote {
         float: footnote;
         text-align: left;

@@ -11,7 +11,6 @@ Two steps of the organization audit, not planned yet. Do the releases part first
 - `scripts/upload.sh` skips missing files and still prints "Successfully created". The site links to the latest release, so each skipped file becomes a dead download.
 - Four downloads return 404. In `docs/5-anki/other/reading-common-pali-phrases.md`: the `.ods`, `.apkg` and `.csv` files. In `docs/5-anki/other/sbs-anumodana.md`: the `.apkg` file.
 - For about 5 minutes after each release, the three PDF links are dead, until the workflow has uploaded the PDFs.
-- `scripts/generate_docx.py` calls `pr.warning`, which does not exist, so it crashes when Pandoc is missing instead of downloading it.
 
 **Fix.**
 
@@ -20,8 +19,7 @@ Two steps of the organization audit, not planned yet. Do the releases part first
 3. Add `set -e` to `upload.sh`, so that a failed release or upload stops the script.
 4. Point three links to the last release that has the files (all three return 200): `https://github.com/sasanarakkha/study-tools/releases/download/artifacts-12.04.2023_03-10-19/<file>`.
 5. The `.ods` file is in none of the 26 releases. Ask the owner for the file. Do not delete the sentence without the owner's approval (data preservation rule).
-6. In `generate_docx.py` use `pr.amber` and remove the `type: ignore` comment.
-7. Optional: let `upload.sh` also attach `output/pdf/*.pdf` to the draft. This closes the 5-minute gap, and the workflow replaces them with fresh ones.
+6. Optional: let `upload.sh` also attach `output/pdf/*.pdf` to the draft. This closes the 5-minute gap, and the workflow replaces them with fresh ones.
 
 **Check.** Rename one file in `temp-push/`: `DRY_RUN=1 bash scripts/upload.sh` and the normal run must both exit 1 and name that file, with no release created. Rename it back. All four links return 200, or the `.ods` decision is written down.
 

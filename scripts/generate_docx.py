@@ -15,7 +15,7 @@ from tools.printer import printer as pr
 try:
     pypandoc.get_pandoc_version()
 except OSError:
-    pr.warning("Pandoc not found. Downloading...")  # type: ignore[attr-defined]
+    pr.amber("Pandoc not found. Downloading...")
     pypandoc.download_pandoc()
 
 FOLDER_NAMES = {
@@ -301,7 +301,8 @@ def get_markdown_files() -> dict[str, list[str]]:
             for top_file in parse_md_links(index_content, index_base):
                 if not _is_within(top_file, suttas_dir):
                     continue
-                files.append(top_file)
+                if top_file not in files:
+                    files.append(top_file)
                 with open(top_file, "r", encoding="utf-8") as f:
                     sub_content = f.read()
                 top_base = os.path.dirname(top_file)

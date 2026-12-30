@@ -53,3 +53,16 @@
 A cycle reads only `spec.md`, `plan.md`, `handoff.md`, and `learnings.md`.
 Full cycle records under `cycles/` are read only on demand (e.g. when
 investigating a regression or referencing prior reasoning).
+
+## Leftovers
+
+Loop declared complete by the owner on 2026-12-30. The cycle records hold no `PASSED` verdict; the review of 2026-12-30 in the pipeline thread covered the same generators and workflow.
+
+- `verify_pdf_content.py` not yet implemented — done: `scripts/verify_pdf_content.py`.
+- `verify_docx_content.py` not yet implemented — dropped: DOCX is disabled in CI.
+- `output/pdf/suttas_debug.html` — dropped: gitignored output.
+- Pandoc image warning on `suttas.docx` — dropped: benign, and DOCX is disabled.
+- Confirm the PDF-only workflow run — done: manual run 28565177123 of 2026-07-02.
+- Verify the download links — done: the three PDF downloads return 200.
+- Run the review — done: review of 2026-12-30.
+- Close issue #21 or not — saved: `kamma/drafts/housekeeping.md`.

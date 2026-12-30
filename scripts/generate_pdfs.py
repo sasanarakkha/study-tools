@@ -40,7 +40,8 @@ FOLDER_DIRS = {
     "suttas": "docs/6-pali-class/suttas",
 }
 
-SBS_FOLDERS = frozenset(FOLDER_NAMES.keys())
+# The website line that ends a page: `[← previous](…) | [index](…) | [Feedback](…) | [next →](…)`
+NAV_LINE_RE = re.compile(r"\n[^\n]*\[index\]\([^)\n]*\) \| \[Feedback\]\([^\n]*\s*\Z")
 
 CSS_PATHS = [
     "identity/sbs-pdf-fonts.css",
@@ -57,7 +58,7 @@ def clean_markdown_content(content):
     content = re.sub(
         r'<a[^>]+class="(prev|previous|next|cross)"[^>]*>.*?</a>', "", content
     )
-    return content
+    return NAV_LINE_RE.sub("\n", content)
 
 
 def pre_process_content(text):
@@ -397,7 +398,8 @@ def get_markdown_files() -> dict[str, list[str]]:
             for top_file in parse_md_links(index_content, index_base):
                 if not _is_within(top_file, suttas_dir):
                     continue
-                files.append(top_file)
+                if top_file not in files:
+                    files.append(top_file)
                 with open(top_file, "r", encoding="utf-8") as f:
                     sub_content = f.read()
                 top_base = os.path.dirname(top_file)

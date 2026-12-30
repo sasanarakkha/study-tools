@@ -250,7 +250,7 @@ hr {
 ### Task 2.5 [x] — Create identity/sbs-pdf-extra.css
 
 Create file `identity/sbs-pdf-extra.css`. This file contains ONLY `@media print` rules
-(adapted from lines 277-404 of `/Users/deva/Documents/dpd-pali-courses/identity/extra.css`),
+(adapted from lines 277-404 of `~/Documents/dpd-pali-courses/identity/extra.css`),
 plus SBS-folder-specific body class overrides replacing the bpc/ipc ones:
 
 ```css
@@ -784,6 +784,22 @@ bhikkhu-patimokkha.docx  sbs-per-analysis.docx  suttas.docx
 - Open `output/pdf/bhikkhu-patimokkha.pdf` — title page shows "Bhikkhu Pātimokkha - Word by Word Analysis", TOC is present, Pāḷi diacritics render correctly.
 - Open `output/docs/sbs-per-analysis.docx` — headings and content visible, TOC present.
 
-### Task 6.3 [~] — Test GitHub Action (manual trigger)
+### Task 6.3 [x] — Test GitHub Action (manual trigger)
+Done: manual run 28565177123 of 2026-07-02 succeeded. PDFs only, because the owner disabled DOCX in CI on 2026-06-27.
 Go to GitHub Actions tab → "Generate and Release Documents" → Run workflow.
 → verify: workflow completes without errors; latest release gains the 6 new files as assets.
+
+## Leftovers
+
+From the review and finalize of 2026-12-30. The review of 2026-05-20 is in Git history.
+
+- `verify_pdf_content.py` cannot see text cut off at the page edge — saved: `kamma/threads/20261230_pdf_docx_leftovers/`.
+- DOCX broken links, navigation line, never opened in a word processor — saved: `kamma/threads/20261230_pdf_docx_leftovers/`.
+- `sbs-per-analysis.pdf` link to its index page goes nowhere — saved: `kamma/threads/20261230_pdf_docx_leftovers/`.
+- `kamma/drafts/releases-and-docs.md` still listed the `pr.warning` crash — done: removed from the draft.
+- Cycle A record says the 8 repeated files do not affect the output (they added 102 pages) — dropped: historical record, corrected here.
+- `handoff.md` of 2026-05-20 out of date — dropped: the thread is archived.
+- Visual sign-off of the three PDFs — done: the owner confirmed on 2026-12-30.
+- Only about 10 PDF pages looked at — done: covered by the owner's sign-off.
+- The release has the old PDFs — done on push: the changed generator and CSS trigger `generate_documents.yaml`.
+- Finding 7 (test import may download Pandoc) — dropped: only without Pandoc, and another test already imports it.

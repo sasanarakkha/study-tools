@@ -17,7 +17,7 @@
 
 ## Implementation
 
-We added the following helper and integration to [scripts/fix_pali_tables.py](file:///Users/deva/Documents/sasanarakkha/study-tools/scripts/fix_pali_tables.py):
+We added the following helper and integration to [scripts/fix_pali_tables.py](~/Documents/sasanarakkha/study-tools/scripts/fix_pali_tables.py):
 
 ```python
 def fix_mismatched_columns(content: str) -> str:
@@ -114,9 +114,9 @@ And registered it inside `process_file()` right before header-adding:
    * ✓ Pyright static analysis: 0 errors, 0 warnings.
    * ✓ Pyrefly check: 0 errors.
 2. **Execution:** Ran `uv run python scripts/fix_pali_tables.py`. It correctly modified 3 files in the repository:
-   * [docs/6-pali-class/suttas/sn-22/22-82.md](file:///Users/deva/Documents/sasanarakkha/study-tools/docs/6-pali-class/suttas/sn-22/22-82.md)
-   * [docs/6-pali-class/suttas/sn-35/35-247.md](file:///Users/deva/Documents/sasanarakkha/study-tools/docs/6-pali-class/suttas/sn-35/35-247.md)
-   * [docs/6-pali-class/suttas/sn-35/35-70.md](file:///Users/deva/Documents/sasanarakkha/study-tools/docs/6-pali-class/suttas/sn-35/35-70.md)
+   * [docs/6-pali-class/suttas/sn-22/22-82.md](~/Documents/sasanarakkha/study-tools/docs/6-pali-class/suttas/sn-22/22-82.md)
+   * [docs/6-pali-class/suttas/sn-35/35-247.md](~/Documents/sasanarakkha/study-tools/docs/6-pali-class/suttas/sn-35/35-247.md)
+   * [docs/6-pali-class/suttas/sn-35/35-70.md](~/Documents/sasanarakkha/study-tools/docs/6-pali-class/suttas/sn-35/35-70.md)
 3. **Verification:**
    * Ran the mismatch scan script again; it confirmed 0 remaining table mismatches.
    * Regenerated affected files:

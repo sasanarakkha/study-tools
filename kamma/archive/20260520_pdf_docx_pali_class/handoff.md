@@ -21,7 +21,7 @@ All implementation tasks complete. Awaiting user manual testing and commit/push 
 - All font `url()` paths point to `fonts/Inter-*.ttf` (relative to identity/).
 
 ### Phase 3 — generate_pdfs.py (Tasks 3.1, 3.2) ✓
-- Created `scripts/generate_pdfs.py`. All helper functions copied verbatim from reference (`/Users/deva/Documents/dpd-pali-courses/scripts/generate_pdfs.py`).
+- Created `scripts/generate_pdfs.py`. All helper functions copied verbatim from reference (`~/Documents/dpd-pali-courses/scripts/generate_pdfs.py`).
 - New functions `parse_md_links()` and `get_markdown_files()` added per spec.
 - `suttas --html-only`: 1 TOC page + 162 topic pages confirmed in debug HTML.
 - `sbs-per-analysis` full PDF: 1.2MB, generated in ~20s. No exceptions.

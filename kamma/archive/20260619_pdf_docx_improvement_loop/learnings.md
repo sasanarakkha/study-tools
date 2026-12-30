@@ -1,6 +1,6 @@
 # Learnings: PDF & DOCX Generator Improvement Loop
 
-## Carried over from kamma/threads/20260520_pdf_docx_pali_class
+## Carried over from kamma/archive/20260520_pdf_docx_pali_class
 
 - macOS DYLD_LIBRARY_PATH fix is real and required for WeasyPrint: set
   `os.environ["DYLD_LIBRARY_PATH"]` before `import weasyprint`, since

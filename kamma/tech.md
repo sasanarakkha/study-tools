@@ -3,7 +3,7 @@
 ## Tools & Platforms
 
 - **Static site generator:** MkDocs with Material theme
-- **Python:** 3.12+ with uv, pandas, openpyxl, tabulate, beautifulsoup4, pillow, pdfminer-six
+- **Python:** 3.12+ with uv, pandas, openpyxl, tabulate, beautifulsoup4, pillow, pdfminer-six, weasyprint, markdown, pypandoc
 - **Hosting:** GitHub Pages
 - **CI/CD:** GitHub Actions
 
@@ -19,6 +19,7 @@
 - `tools/clean_markup.py` is a symlink into dpd-pali-courses. CI checks out only this repo, so `deploy_site.yaml` and `generate_documents.yaml` download the file at a fixed courses commit before building. A courses change reaches the build only when the commit number is raised in both workflows.
 - Any symlinked module used by a CI build needs a download step like this in that workflow.
 - The PDF font, Inter, lacks `･` (U+FF65), and the GitHub runner has no other font for it, so `scripts/generate_pdfs.py` prints it as `·`. A PDF made on a Mac does not show such a gap, because macOS has a fallback font.
+- The `bhikkhu-patimokkha` and `suttas` PDFs are A4 landscape (`identity/sbs-pdf-extra.css`), because their tables are cut off at the right edge in portrait. `scripts/verify_pdf_content.py` does not see such a loss: it also reads text outside the page.
 
 ## Pātimokkha Data
 

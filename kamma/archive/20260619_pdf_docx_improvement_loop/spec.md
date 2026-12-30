@@ -5,7 +5,7 @@
 ## Overview
 
 Standing improvement loop for the PDF/DOCX generation pipeline built in
-`kamma/threads/20260520_pdf_docx_pali_class/` (see that thread's `spec.md` and
+`kamma/archive/20260520_pdf_docx_pali_class/` (see that thread's `spec.md` and
 `handoff.md` for full background). Each cycle picks up one known issue or
 improvement, gets it approved, implements it, and validates it against the
 real output.

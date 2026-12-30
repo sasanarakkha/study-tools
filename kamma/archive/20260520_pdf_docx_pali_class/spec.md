@@ -8,9 +8,9 @@ interface, SBS branding. Add a GitHub Actions workflow that appends the generate
 to the latest release, or creates a new release if the latest already contains them.
 
 Reference scripts (source of truth for all algorithms):
-  /Users/deva/Documents/dpd-pali-courses/scripts/generate_pdfs.py   (554 lines)
-  /Users/deva/Documents/dpd-pali-courses/scripts/generate_docx.py   (368 lines)
-Reference CSS: /Users/deva/Documents/dpd-pali-courses/identity/
+  ~/Documents/dpd-pali-courses/scripts/generate_pdfs.py   (554 lines)
+  ~/Documents/dpd-pali-courses/scripts/generate_docx.py   (368 lines)
+Reference CSS: ~/Documents/dpd-pali-courses/identity/
 
 ## Three target folders
 
