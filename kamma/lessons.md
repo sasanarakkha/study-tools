@@ -48,3 +48,4 @@
 - 2026-12-29 [WORKFLOW] A plan's check expected an empty `git diff` of `docs/`, but another session had changes there; comparing file hashes before and after works on a shared tree.
 - 2026-12-30 [WORKFLOW] Python-Markdown prints a whole table as raw text when the header, delimiter and data rows differ in column count.
 - 2026-12-30 [WORKFLOW] [KAMMA] loop and finalize: loop cycle records can end with no `PASSED` verdict, so finalize cannot clear the loop; the cycle record step should require a verdict line.
+- 2026-12-30 [BEHAVIOR] A quick run recommended applying a draft's dry-run stash although the caller it served was never written; check that a saved change still has a user before recommending it.

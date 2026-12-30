@@ -22,7 +22,7 @@ It is available for testing and [feedback](https://docs.google.com/forms/d/1Z8Jj
 
 Spot a mistake? [Fix it here](https://docs.google.com/forms/d/1Z8Jjt0-E0HNX7ygABIzAcrChG23M3IOyoZGQ-EDRzXY/viewform?)
 
-- [Download the latest update](https://github.com/sasanarakkha/study-tools/releases/latest/download/reading-common-pali-phrases.apkg)
+- [Download the latest update](https://github.com/sasanarakkha/study-tools/releases/download/artifacts-12.04.2023_03-10-19/reading-common-pali-phrases.apkg)
 
 - Install [Anki](https://apps.ankiweb.net/)
 
@@ -36,7 +36,7 @@ Spot a mistake? [Fix it here](https://docs.google.com/forms/d/1Z8Jjt0-E0HNX7ygAB
 
 If you have a problem with updating, you can use the following method:
 
-- download the latest csv file [here.](https://github.com/sasanarakkha/study-tools/releases/latest/download/reading-common-pali-phrases.csv)
+- download the latest csv file [here.](https://github.com/sasanarakkha/study-tools/releases/download/artifacts-12.04.2023_03-10-19/reading-common-pali-phrases.csv)
 
 - in Anki, click on **File - Import**
 

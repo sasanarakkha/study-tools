@@ -63,7 +63,7 @@ These scripts are used for content generation, maintenance, and data integrity:
   - Output: `output/docs/patimokkha_english.md` and `output/docs/patimokkha_english.docx`
 - `scripts/pat_preprocessing.sh`: Regenerates the Pātimokkha pages from the TSV and fixes tables (no git operations). The `patimokkha-regen` pre-commit hook runs it and stages the pages whenever the TSV is committed.
   - Usage: `bash scripts/pat_preprocessing.sh`
-- `scripts/upload.sh`: Creates a new GitHub release and uploads assets from `temp-push/`.
+- `scripts/upload.sh`: Creates a new GitHub release and uploads assets from `temp-push/`. If a file listed in `tools/for_release.py` is missing, it names them all and creates nothing.
   - Usage: `bash scripts/upload.sh`
 - `scripts/upload_asset.sh`: Uploads a single specific asset to the latest draft release.
   - Usage: `bash scripts/upload_asset.sh`

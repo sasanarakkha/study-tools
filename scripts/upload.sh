@@ -1,5 +1,6 @@
 #!/bin/bash
 # Create a new GitHub release and upload assets from temp-push/
+set -e
 
 # 1. Determine project root and move there
 PROJECT_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." >/dev/null 2>&1 && pwd)"
@@ -34,6 +35,19 @@ if [ ${#assets[@]} -eq 0 ]; then
     exit 1
 fi
 
+# Stop before anything is created if a listed file is missing.
+missing=0
+for asset in "${assets[@]}"; do
+    if [ ! -f "$ASSET_DIR/$asset" ]; then
+        echo "Error: File $ASSET_DIR/$asset not found."
+        missing=1
+    fi
+done
+if [ "$missing" -ne 0 ]; then
+    echo "No release created."
+    exit 1
+fi
+
 # 4. Setup names
 TAG="artifacts-$(date -u +'%d.%m.%Y_%H-%M-%S')"
 NAME="Build $(date -u +'%d.%m.%Y %H:%M') UTC"
@@ -52,12 +66,11 @@ gh release create "$TAG" \
 echo "Uploading ${#assets[@]} assets from $ASSET_DIR/..."
 for asset in "${assets[@]}"; do
     full_path="$ASSET_DIR/$asset"
-    if [ ! -f "$full_path" ]; then
-        echo "Warning: File $full_path not found, skipping..."
-        continue
-    fi
     echo "--> Uploading $asset"
-    gh release upload "$TAG" "$full_path"
+    gh release upload "$TAG" "$full_path" || {
+        echo "Upload failed. The draft release exists; finish it with: bash scripts/resume_upload.sh"
+        exit 1
+    }
 done
 
 echo "Successfully created draft release and uploaded assets."

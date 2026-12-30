@@ -5,7 +5,7 @@ Made for the memorization of Anumodana chants, recited daily in [TIMS](https://m
 
 The pack can be studied together with [Word by Word Analysis of SBS Anumodana made by Ven. Ṭhanuttamo](https://docs.google.com/document/d/1qOjSvYnNt1FpMRZdq-vXRMQFH6uTdoYU5hWUN6AP5Hs/)
 
-- [Download the latest update](https://github.com/sasanarakkha/study-tools/releases/latest/download/sbs-anumodana.apkg)
+- [Download the latest update](https://github.com/sasanarakkha/study-tools/releases/download/artifacts-12.04.2023_03-10-19/sbs-anumodana.apkg)
 
 - Install [Anki](https://apps.ankiweb.net/)
 
