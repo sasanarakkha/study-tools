@@ -13,7 +13,6 @@ The pack will be updated until it has reached a good coverage of basic sentences
 This learning tool consists of:
 
 - Anki Pack (.apkg-file)
-- .ods-file with a word-by-word analysis in one sheet and a sentence-by-sentence translation in a second sheet
 - .csv-file for updating Anki in case updating with the .apkg-file does not work
 
 It is available for testing and [feedback](https://docs.google.com/forms/d/1Z8Jjt0-E0HNX7ygABIzAcrChG23M3IOyoZGQ-EDRzXY/viewform?).
