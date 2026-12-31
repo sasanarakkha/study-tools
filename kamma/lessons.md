@@ -58,3 +58,6 @@
 - 2026-12-31 [BEHAVIOR] The plan for a draft did not list the removal of the used draft until the owner asked about the draft rules.
 - 2026-12-31 [REPEATED] The plan of a thread that changed pali-class notation had no task for `kamma/audit/decisions.md`, and the owner had to ask; `kamma/workflow.md` now requires it.
 - 2026-12-31 [POSITIVE] An independent reviewer with its own comparison script found a wrong hyphen side that the converter and its check both passed.
+- 2026-12-31 [WORKFLOW] A new rule for the test guard passed its own case list but still blocked 144 of the 149 commands really blocked before; replay real logged commands before presenting a plan.
+- 2026-12-31 [BEHAVIOR] The guard was called ready while it still used a list of dangerous programs where the plan promised a safe list; the independent review found the missed runs.
+- 2026-12-31 [POSITIVE] Random commands run in real shells with a fake program found parser mistakes that hand-written cases missed.
