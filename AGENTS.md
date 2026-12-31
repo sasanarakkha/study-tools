@@ -26,7 +26,7 @@ If a script is intended to be run regularly (e.g., generators, verifiers, cleanu
 
 ## Files Used by dpd-db (check before renaming)
 The Anki decks and CSVs are built in `../../dpd-db` and copied here for release by `../../dpd-db/scripts/bash/update_decks.sh` and the scripts it calls. Before renaming or moving any of these, search dpd-db for the old name and change both repos together:
-- **Release files in `temp-push/`** (e.g. `ru-common-roots.csv`): copied and renamed by dpd-db `scripts/bash/move_class.sh` and `move_decks.sh`. The same names are in `tools/for_release.py` here and in the download links in `docs/`. No script copies `patimokkha-learning.apkg` and `sbs-daily-chanting.apkg`: replace them in `temp-push/` by hand. (dpd-db `stage_study_tools.sh`, `upload_study_tools.sh` and `scripts/export/for_release.py` are an older upload path that `update_decks.sh` does not use; some names there differ.)
+- **Release files in `temp-push/`** (e.g. `ru-common-roots.csv`): copied and renamed by dpd-db `scripts/bash/move_class.sh` and `move_decks.sh`. The same names are in `tools/for_release.py` here and in the download links in `docs/`. No script copies `patimokkha-learning.apkg` and `sbs-daily-chanting.apkg`: replace them in `temp-push/` by hand.
 - **`docs/5-anki/field-lists/field-list-*.md`**: written by dpd-db (`scripts/export/anki_csv.py`, `scripts/work_with_csv/anki_class_grammar.py`, `pat_for_anki.py`) and read by its `sbs_anki_fields_check.py`.
 - **`docs/5-anki/templates/`** (the template and styling pages, not `index.md`): written by dpd-db `scripts/export/sbs_anki_templates.py`, headings included, so a manual edit there is overwritten.
 - **`data/patimokkha_word_by_word.tsv`**: edited here, read by dpd-db `pat_for_anki.py`.
