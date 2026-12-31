@@ -7,19 +7,19 @@ Dvattiṃs'ākāra-paccavekkhaṇa
 [DN 22.5](https://s.dhamma.gift/dn/dn22/index.html)
 ayaṃ kho me kāyo uddhaṃ pādatalā adho kesa-matthakā taca-pariyanto pūro nānappakārassa asucino
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | ayaṃ | pron | masc.nom.sg | this |
 | kho | ind | | indeed |
-| me | pron | 1.gen.sg | my |
+| me | pron | 1st.gen.sg | my |
 | kāyo | noun | masc.nom.sg | body |
 | uddhaṃ | ind | prep | upwards (+ abl.) |
 | pādatalā | noun | nt.abl.sg | from the sole of the foot |
 | adho | ind | prep | downwards (+ abl.) |
 | kesa- | noun | | hair on head |
-| matthakā | noun | masc.abl.sg | from the top, head, crown |
+| -matthakā | noun | masc.abl.sg | from the top, head, crown |
 | taca- | noun | | skin |
-| pariyanto | adj | masc.nom.sg | enclosed with, surrounded by, encircled by |
+| -pariyanto | adj | masc.nom.sg | enclosed with, surrounded by, encircled by |
 | pūro | adj | masc.nom.sg | full; full of |
 | nānappakārassa | adj | masc.gen.sg | of various, many different, manifold |
 | asucino | noun | masc.gen.sg | impurity |
@@ -28,9 +28,9 @@ ayaṃ kho me kāyo uddhaṃ pādatalā adho kesa-matthakā taca-pariyanto pūro
 
 atthi imasmiṃ kāye kesā lomā nakhā dantā taco, maṃsaṃ nhāru aṭṭhi aṭṭhimiñjaṃ vakkaṃ, hadayaṃ yakanaṃ kilomakaṃ pihakaṃ papphāsaṃ, antaṃ antaguṇaṃ udariyaṃ karīsaṃ, pittaṃ semhaṃ pubbo lohitaṃ sedo medo, assu vasā kheḷo siṅghāṇikā lasikā muttaṃ, matthaluṅgan'ti
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
-| atthi | verb | pr.3.pl | there are |
+| atthi | verb | pr.3rd.pl | there are |
 | imasmiṃ | pron | masc.loc.sg | in this |
 | kāye | noun | masc.loc.sg | in body |
 | kesā | noun | masc.nom.pl | hairs of the head |

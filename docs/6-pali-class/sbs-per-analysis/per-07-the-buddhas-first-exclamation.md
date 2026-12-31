@@ -8,11 +8,11 @@ Buddha-paṭhama-bhāsita
 aneka-jāti-saṃsāraṃ – sandhāvissaṃ anibbisaṃ
 gaha-kāraṃ gavesanto – dukkhā jāti punappunaṃ
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | aneka-jāti- | adj | | with many births; having multiple lives |
-| saṃsāraṃ | noun | masc.acc.sg | cycle of rebirth, round of births |
-| sandhāvissaṃ | verb | aor.1.sg | I transmigrated, ran through |
+| -saṃsāraṃ | noun | masc.acc.sg | cycle of rebirth, round of births |
+| sandhāvissaṃ | verb | aor.1st.sg | I transmigrated, ran through |
 | anibbisaṃ | prp | masc.nom.sg | not understanding, not penetrating, not finding |
 | gaha-kāraṃ | noun | masc.acc.sg | house builder, mason, carpenter |
 | gavesanto | prp | masc.nom.sg | seeking, searching (for), looking (for) |
@@ -27,27 +27,27 @@ gaha-kāraka diṭṭho'si – puna gehaṃ na kāhasi
 sabbā te phāsukā bhaggā – gaha-kūṭaṃ visaṅkhataṃ
 visaṅkhāra-gataṃ cittaṃ – taṇhānaṃ khayam-ajjhagā
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | gaha-kāraka | noun | masc.voc.sg | house builder, mason, carpenter |
 | diṭṭho' | pp | masc.nom.sg | seen, found |
-| asi | verb | pr.2.sg | you are |
+| asi | verb | pr.2nd.sg | you are |
 | puna | ind | adv | again, once more |
 | gehaṃ | noun | nt.acc.sg | house, dwelling |
 | na | ind | | not |
-| kāhasi | verb | fut.2.sg | you will make, you will build |
+| kāhasi | verb | fut.2nd.sg | you will make, you will build |
 | sabbā | adj | fem.nom.pl | all |
-| te | pron | 2.gen.sg | your, of you |
+| te | pron | 2nd.gen.sg | your, of you |
 | phāsukā | noun | fem.nom.pl | ribs; rafter, beam |
 | bhaggā | pp | fem.nom.pl | broken, shattered, fractured |
 | gaha-kūṭaṃ | noun | nt.nom.sg | ridgepole, top beam, the peak of a house |
 | visaṅkhataṃ | pp | nt.nom.sg | destroyed, lit. deconstructed |
 | visaṅkhāra- | noun | | unconditioned, unconstructed, unfabricated |
-| gataṃ | pp | nt.nom.sg | gone into (a state), become |
+| -gataṃ | pp | nt.nom.sg | gone into (a state), become |
 | cittaṃ | noun | nt.nom.sg | mind |
 | taṇhānaṃ | noun | fem.gen.pl | of cravings, wanting, desires, lit. thirst |
 | khayam- | noun | masc.acc.sg | exhaustion (of), extinction (of), depletion (of), annihilation (of), destruction (of) |
-| ajjhagā | verb | imperf.3.sg | got, obtained, achieved, experienced |
+| -ajjhagā | verb | imperf.3rd.sg | got, obtained, achieved, experienced |
 
 **House builder, you are seen! You will not build the house again! All your rafters are broken, the ridgepole is destroyed. Mind has gone into an unconditioned state and achieved the exhaustion of cravings.**
 

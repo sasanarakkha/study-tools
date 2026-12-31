@@ -4,39 +4,39 @@
 
 ratanattay'ānubhāvena ratanattaya-tejasā, dukkha-roga-bhayā-verā sokā sattu c'upaddavā
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | [thai] | | | |
 
 **anekā antarāyā pi vinassantu asesato.**
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | ratanattaya- | noun | | three jewels, triple gem, three treasures |
-| ānubhāvena | noun | masc.ins.sg | by splendor, majesty, magnificence, pomp |
+| -ānubhāvena | noun | masc.instr.sg | by splendor, majesty, magnificence, pomp |
 | ratanattaya- | noun | | three jewels, triple gem, three treasures |
-| tejasā | noun | masc.ins.sg | by radiance, glory, splendor, power |
+| -tejasā | noun | masc.instr.sg | by radiance, glory, splendor, power |
 | dukkha- | noun | | discomfort, suffering, pain, unease, something unsatisfactory, problem, trouble |
-| roga- | noun | | disease, illness |
-| bhayā- | noun | nt.nom.pl | fear, fright, terror, dismay |
-| verā | noun | nt.nom.pl | hatred, ill-will, animosity |
+| -roga- | noun | | disease, illness |
+| -bhayā- | noun | nt.nom.pl | fear, fright, terror, dismay |
+| -verā | noun | nt.nom.pl | hatred, ill-will, animosity |
 | sokā | noun | masc.nom.pl | grief, sorrow, sadness |
 | sattu | noun | | enemy, enmity |
 | c'upaddavā | noun | masc.nom.pl | and accidents, misfortunes, calamities |
 | anekā | adj | masc.nom.pl | many, various, countless, lit. not one |
 | antarāyā | noun | masc.nom.pl | obstacle, danger, lit. coming in-between |
 | pi | ind | | also, and also, even so |
-| vinassantu | verb | imp.3.pl | may they disappear, vanish, perish |
+| vinassantu | verb | imp.3rd.pl | may they disappear, vanish, perish |
 | asesato | ind | | completely, totally, without remainder |
 
 **By the majesty of the three jewels, by the power of the triple gem, may completely disappear various sufferings, diseases, fears, hatreds, sorrows, enmity, accidents and obstacles.**
 
 jaya-siddhi dhanaṃ lābhaṃ sotthi bhāgyaṃ sukhaṃ balaṃ siri āyu ca vaṇṇo ca bhogaṃ vuḍḍhī ca yasavā sata-vassā ca āyū ca jīva-siddhī bhavantu te.
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | jaya- | noun | | victory, conquest, winning |
-| siddhi | noun | fem.nom.sg | accomplishment, success, prosperity |
+| -siddhi | noun | fem.nom.sg | accomplishment, success, prosperity |
 | dhanaṃ | noun | nt.nom.sg | wealth, riches, treasure |
 | lābhaṃ | noun | nt.nom.sg | gain, profit, acquisition |
 | sotthi | noun | fem.nom.sg | safety, well-being |
@@ -51,16 +51,16 @@ jaya-siddhi dhanaṃ lābhaṃ sotthi bhāgyaṃ sukhaṃ balaṃ siri āyu ca v
 | bhogaṃ | noun | nt.nom.sg | wealth, possessions, property, riches |
 | vuḍḍhī | noun | fem.nom.sg | increase, growth, furtherance, prosperity |
 | ca | ind | | and |
-| yasavā | adj | masc.nom.sg | famous, renowned, lit.: possessing fame |
+| yasavā | adj | masc.nom.sg | famous, renowned, lit. possessing fame |
 | sata- | adj | | 100 |
-| vassā | noun | masc.nom.pl | years |
+| -vassā | noun | masc.nom.pl | years |
 | ca | ind | | and |
 | āyū | noun | masc.nom.pl | duration of life, life-time |
 | ca | ind | | and |
 | jīva- | noun | | life |
-| siddhī | noun | fem.nom.pl | accomplishment, success, prosperity |
-| bhavantu | verb | imp.3.pl | may they be |
-| te | pron | 2.dat.sg | for you |
+| -siddhī | noun | fem.nom.pl | accomplishment, success, prosperity |
+| bhavantu | verb | imp.3rd.pl | may they be |
+| te | pron | 2nd.dat.sg | for you |
 
 **May there be for you: victory, success, wealth, gain, safety, luck, happiness, strength, glory, long life, beauty, riches, growth, renown, a lifespan of 100 years, and accomplishment in life.**
 

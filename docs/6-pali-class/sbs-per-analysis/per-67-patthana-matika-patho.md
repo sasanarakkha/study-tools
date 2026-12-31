@@ -5,10 +5,10 @@
 [Abhi-A Dh.s]
 hetu-paccayo, ārammaṇa-paccayo, adhipati-paccayo, anantara-paccayo, samanantara-paccayo, sahajāta-paccayo, aññam'añña-paccayo, nissaya-paccayo, upanissaya-paccayo, purejāta-paccayo, pacchājāta-paccayo, āsevana-paccayo, kamma-paccayo, vipāka-paccayo, āhāra-paccayo, indriya-paccayo, jhāna-paccayo, magga-paccayo, sampayutta-paccayo, vippayutta-paccayo, atthi-paccayo, n'atthi-paccayo, vigata-paccayo, avigata-paccayo.
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | hetu- | noun | | reason, cause, condition, root |
-| paccayo | noun | masc.nom.sg | cause, supporting condition, precondition, prerequisite requirement |
+| -paccayo | noun | masc.nom.sg | cause, supporting condition, precondition, prerequisite requirement |
 | ārammaṇa- | noun | | sense-object |
 | adhipati- | adj | | ruling over, governing, predominant; ruled or governed by |
 | anantara- | adj | | contiguous, immediate, immediately following lit. no space in between |
@@ -28,8 +28,8 @@ hetu-paccayo, ārammaṇa-paccayo, adhipati-paccayo, anantara-paccayo, samananta
 | magga- | noun | | road, path, way |
 | sampayutta- | adj | | associated with, connected |
 | vippayutta- | adj | | separated |
-| atthi- | verb | pr.3.sg | there is, there exists |
-| n'atthi- | verb | pr.3.sg | there is not, there does not exist |
+| atthi- | verb | pr.3rd.sg | there is, there exists |
+| n'atthi- | verb | pr.3rd.sg | there is not, there does not exist |
 | vigata- | adj | | gone, departed, stopped, ceased, disappeared |
 | avigata- | adj | | non-gone, non-departed, non-stopped, non-ceased, non-disappeared |
 

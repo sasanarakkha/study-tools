@@ -32,7 +32,7 @@ There is an Anki Deck - [Suttas Advanced Pāli Class](https://github.com/sasanar
 
 ---
 
-Detailed analysis of those sutta passages can be found in **Reading the Buddha’s Discourses in Pāli** by Bhikkhu Bodhi.
+Detailed analysis of those sutta passages can be found in **Reading the Buddha's Discourses in Pāli** by Bhikkhu Bodhi.
 
 1) Compilation from  Sacca Saṁyutta [(SN 56)](suttas/sacca-samyutta-sn-56.md)
 

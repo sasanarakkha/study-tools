@@ -20,7 +20,7 @@ Files that may be useful with this analysis:
 
 **VERSES**
 
-- [The Buddha’s First Exclamation]()
+- [The Buddha's First Exclamation]()
 - [Respect for the Dhamma]()
 - [Going to True and False Refuges]()
 - [The Pāṭimokkha Exhortation]()
@@ -46,7 +46,7 @@ Files that may be useful with this analysis:
 - [Principles of Cordiality]()
 - [Principles of Non-Decline]()
 - [Striving According to the Dhamma]()
-- [The Buddha’s Final Instruction]()
+- [The Buddha's Final Instruction]()
 
 **REFLECTIONS**
 
@@ -68,7 +68,7 @@ Files that may be useful with this analysis:
 **THANKSGIVING RECITATION**
 
 - [Yathā vāri-vahā]()
-- [Ratanattayānubhāv’ādi-gāthā]()
+- [Ratanattayānubhāv'ādi-gāthā]()
 - [Bhojana-dānānumodanā]()
 - [Culla-maṅgala-cakka-vāḷa]()
 - [Aggappasāda-sutta-gāthā]()
@@ -86,8 +86,8 @@ Files that may be useful with this analysis:
 - [Karaṇīya-metta-sutta]()
 - [Khandha-parittaṁ]()
 - [Buddha-dhamma-saṅgha-guṇā]()
-- [Yaṅ’kiñci ratanaṁ loke]()
-- [Bojjh’aṅga-parittaṁ]()
+- [Yaṅ'kiñci ratanaṁ loke]()
+- [Bojjh'aṅga-parittaṁ]()
 - [Abhaya-parittaṁ]()
 - [Devatā-uyyojana-gāthā]()
 - [Jaya-maṅgala-aṭṭha-gāthā]()

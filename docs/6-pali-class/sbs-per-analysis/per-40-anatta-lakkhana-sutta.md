@@ -6,87 +6,87 @@ The Discourse on the Characteristic of Not-Self
 [SN 22.59](https://s.dhamma.gift/sn/sn22/index.html#sn22.59)
 evaṃ me sutaṃ — ekaṃ samayaṃ bhagavā bārāṇasiyaṃ viharati isipatane migadāye. tatra kho bhagavā pañcavaggiye bhikkhū āmantesi — 'bhikkhavo'ti. 'bhadante'ti te bhikkhū bhagavato paccassosuṃ. bhagavā etadavoca.
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
-| evaṃ- | ind | | thus; in this way |
-| me | pron | 1.ins.sg | by me |
+| evaṃ | ind | | thus; in this way |
+| me | pron | 1st.instr.sg | by me |
 | sutaṃ: | pp | nt.nom.sg | heard |
 | ekaṃ | adj | masc.acc.sg | one |
 | samayaṃ | noun | masc.acc.sg | time; occasion |
 | bhagavā | noun | masc.nom.sg | Fortunate One, the Buddha |
 | bārāṇasiyaṃ | noun | fem.loc.sg | in Bārāṇasī |
-| viharati | verb | pr.3.sg | stays, abides, dwells, lives |
+| viharati | verb | pr.3rd.sg | stays, abides, dwells, lives |
 | isipatane | noun | nt.loc.sg | in Isipatana |
 | migadāye | noun | masc.loc.sg | in the deer park |
 
 **Thus was heard by me: on one occasion the Fortunate One was staying in Bārāṇasī, in the deer park at Isipatana.**
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | tatra | ind | | there, in that place |
 | kho | ind | | indeed |
 | bhagavā | noun | masc.nom.sg | the Sublime One, Blessed One, Fortunate One, the Buddha |
 | pañca- | adj | | five (5) |
-| vaggiye | adj | masc.acc.pl | part of a group, belonging to a collection |
+| -vaggiye | adj | masc.acc.pl | part of a group, belonging to a collection |
 | bhikkhū | noun | masc.acc.pl | monks, mendicants, lit. beggars |
-| āmantesi | verb | aor.3.sg | addressed, said (to) |
+| āmantesi | verb | aor.3rd.sg | addressed, said (to) |
 | 'bhikkhavo'ti | noun | masc.voc.pl | o monks |
 | 'bhadante'ti | noun | masc.voc.sg | o venerable, reverend |
 | te | pron | masc.nom.pl | they, those |
 | bhikkhū | noun | masc.nom.pl | monks, mendicants, lit. beggars |
 | bhagavato | noun | masc.dat.sg | to the Buddha, for the Buddha |
-| paccassosuṃ. | verb | aor.3.pl | they replied, assented, agreed |
+| paccassosuṃ. | verb | aor.3rd.pl | they replied, assented, agreed |
 | bhagavā | noun | masc.nom.sg | the Sublime One, Blessed One, Fortunate One, the Buddha |
-| etad-avoca | verb | aor.3.sg | said this |
+| etad-avoca | verb | aor.3rd.sg | said this |
 
 **There the Blessed One addressed the group of five monks: 'O monks!'; 'O Venerable!' those monks replied to the Blessed One. The Blessed One said this.**
 
 'rūpaṃ, bhikkhave, anattā. rūpañ'ca h'idaṃ, bhikkhave, attā abhavissa, nayidaṃ rūpaṃ ābādhāya saṃvatteyya, labbhetha ca rūpe — evaṃ me rūpaṃ hotu, evaṃ me rūpaṃ mā ahosī'ti.
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | 'rūpaṃ | noun | nt.nom.sg | matter, material thing, materiality, experience of material world |
 | anattā | noun | masc.nom.sg | that which is impersonal, without an essence, non-self |
 | rūpañ'ca | noun | nt.nom.sg | and matter, material form, materiality, experience of material world |
 | h'idaṃ | idiom | | that indeed |
 | attā | noun | masc.nom.sg | self, oneself |
-| abhavissa, | verb | cond.3.sg | if would be, if could have been |
+| abhavissa, | verb | cond.3rd.sg | if would be, if could have been |
 | nayidaṃ | idiom | | not that |
 | rūpaṃ | noun | nt.nom.sg | matter, material form, materiality, experience of material world |
 | ābādhāya | noun | masc.dat.sg | to disease, sickness, illness, affliction |
-| saṃvatteyya, | verb | opt.3.sg | could lead (to), would lead |
-| labbhetha | verb | opt.pass.refl.3.sg | it could be gained by oneself, reached, got, obtained; it could be permitted, could be possible or proper |
+| saṃvatteyya, | verb | opt.3rd.sg | could lead (to), would lead |
+| labbhetha | verb | opt.pass.refl.3rd.sg | it could be gained by oneself, reached, got, obtained; it could be permitted, could be possible or proper |
 | ca | ind | | and |
 | rūpe | noun | nt.loc.sg | with regard to matter, material form, materiality, experience of material world |
 | evaṃ | ind | | thus; in this way |
-| me | pron | 1.gen.sg | my |
+| me | pron | 1st.gen.sg | my |
 | rūpaṃ | noun | nt.nom.sg | matter, material form, materiality, experience of material world |
-| hotu | verb | imp.3.sg | may it be |
+| hotu | verb | imp.3rd.sg | may it be |
 | evaṃ | ind | | thus; in this way |
-| me | pron | 1.gen.sg | my |
+| me | pron | 1st.gen.sg | my |
 | rūpaṃ | noun | nt.nom.sg | matter, material form, materiality, experience of material world |
 | mā | ind | | not |
-| ahosī'ti | verb | aor.3.sg | but pr. - may it be, |
+| ahosī'ti | verb | aor.3rd.sg | but pr. - may it be, |
 
 **The form is non-self, if the form would be self, then form could not lead to affliction, and it could be gained by oneself with regard to form: 'May my form be like this. May my form not be like this'**
 
 yasmā ca kho, bhikkhave, rūpaṃ anattā, tasmā rūpaṃ ābādhāya saṃvattati, na ca labbhati rūpe — evaṃ me rūpaṃ hotu, evaṃ me rūpaṃ mā ahosī'ti.
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | yasmā | ind | | because, since |
 | ca | ind | | but |
 | kho | ind | | indeed |
-| saṃvattati | verb | pr.3.sg | leads (to) |
+| saṃvattati | verb | pr.3rd.sg | leads (to) |
 | tasmā | ind | | therefore, that is why, lit. from that |
 | na | ind | | not |
-| labbhati | verb | pr.pass.3.sg | is obtained, is acquired, is received, is possible, is proper |
+| labbhati | verb | pr.pass.3rd.sg | is obtained, is acquired, is received, is possible, is proper |
 
 **But because form is non-self, therefore form leads to affliction, and it is not possible with regard to form: 'May my form be like this. May my form not be like this'**
 
 'vedanā anattā. vedanā ca h'idaṃ, bhikkhave, attā abhavissa, nayidaṃ vedanā ābādhāya saṃvatteyya, labbhetha ca vedanāya — evaṃ me vedanā hotu, evaṃ me vedanā mā ahosī'ti.
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | vedanā | noun | fem.nom.sg | felt experience, feeling |
 | vedanāya | noun | fem.loc.sg | with regard to felt experience, feeling |
@@ -99,7 +99,7 @@ yasmā ca kho, bhikkhave, vedanā anattā, tasmā vedanā ābādhāya saṃvatta
 
 'saññā anattā. saññā ca h'idaṃ, bhikkhave, attā abhavissa, nayidaṃ saññā ābādhāya saṃvatteyya, labbhetha ca saññāya — evaṃ me saññā hotu, evaṃ me saññā mā ahosī'ti.
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | saññā | noun | fem.nom.sg | perception, conception, recognition |
 | saññāya | noun | fem.loc.sg | with regard to perception, conception, recognition |
@@ -112,14 +112,14 @@ yasmā ca kho, bhikkhave, saññā anattā, tasmā saññā ābādhāya saṃvat
 
 saṅkhārā anattā. saṅkhārā ca hidaṃ, bhikkhave, attā abhavissaṃsu, nayidaṃ saṅkhārā ābādhāya saṃvatteyyuṃ, labbhetha ca saṅkhāresu — evaṃ me saṅkhārā hontu, evaṃ me saṅkhārā mā ahesun'ti.
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | saṅkhārā | noun | masc.nom.pl | intentions, volitional formations |
-| abhavissaṃsu | verb | cond.3.pl | if they would be, if they could be |
-| saṃvatteyyuṃ | verb | opt.3.pl | could lead (to), would lead |
+| abhavissaṃsu | verb | cond.3rd.pl | if they would be, if they could be |
+| saṃvatteyyuṃ | verb | opt.3rd.pl | could lead (to), would lead |
 | saṅkhāresu | noun | masc.loc.pl | with regard to intentions, volitional formations |
-| hontu | verb | imp.3.pl | may they be |
-| ahesun'ti | verb | aor.3.pl | (with mā) may they not be; lit. they were |
+| hontu | verb | imp.3rd.pl | may they be |
+| ahesun'ti | verb | aor.3rd.pl | (with mā) may they not be; lit. they were |
 
 **The volitional formations are non-self, if the volitional formations would be self, then volitional formations could not lead to affliction, and it could be gained by oneself with regard to volitional formations: 'May my volitional formations be like this. May my volitional formations not be like this'**
 
@@ -129,7 +129,7 @@ yasmā ca kho, bhikkhave, saṅkhārā anattā, tasmā saṅkhārā ābādhāya 
 
 'viññāṇaṃ anattā. viññāṇañ'ca hidaṃ, bhikkhave, attā abhavissa, nayidaṃ viññāṇaṃ ābādhāya saṃvatteyya, labbhetha ca viññāṇe — evaṃ me viññāṇaṃ hotu, evaṃ me viññāṇaṃ mā ahosī'ti.
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | viññāṇaṃ | noun | nt.nom.sg | consciousness, awareness, sentience, knowing |
 | viññāṇe | noun | nt.loc.sg | with regard to consciousness, awareness, sentience, knowing |
@@ -142,11 +142,11 @@ yasmā ca kho, bhikkhave, viññāṇaṃ anattā, tasmā viññāṇaṃ ābād
 
 'taṃ kiṃ maññatha, bhikkhave, rūpaṃ niccaṃ vā aniccaṃ vā'ti?
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | taṃ | pron | nt.acc.sg | that |
 | kiṃ | pron | nt.acc.sg | who? what? which? |
-| maññatha | verb | pr.2.pl | you think |
+| maññatha | verb | pr.2nd.pl | you think |
 | rūpaṃ | noun | nt.nom.sg | matter, material form, materiality, experience of material world |
 | niccaṃ | adj | nt.nom.sg | permanent, constant, stable, reliable |
 | vā | ind | | or |
@@ -161,11 +161,11 @@ aniccaṃ bhante.
 
 'yam'pan'āniccaṃ dukkhaṃ vā taṃ sukhaṃ vā'ti? 'dukkhaṃ, bhante'.
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | yam' | pron | nt.nom.sg | which, whoever, whatever, that which |
 | pana- | ind | | moreover, and now, but |
-| aniccaṃ | adj | nt.nom.sg | impermanent, unstable, unreliable |
+| -aniccaṃ | adj | nt.nom.sg | impermanent, unstable, unreliable |
 | dukkhaṃ | adj | nt.nom.sg | uncomfortable, painful, unpleasant |
 | taṃ | pron | nt.nom.sg | that |
 | sukhaṃ | adj | nt.nom.sg | easy, comfortable, pleasant, good |
@@ -174,36 +174,36 @@ aniccaṃ bhante.
 
 'yam'pan'āniccaṃ dukkhaṃ vipariṇāmadhammaṃ, kallaṃ nu taṃ samanupassituṃ — etaṃ mama, esohamasmi, eso me attā'ti?
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | yam' | pron | nt.nom.sg | which, whoever, whatever, that which |
 | pana- | ind | | moreover, and now, but |
-| aniccaṃ | adj | nt.nom.sg | impermanent, unstable, unreliable |
+| -aniccaṃ | adj | nt.nom.sg | impermanent, unstable, unreliable |
 | dukkhaṃ | adj | nt.nom.sg | uncomfortable, painful, unpleasant |
 | vipariṇāma- | noun | | change, alteration, lit. completely bending around |
-| dhammaṃ | adj | nt.nom.sg | subject to, of nature, of character |
+| -dhammaṃ | adj | nt.nom.sg | subject to, of nature, of character |
 | kallaṃ | ind | | it is suitable (to), it is proper (to), it is fit (for) |
 | nu | ind | | (adds a question mark) surely? |
 | taṃ | pron | nt.nom.sg | that |
 | samanupassituṃ | verb | inf | to see, to regard, to consider |
 | etaṃ | pron | nt.nom.sg | this |
-| mama, | pron | 1.gen.sg | my, mine |
+| mama, | pron | 1st.gen.sg | my, mine |
 | eso- | pron | masc.nom.sg | this |
-| ahaṃ | pron | 1.nom.sg | I |
-| asmi, | verb | pr.1.sg | I am |
+| -ahaṃ- | pron | 1st.nom.sg | I |
+| -asmi, | verb | pr.1st.sg | I am |
 | eso | pron | masc.nom.sg | this |
-| me | pron | 1.gen.sg | my |
+| me | pron | 1st.gen.sg | my |
 | attā'ti | noun | masc.nom.sg | self |
 
 **'Is what is impermanent, unsatisfactory and subject to change, fit to be regarded thus: 'This is mine, this I am, this is my self?'**
 
 no h'etaṃ, bhante.
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | no | ind | | not |
 | hi- | ind | | indeed, certainly, truly, definitely |
-| etaṃ | pron | nt.nom.sg | this |
+| -etaṃ | pron | nt.nom.sg | this |
 
 **'This is definitely not, venerable Sir.'**
 
@@ -278,17 +278,17 @@ no h'etaṃ bhante.
 
 'tasmātiha, bhikkhave, yaṅ'kiñci rūpaṃ atīt'ānāgata-paccuppannaṃ ajjhattaṃ vā bahiddhā vā oḷārikaṃ vā sukhumaṃ vā hīnaṃ vā paṇītaṃ vā yaṃ dūre santike vā, sabbaṃ rūpaṃ — n'etaṃ mama, n'eso'ham'asmi, na m'eso attā'ti evam'etaṃ yathābhūtaṃ sammappaññāya daṭṭhabbaṃ.
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | tasmā-(t) | ind | | therefore |
-| iha | ind | | here |
+| -iha | ind | | here |
 | bhikkhave | noun | masc.voc.pl | o monks! |
 | yaṅ' | pron | nt.nom.sg | whatever |
 | kiñci | pron | nt.nom.sg | something, anything |
 | rūpaṃ | noun | nt.nom.sg | form, matter |
 | atīta- | adj | | past; gone by. (m.), the past |
-| anāgata- | adj | | not come yet, the future |
-| paccuppannaṃ | adj | nt.nom.sg | existing; present |
+| -anāgata- | adj | | not come yet, the future |
+| -paccuppannaṃ | adj | nt.nom.sg | existing; present |
 | ajjhattaṃ | ind | adv | internally |
 | vā | ind | | or |
 | bahiddhā | ind | adv | externally |
@@ -308,69 +308,69 @@ no h'etaṃ bhante.
 | sabbaṃ | adj | nt.nom.sg | all; every; whole; entire |
 | rūpaṃ | noun | nt.nom.sg | form, matter |
 | na- | ind | | not |
-| etaṃ | pron | nt.nom.sg | this |
-| mama, | pron | 1.gen.sg | my, mine |
+| -etaṃ | pron | nt.nom.sg | this |
+| mama, | pron | 1st.gen.sg | my, mine |
 | na- | ind | | not |
-| eso- | pron | masc.nom.sg | this |
-| ahaṃ | pron | 1.nom.sg | I |
-| asmi, | verb | pr.1.sg | I am |
+| -eso- | pron | masc.nom.sg | this |
+| -ahaṃ- | pron | 1st.nom.sg | I |
+| -asmi, | verb | pr.1st.sg | I am |
 | na | ind | | not |
-| me | pron | 1.gen.sg | my |
+| me | pron | 1st.gen.sg | my |
 | eso | pron | masc.nom.sg | this |
 | attā'ti | noun | masc.nom.sg | self |
 | evaṃ | ind | adv | thus; in this way |
 | etaṃ | pron | nt.nom.sg | this |
 | yathābhūtaṃ | ind | adv | as it truly is, in reality, lit. like it has become |
-| sammā-paññāya | noun | fem.ins.sg | with correct understanding, with perfect wisdom |
+| sammā-paññāya | noun | fem.instr.sg | with correct understanding, with perfect wisdom |
 | daṭṭhabbaṃ | ptp | nt.nom.sg | should be regarded, seen as |
 
-**Therefore, monks, whatever form in the past, future, or present; internally or externally; gross or subtle; inferior or superior; far away or nearby, all form should be seen with perfect wisdom as it truly is - This is not mine; I am not this, this is not my self''.**
+**Therefore, monks, whatever form in the past, future, or present; internally or externally; gross or subtle; inferior or superior; far away or nearby, all form should be seen with perfect wisdom as it truly is - This is not mine; I am not this, this is not my self".**
 
 yā kāci vedanā atīt'ānāgata-paccuppannā ajjhattā vā bahiddhā vā oḷārikā vā sukhumā vā hīnā vā paṇītā vā yā dūre santike vā, sabbā vedanā — n'etaṃ mama, n'eso'ham'asmi, na m'eso attā'ti evam'etaṃ yathābhūtaṃ sammappaññāya daṭṭhabbaṃ.
 
-**Therefore, monks, whatever feeling in the past, future, or present; internally or externally; gross or subtle; inferior or superior; far away or nearby, all feelings should be seen with perfect wisdom as it truly is - This is not mine; I am not this, this is not my self''.**
+**Therefore, monks, whatever feeling in the past, future, or present; internally or externally; gross or subtle; inferior or superior; far away or nearby, all feelings should be seen with perfect wisdom as it truly is - This is not mine; I am not this, this is not my self".**
 
 yā kāci saññā atīt'ānāgata-paccuppannā ajjhattā vā bahiddhā vā oḷārikā vā sukhumā vā hīnā vā paṇītā vā yā dūre santike vā, sabbā saññā — n'etaṃ mama, n'eso'ham'asmi, na m'eso attā'ti evam'etaṃ yathābhūtaṃ sammappaññāya daṭṭhabbaṃ.
 
-**Therefore, monks, whatever perception in the past, future, or present; internally or externally; gross or subtle; inferior or superior; far away or nearby, all perceptions should be seen with perfect wisdom as it truly is - This is not mine; I am not this, this is not my self''.**
+**Therefore, monks, whatever perception in the past, future, or present; internally or externally; gross or subtle; inferior or superior; far away or nearby, all perceptions should be seen with perfect wisdom as it truly is - This is not mine; I am not this, this is not my self".**
 
 ye keci saṅkhārā atīt'ānāgata-paccuppannā ajjhattā vā bahiddhā vā oḷārikā vā sukhumā vā hīnā vā paṇītā vā ye dūre santike vā, sabbe saṅkhārā — n'etaṃ mama, n'eso'ham'asmi, na m'eso attā'ti evam'etaṃ yathābhūtaṃ sammappaññāya daṭṭhabbaṃ.
 
-**Therefore, monks, whatever volitional formations in the past, future, or present; internally or externally; gross or subtle; inferior or superior; far away or nearby, all volitional formations should be seen with perfect wisdom as it truly is - This is not mine; I am not this, this is not my self''.**
+**Therefore, monks, whatever volitional formations in the past, future, or present; internally or externally; gross or subtle; inferior or superior; far away or nearby, all volitional formations should be seen with perfect wisdom as it truly is - This is not mine; I am not this, this is not my self".**
 
 yaṅ'kiñci viññāṇaṃ atīt'ānāgata-paccuppannaṃ ajjhattaṃ vā bahiddhā vā oḷārikaṃ vā sukhumaṃ vā hīnaṃ vā paṇītaṃ vā yaṃ dūre santike vā, sabbaṃ viññāṇaṃ — n'etaṃ mama, n'eso'ham'asmi, na m'eso attā'ti evam'etaṃ yathābhūtaṃ sammappaññāya daṭṭhabbaṃ.
 
-**Therefore, monks, whatever consciousness in the past, future, or present; internally or externally; gross or subtle; inferior or superior; far away or nearby, all consciousnesses should be seen with perfect wisdom as it truly is - This is not mine, I am not this, this is not my self''.**
+**Therefore, monks, whatever consciousness in the past, future, or present; internally or externally; gross or subtle; inferior or superior; far away or nearby, all consciousnesses should be seen with perfect wisdom as it truly is - This is not mine, I am not this, this is not my self".**
 
 'evaṃ passaṃ, bhikkhave, sutavā ariyasāvako rūpasmim'pi nibbindati, vedanāya'pi nibbindati, saññāya'pi nibbindati, saṅkhāresu'pi nibbindati, viññāṇasmim'pi nibbindati. nibbindaṃ virajjati; virāgā vimuccati. vimuttasmiṃ vimuttam'iti ñāṇaṃ hoti
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | evaṃ | ind | adv | like this |
 | passaṃ | prp | masc.nom.sg | seeing |
 | sutavā | adj | masc.nom.sg | one who is learned |
 | ariyasāvako | noun | masc.nom.sg | disciple of the noble ones |
 | rūpasmim'pi | noun | nt.loc.sg | in form |
-| nibbindati | verb | pr.3.sg | is dis-enchanted (by), is disinterested (in), is disillusioned (by), loses interest (in) |
+| nibbindati | verb | pr.3rd.sg | is dis-enchanted (by), is disinterested (in), is disillusioned (by), loses interest (in) |
 | vedanāya'pi | noun | fem.loc.sg | in feeling |
 | saññāya'pi | noun | fem.loc.sg | in perception |
 | saṅkhāresu'pi | noun | masc.loc.pl | in volitional formations |
 | viññāṇasmim'pi | noun | nt.loc.sg | in consciousness |
 | nibbindaṃ | prp | masc.nom.sg | being disenchanted (by), being disinterested (in), being disillusioned (by), losing interest (in) |
-| virajjati | verb | pr.3.sg | becomes detached, loses interest, becomes dispassionate, gets bored |
+| virajjati | verb | pr.3rd.sg | becomes detached, loses interest, becomes dispassionate, gets bored |
 | virāgā | noun | masc.abl.sg | from absence of rāga, dispassionateness |
-| vimuccati | verb | pr.pass.3.sg | is released (from), becomes free (from) |
+| vimuccati | verb | pr.pass.3rd.sg | is released (from), becomes free (from) |
 | vimuttasmiṃ | pp | masc.loc.sg | when freed, liberated, emancipated |
 | vimuttaṃ- | pp | nt.nom.sg | freed, liberated, emancipated |
-| iti | ind | | this is |
+| -iti | ind | | this is |
 | ñāṇaṃ | noun | nt.nom.sg | knowledge, understanding, insight |
-| hoti | verb | pr.3.sg | there is |
+| hoti | verb | pr.3rd.sg | there is |
 
 **"Seeing thus, the well-instructed disciple of the noble ones grows disenchanted with form, disenchanted with feeling, disenchanted with perception, disenchanted with volitional formations, disenchanted with consciousness. Disenchanted, he becomes dispassionate. Through dispassion, he is fully released. When freed, there is the knowledge: 'liberated.'**
 
 'khīṇā jāti vusitaṃ brahmacariyaṃ kataṃ karaṇīyaṃ n'āparaṃ itthattāyā'ti pajānātī'ti.
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | khīṇā | pp | fem.nom.sg | exhausted; wasted |
 | jāti | noun | fem.nom.sg | birth |
@@ -380,7 +380,7 @@ yaṅ'kiñci viññāṇaṃ atīt'ānāgata-paccuppannaṃ ajjhattaṃ vā bahi
 | karaṇīyaṃ | noun | nt.nom.sg | duty, obligation, something to be done |
 | n'āparaṃ | adj | nt.nom.sg | not another, after, further, next |
 | itthattāyā'ti | noun | nt.dat.sg | the present state; this life, this world, such a state |
-| pajānātī'ti | verb | pr.3.sg | knows clearly |
+| pajānātī'ti | verb | pr.3rd.sg | knows clearly |
 
 **When liberated, there is understanding 'This is liberated'. He knows clearly: 'Birth is exhausted. The holy life fulfilled. What has to be done – is done. There is nothing further of this life.' 
 or can be translated as well: 'There is nothing (to do more) for such a (liberated) state'**
@@ -388,22 +388,22 @@ or can be translated as well: 'There is nothing (to do more) for such a (liberat
 
 idam'avoca bhagavā. attamanā pañcavaggiyā bhikkhū bhagavato bhāsitaṃ abhinanduṃ.
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
-| idamavoca | verb | aor.3.sg | he said this |
+| idamavoca | verb | aor.3rd.sg | he said this |
 | bhagavā | noun | masc.nom.sg | Sublime One, Blessed One, Fortunate One, the Buddha |
 | attamanā | adj | masc.nom.pl | pleased, happy, delighted, satisfied |
 | pañcavaggiyā | adj | masc.nom.pl | belonging to a group of five |
 | bhikkhū | noun | masc.nom.pl | monks |
 | bhagavato | noun | masc.gen.sg | of the Buddha |
 | bhāsitaṃ | noun | nt.acc.sg | saying, speech, statement, utterance, talk, words lit. what was said |
-| abhinanduṃ | verb | aor.3.pl | they delighted (in), were pleased (with), approved (of), were happy (with) |
+| abhinanduṃ | verb | aor.3rd.pl | they delighted (in), were pleased (with), approved (of), were happy (with) |
 
 **The Blessed One said this. The group of five bhikkhus were glad and they approved of his words.**
 
 imasmiñ'ca pana veyyākaraṇasmiṃ bhaññamāne pañcavaggiyānaṃ bhikkhūnaṃ anupādāya āsavehi cittāni vimucciṃsū'ti.
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | imasmiñ'ca | pron | nt.loc.sg | while this |
 | pana | ind | | moreover, and now, but |
@@ -414,7 +414,7 @@ imasmiñ'ca pana veyyākaraṇasmiṃ bhaññamāne pañcavaggiyānaṃ bhikkhū
 | anupādāya | verb | ger | not holding, not grasping, detaching |
 | āsavehi | noun | masc.abl.pl | from impurities, effluents, taints |
 | cittāni | noun | nt.nom.pl | minds |
-| vimucciṃsū'ti | verb | aor.3.pl | they became free (from), were released (from), were liberated (from) |
+| vimucciṃsū'ti | verb | aor.3rd.pl | they became free (from), were released (from), were liberated (from) |
 
 **While this exposition has been preached, minds of monks, belonging to a group of five, became free from taints through not grasping.**
 

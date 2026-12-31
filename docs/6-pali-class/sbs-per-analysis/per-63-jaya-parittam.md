@@ -4,15 +4,15 @@
 
 mahā-kāruṇiko nātho hitāya sabba-pāṇinaṃ, pūretvā pāramī sabbā, patto sambodhim'uttamaṃ.
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | [MJG] | | | |
 | mahā- | adj | | great, large, powerful, grand, vast, extensive |
-| kāruṇiko | adj | masc.nom.sg | compassionate; full of compassion. |
+| -kāruṇiko | adj | masc.nom.sg | compassionate; full of compassion. |
 | nātho | noun | masc.nom.sg | protector, lord, refuge |
 | hitāya | noun | nt.dat.sg | for welfare, good, benefit, blessing |
 | sabba- | adj | | all |
-| pāṇinaṃ | noun | masc.gen.pl | of living beings |
+| -pāṇinaṃ | noun | masc.gen.pl | of living beings |
 | pūretvā | verb | abs | having filled, having filled up |
 | pāramī | noun | fem.acc.pl | perfection, transcendental virtue, lit. furthest |
 | sabbā | adj | fem.acc.pl | all |
@@ -24,60 +24,60 @@ mahā-kāruṇiko nātho hitāya sabba-pāṇinaṃ, pūretvā pāramī sabbā, 
 
 etena sacca-vajjena hotu te jaya-maṅgalaṃ
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
-| etena | pron | masc.ins.sg | by this |
+| etena | pron | masc.instr.sg | by this |
 | sacca- | noun | | truth |
-| vajjena | noun | masc.ins.sg | by speaking, utterance |
-| hotu | verb | imp.3.sg | may it be |
-| te | pron | 2.dat.sg | for you |
+| -vajjena | noun | masc.instr.sg | by speaking, utterance |
+| hotu | verb | imp.3rd.sg | may it be |
+| te | pron | 2nd.dat.sg | for you |
 | jaya- | noun | | victory, conquest, winning |
-| maṅgalaṃ | noun | nt.nom.sg | what is auspicious, blessing, good omen, prosperity |
+| -maṅgalaṃ | noun | nt.nom.sg | what is auspicious, blessing, good omen, prosperity |
 
 **By the utterance of this truth, may victory and blessing always be for you.**
 
 jayanto bodhiyā mūle, sakyānaṃ nandi-vaḍḍhano. evaṃ tvaṃ vijayo hohi, jayassu jaya-maṅgale.
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | jayanto | prp | masc.nom.sg | conquering; surpassing, victorious |
 | bodhiyā | noun | fem.gen.sg | of the tree of wisdom, the sacred Bo tree |
 | mūle | noun | masc.loc.sg | in root, base, foot (of a tree) |
 | sakyānaṃ | noun | masc.gen.pl | of Sakyans |
 | nandi- | noun | | pleasure, enjoyment, delight |
-| vaḍḍhano | adj | masc.nom.sg | increasing, growing |
+| -vaḍḍhano | adj | masc.nom.sg | increasing, growing |
 | evaṃ | ind | | thus, this, like this, just as, such |
-| tvaṃ | pron | 2.nom.sg | you |
+| tvaṃ | pron | 2nd.nom.sg | you |
 | vijayo | adj | masc.nom.sg | victorious; conquering, mastering; surpassing |
-| hohi | verb | imp.2.sg | may you be |
-| jayassu | verb | imp.refl.2.sg | may you win, attain |
+| hohi | verb | imp.2nd.sg | may you be |
+| jayassu | verb | imp.refl.2nd.sg | may you win, attain |
 | jaya- | noun | | victory, conquest, winning |
-| maṅgale | noun | nt.loc.sg | what is auspicious, blessings, good omens, prosperities |
+| -maṅgale | noun | nt.loc.sg | what is auspicious, blessings, good omens, prosperities |
 
 **Victorious at the foot of the Bodhi tree, he who increased the Sakyans' delight. May you be victorious like this, may you attain victory and blessings.**
 
 aparājita-pallaṅke, sīse paṭhavi-pokkhare, abhiseke sabba-buddhānaṃ, aggappatto pamodati.
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | aparājita- | adj | | unconquered, undefeated, victorious, triumphant |
-| pallaṅke | noun | masc.loc.sg | in cross-legged sitting position |
+| -pallaṅke | noun | masc.loc.sg | in cross-legged sitting position |
 | sīse | noun | nt.loc.sg | head, crown |
 | paṭhavi- | noun | | earth, ground |
-| pokkhare | noun | nt.loc.sg | blue lotus flower, blue lotus petal |
+| -pokkhare | noun | nt.loc.sg | blue lotus flower, blue lotus petal |
 | abhiseke | noun | masc.loc.sg | coronation, inauguration, investiture, lit. anointing |
 | sabba- | adj | | all |
-| buddhānaṃ | noun | masc.gen.pl | of the Buddhas, Awakened Ones |
+| -buddhānaṃ | noun | masc.gen.pl | of the Buddhas, Awakened Ones |
 | agga- | adj | | highest, topmost, foremost |
-| patto | pp | masc.nom.sg | attained, reached, gained, found |
-| pamodati | verb | pr.3.sg | is delighted, is very happy, is jubilant |
+| -patto | pp | masc.nom.sg | attained, reached, gained, found |
+| pamodati | verb | pr.3rd.sg | is delighted, is very happy, is jubilant |
 
 **In the undefeated cross-legged sitting posture, with (his) head (like) the lotus (above) the ground, and consecrated by all the Buddhas, he rejoices, having attained the highest.**
 
 [AN 3.155](https://s.dhamma.gift/an/an3/index.html#an3.155)
 sunakkhattaṃ sumaṅgalaṃ, supabhātaṃ suhuṭṭhitaṃ. sukhaṇo sumuhutto ca, suyiṭṭhaṃ brahmacārisu.
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | sunakkhattaṃ | noun | nt.nom.sg | auspicious occasion |
 | sumaṅgalaṃ | adj | nt.nom.sg | very auspicious, propitious, beneficial |
@@ -93,7 +93,7 @@ sunakkhattaṃ sumaṅgalaṃ, supabhātaṃ suhuṭṭhitaṃ. sukhaṇo sumuhu
 
 padakkhiṇaṃ kāya-kammaṃ, vācā-kammaṃ padakkhiṇaṃ, padakkhiṇaṃ mano-kammaṃ paṇīdhi te padakkhiṇe. padakkhiṇāni katvāna, labhant'atthe padakkhiṇe.
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | padakkhiṇaṃ | adj | nt.nom.sg | lucky, auspicious, turning out well or favourable |
 | kāya-kammaṃ | noun | nt.nom.sg | bodily action |
@@ -102,11 +102,11 @@ padakkhiṇaṃ kāya-kammaṃ, vācā-kammaṃ padakkhiṇaṃ, padakkhiṇaṃ
 | padakkhiṇaṃ | adj | nt.nom.sg | lucky, auspicious, turning out well or favourable |
 | mano-kammaṃ | noun | nt.nom.sg | mental action |
 | paṇīdhi | noun | masc.nom.sg | aspiration, intention, prayer, determination |
-| te | pron | 2.gen.sg | your |
+| te | pron | 2nd.gen.sg | your |
 | padakkhiṇe | adj | | lucky, auspicious, turning out well or favorable |
 | padakkhiṇāni | adj | nt.acc.pl | what is lucky, auspicious, turning out well or favorable |
 | katvāna | verb | abs | having done, having made |
-| labhant' | verb | pr.3.pl | they get, obtain |
+| labhant' | verb | pr.3rd.pl | they get, obtain |
 | atthe | noun | masc.acc.pl | benefits, profits, good, welfare |
 | padakkhiṇe | adj | masc.acc.pl | lucky, auspicious, turning out well or favorable |
 

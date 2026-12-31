@@ -7,10 +7,10 @@ Cha-sāraṇīya-dhammā
 [MN 48](https://s.dhamma.gift/mn/mn48/index.html)
 chayime bhikkhave dhammā sāraṇīyā
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | cha- | card | | six (6) |
-| ime | pron | masc.nom.pl | these |
+| -ime | pron | masc.nom.pl | these |
 | dhammā | noun | masc.nom.pl | principles, law |
 | sāraṇīyā | adj | masc.nom.pl | polite, pleasant, charming, lit. can be delighted |
 
@@ -18,17 +18,17 @@ chayime bhikkhave dhammā sāraṇīyā
 
 piya-karaṇā garu-karaṇā saṅgahāya avivādāya sāmaggiyā ekībhāvāya saṃvattanti
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | piya- | noun | | love, friendship |
-| karaṇā | adj | masc.nom.pl | doing, making, causing, effecting |
+| -karaṇā | adj | masc.nom.pl | doing, making, causing, effecting |
 | garu- | noun | | respect, honour |
-| karaṇā | adj | masc.nom.pl | doing, making, causing, effecting |
+| -karaṇā | adj | masc.nom.pl | doing, making, causing, effecting |
 | saṅgahāya | noun | masc.dat.sg | for friendliness, collaboration, favour lit. holding together |
 | avivādāya | noun | masc.dat.sg | for no quarrel, non-dispute, no argument |
 | sāmaggiyā | noun | fem.dat.sg | for concord; unity. |
 | ekībhāvāya | noun | masc.dat.sg | for unity, state of oneness |
-| saṃvattanti | verb | pr.3.pl | they lead (to), conduce to |
+| saṃvattanti | verb | pr.3rd.pl | they lead (to), conduce to |
 
 **that making friendship and respect, and conduce to collaboration, to non-dispute, to concord and unity.**
 
@@ -38,14 +38,14 @@ katame cha?
 
 idha bhikkhave bhikkhuno mettaṃ kāyakammaṃ vacīkammaṃ manokammaṃ paccupaṭṭhitaṃ hoti sabrahmacārīsu āvi c'eva raho ca
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | mettaṃ | adj | nt.nom.sg | friendly, benevolent, kind |
 | kāyakammaṃ | noun | nt.nom.sg | physical action, bodily action |
 | vacīkammaṃ | noun | nt.nom.sg | verbal action, vocal act, speech |
 | manokammaṃ | noun | nt.nom.sg | mental action, thought, intention, lit. mind action |
 | paccupaṭṭhitaṃ | pp | nt.nom.sg | is present (for), is ready (for), is standing by (for) |
-| hoti | verb | pr.3.sg | there is |
+| hoti | verb | pr.3rd.sg | there is |
 | sabrahmacārīsu | noun | masc.loc.pl | in spiritual companions |
 | āvi | ind | | openly, in full view |
 | c'eva | ind | | and even, as well as |
@@ -56,7 +56,7 @@ idha bhikkhave bhikkhuno mettaṃ kāyakammaṃ vacīkammaṃ manokammaṃ paccu
 
 bhikkhu ye te lābhā dhammikā dhammaladdhā antamaso pattapariyāpannamattampi, tathārūpehi lābhehi appaṭivibhattabhogī hoti sīlavantehi sabrahmacārīhi sādhāraṇabhogī.
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | bhikkhu | noun | masc.nom.sg | monk |
 | ye | pron | masc.nom.pl | whatever |
@@ -66,23 +66,23 @@ bhikkhu ye te lābhā dhammikā dhammaladdhā antamaso pattapariyāpannamattampi
 | dhammaladdhā | adj | masc.nom.pl | justly acquired, honestly gained, legally obtained, legitimately acquired |
 | antamaso | ind | | even so much as, even with, even down to, with as little as |
 | patta- | noun | | bowl, alms bowl |
-| pariyāpanna- | adj | | gone completely into,” included in, belonging to, got into |
-| mattam'pi | adj | | just merely, the fact of, by virtue of |
-| tathārūpehi | adj | masc.ins.pl | with such, so formed, of such quality |
-| lābhehi | noun | masc.ins.pl | with gains, profits, acquisitions |
-| hoti | verb | pr.3.sg | is, there is |
-| sīlavantehi | adj | masc.ins.pl | with virtuous, ethical, moral |
-| sabrahmacārīhi | noun | masc.ins.pl | with fellow monks, spiritual companions |
+| -pariyāpanna- | adj | | gone completely into," included in, belonging to, got into |
+| -mattam'pi | adj | | just merely, the fact of, by virtue of |
+| tathārūpehi | adj | masc.instr.pl | with such, so formed, of such quality |
+| lābhehi | noun | masc.instr.pl | with gains, profits, acquisitions |
+| hoti | verb | pr.3rd.sg | is, there is |
+| sīlavantehi | adj | masc.instr.pl | with virtuous, ethical, moral |
+| sabrahmacārīhi | noun | masc.instr.pl | with fellow monks, spiritual companions |
 | appaṭivibhatta- | adj | | not for onself dividing, without reservations, not without sharing with others |
-| bhogī | adj | | enjoying, using, experiencing, partaking in |
+| -bhogī | adj | | enjoying, using, experiencing, partaking in |
 | sādhāraṇa- | adj | | in common, together |
-| bhogī | adj | | enjoying, using, experiencing, partaking in |
+| -bhogī | adj | | enjoying, using, experiencing, partaking in |
 
 **Whatever a monk gains, that has been righteously and legally obtained, even including the mere contents of his bowl, such gains he does not use without sharing, but uses in common with his virtuous spiritual companions.**
 
 bhikkhu yāni tāni sīlāni akhaṇḍāni acchiddāni asabalāni akammāsāni bhujissāni viññuppasatthāni aparāmaṭṭhāni samādhisaṃvattanikāni tathārūpesu sīlesu sīlasāmaññagato viharati sabrahmacārīhi āvi ceva raho ca.
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | bhikkhu | noun | masc.nom.sg | monk |
 | yāni | pron | nt.acc.pl | whatever |
@@ -96,36 +96,36 @@ bhikkhu yāni tāni sīlāni akhaṇḍāni acchiddāni asabalāni akammāsāni 
 | viññuppasatthāni | adj | nt.acc.pl | praised by the wise |
 | aparāmaṭṭhāni | adj | nt.acc.pl | irreproachable, untouchable, untarnished |
 | samādhi- | noun | | perfect peace of mind, stability of mind, stillness of mind |
-| saṃvattanikāni | adj | nt.acc.pl | leading to, conducive to |
+| -saṃvattanikāni | adj | nt.acc.pl | leading to, conducive to |
 | tathārūpesu | adj | nt.loc.pl | in such, so formed, of such quality |
 | sīlesu | noun | nt.loc.pl | in behaviour, conduct, morality |
 | sīla- | noun | | behaviour, conduct, morality |
-| sāmaññagato | adj | masc.nom.sg | possessing, endowed (with), having lit. going together (with) |
-| viharati | verb | pr.3.sg | lives, stays, remains, continues |
-| sabrahmacārīhi | noun | masc.ins.pl | with spiritual companions |
+| -sāmaññagato | adj | masc.nom.sg | possessing, endowed (with), having lit. going together (with) |
+| viharati | verb | pr.3rd.sg | lives, stays, remains, continues |
+| sabrahmacārīhi | noun | masc.instr.pl | with spiritual companions |
 | āvi ceva raho ca | idiom | | openly and even in private |
 
 **A monk dwells both in public and in private possessing in common with his companions in the holy life those virtues that are unbroken, flawless, not spotted, unblemished, liberating, praised by the wise, untarnished and conducive to stability of mind.**
 
 bhikkhu yāyaṃ diṭṭhi ariyā niyyānikā niyyāti takkarassa sammā dukkhakkhayāya tathārūpāya diṭṭhiyā diṭṭhisāmaññagato viharati sabrahmacārīhi āvi ceva raho ca
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | bhikkhu | noun | masc.nom.sg | monk |
 | yā + ayaṃ | pron | fem.nom.sg | that which, whatever, whichever |
 | diṭṭhi | noun | fem.nom.sg | view, belief, opinion, concept, theory, opinion attitude |
 | ariyā | adj | fem.nom.sg | noble, distinguished |
 | niyyānikā | adj | fem.nom.sg | redemptive, salvatory, leading to deliverance lit. leading out |
-| niyyāti | verb | pr.3.sg | goes out, goes forth (to); leading to |
+| niyyāti | verb | pr.3rd.sg | goes out, goes forth (to); leading to |
 | takkarassa | adj | masc.dat.sg | for who does that, doing that, who practices in accordance with that |
 | sammā | ind | | completely, thoroughly, fully, totally |
 | dukkhakkhayāya | noun | masc.dat.sg | for destruction of suffering, termination of misery |
 | tathārūpāya | adj | fem.loc.sg | in such, so formed, of such quality |
 | diṭṭhiyā | noun | fem.loc.sg | in view, belief, opinion, concept, theory opinion, attitude |
 | diṭṭhi- | noun | | view, belief, opinion, concept, theory, opinion, attitude |
-| sāmaññagato | adj | masc.nom.sg | possessing, endowed (with), having lit. going together (with) |
-| viharati | verb | pr.3.sg | lives, stays, remains, continues |
-| sabrahmacārīhi | noun | masc.ins.pl | with spiritual companions |
+| -sāmaññagato | adj | masc.nom.sg | possessing, endowed (with), having lit. going together (with) |
+| viharati | verb | pr.3rd.sg | lives, stays, remains, continues |
+| sabrahmacārīhi | noun | masc.instr.pl | with spiritual companions |
 | āvi ceva raho ca | idiom | | openly and even in private |
 
 **A monk dwells both in public and in private possessing in common with his companions in the holy life that view that is noble and redemptive, and leads one who practises in accordance with that to the complete destruction of suffering.**
@@ -137,7 +137,7 @@ ime kho bhikkhave cha sāraṇīyā dhammā piyakaraṇā garukaraṇā saṅgah
 
 ime ce tumhe cha sāraṇīye dhamme samādāya vatteyyātha,
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | ime | pron | masc.acc.pl | these |
 | ce | ind | | if |
@@ -145,53 +145,53 @@ ime ce tumhe cha sāraṇīye dhamme samādāya vatteyyātha,
 | sāraṇīye | adj | masc.acc.pl | polite, pleasant, charming, lit. can be delighted |
 | dhamme | noun | masc.acc.pl | principles, law |
 | samādāya | verb | ger | accepting, undertaking, taking up |
-| vatteyyātha | verb | opt.2.pl | you should proceed, continue, go forward, practice |
+| vatteyyātha | verb | opt.2nd.pl | you should proceed, continue, go forward, practice |
 
 **If you could undertake and practice these six principles of cordiality,**
 
 passatha no tumhe taṃ vacana-pathaṃ aṇuṃ vā thūlaṃ vā yaṃ tumhe n'ādhivāseyyāthā'ti
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
-| passatha | verb | pr.2.pl | you see |
+| passatha | verb | pr.2nd.pl | you see |
 | no | ind | interr | ? (interrogative) |
-| tumhe | pron | 2.nom.pl | you all, you |
+| tumhe | pron | 2nd.nom.pl | you all, you |
 | taṃ | pron | masc.acc.sg | that |
 | vacana- | noun | | saying; expressing, speech |
-| pathaṃ | noun | masc.acc.sg | way; course; means, manner |
+| -pathaṃ | noun | masc.acc.sg | way; course; means, manner |
 | aṇuṃ vā | adj | masc.acc.sg | or tiny; trivial; small |
 | thūlaṃ vā | adj | masc.acc.sg | or gross; coarse |
 | yaṃ | pron | masc.acc.sg | that which |
-| tumhe | pron | 2.nom.pl | you all, you |
-| n'ādhivāseyyāthā'ti | verb | opt.2.pl | could not accept, should not endure |
+| tumhe | pron | 2nd.nom.pl | you all, you |
+| n'ādhivāseyyāthā'ti | verb | opt.2nd.pl | could not accept, should not endure |
 
 **do you see any manner of speech trivial or gross that you could not endure?**
 
 no h'etaṃ bhante
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | no | ind | | not |
 | hi- | ind | | indeed, certainly, truly, definitely |
-| etaṃ | pron | nt.nom.sg | this |
+| -etaṃ | pron | nt.nom.sg | this |
 
 **'This is definitely not, Venerable Sir.'**
 
 tasmāt'iha ime cha sāraṇīye dhamme samādāya vattatha
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | tasmāt'iha | ind | | therefore here |
-| vattatha | verb | imp.2.pl | you must proceed, continue, go forward, practice |
+| vattatha | verb | imp.2nd.pl | you must proceed, continue, go forward, practice |
 
 **Therefore you must undertake and practice these six principles of cordiality.**
 
 taṃ vo bhavissati dīgharattaṃ hitāya sukhāyā'ti
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | taṃ | pron | nt.nom.sg | that |
-| vo | pron | 2.gen.pl | your |
+| vo | pron | 2nd.gen.pl | your |
 | dīgharattaṃ | ind | adv | for a long time, a long time |
 | hitāya | noun | nt.dat.sg | for welfare, good, benefit, blessing |
 | sukhāya | noun | nt.dat.sg | for ease, comfort, happiness, pleasure |

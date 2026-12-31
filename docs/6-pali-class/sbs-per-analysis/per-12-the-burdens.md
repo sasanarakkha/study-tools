@@ -8,7 +8,7 @@ Bhārā
 bhārā have pañcakkhandhā – bhārahāro ca puggalo
 bhār'ādānaṃ dukkhaṃ loke – bhāra-nikkhepanaṃ sukhaṃ
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | bhārā | noun | masc.nom.pl | burdens, loads, weights |
 | have | ind | | indeed, surely |
@@ -20,7 +20,7 @@ bhār'ādānaṃ dukkhaṃ loke – bhāra-nikkhepanaṃ sukhaṃ
 | dukkhaṃ | noun | nt.nom.sg | discomfort, suffering, pain, unease, problem, trouble |
 | loke | noun | masc.loc.sg | in the world |
 | bhāra- | noun | | burden, load, weight |
-| nikkhepanaṃ | noun | nt.nom.sg | discarding, dropping, throwing down, casting off |
+| -nikkhepanaṃ | noun | nt.nom.sg | discarding, dropping, throwing down, casting off |
 | sukhaṃ | noun | nt.nom.sg | ease, comfort, happiness, pleasure |
 
 **The five aggregates indeed are burdens, the carrier of the burdens is a man, in this world to take up burdens is suffering, dropping the burden is ease.**
@@ -28,7 +28,7 @@ bhār'ādānaṃ dukkhaṃ loke – bhāra-nikkhepanaṃ sukhaṃ
 nikkhipitvā garuṃ bhāraṃ – aññaṃ bhāraṃ anādiya
 samūlaṃ taṇhaṃ abbuyha – nicchāto parinibbuto
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | nikkhipitvā | verb | abs | having discarded, having put down, having set aside |
 | garuṃ | adj | masc.acc.sg | heavy, onerous, weighty |

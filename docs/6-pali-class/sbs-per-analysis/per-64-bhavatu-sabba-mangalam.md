@@ -8,21 +8,21 @@ sabba-buddh-ānubhāvena,
 
 **sadā sotthī bhavantu te.**
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
-| bhavatu | verb | imp.3.sg | may it be |
+| bhavatu | verb | imp.3rd.sg | may it be |
 | sabba- | adj | | all; every; whole; entire |
-| maṅgalaṃ | noun | nt.nom.sg | blessing, luck, bliss |
-| rakkhantu | verb | imp.3.pl | may they protect; guard |
+| -maṅgalaṃ | noun | nt.nom.sg | blessing, luck, bliss |
+| rakkhantu | verb | imp.3rd.pl | may they protect; guard |
 | sabba- | adj | | all; every; whole; entire |
-| devatā | noun | fem.nom.pl | deities |
+| -devatā | noun | fem.nom.pl | deities |
 | sabba- | adj | | all; every; whole; entire |
-| buddha- | noun | | the Buddha |
-| ānubhāvena | noun | masc.ins.sg | by the power, splendour, majesty |
+| -buddha- | noun | | the Buddha |
+| -ānubhāvena | noun | masc.instr.sg | by the power, splendour, majesty |
 | sadā | ind | | ever; always |
 | sotthī | noun | fem.nom.pl | well-being; safety; blessing |
-| bhavantu | verb | imp.3.pl | may they be |
-| te | pron | 2.dat.sg | for you |
+| bhavantu | verb | imp.3rd.pl | may they be |
+| te | pron | 2nd.dat.sg | for you |
 
 **may every blessing come to be 
 may all deities protect (you),**

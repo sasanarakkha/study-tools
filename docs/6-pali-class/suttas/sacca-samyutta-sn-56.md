@@ -40,7 +40,7 @@ Please make line by line translation. Breaking all sandhi and comp (naming type 
 
 example:
 
-| ID | Pāli | POS | Grammar | English | Construction |
+| ID | Pāḷi | POS | Grammar | English | Construction |
 | --- | --- | --- | --- | --- | --- |
 | # | abhinimmitaṃ | pp | masc.acc.sg | created; produced | abhi + nī + √mā + ta |
 

@@ -11,17 +11,17 @@ idaṃ me ñātinaṃ hotu sukhitā hontu ñātayo
 idaṃ no ñātinaṃ hotu sukhitā hontu ñātayo
 idaṃ vo ñātinaṃ hotu sukhitā hontu ñātayo
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | idaṃ | pron | nt.nom.sg | this, this thing |
-| me | pron | 1.gen.sg | my |
+| me | pron | 1st.gen.sg | my |
 | ñātinaṃ | noun | masc.dat.pl | for family, relatives, kinsmen |
-| hotu | verb | imp.3.sg | may it be! |
+| hotu | verb | imp.3rd.sg | may it be! |
 | sukhitā | pp | masc.nom.pl | pleased, delighted, blessed, comforted, happy |
-| hontu | verb | imp.3.pl | may they be! they must be! |
+| hontu | verb | imp.3rd.pl | may they be! they must be! |
 | ñātayo | noun | masc.nom.pl | family, relatives, kinsmen |
-| no | pron | 1.gen.pl | our |
-| vo | pron | 2.gen.pl | your |
+| no | pron | 1st.gen.pl | our |
+| vo | pron | 2nd.gen.pl | your |
 
 **may this (merit) be for my relatives, happy may the relatives be. 
 may this (merit) be for our relatives, happy may the relatives be.

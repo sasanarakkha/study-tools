@@ -7,23 +7,23 @@ Cattāro mahāpadesā
 [AN 4.180](https://s.dhamma.gift/an/an4/index.html#an4.180)
 katame bhikkhave cattāro mah'āpadesā?
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | mahā- | adj | | great, large, powerful |
-| apadesā | noun | masc.nom.pl | reasons, causes, arguments, statements, references |
+| -apadesā | noun | masc.nom.pl | reasons, causes, arguments, statements, references |
 
 **What, monks, are the four great references?**
 
 idha, bhikkhave, bhikkhu evaṃ vadeyya — sammukhā m'etaṃ, āvuso, bhagavato sutaṃ sammukhā paṭiggahitaṃ.
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | idha | ind | | here, in this regard, in this case |
 | bhikkhu | noun | masc.nom.sg | a monk |
 | evaṃ | ind | | thus, this, like this, just as, such |
-| vadeyya | verb | opt.3.sg | could say, can speak |
+| vadeyya | verb | opt.3rd.sg | could say, can speak |
 | sammukhā | ind | (+gen) | face to face (with), in front (of) |
-| me | pron | 1.ins.sg | by me |
+| me | pron | 1st.instr.sg | by me |
 | etaṃ | pron | nt.nom.sg | this |
 | āvuso | ind | | brother(s), friend(s) |
 | bhagavato | noun | masc.gen.sg | of the Buddha |
@@ -35,17 +35,17 @@ idha, bhikkhave, bhikkhu evaṃ vadeyya — sammukhā m'etaṃ, āvuso, bhagavat
 
 asukasmiṃ nāma āvāse saṅgho viharati sathero sapāmokkho. tassa me saṅghassa sammukhā sutaṃ sammukhā paṭiggahitaṃ.
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | asukasmiṃ | adj | masc.loc.sg | in such and such; so and so; a certain. |
 | nāma | ind | | called, by the name of, namely |
 | āvāse | noun | masc.loc.sg | in home, dwelling place, residence |
 | saṅgho | noun | masc.nom.sg | Community, assembly of monks |
-| viharati | verb | pr.3.sg | lives, stays, remains, continues |
+| viharati | verb | pr.3rd.sg | lives, stays, remains, continues |
 | sathero | adj | masc.nom.sg | including the elders |
 | sapāmokkho. | adj | masc.nom.sg | including chiefs, first, excellents, eminents |
 | tassa | pron | masc.gen.sg | of that |
-| me | pron | 1.ins.sg | by me |
+| me | pron | 1st.instr.sg | by me |
 | saṅghassa | noun | masc.gen.sg | of Community, assembly of monks |
 | sammukhā | ind | | face to face (with), in front (of) |
 | sutaṃ | pp | nt.nom.sg | heard |
@@ -56,7 +56,7 @@ asukasmiṃ nāma āvāse saṅgho viharati sathero sapāmokkho. tassa me saṅg
 
 asukasmiṃ nāma āvāse sambahulā therā bhikkhū viharanti bahussutā āgatāgamā dhammadharā vinayadharā mātikādharā tesaṃ me therānaṃ sammukhā sutaṃ sammukhā paṭiggahitaṃ
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | asukasmiṃ | adj | masc.loc.sg | in such and such; so and so; a certain. |
 | nāma | ind | | called, by the name of, namely |
@@ -64,14 +64,14 @@ asukasmiṃ nāma āvāse sambahulā therā bhikkhū viharanti bahussutā āgat�
 | sambahulā | adj | masc.nom.pl | many, numerous, plenty of, lit. lots together |
 | therā | adj | masc.nom.pl | old, elderly, senior |
 | bhikkhū | noun | masc.nom.pl | monks |
-| viharanti | verb | pr.3.pl | live, stay, remain, continue |
+| viharanti | verb | pr.3rd.pl | live, stay, remain, continue |
 | bahussutā | adj | masc.nom.pl | well learned, knowledgeable, lit. much heard |
 | āgatāgamā | adj | masc.nom.pl | to whom the scriptures have come down, heir to the heritage, who has mastered the tradition |
 | dhammadharā | adj | masc.nom.pl | who knows the Dhamma by heart, lit. Dhamma bearer |
 | vinayadharā | adj | masc.nom.pl | expert in vinaya, lit. vinaya bearer |
 | mātikādharā | adj | masc.nom.pl | expert in tabulated summary, in Abhidhamma lit. tabulations bearer |
 | tesaṃ | pron | masc.gen.pl | of those |
-| me | pron | 1.ins.sg | by me |
+| me | pron | 1st.instr.sg | by me |
 | therānaṃ | noun | masc.gen.pl | of elders |
 | sammukhā | ind | | face to face (with), in front (of) |
 | sutaṃ | pp | nt.nom.sg | heard |
@@ -90,7 +90,7 @@ ayaṃ dhammo ayaṃ vinayo idaṃ satthusāsanan'ti
 
 tassa bhikkhave bhikkhuno bhāsitaṃ n'eva abhinanditabbaṃ nappaṭikkositabbaṃ.
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | tassa | pron | masc.gen.sg | of that |
 | bhikkhuno | noun | masc.gen.sg | of the monk |
@@ -98,47 +98,47 @@ tassa bhikkhave bhikkhuno bhāsitaṃ n'eva abhinanditabbaṃ nappaṭikkositabb
 | neva | ind | | neither |
 | abhinanditabbaṃ | ptp | nt.nom.sg | can be delighted in, should be approved of, applauded |
 | na- | ind | | not |
-| paṭikkositabbaṃ | ptp | nt.nom.sg | should be rejected, should be disdained |
+| -paṭikkositabbaṃ | ptp | nt.nom.sg | should be rejected, should be disdained |
 
 **The statement of that monk should be neither approved nor rejected.**
 
 anabhinanditvā appaṭikkositvā padabyañjanāni sādhukaṃ uggahetvā sutte otāretabbāni, vinaye sandassetabbāni.
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | anabhinanditvā | verb | abs | having not approved (of), having not applauded |
 | appaṭikkositvā | verb | abs | having not disapproved, having not rejected |
 | pada- | noun | | word, phrase, sentence, saying |
-| byañjanāni | noun | nt.acc.pl | words; terms; expressions; phrases |
+| -byañjanāni | noun | nt.acc.pl | words; terms; expressions; phrases |
 | sādhukaṃ | ind | | well, thoroughly, fully |
 | uggahetvā | verb | abs | having learned, having grasped |
 | sutte | noun | nt.loc.sg | in discourse |
 | otāretabbāni | ptp | nt.nom.pl | should be gone into, should be checked |
 | vinaye | noun | masc.loc.sg | in discipline, training |
-| sandassetabbāni | ptp | nt.nom.pl | should be compared, verified; lit: should be caused to be seen together with |
+| sandassetabbāni | ptp | nt.nom.pl | should be compared, verified; lit. should be caused to be seen together with |
 
 **Having not approved or not disapproved (them), having thoroughly learned (those) words and phrases, they should be checked in discourses, should be compared with discipline.**
 
 na ceva sutte otaranti na vinaye sandissanti, niṭṭham'ettha gantabbaṃ:
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | na | ind | | not |
 | ceva | ind | | and even, as well as; (na ceva … na) neither … nor |
 | sutte | noun | nt.loc.sg | in discourse |
-| otaranti | verb | pr.3.pl | descend (into), go down (into), flow down, fit |
+| otaranti | verb | pr.3rd.pl | descend (into), go down (into), flow down, fit |
 | na | ind | | not |
 | vinaye | noun | masc.loc.sg | in discipline, training |
-| sandissanti | verb | pr.3.pl | agree with, live conformably with lit. 'is seen together with' |
+| sandissanti | verb | pr.3rd.pl | agree with, live conformably with lit. 'is seen together with' |
 | niṭṭham- | noun | fem.acc.sg | end, conclusion, perfection, height, summit |
-| ettha | ind | | here, in this place, in this regard |
+| -ettha | ind | | here, in this place, in this regard |
 | gantabbaṃ | ptp | nt.nom.sg | should be made, lit. should be gone |
 
 **If they neither fit the discourses nor agree with the discipline, in this regard a conclusion should be made.**
 
 addhā idaṃ na ceva tassa bhagavato vacanaṃ arahato sammāsambuddhassa; tassa ca therassa duggahitan'ti. iti hetaṃ bhikkhave chaḍḍeyyātha.
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | addhā | ind | | most certainly! for sure! definitely! |
 | idaṃ | pron | nt.nom.sg | this, this thing |
@@ -155,22 +155,22 @@ addhā idaṃ na ceva tassa bhagavato vacanaṃ arahato sammāsambuddhassa; tass
 | duggahitan'ti | adj | nt.nom.sg | incorrectly understood, poorly grasped, taken in the wrong way |
 | iti | ind | | thus, this is, and so |
 | h'etaṃ | ind+pron | nt.acc.sg | indeed this, certainly this |
-| chaḍḍeyyātha | verb | opt.2.pl | you should throw away, discard, drop |
+| chaḍḍeyyātha | verb | opt.2nd.pl | you should throw away, discard, drop |
 
 **Definitely this is not the word of the Blessed One, the worthy one, the perfectly enlightened one, but incorrectly understood by that elder. Thus indeed you should discard it.**
 
 sutte ceva otaranti vinaye ca sandissanti, niṭṭham'ettha gantabbaṃ – addhā, idaṃ tassa bhagavato vacanaṃ arahato sammāsambuddhassa;
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | sutte | noun | nt.loc.sg | in discourse |
 | ceva | ind | | only if, if just |
-| otaranti | verb | pr.3.pl | descend (into), go down (into), flow down, fit |
+| otaranti | verb | pr.3rd.pl | descend (into), go down (into), flow down, fit |
 | vinaye | noun | masc.loc.sg | in discipline, training |
 | ca | ind | | and |
-| sandissanti | verb | pr.3.pl | agree with, live conformably with lit. 'is seen together with' |
+| sandissanti | verb | pr.3rd.pl | agree with, live conformably with lit. 'is seen together with' |
 | niṭṭham- | noun | fem.acc.sg | end, conclusion, perfection, height, summit |
-| ettha | ind | | here, in this place, in this regard |
+| -ettha | ind | | here, in this place, in this regard |
 | gantabbaṃ | ptp | nt.nom.sg | should be made, lit. should be gone |
 | addhā | ind | | certainly, surely |
 | idaṃ | pron | nt.nom.sg | this, this thing |
@@ -180,11 +180,11 @@ sutte ceva otaranti vinaye ca sandissanti, niṭṭham'ettha gantabbaṃ – add
 | arahato | noun | masc.gen.sg | of the arahant, of the worthy one |
 | sammāsambuddhassa; | noun | masc.gen.sg | of perfectly awakened one, fully enlightened |
 
-**Only if (those statements) fit the discourses, and agree with discipline, in this regard conclusion should be made: Surely this is the word of the Blessed One, the worthy one, the perfectly enlightened one”**
+**Only if (those statements) fit the discourses, and agree with discipline, in this regard conclusion should be made: Surely this is the word of the Blessed One, the worthy one, the perfectly enlightened one"**
 
 imassa ca bhikkhuno suggahitaṃ
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | imassa | pron | masc.gen.sg | of this, his |
 | ca | ind | | and |

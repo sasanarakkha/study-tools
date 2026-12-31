@@ -28,30 +28,30 @@ Please make line by line translation. Breaking all sandhi and comp (naming type 
 
 example:
 
-| ID | Pāli | POS | Grammar | English | Construction |
+| ID | Pāḷi | POS | Grammar | English | Construction |
 | --- | --- | --- | --- | --- | --- |
 | # | abhinimmitaṃ | pp | masc.acc.sg | created; produced | abhi + nī + √mā + ta |
 
 ## [SN 12.1](https://s.dhamma.gift/sn/sn12/index.html#sn12.1) Paṭiccasamuppādasutta
 
-“paṭiccasamuppādaṃ vo, bhikkhave, desessāmi; taṃ suṇātha, sādhukaṃ manasi karotha; bhāsissāmī”ti. “evaṃ, bhante”ti kho te bhikkhū bhagavato paccassosuṃ. bhagavā etadavoca —
+"paṭiccasamuppādaṃ vo, bhikkhave, desessāmi; taṃ suṇātha, sādhukaṃ manasi karotha; bhāsissāmī"ti. "evaṃ, bhante"ti kho te bhikkhū bhagavato paccassosuṃ. bhagavā etadavoca —
 
-“katamo ca, bhikkhave, paṭiccasamuppādo? avijjāpaccayā, bhikkhave, saṅkhārā; saṅkhārapaccayā viññāṇaṃ; viññāṇapaccayā nāmarūpaṃ; nāmarūpapaccayā saḷāyatanaṃ; saḷāyatanapaccayā phasso; phassapaccayā vedanā; vedanāpaccayā taṇhā; taṇhāpaccayā upādānaṃ; upādānapaccayā bhavo; bhavapaccayā jāti; jātipaccayā jarāmaraṇaṃ sokaparidevadukkhadomanassupāyāsā sambhavanti. evametassa kevalassa dukkhakkhandhassa samudayo hoti. ayaṃ vuccati, bhikkhave, paṭiccasamuppādo.
+"katamo ca, bhikkhave, paṭiccasamuppādo? avijjāpaccayā, bhikkhave, saṅkhārā; saṅkhārapaccayā viññāṇaṃ; viññāṇapaccayā nāmarūpaṃ; nāmarūpapaccayā saḷāyatanaṃ; saḷāyatanapaccayā phasso; phassapaccayā vedanā; vedanāpaccayā taṇhā; taṇhāpaccayā upādānaṃ; upādānapaccayā bhavo; bhavapaccayā jāti; jātipaccayā jarāmaraṇaṃ sokaparidevadukkhadomanassupāyāsā sambhavanti. evametassa kevalassa dukkhakkhandhassa samudayo hoti. ayaṃ vuccati, bhikkhave, paṭiccasamuppādo.
 
-“avijjāya tveva asesavirāganirodhā saṅkhāranirodho; saṅkhāranirodhā viññāṇanirodho; viññāṇanirodhā nāmarūpanirodho; nāmarūpanirodhā saḷāyatananirodho; saḷāyatananirodhā phassanirodho; phassanirodhā vedanānirodho; vedanānirodhā taṇhānirodho; taṇhānirodhā upādānanirodho; upādānanirodhā bhavanirodho; bhavanirodhā jātinirodho; jātinirodhā jarāmaraṇaṃ sokaparidevadukkhadomanassupāyāsā nirujjhanti. evametassa kevalassa dukkhakkhandhassa nirodho hotī”ti.
+"avijjāya tveva asesavirāganirodhā saṅkhāranirodho; saṅkhāranirodhā viññāṇanirodho; viññāṇanirodhā nāmarūpanirodho; nāmarūpanirodhā saḷāyatananirodho; saḷāyatananirodhā phassanirodho; phassanirodhā vedanānirodho; vedanānirodhā taṇhānirodho; taṇhānirodhā upādānanirodho; upādānanirodhā bhavanirodho; bhavanirodhā jātinirodho; jātinirodhā jarāmaraṇaṃ sokaparidevadukkhadomanassupāyāsā nirujjhanti. evametassa kevalassa dukkhakkhandhassa nirodho hotī"ti.
 
 idamavoca bhagavā. attamanā te bhikkhū bhagavato bhāsitaṃ abhinandunti.
 
-“paṭiccasamuppādaṃ vo, bhikkhave, desessāmi; taṃ suṇātha, sādhukaṃ manasi karotha; bhāsissāmī”ti. “evaṃ, bhante”ti kho te bhikkhū bhagavato paccassosuṃ. bhagavā etadavoca —
+"paṭiccasamuppādaṃ vo, bhikkhave, desessāmi; taṃ suṇātha, sādhukaṃ manasi karotha; bhāsissāmī"ti. "evaṃ, bhante"ti kho te bhikkhū bhagavato paccassosuṃ. bhagavā etadavoca —
 
-| ID | Pāli | POS | Grammar | English | Construction |
+| ID | Pāḷi | POS | Grammar | English | Construction |
 | --- | --- | --- | --- | --- | --- |
 | 40373 | paṭiccasamuppādaṃ | | | | |
 | 70562 | vo | | | | |
 
-**“katamo ca, bhikkhave, paṭiccasamuppādo? avijjāpaccayā, bhikkhave, saṅkhārā; saṅkhārapaccayā viññāṇaṃ; viññāṇapaccayā nāmarūpaṃ; nāmarūpapaccayā saḷāyatanaṃ; saḷāyatanapaccayā phasso; phassapaccayā vedanā; vedanāpaccayā taṇhā; taṇhāpaccayā upādānaṃ; upādānapaccayā bhavo; bhavapaccayā jāti; jātipaccayā jarāmaraṇaṃ sokaparidevadukkhadomanassupāyāsā sambhavanti. evametassa kevalassa dukkhakkhandhassa samudayo hoti. ayaṃ vuccati, bhikkhave, paṭiccasamuppādo.**
+**"katamo ca, bhikkhave, paṭiccasamuppādo? avijjāpaccayā, bhikkhave, saṅkhārā; saṅkhārapaccayā viññāṇaṃ; viññāṇapaccayā nāmarūpaṃ; nāmarūpapaccayā saḷāyatanaṃ; saḷāyatanapaccayā phasso; phassapaccayā vedanā; vedanāpaccayā taṇhā; taṇhāpaccayā upādānaṃ; upādānapaccayā bhavo; bhavapaccayā jāti; jātipaccayā jarāmaraṇaṃ sokaparidevadukkhadomanassupāyāsā sambhavanti. evametassa kevalassa dukkhakkhandhassa samudayo hoti. ayaṃ vuccati, bhikkhave, paṭiccasamuppādo.**
 
-| ID | Pāli | POS | Grammar | English | Construction |
+| ID | Pāḷi | POS | Grammar | English | Construction |
 | --- | --- | --- | --- | --- | --- |
 | 10535 | avijjāpaccayā | | | | |
 | 56791 | saṅkhārapaccayā | | | | |
@@ -71,9 +71,9 @@ idamavoca bhagavā. attamanā te bhikkhū bhagavato bhāsitaṃ abhinandunti.
 | 22905 | kevalassa | | | | |
 | 40373 | paṭiccasamuppādo | | | | |
 
-**“avijjāya tveva asesavirāganirodhā saṅkhāranirodho; saṅkhāranirodhā viññāṇanirodho; viññāṇanirodhā nāmarūpanirodho; nāmarūpanirodhā saḷāyatananirodho; saḷāyatananirodhā phassanirodho; phassanirodhā vedanānirodho; vedanānirodhā taṇhānirodho; taṇhānirodhā upādānanirodho; upādānanirodhā bhavanirodho; bhavanirodhā jātinirodho; jātinirodhā jarāmaraṇaṃ sokaparidevadukkhadomanassupāyāsā nirujjhanti. evametassa kevalassa dukkhakkhandhassa nirodho hotī”ti.**
+**"avijjāya tveva asesavirāganirodhā saṅkhāranirodho; saṅkhāranirodhā viññāṇanirodho; viññāṇanirodhā nāmarūpanirodho; nāmarūpanirodhā saḷāyatananirodho; saḷāyatananirodhā phassanirodho; phassanirodhā vedanānirodho; vedanānirodhā taṇhānirodho; taṇhānirodhā upādānanirodho; upādānanirodhā bhavanirodho; bhavanirodhā jātinirodho; jātinirodhā jarāmaraṇaṃ sokaparidevadukkhadomanassupāyāsā nirujjhanti. evametassa kevalassa dukkhakkhandhassa nirodho hotī"ti.**
 
-| ID | Pāli | POS | Grammar | English | Construction |
+| ID | Pāḷi | POS | Grammar | English | Construction |
 | --- | --- | --- | --- | --- | --- |
 | 56787 | saṅkhāranirodho | | | | |
 | 67723 | viññāṇanirodho | | | | |
@@ -88,30 +88,30 @@ idamavoca bhagavā. attamanā te bhikkhū bhagavato bhāsitaṃ abhinandunti.
 
 **idamavoca bhagavā. attamanā te bhikkhū bhagavato bhāsitaṃ abhinandunti.**
 
-| ID | Pāli | POS | Grammar | English | Construction |
+| ID | Pāḷi | POS | Grammar | English | Construction |
 | --- | --- | --- | --- | --- | --- |
 | 13619 | idamavoca | | | | |
 
 
 ## [SN 12.10](https://s.dhamma.gift/sn/sn12/index.html#sn12.10) Gotamasutta
 
-“pubbeva me, bhikkhave, sambodhā anabhisambuddhassa bodhisattasseva sato etadahosi — ‘kicchaṃ vatāyaṃ loko āpanno jāyati ca jīyati ca mīyati ca cavati ca upapajjati ca. atha ca panimassa dukkhassa nissaraṇaṃ nappajānāti jarāmaraṇassa. kudāssu nāma imassa dukkhassa nissaraṇaṃ paññāyissati jarāmaraṇassā”ti?
+"pubbeva me, bhikkhave, sambodhā anabhisambuddhassa bodhisattasseva sato etadahosi — 'kicchaṃ vatāyaṃ loko āpanno jāyati ca jīyati ca mīyati ca cavati ca upapajjati ca. atha ca panimassa dukkhassa nissaraṇaṃ nappajānāti jarāmaraṇassa. kudāssu nāma imassa dukkhassa nissaraṇaṃ paññāyissati jarāmaraṇassā"ti?
 
-“tassa mayhaṃ, bhikkhave, etadahosi — ‘kimhi nu kho sati jarāmaraṇaṃ hoti, kiṃpaccayā jarāmaraṇanti? tassa mayhaṃ, bhikkhave, yoniso manasikārā ahu paññāya abhisamayo — ‘jātiyā kho sati jarāmaraṇaṃ hoti, jātipaccayā jarāmaraṇan”ti.
+"tassa mayhaṃ, bhikkhave, etadahosi — 'kimhi nu kho sati jarāmaraṇaṃ hoti, kiṃpaccayā jarāmaraṇanti? tassa mayhaṃ, bhikkhave, yoniso manasikārā ahu paññāya abhisamayo — 'jātiyā kho sati jarāmaraṇaṃ hoti, jātipaccayā jarāmaraṇan"ti.
 
-“tassa mayhaṃ, bhikkhave, etadahosi — ‘kimhi nu kho sati jāti hoti ... pe ... bhavo... upādānaṃ... taṇhā... vedanā... phasso... saḷāyatanaṃ... nāmarūpaṃ... viññāṇaṃ... saṅkhārā honti, kiṃpaccayā saṅkhārāti? tassa mayhaṃ, bhikkhave, yoniso manasikārā ahu paññāya abhisamayo — ‘avijjāya kho sati saṅkhārā honti, avijjāpaccayā saṅkhārā”ti.
+"tassa mayhaṃ, bhikkhave, etadahosi — 'kimhi nu kho sati jāti hoti ... pe ... bhavo... upādānaṃ... taṇhā... vedanā... phasso... saḷāyatanaṃ... nāmarūpaṃ... viññāṇaṃ... saṅkhārā honti, kiṃpaccayā saṅkhārāti? tassa mayhaṃ, bhikkhave, yoniso manasikārā ahu paññāya abhisamayo — 'avijjāya kho sati saṅkhārā honti, avijjāpaccayā saṅkhārā"ti.
 
-“iti hidaṃ avijjāpaccayā saṅkhārā; saṅkhārapaccayā viññāṇaṃ ... pe ... evametassa kevalassa dukkhakkhandhassa samudayo hoti. ‘samudayo, samudayoti kho me, bhikkhave, pubbe ananussutesu dhammesu cakkhuṃ udapādi, ñāṇaṃ udapādi, paññā udapādi, vijjā udapādi, āloko udapādi.
+"iti hidaṃ avijjāpaccayā saṅkhārā; saṅkhārapaccayā viññāṇaṃ ... pe ... evametassa kevalassa dukkhakkhandhassa samudayo hoti. 'samudayo, samudayoti kho me, bhikkhave, pubbe ananussutesu dhammesu cakkhuṃ udapādi, ñāṇaṃ udapādi, paññā udapādi, vijjā udapādi, āloko udapādi.
 
-“tassa mayhaṃ, bhikkhave, etadahosi — ‘kimhi nu kho asati jarāmaraṇaṃ na hoti, kissa nirodhā jarāmaraṇanirodhoti? tassa mayhaṃ, bhikkhave, yoniso manasikārā ahu paññāya abhisamayo — ‘jātiyā kho asati jarāmaraṇaṃ na hoti, jātinirodhā jarāmaraṇanirodho”ti.
+"tassa mayhaṃ, bhikkhave, etadahosi — 'kimhi nu kho asati jarāmaraṇaṃ na hoti, kissa nirodhā jarāmaraṇanirodhoti? tassa mayhaṃ, bhikkhave, yoniso manasikārā ahu paññāya abhisamayo — 'jātiyā kho asati jarāmaraṇaṃ na hoti, jātinirodhā jarāmaraṇanirodho"ti.
 
-“tassa mayhaṃ, bhikkhave, etadahosi — ‘kimhi nu kho asati jāti na hoti ... pe ... bhavo... upādānaṃ... taṇhā... vedanā... phasso... saḷāyatanaṃ... nāmarūpaṃ... viññāṇaṃ... saṅkhārā na honti, kissa nirodhā saṅkhāranirodhoti? tassa mayhaṃ, bhikkhave, yoniso manasikārā ahu paññāya abhisamayo — ‘avijjāya kho asati saṅkhārā na honti, avijjānirodhā saṅkhāranirodho”ti.
+"tassa mayhaṃ, bhikkhave, etadahosi — 'kimhi nu kho asati jāti na hoti ... pe ... bhavo... upādānaṃ... taṇhā... vedanā... phasso... saḷāyatanaṃ... nāmarūpaṃ... viññāṇaṃ... saṅkhārā na honti, kissa nirodhā saṅkhāranirodhoti? tassa mayhaṃ, bhikkhave, yoniso manasikārā ahu paññāya abhisamayo — 'avijjāya kho asati saṅkhārā na honti, avijjānirodhā saṅkhāranirodho"ti.
 
-“iti hidaṃ avijjānirodhā saṅkhāranirodho; saṅkhāranirodhā viññāṇanirodho ... pe ... evametassa kevalassa dukkhakkhandhassa nirodho hoti. ‘nirodho, nirodhoti kho me, bhikkhave, pubbe ananussutesu dhammesu cakkhuṃ udapādi, ñāṇaṃ udapādi, paññā udapādi, vijjā udapādi, āloko udapādī”ti.
+"iti hidaṃ avijjānirodhā saṅkhāranirodho; saṅkhāranirodhā viññāṇanirodho ... pe ... evametassa kevalassa dukkhakkhandhassa nirodho hoti. 'nirodho, nirodhoti kho me, bhikkhave, pubbe ananussutesu dhammesu cakkhuṃ udapādi, ñāṇaṃ udapādi, paññā udapādi, vijjā udapādi, āloko udapādī"ti.
 
-“pubbeva me, bhikkhave, sambodhā anabhisambuddhassa bodhisattasseva sato etadahosi — ‘kicchaṃ vatāyaṃ loko āpanno jāyati ca jīyati ca mīyati ca cavati ca upapajjati ca. atha ca panimassa dukkhassa nissaraṇaṃ nappajānāti jarāmaraṇassa. kudāssu nāma imassa dukkhassa nissaraṇaṃ paññāyissati jarāmaraṇassā”ti?
+"pubbeva me, bhikkhave, sambodhā anabhisambuddhassa bodhisattasseva sato etadahosi — 'kicchaṃ vatāyaṃ loko āpanno jāyati ca jīyati ca mīyati ca cavati ca upapajjati ca. atha ca panimassa dukkhassa nissaraṇaṃ nappajānāti jarāmaraṇassa. kudāssu nāma imassa dukkhassa nissaraṇaṃ paññāyissati jarāmaraṇassā"ti?
 
-| ID | Pāli | POS | Grammar | English | Construction |
+| ID | Pāḷi | POS | Grammar | English | Construction |
 | --- | --- | --- | --- | --- | --- |
 | 57673 | sato | | | | |
 | 21632 | kicchaṃ | | | | |
@@ -125,75 +125,75 @@ idamavoca bhagavā. attamanā te bhikkhū bhagavato bhāsitaṃ abhinandunti.
 | 22324 | kudāssu | | | | |
 | 22318 | kudā | | | | |
 
-**“tassa mayhaṃ, bhikkhave, etadahosi — ‘kimhi nu kho sati jarāmaraṇaṃ hoti, kiṃpaccayā jarāmaraṇanti? tassa mayhaṃ, bhikkhave, yoniso manasikārā ahu paññāya abhisamayo — ‘jātiyā kho sati jarāmaraṇaṃ hoti, jātipaccayā jarāmaraṇan”ti.**
+**"tassa mayhaṃ, bhikkhave, etadahosi — 'kimhi nu kho sati jarāmaraṇaṃ hoti, kiṃpaccayā jarāmaraṇanti? tassa mayhaṃ, bhikkhave, yoniso manasikārā ahu paññāya abhisamayo — 'jātiyā kho sati jarāmaraṇaṃ hoti, jātipaccayā jarāmaraṇan"ti.**
 
-| ID | Pāli | POS | Grammar | English | Construction |
+| ID | Pāḷi | POS | Grammar | English | Construction |
 | --- | --- | --- | --- | --- | --- |
 | 21804 | kimhi | | | | |
 | 21991 | kiṃpaccayā | | | | |
 | 51128 | manasikārā | | | | |
 | 10921 | ahu | | | | |
 
-**“tassa mayhaṃ, bhikkhave, etadahosi — ‘kimhi nu kho sati jāti hoti ... pe ... bhavo... upādānaṃ... taṇhā... vedanā... phasso... saḷāyatanaṃ... nāmarūpaṃ... viññāṇaṃ... saṅkhārā honti, kiṃpaccayā saṅkhārāti? tassa mayhaṃ, bhikkhave, yoniso manasikārā ahu paññāya abhisamayo — ‘avijjāya kho sati saṅkhārā honti, avijjāpaccayā saṅkhārā”ti.**
+**"tassa mayhaṃ, bhikkhave, etadahosi — 'kimhi nu kho sati jāti hoti ... pe ... bhavo... upādānaṃ... taṇhā... vedanā... phasso... saḷāyatanaṃ... nāmarūpaṃ... viññāṇaṃ... saṅkhārā honti, kiṃpaccayā saṅkhārāti? tassa mayhaṃ, bhikkhave, yoniso manasikārā ahu paññāya abhisamayo — 'avijjāya kho sati saṅkhārā honti, avijjāpaccayā saṅkhārā"ti.**
 
-“iti hidaṃ avijjāpaccayā saṅkhārā; saṅkhārapaccayā viññāṇaṃ ... pe ... evametassa kevalassa dukkhakkhandhassa samudayo hoti. ‘samudayo, samudayoti kho me, bhikkhave, pubbe ananussutesu dhammesu cakkhuṃ udapādi, ñāṇaṃ udapādi, paññā udapādi, vijjā udapādi, āloko udapādi.
+"iti hidaṃ avijjāpaccayā saṅkhārā; saṅkhārapaccayā viññāṇaṃ ... pe ... evametassa kevalassa dukkhakkhandhassa samudayo hoti. 'samudayo, samudayoti kho me, bhikkhave, pubbe ananussutesu dhammesu cakkhuṃ udapādi, ñāṇaṃ udapādi, paññā udapādi, vijjā udapādi, āloko udapādi.
 
-| ID | Pāli | POS | Grammar | English | Construction |
+| ID | Pāḷi | POS | Grammar | English | Construction |
 | --- | --- | --- | --- | --- | --- |
 | 3657 | ananussutesu | | | | |
 
-**“tassa mayhaṃ, bhikkhave, etadahosi — ‘kimhi nu kho asati jarāmaraṇaṃ na hoti, kissa nirodhā jarāmaraṇanirodhoti? tassa mayhaṃ, bhikkhave, yoniso manasikārā ahu paññāya abhisamayo — ‘jātiyā kho asati jarāmaraṇaṃ na hoti, jātinirodhā jarāmaraṇanirodho”ti.**
+**"tassa mayhaṃ, bhikkhave, etadahosi — 'kimhi nu kho asati jarāmaraṇaṃ na hoti, kissa nirodhā jarāmaraṇanirodhoti? tassa mayhaṃ, bhikkhave, yoniso manasikārā ahu paññāya abhisamayo — 'jātiyā kho asati jarāmaraṇaṃ na hoti, jātinirodhā jarāmaraṇanirodho"ti.**
 
-| ID | Pāli | POS | Grammar | English | Construction |
+| ID | Pāḷi | POS | Grammar | English | Construction |
 | --- | --- | --- | --- | --- | --- |
 | 28043 | jarāmaraṇanirodho | | | | |
 
-**“tassa mayhaṃ, bhikkhave, etadahosi — ‘kimhi nu kho asati jāti na hoti ... pe ... bhavo... upādānaṃ... taṇhā... vedanā... phasso... saḷāyatanaṃ... nāmarūpaṃ... viññāṇaṃ... saṅkhārā na honti, kissa nirodhā saṅkhāranirodhoti? tassa mayhaṃ, bhikkhave, yoniso manasikārā ahu paññāya abhisamayo — ‘avijjāya kho asati saṅkhārā na honti, avijjānirodhā saṅkhāranirodho”ti.**
+**"tassa mayhaṃ, bhikkhave, etadahosi — 'kimhi nu kho asati jāti na hoti ... pe ... bhavo... upādānaṃ... taṇhā... vedanā... phasso... saḷāyatanaṃ... nāmarūpaṃ... viññāṇaṃ... saṅkhārā na honti, kissa nirodhā saṅkhāranirodhoti? tassa mayhaṃ, bhikkhave, yoniso manasikārā ahu paññāya abhisamayo — 'avijjāya kho asati saṅkhārā na honti, avijjānirodhā saṅkhāranirodho"ti.**
 
-“iti hidaṃ avijjānirodhā saṅkhāranirodho; saṅkhāranirodhā viññāṇanirodho ... pe ... evametassa kevalassa dukkhakkhandhassa nirodho hoti. ‘nirodho, nirodhoti kho me, bhikkhave, pubbe ananussutesu dhammesu cakkhuṃ udapādi, ñāṇaṃ udapādi, paññā udapādi, vijjā udapādi, āloko udapādī”ti.
+"iti hidaṃ avijjānirodhā saṅkhāranirodho; saṅkhāranirodhā viññāṇanirodho ... pe ... evametassa kevalassa dukkhakkhandhassa nirodho hoti. 'nirodho, nirodhoti kho me, bhikkhave, pubbe ananussutesu dhammesu cakkhuṃ udapādi, ñāṇaṃ udapādi, paññā udapādi, vijjā udapādi, āloko udapādī"ti.
 
 
 ## [SN 12.12](https://s.dhamma.gift/sn/sn12/index.html#sn12.12) Moḷiyaphaggunasutta
 
 
 
-“cattārome, bhikkhave, āhārā bhūtānaṃ vā sattānaṃ ṭhitiyā sambhavesīnaṃ vā anuggahāya. katame cattāro? kabaḷīkāro āhāro — oḷāriko vā sukhumo vā, phasso dutiyo, manosañcetanā tatiyā, viññāṇaṃ catutthaṃ. ime kho, bhikkhave, cattāro āhārā bhūtānaṃ vā sattānaṃ ṭhitiyā sambhavesīnaṃ vā anuggahāyā”ti.
+"cattārome, bhikkhave, āhārā bhūtānaṃ vā sattānaṃ ṭhitiyā sambhavesīnaṃ vā anuggahāya. katame cattāro? kabaḷīkāro āhāro — oḷāriko vā sukhumo vā, phasso dutiyo, manosañcetanā tatiyā, viññāṇaṃ catutthaṃ. ime kho, bhikkhave, cattāro āhārā bhūtānaṃ vā sattānaṃ ṭhitiyā sambhavesīnaṃ vā anuggahāyā"ti.
 
-evaṃ vutte, āyasmā moḷiyaphagguno bhagavantaṃ etadavoca — “ko nu kho, bhante, viññāṇāhāraṃ āhāretī”ti?
+evaṃ vutte, āyasmā moḷiyaphagguno bhagavantaṃ etadavoca — "ko nu kho, bhante, viññāṇāhāraṃ āhāretī"ti?
 
-“no kallo pañho”ti bhagavā avoca — “‘āhāretīti ahaṃ na vadāmi. ‘āhāretīti cāhaṃ vadeyyaṃ, tatrassa kallo pañho — ‘ko nu kho, bhante, āhāretīti? evaṃ cāhaṃ na vadāmi. evaṃ maṃ avadantaṃ yo evaṃ puccheyya — ‘kissa nu kho, bhante, viññāṇāhāroti, esa kallo pañho. tatra kallaṃ veyyākaraṇaṃ — ‘viññāṇāhāro āyatiṃ punabbhavābhinibbattiyā paccayo, tasmiṃ bhūte sati saḷāyatanaṃ, saḷāyatanapaccayā phasso”ti.
+"no kallo pañho"ti bhagavā avoca — "'āhāretīti ahaṃ na vadāmi. 'āhāretīti cāhaṃ vadeyyaṃ, tatrassa kallo pañho — 'ko nu kho, bhante, āhāretīti? evaṃ cāhaṃ na vadāmi. evaṃ maṃ avadantaṃ yo evaṃ puccheyya — 'kissa nu kho, bhante, viññāṇāhāroti, esa kallo pañho. tatra kallaṃ veyyākaraṇaṃ — 'viññāṇāhāro āyatiṃ punabbhavābhinibbattiyā paccayo, tasmiṃ bhūte sati saḷāyatanaṃ, saḷāyatanapaccayā phasso"ti.
 
-“ko nu kho, bhante, phusatī”ti? “no kallo pañho”ti bhagavā avoca — “‘phusatīti ahaṃ na vadāmi. ‘phusatīti cāhaṃ vadeyyaṃ, tatrassa kallo pañho — ‘ko nu kho, bhante, phusatīti? evaṃ cāhaṃ na vadāmi. evaṃ maṃ avadantaṃ yo evaṃ puccheyya — ‘kiṃpaccayā nu kho, bhante, phassoti, esa kallo pañho. tatra kallaṃ veyyākaraṇaṃ — ‘saḷāyatanapaccayā phasso, phassapaccayā vedanā”ti.
+"ko nu kho, bhante, phusatī"ti? "no kallo pañho"ti bhagavā avoca — "'phusatīti ahaṃ na vadāmi. 'phusatīti cāhaṃ vadeyyaṃ, tatrassa kallo pañho — 'ko nu kho, bhante, phusatīti? evaṃ cāhaṃ na vadāmi. evaṃ maṃ avadantaṃ yo evaṃ puccheyya — 'kiṃpaccayā nu kho, bhante, phassoti, esa kallo pañho. tatra kallaṃ veyyākaraṇaṃ — 'saḷāyatanapaccayā phasso, phassapaccayā vedanā"ti.
 
-“ko nu kho, bhante, vedayatī”ti? “no kallo pañho”ti bhagavā avoca — “‘vedayatīti ahaṃ na vadāmi. ‘vedayatīti cāhaṃ vadeyyaṃ, tatrassa kallo pañho — ‘ko nu kho, bhante, vedayatīti? evaṃ cāhaṃ na vadāmi. evaṃ maṃ avadantaṃ yo evaṃ puccheyya — ‘kiṃpaccayā nu kho, bhante, vedanāti, esa kallo pañho. tatra kallaṃ veyyākaraṇaṃ — ‘phassapaccayā vedanā, vedanāpaccayā taṇhā”ti.
+"ko nu kho, bhante, vedayatī"ti? "no kallo pañho"ti bhagavā avoca — "'vedayatīti ahaṃ na vadāmi. 'vedayatīti cāhaṃ vadeyyaṃ, tatrassa kallo pañho — 'ko nu kho, bhante, vedayatīti? evaṃ cāhaṃ na vadāmi. evaṃ maṃ avadantaṃ yo evaṃ puccheyya — 'kiṃpaccayā nu kho, bhante, vedanāti, esa kallo pañho. tatra kallaṃ veyyākaraṇaṃ — 'phassapaccayā vedanā, vedanāpaccayā taṇhā"ti.
 
-“ko nu kho, bhante, tasatī”ti ? “no kallo pañho”ti bhagavā avoca — “‘tasatīti ahaṃ na vadāmi. ‘tasatīti cāhaṃ vadeyyaṃ, tatrassa kallo pañho — ‘ko nu kho, bhante, tasatīti? evaṃ cāhaṃ na vadāmi. evaṃ maṃ avadantaṃ yo evaṃ puccheyya — ‘kiṃpaccayā nu kho, bhante, taṇhāti, esa kallo pañho. tatra kallaṃ veyyākaraṇaṃ — ‘vedanāpaccayā taṇhā, taṇhāpaccayā upādānan”ti.
+"ko nu kho, bhante, tasatī"ti ? "no kallo pañho"ti bhagavā avoca — "'tasatīti ahaṃ na vadāmi. 'tasatīti cāhaṃ vadeyyaṃ, tatrassa kallo pañho — 'ko nu kho, bhante, tasatīti? evaṃ cāhaṃ na vadāmi. evaṃ maṃ avadantaṃ yo evaṃ puccheyya — 'kiṃpaccayā nu kho, bhante, taṇhāti, esa kallo pañho. tatra kallaṃ veyyākaraṇaṃ — 'vedanāpaccayā taṇhā, taṇhāpaccayā upādānan"ti.
 
-“ko nu kho, bhante, upādiyatī”ti? “no kallo pañho”ti bhagavā avoca — “‘upādiyatīti ahaṃ na vadāmi. ‘upādiyatīti cāhaṃ vadeyyaṃ, tatrassa kallo pañho — ‘ko nu kho, bhante, upādiyatīti? evaṃ cāhaṃ na vadāmi. evaṃ maṃ avadantaṃ yo evaṃ puccheyya — ‘kiṃpaccayā nu kho, bhante, upādānanti, esa kallo pañho. tatra kallaṃ veyyākaraṇaṃ — ‘taṇhāpaccayā upādānaṃ; upādānapaccayā bhavoti ... pe ... evametassa kevalassa dukkhakkhandhassa samudayo hoti.
+"ko nu kho, bhante, upādiyatī"ti? "no kallo pañho"ti bhagavā avoca — "'upādiyatīti ahaṃ na vadāmi. 'upādiyatīti cāhaṃ vadeyyaṃ, tatrassa kallo pañho — 'ko nu kho, bhante, upādiyatīti? evaṃ cāhaṃ na vadāmi. evaṃ maṃ avadantaṃ yo evaṃ puccheyya — 'kiṃpaccayā nu kho, bhante, upādānanti, esa kallo pañho. tatra kallaṃ veyyākaraṇaṃ — 'taṇhāpaccayā upādānaṃ; upādānapaccayā bhavoti ... pe ... evametassa kevalassa dukkhakkhandhassa samudayo hoti.
 
-“channaṃ tveva, phagguna, phassāyatanānaṃ asesavirāganirodhā phassanirodho; phassanirodhā vedanānirodho; vedanānirodhā taṇhānirodho; taṇhānirodhā upādānanirodho; upādānanirodhā bhavanirodho; bhavanirodhā jātinirodho; jātinirodhā jarāmaraṇaṃ sokaparidevadukkhadomanassupāyāsā nirujjhanti. evametassa kevalassa dukkhakkhandhassa nirodho hotī”ti.
+"channaṃ tveva, phagguna, phassāyatanānaṃ asesavirāganirodhā phassanirodho; phassanirodhā vedanānirodho; vedanānirodhā taṇhānirodho; taṇhānirodhā upādānanirodho; upādānanirodhā bhavanirodho; bhavanirodhā jātinirodho; jātinirodhā jarāmaraṇaṃ sokaparidevadukkhadomanassupāyāsā nirujjhanti. evametassa kevalassa dukkhakkhandhassa nirodho hotī"ti.
 
-“cattārome, bhikkhave, āhārā bhūtānaṃ vā sattānaṃ ṭhitiyā sambhavesīnaṃ vā anuggahāya. katame cattāro? kabaḷīkāro āhāro — oḷāriko vā sukhumo vā, phasso dutiyo, manosañcetanā tatiyā, viññāṇaṃ catutthaṃ. ime kho, bhikkhave, cattāro āhārā bhūtānaṃ vā sattānaṃ ṭhitiyā sambhavesīnaṃ vā anuggahāyā”ti.
+"cattārome, bhikkhave, āhārā bhūtānaṃ vā sattānaṃ ṭhitiyā sambhavesīnaṃ vā anuggahāya. katame cattāro? kabaḷīkāro āhāro — oḷāriko vā sukhumo vā, phasso dutiyo, manosañcetanā tatiyā, viññāṇaṃ catutthaṃ. ime kho, bhikkhave, cattāro āhārā bhūtānaṃ vā sattānaṃ ṭhitiyā sambhavesīnaṃ vā anuggahāyā"ti.
 
-| ID | Pāli | POS | Grammar | English | Construction |
+| ID | Pāḷi | POS | Grammar | English | Construction |
 | --- | --- | --- | --- | --- | --- |
 | 26130 | cattārome | | | | |
 | 60646 | sambhavesīnaṃ | | | | |
 | 20173 | kabaḷīkāro | | | | |
 | 51280 | manosañcetanā | | | | |
-| 51239 | \#mano | | | | |
-| 57297 | \#sañcetanā | | | | |
+| 51239 | mano- | | | | |
+| 57297 | -sañcetanā | | | | |
 
-**evaṃ vutte, āyasmā moḷiyaphagguno bhagavantaṃ etadavoca — “ko nu kho, bhante, viññāṇāhāraṃ āhāretī”ti?**
+**evaṃ vutte, āyasmā moḷiyaphagguno bhagavantaṃ etadavoca — "ko nu kho, bhante, viññāṇāhāraṃ āhāretī"ti?**
 
-| ID | Pāli | POS | Grammar | English | Construction |
+| ID | Pāḷi | POS | Grammar | English | Construction |
 | --- | --- | --- | --- | --- | --- |
 | 53436 | moḷiyaphagguno | | | | |
 | 67757 | viññāṇāhāraṃ | | | | |
 
-**“no kallo pañho”ti bhagavā avoca — “‘āhāretīti ahaṃ na vadāmi. ‘āhāretīti cāhaṃ vadeyyaṃ, tatrassa kallo pañho — ‘ko nu kho, bhante, āhāretīti? evaṃ cāhaṃ na vadāmi. evaṃ maṃ avadantaṃ yo evaṃ puccheyya — ‘kissa nu kho, bhante, viññāṇāhāroti, esa kallo pañho. tatra kallaṃ veyyākaraṇaṃ — ‘viññāṇāhāro āyatiṃ punabbhavābhinibbattiyā paccayo, tasmiṃ bhūte sati saḷāyatanaṃ, saḷāyatanapaccayā phasso”ti.**
+**"no kallo pañho"ti bhagavā avoca — "'āhāretīti ahaṃ na vadāmi. 'āhāretīti cāhaṃ vadeyyaṃ, tatrassa kallo pañho — 'ko nu kho, bhante, āhāretīti? evaṃ cāhaṃ na vadāmi. evaṃ maṃ avadantaṃ yo evaṃ puccheyya — 'kissa nu kho, bhante, viññāṇāhāroti, esa kallo pañho. tatra kallaṃ veyyākaraṇaṃ — 'viññāṇāhāro āyatiṃ punabbhavābhinibbattiyā paccayo, tasmiṃ bhūte sati saḷāyatanaṃ, saḷāyatanapaccayā phasso"ti.**
 
-| ID | Pāli | POS | Grammar | English | Construction |
+| ID | Pāḷi | POS | Grammar | English | Construction |
 | --- | --- | --- | --- | --- | --- |
 | 20700 | kallo | | | | |
 | 10276 | avadantaṃ | | | | |
@@ -202,37 +202,37 @@ evaṃ vutte, āyasmā moḷiyaphagguno bhagavantaṃ etadavoca — “ko nu kho
 | 61506 | saḷāyatanaṃ | | | | |
 | 61512 | saḷāyatanapaccayā | | | | |
 
-**“ko nu kho, bhante, phusatī”ti? “no kallo pañho”ti bhagavā avoca — “‘phusatīti ahaṃ na vadāmi. ‘phusatīti cāhaṃ vadeyyaṃ, tatrassa kallo pañho — ‘ko nu kho, bhante, phusatīti? evaṃ cāhaṃ na vadāmi. evaṃ maṃ avadantaṃ yo evaṃ puccheyya — ‘kiṃpaccayā nu kho, bhante, phassoti, esa kallo pañho. tatra kallaṃ veyyākaraṇaṃ — ‘saḷāyatanapaccayā phasso, phassapaccayā vedanā”ti.**
+**"ko nu kho, bhante, phusatī"ti? "no kallo pañho"ti bhagavā avoca — "'phusatīti ahaṃ na vadāmi. 'phusatīti cāhaṃ vadeyyaṃ, tatrassa kallo pañho — 'ko nu kho, bhante, phusatīti? evaṃ cāhaṃ na vadāmi. evaṃ maṃ avadantaṃ yo evaṃ puccheyya — 'kiṃpaccayā nu kho, bhante, phassoti, esa kallo pañho. tatra kallaṃ veyyākaraṇaṃ — 'saḷāyatanapaccayā phasso, phassapaccayā vedanā"ti.**
 
-| ID | Pāli | POS | Grammar | English | Construction |
+| ID | Pāḷi | POS | Grammar | English | Construction |
 | --- | --- | --- | --- | --- | --- |
 | 21991 | kiṃpaccayā | | | | |
 | 26516 | cāhaṃ 1 | | | | |
 | 26517 | c'āhaṃ 2 | | | | |
 
-**“ko nu kho, bhante, vedayatī”ti? “no kallo pañho”ti bhagavā avoca — “‘vedayatīti ahaṃ na vadāmi. ‘vedayatīti cāhaṃ vadeyyaṃ, tatrassa kallo pañho — ‘ko nu kho, bhante, vedayatīti? evaṃ cāhaṃ na vadāmi. evaṃ maṃ avadantaṃ yo evaṃ puccheyya — ‘kiṃpaccayā nu kho, bhante, vedanāti, esa kallo pañho. tatra kallaṃ veyyākaraṇaṃ — ‘phassapaccayā vedanā, vedanāpaccayā taṇhā”ti.**
+**"ko nu kho, bhante, vedayatī"ti? "no kallo pañho"ti bhagavā avoca — "'vedayatīti ahaṃ na vadāmi. 'vedayatīti cāhaṃ vadeyyaṃ, tatrassa kallo pañho — 'ko nu kho, bhante, vedayatīti? evaṃ cāhaṃ na vadāmi. evaṃ maṃ avadantaṃ yo evaṃ puccheyya — 'kiṃpaccayā nu kho, bhante, vedanāti, esa kallo pañho. tatra kallaṃ veyyākaraṇaṃ — 'phassapaccayā vedanā, vedanāpaccayā taṇhā"ti.**
 
-| ID | Pāli | POS | Grammar | English | Construction |
+| ID | Pāḷi | POS | Grammar | English | Construction |
 | --- | --- | --- | --- | --- | --- |
 | 70302 | vedayati | | | | |
 
-**“ko nu kho, bhante, tasatī”ti ? “no kallo pañho”ti bhagavā avoca — “‘tasatīti ahaṃ na vadāmi. ‘tasatīti cāhaṃ vadeyyaṃ, tatrassa kallo pañho — ‘ko nu kho, bhante, tasatīti? evaṃ cāhaṃ na vadāmi. evaṃ maṃ avadantaṃ yo evaṃ puccheyya — ‘kiṃpaccayā nu kho, bhante, taṇhāti, esa kallo pañho. tatra kallaṃ veyyākaraṇaṃ — ‘vedanāpaccayā taṇhā, taṇhāpaccayā upādānan”ti.**
+**"ko nu kho, bhante, tasatī"ti ? "no kallo pañho"ti bhagavā avoca — "'tasatīti ahaṃ na vadāmi. 'tasatīti cāhaṃ vadeyyaṃ, tatrassa kallo pañho — 'ko nu kho, bhante, tasatīti? evaṃ cāhaṃ na vadāmi. evaṃ maṃ avadantaṃ yo evaṃ puccheyya — 'kiṃpaccayā nu kho, bhante, taṇhāti, esa kallo pañho. tatra kallaṃ veyyākaraṇaṃ — 'vedanāpaccayā taṇhā, taṇhāpaccayā upādānan"ti.**
 
-| ID | Pāli | POS | Grammar | English | Construction |
+| ID | Pāḷi | POS | Grammar | English | Construction |
 | --- | --- | --- | --- | --- | --- |
 | 30136 | tasati | | | | |
 | 70262 | vedanāpaccayā | | | | |
 | 29378 | taṇhāpaccayā | | | | |
 
-**“ko nu kho, bhante, upādiyatī”ti? “no kallo pañho”ti bhagavā avoca — “‘upādiyatīti ahaṃ na vadāmi. ‘upādiyatīti cāhaṃ vadeyyaṃ, tatrassa kallo pañho — ‘ko nu kho, bhante, upādiyatīti? evaṃ cāhaṃ na vadāmi. evaṃ maṃ avadantaṃ yo evaṃ puccheyya — ‘kiṃpaccayā nu kho, bhante, upādānanti, esa kallo pañho. tatra kallaṃ veyyākaraṇaṃ — ‘taṇhāpaccayā upādānaṃ; upādānapaccayā bhavoti ... pe ... evametassa kevalassa dukkhakkhandhassa samudayo hoti.**
+**"ko nu kho, bhante, upādiyatī"ti? "no kallo pañho"ti bhagavā avoca — "'upādiyatīti ahaṃ na vadāmi. 'upādiyatīti cāhaṃ vadeyyaṃ, tatrassa kallo pañho — 'ko nu kho, bhante, upādiyatīti? evaṃ cāhaṃ na vadāmi. evaṃ maṃ avadantaṃ yo evaṃ puccheyya — 'kiṃpaccayā nu kho, bhante, upādānanti, esa kallo pañho. tatra kallaṃ veyyākaraṇaṃ — 'taṇhāpaccayā upādānaṃ; upādānapaccayā bhavoti ... pe ... evametassa kevalassa dukkhakkhandhassa samudayo hoti.**
 
-| ID | Pāli | POS | Grammar | English | Construction |
+| ID | Pāḷi | POS | Grammar | English | Construction |
 | --- | --- | --- | --- | --- | --- |
 | 16328 | upādānapaccayā | | | | |
 
-**“channaṃ tveva, phagguna, phassāyatanānaṃ asesavirāganirodhā phassanirodho; phassanirodhā vedanānirodho; vedanānirodhā taṇhānirodho; taṇhānirodhā upādānanirodho; upādānanirodhā bhavanirodho; bhavanirodhā jātinirodho; jātinirodhā jarāmaraṇaṃ sokaparidevadukkhadomanassupāyāsā nirujjhanti. evametassa kevalassa dukkhakkhandhassa nirodho hotī”ti.**
+**"channaṃ tveva, phagguna, phassāyatanānaṃ asesavirāganirodhā phassanirodho; phassanirodhā vedanānirodho; vedanānirodhā taṇhānirodho; taṇhānirodhā upādānanirodho; upādānanirodhā bhavanirodho; bhavanirodhā jātinirodho; jātinirodhā jarāmaraṇaṃ sokaparidevadukkhadomanassupāyāsā nirujjhanti. evametassa kevalassa dukkhakkhandhassa nirodho hotī"ti.**
 
-| ID | Pāli | POS | Grammar | English | Construction |
+| ID | Pāḷi | POS | Grammar | English | Construction |
 | --- | --- | --- | --- | --- | --- |
 | 31388 | tveva | | | | |
 | 47525 | phagguna | | | | |
@@ -246,23 +246,23 @@ evaṃ vutte, āyasmā moḷiyaphagguno bhagavantaṃ etadavoca — “ko nu kho
 
 ## [SN 12.15](https://s.dhamma.gift/sn/sn12/index.html#sn12.15) Kaccānagottasutta
 
-atha kho āyasmā kaccānagotto yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavantaṃ abhivādetvā ekamantaṃ nisīdi. ekamantaṃ nisinno kho āyasmā kaccānagotto bhagavantaṃ etadavoca — “‘sammādiṭṭhi sammādiṭṭhīti, bhante, vuccati. kittāvatā nu kho, bhante, sammādiṭṭhi hotī”ti?
+atha kho āyasmā kaccānagotto yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavantaṃ abhivādetvā ekamantaṃ nisīdi. ekamantaṃ nisinno kho āyasmā kaccānagotto bhagavantaṃ etadavoca — "'sammādiṭṭhi sammādiṭṭhīti, bhante, vuccati. kittāvatā nu kho, bhante, sammādiṭṭhi hotī"ti?
 
-“dvayanissito khvāyaṃ, kaccāna, loko yebhuyyena — atthitañceva natthitañca. lokasamudayaṃ kho, kaccāna, yathābhūtaṃ sammappaññāya passato yā loke natthitā sā na hoti. lokanirodhaṃ kho, kaccāna, yathābhūtaṃ sammappaññāya passato yā loke atthitā sā na hoti.
+"dvayanissito khvāyaṃ, kaccāna, loko yebhuyyena — atthitañceva natthitañca. lokasamudayaṃ kho, kaccāna, yathābhūtaṃ sammappaññāya passato yā loke natthitā sā na hoti. lokanirodhaṃ kho, kaccāna, yathābhūtaṃ sammappaññāya passato yā loke atthitā sā na hoti.
 
-upayupādānābhinivesavinibandho khvāyaṃ, kaccāna, loko yebhuyyena. tañcāyaṃ upayupādānaṃ cetaso adhiṭṭhānaṃ abhinivesānusayaṃ na upeti na upādiyati nādhiṭṭhāti — ‘attā meti. ‘dukkhameva uppajjamānaṃ uppajjati, dukkhaṃ nirujjhamānaṃ nirujjhatīti na kaṅkhati na vicikicchati aparapaccayā ñāṇamevassa ettha hoti. ettāvatā kho, kaccāna, sammādiṭṭhi hoti.
+upayupādānābhinivesavinibandho khvāyaṃ, kaccāna, loko yebhuyyena. tañcāyaṃ upayupādānaṃ cetaso adhiṭṭhānaṃ abhinivesānusayaṃ na upeti na upādiyati nādhiṭṭhāti — 'attā meti. 'dukkhameva uppajjamānaṃ uppajjati, dukkhaṃ nirujjhamānaṃ nirujjhatīti na kaṅkhati na vicikicchati aparapaccayā ñāṇamevassa ettha hoti. ettāvatā kho, kaccāna, sammādiṭṭhi hoti.
 
-‘sabbaṃ atthīti kho, kaccāna, ayameko anto. ‘sabbaṃ natthīti ayaṃ dutiyo anto. ete te, kaccāna, ubho ante anupagamma majjhena tathāgato dhammaṃ deseti — ‘avijjāpaccayā saṅkhārā; saṅkhārapaccayā viññāṇaṃ ... pe ... evametassa kevalassa dukkhakkhandhassa samudayo hoti. avijjāya tveva asesavirāganirodhā saṅkhāranirodho; saṅkhāranirodhā viññāṇanirodho ... pe ... evametassa kevalassa dukkhakkhandhassa nirodho hotī”ti.
+'sabbaṃ atthīti kho, kaccāna, ayameko anto. 'sabbaṃ natthīti ayaṃ dutiyo anto. ete te, kaccāna, ubho ante anupagamma majjhena tathāgato dhammaṃ deseti — 'avijjāpaccayā saṅkhārā; saṅkhārapaccayā viññāṇaṃ ... pe ... evametassa kevalassa dukkhakkhandhassa samudayo hoti. avijjāya tveva asesavirāganirodhā saṅkhāranirodho; saṅkhāranirodhā viññāṇanirodho ... pe ... evametassa kevalassa dukkhakkhandhassa nirodho hotī"ti.
 
-atha kho āyasmā kaccānagotto yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavantaṃ abhivādetvā ekamantaṃ nisīdi. ekamantaṃ nisinno kho āyasmā kaccānagotto bhagavantaṃ etadavoca — “‘sammādiṭṭhi sammādiṭṭhīti, bhante, vuccati. kittāvatā nu kho, bhante, sammādiṭṭhi hotī”ti?
+atha kho āyasmā kaccānagotto yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavantaṃ abhivādetvā ekamantaṃ nisīdi. ekamantaṃ nisinno kho āyasmā kaccānagotto bhagavantaṃ etadavoca — "'sammādiṭṭhi sammādiṭṭhīti, bhante, vuccati. kittāvatā nu kho, bhante, sammādiṭṭhi hotī"ti?
 
-| ID | Pāli | POS | Grammar | English | Construction |
+| ID | Pāḷi | POS | Grammar | English | Construction |
 | --- | --- | --- | --- | --- | --- |
 | 19257 | kaccānagotto | | | | |
 
-**“dvayanissito khvāyaṃ, kaccāna, loko yebhuyyena — atthitañceva natthitañca. lokasamudayaṃ kho, kaccāna, yathābhūtaṃ sammappaññāya passato yā loke natthitā sā na hoti. lokanirodhaṃ kho, kaccāna, yathābhūtaṃ sammappaññāya passato yā loke atthitā sā na hoti.**
+**"dvayanissito khvāyaṃ, kaccāna, loko yebhuyyena — atthitañceva natthitañca. lokasamudayaṃ kho, kaccāna, yathābhūtaṃ sammappaññāya passato yā loke natthitā sā na hoti. lokanirodhaṃ kho, kaccāna, yathābhūtaṃ sammappaññāya passato yā loke atthitā sā na hoti.**
 
-| ID | Pāli | POS | Grammar | English | Construction |
+| ID | Pāḷi | POS | Grammar | English | Construction |
 | --- | --- | --- | --- | --- | --- |
 | 34309 | dvayanissito | | | | |
 | 23990 | khvāyaṃ | | | | |
@@ -273,15 +273,15 @@ atha kho āyasmā kaccānagotto yena bhagavā tenupasaṅkami; upasaṅkamitvā 
 | 35546 | natthitā | | | | |
 | 55990 | lokanirodhaṃ | | | | |
 
-**upayupādānābhinivesavinibandho khvāyaṃ, kaccāna, loko yebhuyyena. tañcāyaṃ upayupādānaṃ cetaso adhiṭṭhānaṃ abhinivesānusayaṃ na upeti na upādiyati nādhiṭṭhāti — ‘attā meti. ‘dukkhameva uppajjamānaṃ uppajjati, dukkhaṃ nirujjhamānaṃ nirujjhatīti na kaṅkhati na vicikicchati aparapaccayā ñāṇamevassa ettha hoti. ettāvatā kho, kaccāna, sammādiṭṭhi hoti.**
+**upayupādānābhinivesavinibandho khvāyaṃ, kaccāna, loko yebhuyyena. tañcāyaṃ upayupādānaṃ cetaso adhiṭṭhānaṃ abhinivesānusayaṃ na upeti na upādiyati nādhiṭṭhāti — 'attā meti. 'dukkhameva uppajjamānaṃ uppajjati, dukkhaṃ nirujjhamānaṃ nirujjhatīti na kaṅkhati na vicikicchati aparapaccayā ñāṇamevassa ettha hoti. ettāvatā kho, kaccāna, sammādiṭṭhi hoti.**
 
-| ID | Pāli | POS | Grammar | English | Construction |
+| ID | Pāḷi | POS | Grammar | English | Construction |
 | --- | --- | --- | --- | --- | --- |
 | 15956 | upayupādānābhinivesavinibandho | | | | |
-| 15938 | \#upaya | | | | |
-| 16316 | \#upādāna | | | | |
-| 7924 | \#abhinivesa | | | | |
-| 68190 | \#vinibandha | | | | |
+| 15938 | upaya- | | | | |
+| 16316 | -upādāna- | | | | |
+| 7924 | -abhinivesa- | | | | |
+| 68190 | -vinibandha | | | | |
 | 3207 | adhiṭṭhānaṃ | | | | |
 | 7928 | abhinivesānusayaṃ | | | | |
 | 16365 | upādiyati | | | | |
@@ -291,9 +291,9 @@ atha kho āyasmā kaccānagotto yena bhagavā tenupasaṅkami; upasaṅkamitvā 
 | 67452 | vicikicchati | | | | |
 | 6292 | aparapaccayā | | | | |
 
-**‘sabbaṃ atthīti kho, kaccāna, ayameko anto. ‘sabbaṃ natthīti ayaṃ dutiyo anto. ete te, kaccāna, ubho ante anupagamma majjhena tathāgato dhammaṃ deseti — ‘avijjāpaccayā saṅkhārā; saṅkhārapaccayā viññāṇaṃ ... pe ... evametassa kevalassa dukkhakkhandhassa samudayo hoti. avijjāya tveva asesavirāganirodhā saṅkhāranirodho; saṅkhāranirodhā viññāṇanirodho ... pe ... evametassa kevalassa dukkhakkhandhassa nirodho hotī”ti.**
+**'sabbaṃ atthīti kho, kaccāna, ayameko anto. 'sabbaṃ natthīti ayaṃ dutiyo anto. ete te, kaccāna, ubho ante anupagamma majjhena tathāgato dhammaṃ deseti — 'avijjāpaccayā saṅkhārā; saṅkhārapaccayā viññāṇaṃ ... pe ... evametassa kevalassa dukkhakkhandhassa samudayo hoti. avijjāya tveva asesavirāganirodhā saṅkhāranirodho; saṅkhāranirodhā viññāṇanirodho ... pe ... evametassa kevalassa dukkhakkhandhassa nirodho hotī"ti.**
 
-| ID | Pāli | POS | Grammar | English | Construction |
+| ID | Pāḷi | POS | Grammar | English | Construction |
 | --- | --- | --- | --- | --- | --- |
 | 4635 | anupagamma | | | | |
 | 10535 | avijjāpaccayā | | | | |
@@ -304,26 +304,26 @@ atha kho āyasmā kaccānagotto yena bhagavā tenupasaṅkami; upasaṅkamitvā 
 
 ## [SN 12.20](https://s.dhamma.gift/sn/sn12/index.html#sn12.20) Paccayasutta
 
-“paṭiccasamuppādañca vo, bhikkhave, desessāmi paṭiccasamuppanne ca dhamme. taṃ suṇātha, sādhukaṃ manasi karotha, bhāsissāmī”ti. “evaṃ, bhante”ti kho te bhikkhū bhagavato paccassosuṃ. bhagavā etadavoca —
+"paṭiccasamuppādañca vo, bhikkhave, desessāmi paṭiccasamuppanne ca dhamme. taṃ suṇātha, sādhukaṃ manasi karotha, bhāsissāmī"ti. "evaṃ, bhante"ti kho te bhikkhū bhagavato paccassosuṃ. bhagavā etadavoca —
 
-“katamo ca, bhikkhave, paṭiccasamuppādo? jātipaccayā, bhikkhave, jarāmaraṇaṃ. uppādā vā tathāgatānaṃ anuppādā vā tathāgatānaṃ, ṭhitāva sā dhātu dhammaṭṭhitatā dhammaniyāmatā idappaccayatā. taṃ tathāgato abhisambujjhati abhisameti. abhisambujjhitvā abhisametvā ācikkhati deseti paññāpeti paṭṭhapeti vivarati vibhajati uttānīkaroti. ‘passathāti cāha — ‘jātipaccayā, bhikkhave, jarāmaraṇaṃ”.
+"katamo ca, bhikkhave, paṭiccasamuppādo? jātipaccayā, bhikkhave, jarāmaraṇaṃ. uppādā vā tathāgatānaṃ anuppādā vā tathāgatānaṃ, ṭhitāva sā dhātu dhammaṭṭhitatā dhammaniyāmatā idappaccayatā. taṃ tathāgato abhisambujjhati abhisameti. abhisambujjhitvā abhisametvā ācikkhati deseti paññāpeti paṭṭhapeti vivarati vibhajati uttānīkaroti. 'passathāti cāha — 'jātipaccayā, bhikkhave, jarāmaraṇaṃ".
 
-“bhavapaccayā, bhikkhave, jāti ... pe ... upādānapaccayā, bhikkhave, bhavo... taṇhāpaccayā, bhikkhave, upādānaṃ... vedanāpaccayā, bhikkhave, taṇhā... phassapaccayā, bhikkhave, vedanā... saḷāyatanapaccayā, bhikkhave, phasso... nāmarūpapaccayā, bhikkhave, saḷāyatanaṃ... viññāṇapaccayā, bhikkhave, nāmarūpaṃ... saṅkhārapaccayā, bhikkhave, viññāṇaṃ... avijjāpaccayā, bhikkhave, saṅkhārā uppādā vā tathāgatānaṃ anuppādā vā tathāgatānaṃ, ṭhitāva sā dhātu dhammaṭṭhitatā dhammaniyāmatā idappaccayatā. taṃ tathāgato abhisambujjhati abhisameti. abhisambujjhitvā abhisametvā ācikkhati deseti paññāpeti paṭṭhapeti vivarati vibhajati uttānīkaroti. ‘passathāti cāha ‘avijjāpaccayā, bhikkhave, saṅkhārā
+"bhavapaccayā, bhikkhave, jāti ... pe ... upādānapaccayā, bhikkhave, bhavo... taṇhāpaccayā, bhikkhave, upādānaṃ... vedanāpaccayā, bhikkhave, taṇhā... phassapaccayā, bhikkhave, vedanā... saḷāyatanapaccayā, bhikkhave, phasso... nāmarūpapaccayā, bhikkhave, saḷāyatanaṃ... viññāṇapaccayā, bhikkhave, nāmarūpaṃ... saṅkhārapaccayā, bhikkhave, viññāṇaṃ... avijjāpaccayā, bhikkhave, saṅkhārā uppādā vā tathāgatānaṃ anuppādā vā tathāgatānaṃ, ṭhitāva sā dhātu dhammaṭṭhitatā dhammaniyāmatā idappaccayatā. taṃ tathāgato abhisambujjhati abhisameti. abhisambujjhitvā abhisametvā ācikkhati deseti paññāpeti paṭṭhapeti vivarati vibhajati uttānīkaroti. 'passathāti cāha 'avijjāpaccayā, bhikkhave, saṅkhārā
 
 iti kho, bhikkhave, yā tatra tathatā avitathatā anaññathatā idappaccayatā — ayaṃ vuccati, bhikkhave, paṭiccasamuppādo.
 
-“katame ca, bhikkhave, paṭiccasamuppannā dhammā? jarāmaraṇaṃ, bhikkhave, aniccaṃ saṅkhataṃ paṭiccasamuppannaṃ khayadhammaṃ vayadhammaṃ virāgadhammaṃ nirodhadhammaṃ. jāti, bhikkhave, aniccā saṅkhatā paṭiccasamuppannā khayadhammā vayadhammā virāgadhammā nirodhadhammā. bhavo, bhikkhave, anicco saṅkhato paṭiccasamuppanno khayadhammo vayadhammo virāgadhammo nirodhadhammo. upādānaṃ bhikkhave ... pe ... taṇhā, bhikkhave... vedanā, bhikkhave... phasso, bhikkhave... saḷāyatanaṃ, bhikkhave... nāmarūpaṃ, bhikkhave... viññāṇaṃ, bhikkhave... saṅkhārā, bhikkhave... avijjā, bhikkhave, aniccā saṅkhatā paṭiccasamuppannā khayadhammā vayadhammā virāgadhammā nirodhadhammā. ime vuccanti, bhikkhave, paṭiccasamuppannā dhammā.
+"katame ca, bhikkhave, paṭiccasamuppannā dhammā? jarāmaraṇaṃ, bhikkhave, aniccaṃ saṅkhataṃ paṭiccasamuppannaṃ khayadhammaṃ vayadhammaṃ virāgadhammaṃ nirodhadhammaṃ. jāti, bhikkhave, aniccā saṅkhatā paṭiccasamuppannā khayadhammā vayadhammā virāgadhammā nirodhadhammā. bhavo, bhikkhave, anicco saṅkhato paṭiccasamuppanno khayadhammo vayadhammo virāgadhammo nirodhadhammo. upādānaṃ bhikkhave ... pe ... taṇhā, bhikkhave... vedanā, bhikkhave... phasso, bhikkhave... saḷāyatanaṃ, bhikkhave... nāmarūpaṃ, bhikkhave... viññāṇaṃ, bhikkhave... saṅkhārā, bhikkhave... avijjā, bhikkhave, aniccā saṅkhatā paṭiccasamuppannā khayadhammā vayadhammā virāgadhammā nirodhadhammā. ime vuccanti, bhikkhave, paṭiccasamuppannā dhammā.
 
-“paṭiccasamuppādañca vo, bhikkhave, desessāmi paṭiccasamuppanne ca dhamme. taṃ suṇātha, sādhukaṃ manasi karotha, bhāsissāmī”ti. “evaṃ, bhante”ti kho te bhikkhū bhagavato paccassosuṃ. bhagavā etadavoca —
+"paṭiccasamuppādañca vo, bhikkhave, desessāmi paṭiccasamuppanne ca dhamme. taṃ suṇātha, sādhukaṃ manasi karotha, bhāsissāmī"ti. "evaṃ, bhante"ti kho te bhikkhū bhagavato paccassosuṃ. bhagavā etadavoca —
 
-| ID | Pāli | POS | Grammar | English | Construction |
+| ID | Pāḷi | POS | Grammar | English | Construction |
 | --- | --- | --- | --- | --- | --- |
 | 40373 | paṭiccasamuppādaṃ | | | | |
 | 40372 | paṭiccasamuppanne | | | | |
 
-**“katamo ca, bhikkhave, paṭiccasamuppādo? jātipaccayā, bhikkhave, jarāmaraṇaṃ. uppādā vā tathāgatānaṃ anuppādā vā tathāgatānaṃ, ṭhitāva sā dhātu dhammaṭṭhitatā dhammaniyāmatā idappaccayatā. taṃ tathāgato abhisambujjhati abhisameti. abhisambujjhitvā abhisametvā ācikkhati deseti paññāpeti paṭṭhapeti vivarati vibhajati uttānīkaroti. ‘passathāti cāha — ‘jātipaccayā, bhikkhave, jarāmaraṇaṃ”.**
+**"katamo ca, bhikkhave, paṭiccasamuppādo? jātipaccayā, bhikkhave, jarāmaraṇaṃ. uppādā vā tathāgatānaṃ anuppādā vā tathāgatānaṃ, ṭhitāva sā dhātu dhammaṭṭhitatā dhammaniyāmatā idappaccayatā. taṃ tathāgato abhisambujjhati abhisameti. abhisambujjhitvā abhisametvā ācikkhati deseti paññāpeti paṭṭhapeti vivarati vibhajati uttānīkaroti. 'passathāti cāha — 'jātipaccayā, bhikkhave, jarāmaraṇaṃ".**
 
-| ID | Pāli | POS | Grammar | English | Construction |
+| ID | Pāḷi | POS | Grammar | English | Construction |
 | --- | --- | --- | --- | --- | --- |
 | 4936 | anuppādā | | | | |
 | 35037 | dhātu | | | | |
@@ -333,9 +333,9 @@ iti kho, bhikkhave, yā tatra tathatā avitathatā anaññathatā idappaccayatā
 | 40048 | paññāpeti | | | | |
 | 28248 | jātipaccayā | | | | |
 
-**“bhavapaccayā, bhikkhave, jāti ... pe ... upādānapaccayā, bhikkhave, bhavo... taṇhāpaccayā, bhikkhave, upādānaṃ... vedanāpaccayā, bhikkhave, taṇhā... phassapaccayā, bhikkhave, vedanā... saḷāyatanapaccayā, bhikkhave, phasso... nāmarūpapaccayā, bhikkhave, saḷāyatanaṃ... viññāṇapaccayā, bhikkhave, nāmarūpaṃ... saṅkhārapaccayā, bhikkhave, viññāṇaṃ... avijjāpaccayā, bhikkhave, saṅkhārā uppādā vā tathāgatānaṃ anuppādā vā tathāgatānaṃ, ṭhitāva sā dhātu dhammaṭṭhitatā dhammaniyāmatā idappaccayatā. taṃ tathāgato abhisambujjhati abhisameti. abhisambujjhitvā abhisametvā ācikkhati deseti paññāpeti paṭṭhapeti vivarati vibhajati uttānīkaroti. ‘passathāti cāha ‘avijjāpaccayā, bhikkhave, saṅkhārā**
+**"bhavapaccayā, bhikkhave, jāti ... pe ... upādānapaccayā, bhikkhave, bhavo... taṇhāpaccayā, bhikkhave, upādānaṃ... vedanāpaccayā, bhikkhave, taṇhā... phassapaccayā, bhikkhave, vedanā... saḷāyatanapaccayā, bhikkhave, phasso... nāmarūpapaccayā, bhikkhave, saḷāyatanaṃ... viññāṇapaccayā, bhikkhave, nāmarūpaṃ... saṅkhārapaccayā, bhikkhave, viññāṇaṃ... avijjāpaccayā, bhikkhave, saṅkhārā uppādā vā tathāgatānaṃ anuppādā vā tathāgatānaṃ, ṭhitāva sā dhātu dhammaṭṭhitatā dhammaniyāmatā idappaccayatā. taṃ tathāgato abhisambujjhati abhisameti. abhisambujjhitvā abhisametvā ācikkhati deseti paññāpeti paṭṭhapeti vivarati vibhajati uttānīkaroti. 'passathāti cāha 'avijjāpaccayā, bhikkhave, saṅkhārā**
 
-| ID | Pāli | POS | Grammar | English | Construction |
+| ID | Pāḷi | POS | Grammar | English | Construction |
 | --- | --- | --- | --- | --- | --- |
 | 49561 | bhavapaccayā | | | | |
 | 16328 | upādānapaccayā | | | | |
@@ -352,14 +352,14 @@ iti kho, bhikkhave, yā tatra tathatā avitathatā anaññathatā idappaccayatā
 
 **iti kho, bhikkhave, yā tatra tathatā avitathatā anaññathatā idappaccayatā — ayaṃ vuccati, bhikkhave, paṭiccasamuppādo.**
 
-| ID | Pāli | POS | Grammar | English | Construction |
+| ID | Pāḷi | POS | Grammar | English | Construction |
 | --- | --- | --- | --- | --- | --- |
 | 10586 | avitathatā | | | | |
 | 3502 | anaññathatā | | | | |
 
-**“katame ca, bhikkhave, paṭiccasamuppannā dhammā? jarāmaraṇaṃ, bhikkhave, aniccaṃ saṅkhataṃ paṭiccasamuppannaṃ khayadhammaṃ vayadhammaṃ virāgadhammaṃ nirodhadhammaṃ. jāti, bhikkhave, aniccā saṅkhatā paṭiccasamuppannā khayadhammā vayadhammā virāgadhammā nirodhadhammā. bhavo, bhikkhave, anicco saṅkhato paṭiccasamuppanno khayadhammo vayadhammo virāgadhammo nirodhadhammo. upādānaṃ bhikkhave ... pe ... taṇhā, bhikkhave... vedanā, bhikkhave... phasso, bhikkhave... saḷāyatanaṃ, bhikkhave... nāmarūpaṃ, bhikkhave... viññāṇaṃ, bhikkhave... saṅkhārā, bhikkhave... avijjā, bhikkhave, aniccā saṅkhatā paṭiccasamuppannā khayadhammā vayadhammā virāgadhammā nirodhadhammā. ime vuccanti, bhikkhave, paṭiccasamuppannā dhammā.**
+**"katame ca, bhikkhave, paṭiccasamuppannā dhammā? jarāmaraṇaṃ, bhikkhave, aniccaṃ saṅkhataṃ paṭiccasamuppannaṃ khayadhammaṃ vayadhammaṃ virāgadhammaṃ nirodhadhammaṃ. jāti, bhikkhave, aniccā saṅkhatā paṭiccasamuppannā khayadhammā vayadhammā virāgadhammā nirodhadhammā. bhavo, bhikkhave, anicco saṅkhato paṭiccasamuppanno khayadhammo vayadhammo virāgadhammo nirodhadhammo. upādānaṃ bhikkhave ... pe ... taṇhā, bhikkhave... vedanā, bhikkhave... phasso, bhikkhave... saḷāyatanaṃ, bhikkhave... nāmarūpaṃ, bhikkhave... viññāṇaṃ, bhikkhave... saṅkhārā, bhikkhave... avijjā, bhikkhave, aniccā saṅkhatā paṭiccasamuppannā khayadhammā vayadhammā virāgadhammā nirodhadhammā. ime vuccanti, bhikkhave, paṭiccasamuppannā dhammā.**
 
-| ID | Pāli | POS | Grammar | English | Construction |
+| ID | Pāḷi | POS | Grammar | English | Construction |
 | --- | --- | --- | --- | --- | --- |
 | 56712 | saṅkhatā | | | | |
 | 23524 | khayadhammaṃ | | | | |
@@ -385,13 +385,13 @@ tasmātiha, bhikkhave, vīriyaṃ ārabhatha appattassa pattiyā, anadhigatassa 
 
 attatthaṃ vā hi, bhikkhave, sampassamānena alameva appamādena sampādetuṃ; paratthaṃ vā hi, bhikkhave, sampassamānena alameva appamādena sampādetuṃ; ubhayatthaṃ vā hi, bhikkhave, sampassamānena alameva appamādena sampādetunti.
 
-| ID | Pāli | POS | Grammar | English | Construction |
+| ID | Pāḷi | POS | Grammar | English | Construction |
 | --- | --- | --- | --- | --- | --- |
 | 32031 | dasabalasamannāgato | | | | |
-| 32027 | \#dasabalaṃ | | | | |
-| | \#\#dasa | | | | |
-| 47974 | \#\#balaṃ | | | | |
-| | \#samannāgato | | | | |
+| 32027 | dasabalaṃ- | | | | |
+| | dasa-- | | | | |
+| 47974 | --balaṃ | | | | |
+| | -samannāgato | | | | |
 | 70480 | vesārajjehi | | | | |
 | 12796 | āsabhaṃ | | | | |
 | 29032 | ṭhānaṃ | | | | |
@@ -399,15 +399,15 @@ attatthaṃ vā hi, bhikkhave, sampassamānena alameva appamādena sampādetuṃ
 | 44108 | parisāsu | | | | |
 | 35557 | nadati | | | | |
 | 48912 | brahmacakkaṃ | | | | |
-| | \#brahma | | | | |
-| 25671 | \#cakkaṃ | | | | |
+| | brahma- | | | | |
+| 25671 | -cakkaṃ | | | | |
 | 44867 | pavatteti | | | | |
 | 13796 | imassuppādā | | | | |
 | 65474 | svākkhāto | | | | |
 | 69492 | vivaṭo | | | | |
 | 27687 | chinnapilotiko | | | | |
-| 27668 | \#chinna | | | | |
-| 46265 | \#pilotiko | | | | |
+| 27668 | chinna- | | | | |
+| 46265 | -pilotiko | | | | |
 | 58082 | saddhāpabbajitena | | | | |
 | 12401 | ārabhituṃ | | | | |
 | 21083 | kāmaṃ | | | | |
@@ -418,15 +418,15 @@ attatthaṃ vā hi, bhikkhave, sampassamānena alameva appamādena sampādetuṃ
 | 61086 | sarīre | | | | |
 | 16176 | upasussatu | | | | |
 | 52116 | maṃsalohitaṃ | | | | |
-| 52105 | \#maṃsa | | | | |
-| 56186 | \#lohitaṃ | | | | |
+| 52105 | maṃsa- | | | | |
+| 56186 | -lohitaṃ | | | | |
 | 47054 | purisathāmena | | | | |
-| | \#purisa | | | | |
-| 31471 | \#thāmena | | | | |
+| | purisa- | | | | |
+| 31471 | -thāmena | | | | |
 | 47097 | purisavīriyena | | | | |
 | 47065 | purisaparakkamena | | | | |
-| | \#purisa | | | | |
-| 42873 | \#parakkamena | | | | |
+| | purisa- | | | | |
+| 42873 | -parakkamena | | | | |
 | 41898 | pattabbaṃ | | | | |
 | 6607 | apāpuṇitvā | | | | |
 | 57536 | saṇṭhānaṃ | | | | |
@@ -436,8 +436,8 @@ attatthaṃ vā hi, bhikkhave, sampassamānena alameva appamādena sampādetuṃ
 | 41920 | patti | | | | |
 | 50886 | maṇḍapeyya | | | | |
 | 60892 | sammukhībhūto | | | | |
-| 60885 | \#sammukhā | | | | |
-| | \#bhūta | | | | |
+| 60885 | sammukhā- | | | | |
+| | -bhūta | | | | |
 | 6911 | appattassa | | | | |
 | 3608 | anadhigatassa | | | | |
 | 74544 | adhigamāya | | | | |
@@ -447,19 +447,19 @@ attatthaṃ vā hi, bhikkhave, sampassamānena alameva appamādena sampādetuṃ
 | 58766 | saphalā | | | | |
 | 56247 | saudrayā | | | | |
 | 26856 | cīvarapiṇḍapātasenāsanagilānappaccayabhesajjaparikkhāraṃ | | | | |
-| | \#cīvara | | | | |
-| | \#piṇḍapāta | | | | |
-| | \#senāsana | | | | |
-| 24964 | \#gilānappaccayo | | | | |
-| 24952 | \#\#gilāna | | | | |
-| | \#\#paccayo | | | | |
-| 50322 | \#bhesajja | | | | |
-| 43235 | \#parikkhāra | | | | |
+| | cīvara- | | | | |
+| | -piṇḍapāta- | | | | |
+| | -senāsana- | | | | |
+| 24964 | -gilānappaccayo- | | | | |
+| 24952 | gilāna-- | | | | |
+| | --paccayo | | | | |
+| 50322 | -bhesajja- | | | | |
+| 43235 | -parikkhāra | | | | |
 | 21288 | kārā | | | | |
 | 51609 | mahapphalā | | | | |
 | 51768 | mahānisaṃsa | | | | |
-| | \#maha | | | | |
-| 11774 | \#ānisaṃsa | | | | |
+| | maha- | | | | |
+| 11774 | -ānisaṃsa | | | | |
 | 2468 | attatthaṃ | | | | |
 | 60386 | sampassamānena | | | | |
 | 9183 | alameva | | | | |
@@ -495,49 +495,49 @@ yadidaṃ avijjāpaccayā saṅkhārā; saṅkhārapaccayā viññāṇaṃ ... 
 
 yato kho, gahapati, ariyasāvakassa imāni pañca bhayāni verāni vūpasantāni honti, imehi catūhi sotāpattiyaṅgehi samannāgato hoti, ayañcassa ariyo ñāyo paññāya sudiṭṭho hoti suppaṭividdho, so ākaṅkhamāno attanāva attānaṃ byākareyya — khīṇanirayomhi khīṇatiracchānayoni khīṇapettivisayo khīṇāpāyaduggativinipāto, sotāpannohamasmi avinipātadhammo niyato sambodhiparāyanoti.
 
-| ID | Pāli | POS | Grammar | English | Construction |
+| ID | Pāḷi | POS | Grammar | English | Construction |
 | --- | --- | --- | --- | --- | --- |
 | 3946 | anāthapiṇḍiko | | | | |
 | 24654 | gahapati | | | | |
 | 70422 | verāni | | | | |
 | 65242 | sotāpattiyaṅgehi | | | | |
-| 65235 | \#sotāpatti | | | | |
-| | \#\#sotā | | | | |
-| 11873 | \#\#āpatti | | | | |
-| 761 | \#aṅgehi | | | | |
+| 65235 | sotāpatti- | | | | |
+| | sotā-- | | | | |
+| 11873 | --āpatti | | | | |
+| 761 | -aṅgehi | | | | |
 | 28957 | ñāyo | | | | |
 | 63882 | sudiṭṭho | | | | |
 | 64145 | suppaṭividdho | | | | |
 | 10991 | ākaṅkhamāno | | | | |
 | 48791 | byākareyya | | | | |
 | 23751 | khīṇanirayo | | | | |
-| | \#khīṇa | | | | |
-| 37999 | \#nirayo | | | | |
+| | khīṇa- | | | | |
+| 37999 | -nirayo | | | | |
 | 23748 | khīṇatiracchānayoni | | | | |
-| | \#khīṇa | | | | |
-| 30755 | \#tiracchānayoni | | | | |
-| | \#\#tiracchāna | | | | |
-| 54308 | \#\#yoni | | | | |
+| | khīṇa- | | | | |
+| 30755 | -tiracchānayoni | | | | |
+| | tiracchāna-- | | | | |
+| 54308 | --yoni | | | | |
 | 23753 | khīṇapettivisayo | | | | |
-| | \#khīṇa | | | | |
-| 47295 | \#pettivisayo | | | | |
-| 47288 | \#\#petti | | | | |
-| | \#\#visayo | | | | |
+| | khīṇa- | | | | |
+| 47295 | -pettivisayo | | | | |
+| 47288 | petti-- | | | | |
+| | --visayo | | | | |
 | 23762 | khīṇāpāyaduggativinipāto | | | | |
-| | \#khīṇa | | | | |
-| 6623 | \#apāyaduggativinipāto | | | | |
-| 6613 | \#\#apāya | | | | |
-| 33035 | \#\#duggati | | | | |
-| | \#\#vinipāta | | | | |
+| | khīṇa- | | | | |
+| 6623 | -apāyaduggativinipāto | | | | |
+| 6613 | apāya-- | | | | |
+| 33035 | --duggati-- | | | | |
+| | --vinipāta | | | | |
 | 65246 | sotāpanno | | | | |
 | 10608 | avinipātadhammo | | | | |
 | 37876 | niyato | | | | |
 | 60611 | sambodhiparāyano | | | | |
-| | \#sambodhiṃ | | | | |
-| 43137 | \#parāyano | | | | |
+| | sambodhiṃ- | | | | |
+| 43137 | -parāyano | | | | |
 | 45378 | pāṇātipātī | | | | |
-| | \#pāṇaṃ | | | | |
-| 2202 | \#atipātī | | | | |
+| | pāṇaṃ- | | | | |
+| 2202 | -atipātī | | | | |
 | 32450 | diṭṭhadhammika | | | | |
 | 44618 | pasavati | | | | |
 | 60329 | samparāyikaṃ | | | | |
@@ -545,49 +545,49 @@ yato kho, gahapati, ariyasāvakassa imāni pañca bhayāni verāni vūpasantāni
 | 40893 | paṭisaṃvedayati | | | | |
 | 41052 | paṭiviratassa | | | | |
 | 2901 | adinnādāyī | | | | |
-| 2889 | \#adinnaṃ | | | | |
-| 11528 | \#ādāyī | | | | |
+| 2889 | adinnaṃ- | | | | |
+| 11528 | -ādāyī | | | | |
 | 21127 | kāmesumicchācārī | | | | |
-| | \#kāmesu | | | | |
-| 52586 | \#micchācārī | | | | |
-| 52577 | \#\#micchā | | | | |
-| | \#\#cārī | | | | |
+| | kāmesu- | | | | |
+| 52586 | -micchācārī | | | | |
+| 52577 | micchā-- | | | | |
+| | --cārī | | | | |
 | 53061 | musāvādī | | | | |
-| 53049 | \#musā | | | | |
-| 66809 | \#vādī | | | | |
+| 53049 | musā- | | | | |
+| 66809 | -vādī | | | | |
 | 64376 | surāmerayamajjapamādaṭṭhāyī | | | | |
-| 64349 | \#surā | | | | |
-| 53287 | \#meraya | | | | |
-| 50689 | \#majja | | | | |
-| 42686 | \#pamāda | | | | |
-| 29086 | \#ṭhāyī | | | | |
+| 64349 | surā- | | | | |
+| 53287 | -meraya- | | | | |
+| 50689 | -majja- | | | | |
+| 42686 | -pamāda- | | | | |
+| 29086 | -ṭhāyī | | | | |
 | 64374 | surāmerayamajjapamādaṭṭhānapaccayā | | | | |
-| 42688 | \#pamādaṭṭhāna | | | | |
-| | \#\#pamādassa | | | | |
-| | \#\#ṭhāna | | | | |
+| 42688 | -pamādaṭṭhāna- | | | | |
+| | pamādassa-- | | | | |
+| | --ṭhāna | | | | |
 | 10777 | aveccappasādena | | | | |
-| 10771 | \#avecca | | | | |
-| 44647 | \#pasāda | | | | |
+| 10771 | avecca- | | | | |
+| 44647 | -pasāda | | | | |
 | 14407 | ujuppaṭipanno | | | | |
-| | \#uju | | | | |
-| 40558 | \#paṭipanno | | | | |
+| | uju- | | | | |
+| 40558 | -paṭipanno | | | | |
 | 28961 | ñāyappaṭipanno | | | | |
-| 28957 | \#ñāya | | | | |
-| | \#paṭipanno | | | | |
+| 28957 | ñāya- | | | | |
+| | -paṭipanno | | | | |
 | 62384 | sāmīcippaṭipanno | | | | |
-| 62378 | \#sāmīci | | | | |
-| | \#paṭipanno | | | | |
+| 62378 | sāmīci- | | | | |
+| | -paṭipanno | | | | |
 | 47073 | purisayugāni | | | | |
-| | \#purisānaṃ | | | | |
-| 54070 | \#yugāni | | | | |
+| | purisānaṃ- | | | | |
+| 54070 | -yugāni | | | | |
 | 47067 | purisapuggalā | | | | |
 | 13280 | āhuneyyo | | | | |
 | 45959 | pāhuneyyo | | | | |
 | 31723 | dakkhiṇeyyo | | | | |
 | 1482 | añjalikaraṇīyo | | | | |
 | 46531 | puññakkhettaṃ | | | | |
-| | \#puññassa | | | | |
-| 23880 | \#khettaṃ | | | | |
+| | puññassa- | | | | |
+| 23880 | -khettaṃ | | | | |
 | 8982 | ariyakantehi | | | | |
 | 441 | akhaṇḍehi | | | | |
 | 1077 | acchiddehi | | | | |
@@ -595,12 +595,12 @@ yato kho, gahapati, ariyasāvakassa imāni pañca bhayāni verāni vūpasantāni
 | 109 | akammāsehi | | | | |
 | 50077 | bhujissehi | | | | |
 | 67799 | viññuppasatthehi | | | | |
-| | \#viññūhi | | | | |
-| 44587 | \#pasattha | | | | |
+| | viññūhi- | | | | |
+| 44587 | -pasattha | | | | |
 | 6331 | aparāmaṭṭhehi | | | | |
 | 59672 | samādhisaṃvattanikehi | | | | |
-| | \#samādhino | | | | |
-| | \#saṃvattanika | | | | |
+| | samādhino- | | | | |
+| | -saṃvattanika | | | | |
 | 51115 | manasi karoti | | | | |
 |  |  |  |  |  |  |
 |  |  |  |  |  |  |
@@ -640,42 +640,42 @@ sabbaso vā pana viññāṇe asati, viññāṇanirodhā api nu kho nāmarūpa�
 
 sādhu sādhu, bhikkhave, evametaṃ, bhikkhave, netaṃ aññathā. saddahatha me taṃ, bhikkhave, adhimuccatha, nikkaṅkhā ettha hotha nibbicikicchā. esevanto dukkhassāti.
 
-| ID | Pāli | POS | Grammar | English | Construction |
+| ID | Pāḷi | POS | Grammar | English | Construction |
 | --- | --- | --- | --- | --- | --- |
 | 44302 | parivīmaṃsamāno | | | | |
 | 44300 | parivīmaṃsati | | | | |
 | 5531 | anekavidhaṃ | | | | |
-| | \#aneka | | | | |
-| 68017 | \#vidha | | | | |
+| | aneka- | | | | |
+| 68017 | -vidha | | | | |
 | 36245 | nānappakārakaṃ | | | | |
-| | \#nānā | | | | |
-| 39003 | \#pakāra | | | | |
+| | nānā- | | | | |
+| 39003 | -pakāra | | | | |
 |  |  |  |  |  |  |
 | 28214 | jātikaṃ | | | | |
 | 42579 | pabhavaṃ | | | | |
 | 28045 | jarāmaraṇanirodhasāruppagāminī | | | | |
-| | \#jarāmaraṇanirodha | | | | |
-| 62546 | \#sāruppa | | | | |
-| | \#gāmī | | | | |
+| | jarāmaraṇanirodha- | | | | |
+| 62546 | -sāruppa- | | | | |
+| | -gāmī | | | | |
 | 40558 | paṭipanno | | | | |
 | 4581 | anudhammacārī | | | | |
-| 4579 | \#anudhamma | | | | |
-| | \#cārī | | | | |
+| 4579 | anudhamma- | | | | |
+| | -cārī | | | | |
 | 58980 | sabbaso | | | | |
 | 2812 | athāparaṃ | | | | |
 | 42304 | panāyaṃ | | | | |
 | 10527 | avijjānidānā | | | | |
-| | \#avijjāya | | | | |
-| 37193 | \#nidānā | | | | |
+| | avijjāya- | | | | |
+| 37193 | -nidānā | | | | |
 | 56802 | saṅkhārasamudayaṃ | | | | |
 | 56790 | saṅkhāranirodhasāruppagāminī | | | | |
-| | \#saṅkhāranirodha | | | | |
-| 62546 | \#sāruppa | | | | |
-| | \#gāmī | | | | |
+| | saṅkhāranirodha- | | | | |
+| 62546 | -sāruppa- | | | | |
+| | -gāmī | | | | |
 | 10524 | avijjāgato | | | | |
 | 46564 | puññūpagaṃ | | | | |
-| | \#puñña | | | | |
-| 15391 | \#upagaṃ | | | | |
+| | puñña- | | | | |
+| 15391 | -upagaṃ | | | | |
 | 6697 | apuññaṃ | | | | |
 | 6703 | apuññūpagaṃ | | | | |
 | 11806 | āneñjaṃ | | | | |
@@ -684,8 +684,8 @@ sādhu sādhu, bhikkhave, evametaṃ, bhikkhave, netaṃ aññathā. saddahatha 
 | 67655 | vijjuppādā | | | | |
 | 46558 | puññābhisaṅkhāraṃ | | | | |
 | 6702 | apuññābhisaṅkhāraṃ | | | | |
-| 6697 | \#apuñña | | | | |
-| | \#abhisaṅkhāra | | | | |
+| 6697 | apuñña- | | | | |
+| | -abhisaṅkhāra | | | | |
 | 11818 | āneñjābhisaṅkhāraṃ | | | | |
 | 3782 | anabhisaṅkharonto | | | | |
 | 3783 | anabhisañcetayanto | | | | |
@@ -697,32 +697,32 @@ sādhu sādhu, bhikkhave, evametaṃ, bhikkhave, netaṃ aññathā. saddahatha 
 | 3758 | anabhinandita | | | | |
 | 69208 | visaṃyutto | | | | |
 | 21185 | kāyapariyantikaṃ | | | | |
-| | \#kāya | | | | |
-| 43937 | \#pariyantikaṃ | | | | |
+| | kāya- | | | | |
+| 43937 | -pariyantikaṃ | | | | |
 | 70305 | vedayamāno | | | | |
 | 28605 | jīvitapariyantikaṃ | | | | |
-| 28594 | \#jīvita | | | | |
-| | \#pariyantikaṃ | | | | |
+| 28594 | jīvita- | | | | |
+| | -pariyantikaṃ | | | | |
 | 50270 | bhedā | | | | |
 | 15236 | uddhaṃ | | | | |
 | 28606 | jīvitapariyādānā | | | | |
-| | \#jīvitassa | | | | |
-| 43942 | \#pariyādāna | | | | |
+| | jīvitassa- | | | | |
+| 43942 | -pariyādāna | | | | |
 | 58996 | sabbavedayitāni | | | | |
 | 3758 | anabhinanditāni | | | | |
 | 63119 | sītībhavissanti | | | | |
-| 63093 | \#sīta | | | | |
+| 63093 | sīta- | | | | |
 | 61086 | sarīrāni | | | | |
 | 10394 | avasissanti | | | | |
 | 22443 | kumbhakārapākā | | | | |
-| 22436 | \#kumbhakāra | | | | |
-| | \#pākā | | | | |
+| 22436 | kumbhakāra- | | | | |
+| | -pākā | | | | |
 | 14581 | uṇhaṃ | | | | |
 | 15223 | uddharitvā | | | | |
 | | same | | | | |
 | 50227 | bhūmibhāge | | | | |
-| | \#bhūmiyā | | | | |
-| 49642 | \#bhāge | | | | |
+| | bhūmiyā- | | | | |
+| 49642 | -bhāge | | | | |
 | 40927 | paṭisisseyya | | | | |
 | 17119 | usmā | | | | |
 | 70140 | vūpasameyya | | | | |
@@ -749,54 +749,54 @@ masiṃ karitvā mahāvāte vā ophuṇeyya nadiyā vā sīghasotāya pavāheyya
 
 evameva kho, bhikkhave, upādāniyesu dhammesu ādīnavānupassino viharato taṇhā nirujjhati. taṇhānirodhā upādānanirodho; upādānanirodhā bhavanirodho ... pe ... evametassa kevalassa dukkhakkhandhassa nirodho hotīti.
 
-| ID | Pāli | POS | Grammar | English | Construction |
+| ID | Pāḷi | POS | Grammar | English | Construction |
 | --- | --- | --- | --- | --- | --- |
 | 16342 | upādāniyesu | | | | |
 | 10053 | assādānupassino | | | | |
-| | \#assāda | | | | |
-| 4774 | \#anupassino | | | | |
+| | assāda- | | | | |
+| 4774 | -anupassino | | | | |
 | 44810 | pavaḍḍhati | | | | |
 | 51912 | mahārukkho | | | | |
-| | \#mahanta | | | | |
-| | \#rukkho | | | | |
+| | mahanta- | | | | |
+| | -rukkho | | | | |
 | 3419 | adhogamāni | | | | |
-| 3415 | \#adho | | | | |
-| | \#gamāni | | | | |
+| 3415 | adho- | | | | |
+| | -gamāni | | | | |
 | 30767 | tiriyaṅgamāni | | | | |
-| 30771 | \#tiriyaṃ | | | | |
-| | \#gamāni | | | | |
+| 30771 | tiriyaṃ- | | | | |
+| | -gamāni | | | | |
 | 15235 | uddhaṃ | | | | |
 | 18459 | ojaṃ | | | | |
 | 8371 | abhiharanti | | | | |
 | | dīghamaddhānaṃ | | | | |
 | 30486 | tiṭṭheyya | | | | |
 | 22329 | kuddālapiṭakaṃ | | | | |
-| 22326 | \#kuddāla (ca) | | | | |
-| 45999 | \#piṭaka (ca) | | | | |
+| 22326 | kuddāla- (ca) | | | | |
+| 45999 | -piṭaka (ca) | | | | |
 | 27662 | chinditvā | | | | |
 | 44491 | palikhaṇeyya | | | | |
 | 44495 | palikhaṇitvā | | | | |
 | 15209 | uddhareyya | | | | |
 | 5672 | antamaso | | | | |
 | 17095 | usīranāḷimattāni | | | | |
-| 17094 | \#usīranāḷi | | | | |
-| 17091 | \#\#usīra | | | | |
-| 36625 | \#\#nāḷi | | | | |
-| 50938 | \#matta | | | | |
+| 17094 | usīranāḷi- | | | | |
+| 17091 | usīra-- | | | | |
+| 36625 | --nāḷi | | | | |
+| 50938 | -matta | | | | |
 | 23360 | khaṇḍākhaṇḍikaṃ | | | | |
-| 23340 | \#khaṇḍa | | | | |
+| 23340 | khaṇḍa- | | | | |
 |  |  |  |  |  |  |
 | 66757 | vātātape | | | | |
-| | \#vāta (ca) | | | | |
-| 11454 | \#ātapa (ca) | | | | |
+| | vāta- (ca) | | | | |
+| 11454 | -ātapa (ca) | | | | |
 | 69375 | visoseyya | | | | |
 | 69376 | visosetvā | | | | |
 | 18751 | ophuṇeyya | | | | |
 | 14370 | ucchinnamūlo | | | | |
 | 30349 | tālāvatthukato | | | | |
-| 30323 | \#tāla | | | | |
-| 10273 | \#avatthu | | | | |
-| | \#kata | | | | |
+| 30323 | tāla- | | | | |
+| 10273 | -avatthu- | | | | |
+| | -kata | | | | |
 | 4937 | anuppādadhammo | | | | |
 |  |  |  |  |  |  |
 |  |  |  |  |  |  |
@@ -819,10 +819,10 @@ tatra, bhikkhave, sutavā ariyasāvako paṭiccasamuppādaṃyeva sādhukaṃ yo
 
 evaṃ passaṃ, bhikkhave, sutavā ariyasāvako rūpasmimpi nibbindati, vedanāyapi nibbindati, saññāyapi nibbindati, saṅkhāresupi nibbindati, viññāṇasmimpi nibbindati; nibbindaṃ virajjati, virāgā vimuccati, vimuttasmiṃ vimuttamiti ñāṇaṃ hoti. khīṇā jāti, vusitaṃ brahmacariyaṃ, kataṃ karaṇīyaṃ, nāparaṃ itthattāyāti pajānātīti.
 
-| ID | Pāli | POS | Grammar | English | Construction |
+| ID | Pāḷi | POS | Grammar | English | Construction |
 | --- | --- | --- | --- | --- | --- |
 | 26408 | cātumahābhūtikasmiṃ | | | | |
-| 50152 | \#bhūta | | | | |
+| 50152 | -bhūta- | | | | |
 | 11274 | ācayo | | | | |
 | 6059 | apacayo | | | | |
 | 11511 | ādānaṃ | | | | |
@@ -833,8 +833,8 @@ evaṃ passaṃ, bhikkhave, sutavā ariyasāvako rūpasmimpi nibbindati, vedanā
 | 68826 | virajjituṃ | | | | |
 | 68702 | vimuccituṃ | | | | |
 | 32757 | dīgharattaṃ | | | | |
-| | \#dīgha | | | | |
-| 54537 | \#rattaṃ | | | | |
+| | dīgha- | | | | |
+| 54537 | -rattaṃ | | | | |
 | 1437 | ajjhositaṃ | | | | |
 | 51412 | mamāyitaṃ | | | | |
 | 43111 | parāmaṭṭhaṃ | | | | |
@@ -869,12 +869,12 @@ tamanugacchiṃ; tamanugacchanto jarāmaraṇaṃ abbhaññāsiṃ; jarāmaraṇ
 
 tadabhiññā ācikkhiṃ bhikkhūnaṃ bhikkhunīnaṃ upāsakānaṃ upāsikānaṃ. tayidaṃ, bhikkhave, brahmacariyaṃ iddhañceva phītañca vitthārikaṃ bāhujaññaṃ puthubhūtaṃ yāva devamanussehi suppakāsitanti.
 
-| ID | Pāli | POS | Grammar | English | Construction |
+| ID | Pāḷi | POS | Grammar | English | Construction |
 | --- | --- | --- | --- | --- | --- |
 | 3152 | adhigato | | | | |
 | 46982 | purāṇañjasaṃ | | | | |
-| | \#purāṇa | | | | |
-| 1486 | \#añjasa | | | | |
+| | purāṇa- | | | | |
+| 1486 | -añjasa | | | | |
 | 46825 | pubbakehi | | | | |
 | 5076 | anuyātaṃ | | | | |
 | 4376 | anugaccheyya | | | | |
@@ -887,8 +887,8 @@ tadabhiññā ācikkhiṃ bhikkhūnaṃ bhikkhunīnaṃ upāsakānaṃ upāsikā
 | 15255 | uddhāpavantaṃ | | | | |
 | 54664 | ramaṇīyaṃ | | | | |
 | | rājamahāmattassa | | | | |
-| | \#rāja | | | | |
-| 51872 | \#mahāmattassa | | | | |
+| | rāja- | | | | |
+| 51872 | -mahāmattassa | | | | |
 | 12551 | āroceyya | | | | |
 | 53471 | yagghe | | | | |
 | 2973 | addasaṃ | | | | |
@@ -897,12 +897,12 @@ tadabhiññā ācikkhiṃ bhikkhūnaṃ bhikkhunīnaṃ upāsakānaṃ upāsikā
 | 47745 | phītaṃ | | | | |
 | 48382 | bāhujaññaṃ | | | | |
 | 11100 | ākiṇṇamanussaṃ | | | | |
-| 11098 | \#ākiṇṇa | | | | |
-| | \#manussaṃ | | | | |
+| 11098 | ākiṇṇa- | | | | |
+| | -manussaṃ | | | | |
 | 70102 | vuddhivepullappattaṃ | | | | |
-| 70093 | \#vuddhi | | | | |
-| 70376 | \#vepulla | | | | |
-| 41851 | \#pattaṃ | | | | |
+| 70093 | vuddhi- | | | | |
+| 70376 | -vepulla- | | | | |
+| 41851 | -pattaṃ | | | | |
 | 4378 | anugacchiṃ | | | | |
 | 28044 | jarāmaraṇanirodhagāminiṃ | | | | |
 | 4378 | anugacchiṃ | | | | |
@@ -972,7 +972,7 @@ atha kho, bhikkhave, tassa purisassa evamassa — sakkā kho me ayaṃ surāpip�
 
 evameva kho, bhikkhave, ye hi keci atītamaddhānaṃ samaṇā vā brāhmaṇā vā … anāgatamaddhānaṃ … etarahi samaṇā vā brāhmaṇā vā yaṃ loke piyarūpaṃ sātarūpaṃ taṃ aniccato passanti dukkhato passanti anattato passanti rogato passanti bhayato passanti, te taṇhaṃ pajahanti. ye taṇhaṃ pajahanti te upadhiṃ pajahanti. ye upadhiṃ pajahanti te dukkhaṃ pajahanti. ye dukkhaṃ pajahanti te parimuccanti jātiyā jarāya maraṇena sokehi paridevehi dukkhehi domanassehi upāyāsehi, parimuccanti dukkhasmāti vadāmīti.
 
-| ID | Pāli | POS | Grammar | English | Construction |
+| ID | Pāḷi | POS | Grammar | English | Construction |
 | --- | --- | --- | --- | --- | --- |
 | 22524 | kurūsu | | | | |
 | 20396 | kammāsadhammaṃ | | | | |
@@ -983,22 +983,22 @@ evameva kho, bhikkhave, ye hi keci atītamaddhānaṃ samaṇā vā brāhmaṇā
 | 12458 | ārādhesi | | | | |
 |  |  |  |  |  |  |
 | 5531 | anekavidhaṃ | | | | |
-| | \#aneka | | | | |
-| 68017 | \#vidha | | | | |
+| | aneka- | | | | |
+| 68017 | -vidha | | | | |
 | 36245 | nānappakārakaṃ | | | | |
 | 15688 | upadhinidānaṃ | | | | |
-| 15683 | \#upadhino | | | | |
-| 37193 | \#nidānaṃ | | | | |
+| 15683 | upadhino- | | | | |
+| 37193 | -nidānaṃ | | | | |
 | 15699 | upadhisamudayaṃ | | | | |
 | 15686 | upadhijātikaṃ | | | | |
-| 28214 | \#jātika | | | | |
+| 28214 | -jātika | | | | |
 | 15695 | upadhipabhavaṃ | | | | |
-| 42578 | \#pabhavaṃ | | | | |
+| 42578 | -pabhavaṃ | | | | |
 | 28048 | jarāmaraṇasamudayaṃ | | | | |
 | 28045 | jarāmaraṇanirodhasāruppagāminī | | | | |
-| 62546 | \#sāruppa | | | | |
+| 62546 | -sāruppa- | | | | |
 | 4581 | anudhammacārī | | | | |
-| 4579 | \#anudhamma | | | | |
+| 4579 | anudhamma- | | | | |
 | 29372 | taṇhānidāno | | | | |
 | 29400 | taṇhāsamudayo | | | | |
 | 29361 | taṇhājātiko | | | | |
@@ -1010,26 +1010,26 @@ evameva kho, bhikkhave, ye hi keci atītamaddhānaṃ samaṇā vā brāhmaṇā
 | 42304 | panāyaṃ | | | | |
 | 38456 | nivisamānā | | | | |
 | 62148 | sātarūpaṃ | | | | |
-| 62135 | \#sāta | | | | |
+| 62135 | sāta- | | | | |
 | 12528 | ārogyato | | | | |
 | 23935 | khemato | | | | |
 | 65832 | vaḍḍhissanti | | | | |
 | 65863 | vaḍḍhenti | | | | |
 | 11941 | āpānīyakaṃso | | | | |
-| 11940 | \#āpānīya | | | | |
-| 20867 | \#kaṃsa | | | | |
+| 11940 | āpānīya- | | | | |
+| 20867 | -kaṃsa | | | | |
 | 65937 | vaṇṇasampanno | | | | |
-| 65895 | \#vaṇṇena | | | | |
-| | \#sampanno | | | | |
+| 65895 | vaṇṇena- | | | | |
+| | -sampanno | | | | |
 | 24349 | gandhasampanno | | | | |
 | 54723 | rasasampanno | | | | |
 | 69097 | visena | | | | |
 | 61734 | saṃsaṭṭho | | | | |
 | 25528 | ghammābhitatto | | | | |
-| 25522 | \#ghammena | | | | |
-| 7716 | \#abhitatto | | | | |
+| 25522 | ghammena- | | | | |
+| 7716 | -abhitatto | | | | |
 | 25527 | ghammapareto | | | | |
-| 44404 | \#pareto | | | | |
+| 44404 | -pareto | | | | |
 | 30143 | tasito | | | | |
 | 46156 | pipāsito | | | | |
 | 46294 | piva | | | | |
@@ -1037,7 +1037,7 @@ evameva kho, bhikkhave, ye hi keci atītamaddhānaṃ samaṇā vā brāhmaṇā
 | 46303 | pivitvā | | | | |
 | 36842 | nigacchasi | | | | |
 | 51464 | maraṇamattaṃ | | | | |
-| 50938 | \#mattaṃ | | | | |
+| 50938 | -mattaṃ | | | | |
 | 61424 | sahasā | | | | |
 | 6844 | appaṭisaṅkhā | | | | |
 | 35718 | nappaṭinissajjeyya | | | | |
@@ -1045,17 +1045,17 @@ evameva kho, bhikkhave, ye hi keci atītamaddhānaṃ samaṇā vā brāhmaṇā
 | 55355 | rogato | | | | |
 | 49443 | bhayato | | | | |
 | 64367 | surāpipāsitā | | | | |
-| 64349 | \#surā | | | | |
-| 46156 | \#pipāsitā | | | | |
+| 64349 | surā- | | | | |
+| 46156 | -pipāsitā | | | | |
 | 45560 | pānīyena | | | | |
 | 68252 | vinetuṃ | | | | |
 | 31861 | dadhimaṇḍakena | | | | |
 | 49225 | bhaṭṭhaloṇikāya | | | | |
-| 49222 | \#bhaṭṭha | | | | |
-| 56092 | \#loṇikāya | | | | |
+| 49222 | bhaṭṭha- | | | | |
+| 56092 | -loṇikāya | | | | |
 | 56091 | loṇasovīrakena | | | | |
-| 56077 | \#loṇa | | | | |
-| 65430 | \#sovīrakena | | | | |
+| 56077 | loṇa- | | | | |
+| 65430 | -sovīrakena | | | | |
 | 32757 | dīgharattaṃ | | | | |
 | 71233 | hitāya | | | | |
 | 63559 | sukhāyā | | | | |

@@ -4,32 +4,32 @@
 
 handa mayaṃ saṅghābhitthutiṃ karomase
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | handa | ind | | well then; now |
-| mayaṃ | pron | 1.nom.pl | we |
+| mayaṃ | pron | 1st.nom.pl | we |
 | saṅgha- | noun | | the assembly |
-| abhitthutiṃ | noun | fem.acc.sg | high praise |
-| karomase | verb | imp.refl.1.pl | let us make; let us act; we must perform |
+| -abhitthutiṃ | noun | fem.acc.sg | high praise |
+| karomase | verb | imp.refl.1st.pl | let us make; let us act; we must perform |
 
 **now let us perform the high praise to the assembly**
 
 yo so supaṭipanno bhagavato sāvakasaṅgho
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | yo | pron | masc.nom.sg | which, that … which |
 | so | pron | masc.nom.sg | that |
 | supaṭipanno | adj | masc.nom.sg | going the right way, practiced well |
 | bhagavato | noun | masc.gen.sg | of Sublime One, Blessed One, Fortunate One, the Buddha |
 | sāvaka- | noun | | disciple, pupil, lit. hearer |
-| saṅgho | noun | masc.nom.sg | the Community, assembly |
+| -saṅgho | noun | masc.nom.sg | the Community, assembly |
 
 **that Community of disciples of the Blessed One which has practiced well,**
 
 ujupaṭipanno bhagavato sāvakasaṅgho
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | ujupaṭipanno | adj | masc.nom.sg | practices straightly, living uprightly |
 
@@ -37,7 +37,7 @@ ujupaṭipanno bhagavato sāvakasaṅgho
 
 ñāyapaṭipanno bhagavato sāvakasaṅgho
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | ñāyapaṭipanno | adj | masc.nom.sg | following the correct method, walking in the right path |
 
@@ -45,7 +45,7 @@ ujupaṭipanno bhagavato sāvakasaṅgho
 
 sāmīcipaṭipanno bhagavato sāvakasaṅgho
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | sāmīcipaṭipanno | adj | masc.nom.sg | following the right way, living correctly |
 
@@ -53,7 +53,7 @@ sāmīcipaṭipanno bhagavato sāvakasaṅgho
 
 yadidaṃ cattāri purisayugāni aṭṭha purisapuggalā
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | yadidaṃ | adv | ind | namely, that is, lit. which this |
 | cattāri | adj | nt.nom.pl | four (4) |
@@ -65,7 +65,7 @@ yadidaṃ cattāri purisayugāni aṭṭha purisapuggalā
 
 esa bhagavato sāvakasaṅgho
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | esa | pron | masc.nom.sg | this |
 | bhagavato | noun | masc.gen.sg | of Sublime One, Blessed One, Fortunate One, the Buddha |
@@ -75,7 +75,7 @@ esa bhagavato sāvakasaṅgho
 
 āhuneyyo pāhuneyyo dakkhiṇeyyo añjali-karaṇīyo anuttaraṃ puññakkhettaṃ lokassa
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | āhuneyyo | adj | masc.nom.sg | worthy of offering, lit. should be offered to |
 | pāhuneyyo | adj | masc.nom.sg | worthy of hospitality, deserving to be a guest |
@@ -90,17 +90,17 @@ esa bhagavato sāvakasaṅgho
 tam-ahaṃ saṅghaṃ abhipūjayāmi
 tam-ahaṃ saṅghaṃ sirasā namāmi
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | tam- | pron | masc.acc.sg | that |
-| ahaṃ | pron | 1.nom.sg | I |
+| -ahaṃ | pron | 1st.nom.sg | I |
 | saṅghaṃ | noun | masc.acc.sg | the Community |
-| abhipūjayāmi | verb | pr.1.sg | I strongly worship, highly respect, honour |
+| abhipūjayāmi | verb | pr.1st.sg | I strongly worship, highly respect, honour |
 | tam- | pron | masc.acc.sg | this |
-| ahaṃ | pron | 1.nom.sg | I |
+| -ahaṃ | pron | 1st.nom.sg | I |
 | saṅghaṃ | noun | masc.acc.sg | the Community |
-| sirasā | noun | masc.ins.sg | with head |
-| namāmi | verb | pr.1.sg | I bend, bow down |
+| sirasā | noun | masc.instr.sg | with head |
+| namāmi | verb | pr.1st.sg | I bend, bow down |
 
 **I highly worship the Community, I bow down with my head to the Community.**
 

@@ -8,15 +8,15 @@ Ovāda-pāṭimokkha-gāthā
 sabba-pāpassa akaraṇaṃ, kusalassūpasampadā.
 sacitta-pariyodapanaṃ, etaṃ buddhāna sāsanaṃ
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | sabba- | adj | | all, every, whole, entire, complete |
-| pāpassa | noun | masc.gen.sg | of evil, criminal, wrong, bad, vicious |
+| -pāpassa | noun | masc.gen.sg | of evil, criminal, wrong, bad, vicious |
 | akaraṇaṃ | noun | nt.nom.sg | non-doing, non-action, absence of action |
 | kusalassa- | noun | nt.gen.sg | of benefit, merit, good deed, doing good |
-| upasampadā | noun | fem.nom.sg | attaining (of), acquiring (of), undertaking (of), taking up (of) |
+| -upasampadā | noun | fem.nom.sg | attaining (of), acquiring (of), undertaking (of), taking up (of) |
 | sacitta- | noun | nt | one's own mind |
-| pariyodapanaṃ, | noun | nt.nom.sg | purification, refinement, cleansing |
+| -pariyodapanaṃ, | noun | nt.nom.sg | purification, refinement, cleansing |
 | etaṃ | pron | nt.nom.sg | this |
 | buddhāna(ṃ) | noun | masc.gen.pl | of Buddhas |
 | sāsanaṃ | noun | nt.nom.sg | teaching, instruction |
@@ -27,7 +27,7 @@ sacitta-pariyodapanaṃ, etaṃ buddhāna sāsanaṃ
 khantī paramaṃ tapo tītikkhā, nibbānaṃ paramaṃ vadanti buddhā.
 na hi pabbajito parūpaghātī, samaṇo hoti paraṃ viheṭhayanto
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | khantī | noun | fem.nom.sg | patience, endurance, tolerance |
 | paramaṃ | adj | nt.nom.sg | very highest, ultimate, superior, sublime, most extreme, lit. furthest |
@@ -35,14 +35,14 @@ na hi pabbajito parūpaghātī, samaṇo hoti paraṃ viheṭhayanto
 | tītikkhā | noun | fem.nom.sg | endurance, long-sufferance, forgiveness |
 | nibbānaṃ | noun | nt.acc.sg | Nibbāna, going out (of a lamp), extinguishing (of a fire), quenching |
 | paramaṃ | adj | nt.acc.sg | very highest, ultimate, superior, sublime, most extreme, lit. furthest |
-| vadanti | verb | pr.3.pl | they say, speak, tell |
+| vadanti | verb | pr.3rd.pl | they say, speak, tell |
 | buddhā | noun | masc.nom.pl | the Buddhas, Awakened Ones |
 | na | ind | | not |
 | hi | ind | | indeed, certainly, truly, definitely |
 | pabbajito | pp | masc.nom.sg | (one who has) ordained, renounced, gone forth |
 | parūpaghātī, | adj | masc.nom.sg | who harms others, injures others |
 | samaṇo | noun | masc.nom.sg | ascetic, renunciant, holy man, monk, recluse |
-| hoti | verb | pr.3.sg | there is, he is |
+| hoti | verb | pr.3rd.sg | there is, he is |
 | paraṃ | pron | masc.acc.sg | other, another (person) |
 | viheṭhayanto | prp | masc.nom.sg | harming, vexing, annoying, troubling |
 
@@ -53,7 +53,7 @@ anūpavādo anūpaghāto, pāṭimokkhe ca saṃvaro.
 mattaññutā ca bhattasmiṃ, pantañ-ca sayan'āsanaṃ.
 adhicitte ca āyogo, etaṃ buddhāna sāsanaṃ
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | anūpavādo | noun | masc.nom.sg | not blaming, not insulting, nor abusing |
 | anūpaghāto, | noun | masc.nom.sg | not harming, not hurting, non-violence |
@@ -64,7 +64,7 @@ adhicitte ca āyogo, etaṃ buddhāna sāsanaṃ
 | ca | ind | | and |
 | bhattasmiṃ, | noun | nt.loc.sg | in (regard to) food, meal |
 | pantañ- | adj | nt.nom.sg | secluded, isolated, solitary |
-| ca | ind | | and |
+| -ca | ind | | and |
 | sayana-āsanaṃ | noun | nt.nom.sg | living place, lit. sleeping and sitting |
 | adhicitte | noun | nt.loc.sg | in meditation, mental development, lit. higher mind |
 | ca | ind | | and |

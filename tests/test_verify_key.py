@@ -43,15 +43,15 @@ from scripts.verify_key import (
 
 GOOD_GRAMMAR = [
     "masc.nom.sg",
-    "masc.ins.sg",
+    "masc.instr.sg",
     "masc.dat/gen.sg",
     "masc./nt.acc.sg",
     "masc/nt.instr.sg",
     "opt.reflx.1st.sg",
     "opt.refl.pass.3rd.sg",
     "pr.caus.3rd.sg",
-    "pr.3.sg",
-    "1.gen.sg",
+    "pr.3rd.sg",
+    "1st.gen.sg",
     "masc.",
     "nt.",
     "x.nom.pl",
@@ -72,6 +72,9 @@ GOOD_GRAMMAR = [
 ]
 
 BAD_GRAMMAR = [
+    "masc.ins.sg",
+    "pr.3.sg",
+    "1.gen.sg",
     "masc.nomsg",
     "masc.acc.g",
     "abs.",
@@ -264,7 +267,7 @@ def test_page_rows_data_row_as_header() -> None:
     doc = parse(
         "| uposathakaraṇato | noun | nt.abl.sg | gloss | |\n"
         "| --- | --- | --- | --- | --- |\n"
-        "| \\#uposatha | noun | - | gloss | |\n"
+        "| -uposatha | noun | - | gloss | |\n"
     )
     assert [r.word for r in doc.rows] == ["uposathakaraṇato", "uposatha"]
     assert doc.rows[0].pos == "noun"
@@ -792,3 +795,13 @@ def test_is_stub_pat_page_reads_meaning_not_case() -> None:
 )
 def test_clean_word_drops_the_part_marks(cell: str, word: str) -> None:
     assert clean_word(cell) == word
+
+
+def test_old_ins_in_a_tsv_grammar_cell() -> None:
+    assert dpd_grammar_problems("masc ins sg of dhamma") == ["old tag ins"]
+    assert dpd_grammar_problems("masc instr sg of dhamma") == []
+
+
+def test_old_part_mark_in_word_cell_is_stray() -> None:
+    assert stray_problems("\\>mahārājā", "pali") == ["old part mark"]
+    assert stray_problems("**\\#atthi**", "pali") == ["old part mark"]

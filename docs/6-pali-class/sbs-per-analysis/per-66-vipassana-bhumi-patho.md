@@ -5,7 +5,7 @@
 [DN 33.8](https://s.dhamma.gift/dn/dn33/index.html#33.8)
 pañcakkhandhā: rūpakkhandho, vedanākkhandho, saññākkhandho, saṅkhārakkhandho, viññāṇakkhandho.
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | pañcakkhandhā: | noun | masc.nom.pl | five aggregates |
 | rūpakkhandho, | noun | masc.nom.sg | aggregate of form, combination of matter |
@@ -19,10 +19,10 @@ pañcakkhandhā: rūpakkhandho, vedanākkhandho, saññākkhandho, saṅkhārakk
 [PS](https://s.dhamma.gift/kn/ps/index.html) / [MN 148](https://s.dhamma.gift/mn/mn148/index.html)
 dvādas'āyatanāni: cakkhv-āyatanaṃ, rūp'āyatanaṃ, sot'āyatanaṃ, sadd'āyatanaṃ, ghān'āyatanaṃ, gandh'āyatanaṃ, jivh'āyatanaṃ, ras'āyatanaṃ, kāy'āyatanaṃ, phoṭṭhabb'āyatanaṃ, man'āyatanaṃ, dhamm'āyatanaṃ.
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | dvādasa- | adj | | twelve (12) |
-| āyatanāni | noun | nt.nom.pl | sense organ, sense field, bases |
+| -āyatanāni | noun | nt.nom.pl | sense organ, sense field, bases |
 | cakkhu- | noun | | eye |
 | rūpa- | noun | | (object of the eye) material form, shape, sight |
 | sota- | noun | | ear |
@@ -47,7 +47,7 @@ jivhā-dhātu rasa-dhātu jivhā-viññāṇa-dhātu,
 kāya-dhātu phoṭṭhabba-dhātu kāya-viññāṇa-dhātu,
 mano-dhātu dhamma-dhātu mano-viññāṇa-dhātu
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | aṭṭhārasa | adj | masc.nom.pl | eighteen (18) |
 | dhātuyo | noun | fem.nom.pl | elements, states, conditions, principles |
@@ -59,10 +59,10 @@ mano-dhātu dhamma-dhātu mano-viññāṇa-dhātu
 [VIBH 5.1]
 bāvīsat'indriyāni — cakkhu'ndriyaṃ, sot'indriyaṃ, ghān'indriyaṃ, jivh'indriyaṃ, kāy'indriyaṃ, man'indriyaṃ, itth'indriyaṃ, puris'indriyaṃ, jīvit'indriyaṃ, sukh'indriyaṃ, dukkh'indriyaṃ, somanass'indriyaṃ, domanass'indriyaṃ, upekkh'indriyaṃ, saddh'indriyaṃ, viriy'indriyaṃ, sat'indriyaṃ, samādh'indriyaṃ, paññ'indriyaṃ, anaññātaññassām'īt'indriyaṃ, aññ'indriyaṃ, aññātāv'indriyaṃ.
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | bāvīsati- | adj | | twenty-two (22) |
-| indriyāni | noun | nt.nom.pl | faculties, mental faculties, lit. belonging to Indra |
+| -indriyāni | noun | nt.nom.pl | faculties, mental faculties, lit. belonging to Indra |
 | itthī- | noun | | woman, female |
 | purisa- | noun | | man |
 | jīvita- | noun | | life, life span |
@@ -77,7 +77,7 @@ bāvīsat'indriyāni — cakkhu'ndriyaṃ, sot'indriyaṃ, ghān'indriyaṃ, jiv
 | samādhi- | noun | | perfect peace of mind, stability of mind, stillness of mind |
 | paññā- | noun | | wisdom, knowledge, intelligence, intellect understanding, insight |
 | anaññāta- | pp | | not understood, not known |
-| ñassāmi-iti- | verb | fut.1.sg | I will understand; know” |
+| ñassāmi-iti- | verb | fut.1st.sg | I will understand; know" |
 | aññā- | noun | | gnosis, spiritual insight, enlightenment |
 | aññātāvī- | noun | | one who knows or has insight |
 
@@ -86,7 +86,7 @@ bāvīsat'indriyāni — cakkhu'ndriyaṃ, sot'indriyaṃ, ghān'indriyaṃ, jiv
 [SN 56.24](https://s.dhamma.gift/sn/sn56/index.html#sn56.24)
 cattāri ariya-saccāni: dukkhaṃ ariya-saccaṃ, dukkha-samudayo ariya-saccaṃ, dukkha-nirodho ariya-saccaṃ, dukkha-nirodha-gāminī paṭipadā ariya-saccaṃ.
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | cattāri | adj | nt.nom.pl | four (4) |
 | dukkhaṃ | noun | nt.nom.sg | discomfort, suffering, pain, unease, something unsatisfactory, problem, trouble |
@@ -101,11 +101,11 @@ cattāri ariya-saccāni: dukkhaṃ ariya-saccaṃ, dukkha-samudayo ariya-sacca�
 [SN 12.1](https://s.dhamma.gift/sn/sn12/index.html#sn12.1)
 avijjā-paccayā saṅkhārā; saṅkhāra-paccayā viññāṇaṃ; viññāṇa-paccayā nāmarūpaṃ; nāmarūpa-paccayā saḷāyatanaṃ; saḷāyatana-paccayā phasso; phassa-paccayā vedanā;
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | avijjāpaccayā | noun | masc.abl.sg | from ignorance as condition |
-| \>avijjā- | noun | fem | ignorance |
-| \>paccayā | noun | masc | cause, supporting condition, prerequisite |
+| avijjā- | noun | fem | ignorance |
+| -paccayā | noun | masc | cause, supporting condition, prerequisite |
 | saṅkhārā | noun | masc.nom.pl | formations |
 | saṅkhārapaccayā | noun | masc.abl.sg | from volitional formations as condition |
 | viññāṇaṃ | noun | nt.nom.sg | consciousness |
@@ -122,10 +122,10 @@ avijjā-paccayā saṅkhārā; saṅkhāra-paccayā viññāṇaṃ; viññāṇ
 
 vedanā-paccayā taṇhā; taṇhā-paccayā upādānaṃ; upādāna-paccayā bhavo; bhava-paccayā jāti; jāti-paccayā jarāmaraṇaṃ soka-parideva-dukkhadomanass'upāyāsā sambhavanti
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | vedanāpaccayā | noun | masc.abl.sg | from felt experience as condition |
-| taṇhā | noun | fem.nom.sg | craving, desire; lit: thirst |
+| taṇhā | noun | fem.nom.sg | craving, desire; lit. thirst |
 | taṇhāpaccayā | noun | masc.abl.sg | from craving as condition |
 | upādānaṃ | noun | nt.nom.sg | grasping, clinging |
 | upādānapaccayā | noun | masc.abl.sg | from grasping as condition |
@@ -135,35 +135,35 @@ vedanā-paccayā taṇhā; taṇhā-paccayā upādānaṃ; upādāna-paccayā bh
 | jātipaccayā | noun | masc.abl.sg | from birth as condition |
 | jarāmaraṇaṃ | noun | nt.nom.sg | aging and death |
 | soka- | noun | | grief, sorrow, sadness |
-| parideva- | noun | | mourning, lament, wail, cry |
-| dukkhadomanassa- | noun | | pain and stress, physical pain and mental suffering |
-| upāyāsā | noun | masc.nom.pl | afflictions, agitations, troubles |
-| sambhavanti | verb | pr.3.pl | are produced, come together, arise together |
+| -parideva- | noun | | mourning, lament, wail, cry |
+| -dukkhadomanassa- | noun | | pain and stress, physical pain and mental suffering |
+| -upāyāsā | noun | masc.nom.pl | afflictions, agitations, troubles |
+| sambhavanti | verb | pr.3rd.pl | are produced, come together, arise together |
 
 **From felt experience as condition craving arises, from craving as condition clinging arises, from clinging as condition becoming arises, from becoming as condition birth arises, from birth as condition – aging and death, sorrows, laments, pains, stress and troubles arise.**
 
 evam'etassa kevalassa dukkhakkhandhassa samudayo hoti.
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | evaṃ- | ind | | thus, this, like this, just as, such |
-| etassa | pron | masc.gen.sg | of this |
+| -etassa | pron | masc.gen.sg | of this |
 | kevalassa | adj | masc.gen.sg | of whole, altogether, total, entire |
 | dukkhakkhandhassa | noun | masc.gen.sg | of heap of suffering, mountain of suffering |
 | samudayo | noun | masc.nom.sg | arising, appearance |
-| hoti | verb | pr.3.sg | there is |
+| hoti | verb | pr.3rd.sg | there is |
 
 **such is the arising of this whole heap of suffering.**
 
 avijjāya tv'eva asesa-virāga-nirodhā, saṅkhāra-nirodho, saṅkhāra-nirodhā, viññāṇa-nirodho, viññāṇa-nirodhā, nāma-rūpa-nirodho, nāma-rūpa-nirodhā, saḷ-āyatana-nirodho, saḷ-āyatana-nirodhā, phassa-nirodho, phassa-nirodhā, vedanā-nirodho, vedanā-nirodhā, taṇhā-nirodho, taṇhā-nirodhā, upādāna-nirodho, upādāna-nirodhā, bhava-nirodho, bhava-nirodhā, jāti-nirodho, jāti-nirodhā, jarā-maraṇaṃ soka-parideva-dukkha-domanass'upāyāsā nirujjhanti.
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | avijjāya | noun | fem.gen.sg | of ignorance |
 | tv'eva | ind | | however, but, rather, rather than |
 | asesa-virāga-nirodhā | noun | masc.abl.sg | from complete fading away and ending from remainderless dispassion and cessation |
 | nirodho | noun | masc.nom.sg | ending, termination, cessation, finishing |
-| nirujjhanti | verb | pr.3.pl | they finish, stop, cease, vanish, dissolve |
+| nirujjhanti | verb | pr.3rd.pl | they finish, stop, cease, vanish, dissolve |
 
 **but with the complete fading away and cessation of ignorance comes cessation of volitional formations; with the cessation of volitional formations, cessation of consciousness; with the cessation of consciousness, cessation of name-and-form; with the cessation of name-and-form, cessation of the six sense bases; with the cessation of the six sense bases, cessation of contact; with the cessation of contact, cessation of feeling; with the cessation of feeling, cessation of craving; with the cessation of craving, cessation of clinging; with the cessation of clinging, cessation of existence; with the cessation of existence, cessation of birth; with the cessation of birth, aging-and-death, sorrow, lamentation, pain, displeasure, and despair cease.**
 

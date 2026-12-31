@@ -12,12 +12,12 @@
 | dhammā | noun | masc nom pl of dhamma | | cases, laws, rules | holdings, supports | √dhar (hold) | | √dhar + ma | | |
 | nava | card | x nom pl | | nine | | | | | | |
 | paṭhamāpattikā | adj | masc nom pl of paṭhamāpattika, comp | | established on the first offence; which is an immediate offence | related to the first offence | | | paṭhama + āpatti + ka | kammadhāraya > bahubbīhi | paṭhama + āpattika |
-| - paṭhama | ordin | | | first | most forward | | | pa + tama | | |
-| - āpattikā | adj | masc nom pl of āpattika, from āpajjati | | related to offences, transgressions, wrongdoings | | √pad (go, step) | | ā + √pad + ti + ka | | |
+| paṭhama- | ordin | | | first | most forward | | | pa + tama | | |
+| -āpattikā | adj | masc nom pl of āpattika, from āpajjati | | related to offences, transgressions, wrongdoings | | √pad (go, step) | | ā + √pad + ti + ka | | |
 | cattāro | card | masc nom pl of catu | | four | | | | | | |
 | yāvatatiyakā | adj | masc nom pl of yāvatatiyaka, comp | | established after the third time; occurring after the third time | related to as many as third | | | yāva + tatiya + ka | kammadhāraya > bahubbīhi | yāva + tatiyakā |
-| - yāva | ind | prep | | as far as, up to, until | | | | | | |
-| - tatiyakā | adj | masc nom pl of tatiyaka | | related to the third | | | | ti + tiya + ka | | |
+| yāva- | ind | prep | | as far as, up to, until | | | | | | |
+| -tatiyakā | adj | masc nom pl of tatiyaka | | related to the third | | | | ti + tiya + ka | | |
 
 **Venerables, the thirteen cases related to saṅghādisesa have been recited, nine are established on the first offence, four are established after the third time.**
 
@@ -33,13 +33,13 @@
 | vā | ind | conj | | or, either or | | | | | | |
 | āpajjitvā | verb | abs of āpajjati | | having committed | having reached | √pad (go, step) | √pad + ya > pajja | ā + pajja + itvā | | |
 | yāvatihaṃ | ind | adv, comp | | however many days | | | | yāvati + aha + aṃ | abyayībhāva | yāvati + ahaṃ |
-| - yāvati | ind | adv, from yāva | | however many | | | | yāva + ti | | |
-| - ahaṃ | noun | nt acc sg of aha | | day | | | | | | |
+| yāvati- | ind | adv, from yāva | | however many | | | | yāva + ti | | |
+| -ahaṃ | noun | nt acc sg of aha | | day | | | | | | |
 | jānaṃ | ind | adv, from jānanta | | knowingly, consciously, wittingly | knowing | √ñā (know) | √ñā + nā > jānā | jānā + aṃ | | |
 | paṭicchādeti | verb | pr 3rd sg | | he conceals, hides | covers | √chad (cover, conceal) | √chad + *e > chāde | paṭi + chāde + ti | | |
 | tāvatihaṃ | ind | adv, comp | | that many days | | | | tāvati + aha + aṃ | abyayībhāva | tāvati + ahaṃ |
-| - tāvati | ind | adv, from tāva | | that many | | | | tāva + ti | | |
-| - ahaṃ | noun | nt acc sg of aha | | day | | | | | | |
+| tāvati- | ind | adv, from tāva | | that many | | | | tāva + ti | | |
+| -ahaṃ | noun | nt acc sg of aha | | day | | | | | | |
 | tena | pron | masc instr sg of ta | | by him; by that | | | | | | |
 | bhikkhunā | noun | masc instr sg of bhikkhu, from bhikkhati | | by a monk, monastic | beggar, mendicant | √bhikkh (beg) | | √bhikkh + u | | |
 | akāmā | ind | adv, instr or abl of akāma | | involuntarily, with no choice (in the matter) | not with/from wish | √kam (desire) | | na + √kam + *a + ā | | |
@@ -52,16 +52,16 @@
 | pāḷi | pos | grammar | case | meaning | meaning_lit | root | base | construction | compound_type | compound_construction |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | parivutthaparivāsena | adj | masc instr sg of parivutthaparivāsa, comp | | by (the monk) who has served probation | | | | parivuttha + parivāsa | kammadhāraya > bahubbīhi | parivuttha + parivāsa |
-| - parivuttha | pp | pp of parivasati | | served (probation) | lived around | √vas (live) | | pari + √vas + ta | | |
-| - parivāsena | noun | masc instr sg of parivāsa, from parivasati | | by probation | living around | √vas (live) | | pari + √vas + *a | | |
+| parivuttha- | pp | pp of parivasati | | served (probation) | lived around | √vas (live) | | pari + √vas + ta | | |
+| -parivāsena | noun | masc instr sg of parivāsa, from parivasati | | by probation | living around | √vas (live) | | pari + √vas + *a | | |
 | bhikkhunā | noun | masc instr sg of bhikkhu, from bhikkhati | | by a monk, monastic | beggar, mendicant | √bhikkh (beg) | | √bhikkh + u | | |
 | uttariṃ | ind | adv, acc sg of uttari | | more, moreover, furthermore | higher | √tar (cross) | | ud + √tar + i + iṃ | | |
 | chārattaṃ | ind | adv, acc sg of chāratta | | for six days | for six nights | | | chaḷ > chā + ratta + aṃ | | |
-| - chā | card | x pl | | six | | | | chaḷ > chā | | |
-| - rattaṃ | noun | nt acc sg of ratta, from ratti | | days | night | | | | | |
+| chā- | card | x pl | | six | | | | chaḷ > chā | | |
+| -rattaṃ | noun | nt acc sg of ratta, from ratti | | days | night | | | | | |
 | bhikkhumānattāya | noun | nt dat sg of bhikkhumānatta, comp | | for paying respect to the monks, deference to the monastics | | | | bhikkhu + mānatta | dative tappurisa | bhikkhūnaṃ + mānatta |
-| - bhikkhu | noun | masc, from bhikkhati | | monk, monastic | beggar, mendicant | √bhikkh (beg) | | √bhikkh + u | | |
-| - mānattāya | noun | nt dat sg of mānatta, from māna | | for deference, paying respect | | √man (think) | | √man + *a + tta | | |
+| bhikkhu- | noun | masc, from bhikkhati | | monk, monastic | beggar, mendicant | √bhikkh (beg) | | √bhikkh + u | | |
+| -mānattāya | noun | nt dat sg of mānatta, from māna | | for deference, paying respect | | √man (think) | | √man + *a + tta | | |
 | paṭipajjitabbaṃ | ptp | nt nom sg of paṭipajjitabba, from paṭipajjati | | should be practised, should be undergone | | √pad (go, step) | √pad + ya > pajja | paṭi + pajja + itabba | | |
 
 **by a monk who has stayed on the probation, furthermore, for six nights the deference to the monastics has to be practised.**
@@ -71,17 +71,17 @@
 | pāḷi | pos | grammar | case | meaning | meaning_lit | root | base | construction | compound_type | compound_construction |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | ciṇṇamānatto | adj | masc nom sg of ciṇṇamānatta, comp | | who has completed deference | | | | ciṇṇa + mānatta | kammadhāraya > bahubbīhi | ciṇṇa + mānatta |
-| - ciṇṇa | pp | pp of carati | | completed, fulfilled | walked, acted | √car (walk, behave) | | √car + na | | |
-| - mānatto | noun | masc nom sg of mānatta, from māna | | penance | paying respect | √man (think) | | √man + *a + tta | | |
+| ciṇṇa- | pp | pp of carati | | completed, fulfilled | walked, acted | √car (walk, behave) | | √car + na | | |
+| -mānatto | noun | masc nom sg of mānatta, from māna | | penance | paying respect | √man (think) | | √man + *a + tta | | |
 | bhikkhu | noun | masc nom sg, from bhikkhati | | monk, monastic | beggar, mendicant | √bhikkh (beg) | | √bhikkh + u | | |
 | yattha | ind | adv, from ya | | where, wherever | | | | ya + ttha | | |
 | siyā | verb | opt 3rd sg of atthi | +nom | there could be | | √as (be) | √as + a > siya | siya + a | | |
 | vīsatigaṇo | adj | masc nom sg of vīsatigaṇa, comp | | which is a group of twenty | | | | vīsati + gaṇa | digu > bahubbīhi | vīsati + gaṇa |
-| - vīsati | card | fem sg | | twenty | | | | dvi + dasa + ti | | |
-| - gaṇo | noun | masc nom sg of gaṇa | | group | | √gaṇ (calculate) | | √gaṇ + a | | |
+| vīsati- | card | fem sg | | twenty | | | | dvi + dasa + ti | | |
+| -gaṇo | noun | masc nom sg of gaṇa | | group | | √gaṇ (calculate) | | √gaṇ + a | | |
 | bhikkhusaṅgho | noun | masc nom sg of bhikkhusaṅgha, comp | | community of monks, assembly of monastics | | | | bhikkhu + saṅgha | genitive tappurisa | bhikkhūnaṃ + saṅgha |
-| - bhikkhu | noun | masc, from bhikkhati | | monk, monastic | beggar, mendicant | √bhikkh (beg) | | √bhikkh + u | | |
-| - saṅgho | noun | masc nom sg of saṅgha | | community, assembly, group | joined together | √ghaṭ (join together) | | saṃ + √ghaṭ + a | | |
+| bhikkhu- | noun | masc, from bhikkhati | | monk, monastic | beggar, mendicant | √bhikkh (beg) | | √bhikkh + u | | |
+| -saṅgho | noun | masc nom sg of saṅgha | | community, assembly, group | joined together | √ghaṭ (join together) | | saṃ + √ghaṭ + a | | |
 | tattha | ind | adv, from ta | | there | | | | ta + ttha | | |
 | so | pron | masc nom sg of ta | | he, that | | | | | | |
 | bhikkhu | noun | masc nom sg, from bhikkhati | | monk, monastic | beggar, mendicant | √bhikkh (beg) | | √bhikkh + u | | |
@@ -94,8 +94,8 @@
 | pāḷi | pos | grammar | case | meaning | meaning_lit | root | base | construction | compound_type | compound_construction |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | ekenapi | comp | sandhi, card + ind | | even by one, by just one | | | | ekena + api | | |
-| - ekena | card | masc instr sg of eka | | by one | | | | | | |
-| - api | ind | conj | | then, and, now, even, also | | | | (a)pi | | |
+| ekena- | card | masc instr sg of eka | | by one | | | | | | |
+| -api | ind | conj | | then, and, now, even, also | | | | (a)pi | | |
 | ce | ind | cond | | if | | | | | | |
 | ūno | adj | masc nom sg of ūna | +instr | deficient (by); lacking; short (by); less than (by) | | | | | | |
 | vīsatigaṇo | adj | masc nom sg of vīsatigaṇa, comp | | which is a group of twenty | | | | vīsati + gaṇa | digu > bahubbīhi | vīsati + gaṇa |

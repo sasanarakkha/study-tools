@@ -6,15 +6,15 @@
 yo yassa bhojanaṃ deti, so tassa deti pañca'pi
 āyuṃ balaṃ sukhaṃ vaṇṇaṃ, paṭibhānañ'ca pañcamaṃ
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | yo | pron | masc.nom.sg | whoever, one |
 | yassa | pron | masc.dat.sg | for whoever; for whatever; for whichever |
 | bhojanaṃ | noun | nt.acc.sg | food, meal |
-| deti | verb | pr.3.sg | gives (to); donates (to); offers (to); hands (to) |
+| deti | verb | pr.3rd.sg | gives (to); donates (to); offers (to); hands (to) |
 | so | pron | masc.nom.sg | he |
 | tassa | pron | masc.dat.sg | to him, to that |
-| deti | verb | pr.3.sg | gives (to); donates (to); offers (to); hands (to) |
+| deti | verb | pr.3rd.sg | gives (to); donates (to); offers (to); hands (to) |
 | pañca'pi | adj | x.acc.pl | five also |
 | āyuṃ | noun | nt.acc.sg | long life, longevity |
 | balaṃ | noun | nt.acc.sg | strength, power, might |
@@ -29,7 +29,7 @@ yo yassa bhojanaṃ deti, so tassa deti pañca'pi
 [AN 5.37](https://s.dhamma.gift/an/an5/index.html#an5.37)
 āyudo balado dhīro, vaṇṇado paṭibhānado. sukhassa dātā medhāvī, sukhaṃ so adhigacchati. āyuṃ datvā balaṃ vaṇṇaṃ, sukhañ'ca paṭibhānakaṃ, dīgh'āyu yasavā hoti, yattha yatth'ūpapajjati.
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | āyudo | adj | masc.nom.sg | giving long life, longevity |
 | balado | adj | masc.nom.sg | giving strength, who gives energy |
@@ -41,7 +41,7 @@ yo yassa bhojanaṃ deti, so tassa deti pañca'pi
 | medhāvī | noun | masc.nom.sg | intelligent man, wise man, lit. who has wisdom |
 | sukhaṃ | noun | nt.acc.sg | ease, comfort, happiness, pleasure |
 | so | pron | masc.nom.sg | he |
-| adhigacchati | verb | pr.3.sg | gets, finds, obtains, attains |
+| adhigacchati | verb | pr.3rd.sg | gets, finds, obtains, attains |
 | āyuṃ | noun | nt.acc.sg | long life, longevity |
 | datvā | verb | abs | having given, having offered, having donated |
 | balaṃ | noun | nt.acc.sg | strength, power, might |
@@ -50,10 +50,10 @@ yo yassa bhojanaṃ deti, so tassa deti pañca'pi
 | paṭibhānakaṃ. | noun | nt.acc.sg | understanding, intelligence, intuition |
 | dīgh'āyu | adj | masc.nom.sg | having long life |
 | yasavā | adj | masc.nom.sg | famous, renowned |
-| hoti | verb | pr.3.sg | he is |
+| hoti | verb | pr.3rd.sg | he is |
 | yattha | ind | | wherever, where |
 | yattha- | ind | | wherever, where |
-| upapajjati | verb | pr.3.sg | is reborn (in), re-arises (in) |
+| -upapajjati | verb | pr.3rd.sg | is reborn (in), re-arises (in) |
 
 **The wise-one is a longevity-giver, strength-giver, beauty-giver, understanding-giver. Intelligent man, who is giver of happiness, he attains happiness.**
 

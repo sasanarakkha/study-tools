@@ -8,22 +8,22 @@ Ti-lakkhaṇā
 sabbe saṅkhārā aniccā'ti, yadā paññāya passati. 
 atha nibbindati dukkhe, esa maggo visuddhiyā.
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | sabbe | adj | masc.nom.pl | all; every; whole; entire |
 | saṅkhārā | noun | masc.nom.pl | conditioned things, constructions, fabrications, formations |
 | aniccā | adj | masc.nom.pl | not stable; impermanent |
-| iti | ind | | thus, ” |
+| iti | ind | | thus, " |
 | yadā | ind | adv | whenever; when |
-| paññāya | verb | abs | knowing, understanding (or) noun f.ins.s with understanding |
-| passati | verb | pr.3.sg | he sees |
+| paññāya | verb | abs | knowing, understanding (or) noun fem.instr.sg with understanding |
+| passati | verb | pr.3rd.sg | he sees |
 
 **all conditioned things are impermanent' - when he sees it with understanding**
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | atha | ind | | then; and also |
-| nibbindati | verb | pr.3.sg | gets wearied of; is disgusted with |
+| nibbindati | verb | pr.3rd.sg | gets wearied of; is disgusted with |
 | dukkhe | noun | nt.loc.sg | in (regard to) suffering; pain; misery |
 | esa | pron | masc.nom.sg | that, he |
 | maggo | noun | masc.nom.sg | path, way |
@@ -36,7 +36,7 @@ atha nibbindati dukkhe, esa maggo visuddhiyā.
 sabbe saṅkhārā dukkhā'ti, yadā paññāya passati. 
 atha nibbindati dukkhe, esa maggo visuddhiyā.
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | sabbe | adj | masc.nom.pl | all; every; whole; entire |
 | saṅkhārā | noun | masc.nom.pl | conditioned things, constructions, fabrications, formations |
@@ -49,7 +49,7 @@ then he becomes disgusted with misery, this is the path to purity.**
 sabbe dhammā anattā'ti, yadā paññāya passati. 
 atha nibbindati dukkhe, esa maggo visuddhiyā.
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | sabbe | adj | masc.nom.pl | all; every; whole; entire |
 | dhammā | noun | masc.nom.pl | things, mental phenomena |
@@ -62,7 +62,7 @@ then he becomes disgusted with misery, this is the path to purity.**
 appakā te manussesu – ye janā pāra-gāmino 
 athāyaṃ itarā pajā – tīram-evānudhāvati
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | appakā | adj | masc.nom.pl | few things, few people, small amount |
 | te | pron | masc.nom.pl | they, those |
@@ -71,12 +71,12 @@ athāyaṃ itarā pajā – tīram-evānudhāvati
 | janā | noun | masc.nom.pl | the people |
 | pāragāmino | noun | masc.nom.pl | who go beyond, cross over, to the other shore |
 | atha- | ind | | then; and also, but |
-| ayaṃ | pron | fem.nom.sg | this, the |
+| -ayaṃ | pron | fem.nom.sg | this, the |
 | itarā | pron | fem.nom.sg | rest, common, ordinary |
 | pajā | noun | fem.nom.sg | people, population, generation, mankind |
 | tīram- | noun | nt.acc.sg | shore, bank |
-| eva- | ind | | only, even, just |
-| anudhāvati | verb | pr.3.sg | run along, run up and down, run back and forth |
+| -eva- | ind | | only, even, just |
+| -anudhāvati | verb | pr.3rd.sg | run along, run up and down, run back and forth |
 
 **Few are those among people, who are going to the other shore, but the rest of the people are just running along (this) shore.**
 
@@ -84,7 +84,7 @@ athāyaṃ itarā pajā – tīram-evānudhāvati
 ye ca kho sammad-akkhāte – dhamme dhammānuvattino 
 te janā pāram-essanti – maccu-dheyyaṃ sud'uttaraṃ
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | ye | pron | masc.nom.pl | those who, whoever |
 | ca | ind | | and |
@@ -95,7 +95,7 @@ te janā pāram-essanti – maccu-dheyyaṃ sud'uttaraṃ
 | te | pron | masc.nom.pl | those |
 | janā | noun | masc.nom.pl | men, people, population |
 | pāram- | ind | | beyond, on the other side (of) |
-| essanti | verb | fut.3.pl | they will go (to), will come (to), will reach |
+| -essanti | verb | fut.3rd.pl | they will go (to), will come (to), will reach |
 | maccudheyyaṃ | noun | nt.acc.sg | realm of death, sphere of death, power of death |
 | sud'uttaraṃ | adj | nt.acc.sg | extremely difficult to cross, very hard to escape |
 
@@ -105,17 +105,17 @@ te janā pāram-essanti – maccu-dheyyaṃ sud'uttaraṃ
 kaṇhaṃ dhammaṃ vippahāya – sukkaṃ bhāvetha paṇḍito 
 okā anokam-āgamma – viveke yattha dūramaṃ
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | kaṇhaṃ | adj | masc.acc.sg | dark, black, evil |
 | dhammaṃ | noun | masc.acc.sg | state of mind |
 | vippahāya | verb | ger | completely abandoning, totally renouncing |
 | sukkaṃ | adj | masc.acc.sg | pure, bright, good |
-| bhāvetha | verb | opt.refl.3.sg | should cultivate, could develop |
+| bhāvetha | verb | opt.refl.3rd.sg | should cultivate, could develop |
 | paṇḍito | noun | masc.nom.sg | sage, intelligent person, wise man |
 | okā | noun | nt.abl.sg | from home, abode |
 | anokam- | noun | nt.acc.sg | homelessness; independence |
-| āgamma | verb | ger | coming (to), arriving (at), meeting (with) |
+| -āgamma | verb | ger | coming (to), arriving (at), meeting (with) |
 | viveke | noun | masc.loc.sg | in seclusion, solitude |
 | yattha | ind | | wherever, where |
 | dūramaṃ | adj | nt.acc.sg | difficult to delight (in), hard to enjoy |
@@ -125,11 +125,11 @@ okā anokam-āgamma – viveke yattha dūramaṃ
 [Dhp 88](https://s.dhamma.gift/kn/dhp/index.html#dhp88)
 tatr'ābhiratim'iccheyya – hitvā kāme akiñcano
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | tatra- | ind | | there, in that place |
-| abhiratim- | noun | fem.acc.sg | pleasure, delight, contentment, happiness |
-| iccheyya | verb | opt.3.sg | should wish, want, desire |
+| -abhiratim- | noun | fem.acc.sg | pleasure, delight, contentment, happiness |
+| -iccheyya | verb | opt.3rd.sg | should wish, want, desire |
 | hitvā | verb | abs | having left, having left behind, having abandoned |
 | kāme | noun | masc.acc.pl | pleasures, sensual pleasures |
 | akiñcano | adj | masc.nom.sg | with nothing, is nothing, having no, possessionless |

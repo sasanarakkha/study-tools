@@ -4,16 +4,16 @@
 
 buddhaṃ saraṇaṃ gacchāmi. dhammaṃ saraṇaṃ gacchāmi. saṅghaṃ saraṇaṃ gacchāmi
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | saraṇaṃ | noun | nt.acc.sg | shelter, refuge, help, lit. protection |
-| gacchāmi | verb | pr.1.sg | I go |
+| gacchāmi | verb | pr.1st.sg | I go |
 
 **To the Buddha I go for refuge. To the Dhamma I go for refuge. To the Saṅgha I go for refuge.**
 
 dutiyam'pi buddhaṃ saraṇaṃ gacchāmi. dutiyam'pi dhammaṃ saraṇaṃ gacchāmi. dutiyam'pi saṅghaṃ saraṇaṃ gacchāmi
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | dutiyam'pi | adv+ind | | for the second time |
 
@@ -21,7 +21,7 @@ dutiyam'pi buddhaṃ saraṇaṃ gacchāmi. dutiyam'pi dhammaṃ saraṇaṃ gac
 
 tatiyam'pi buddhaṃ saraṇaṃ gacchāmi. tatiyam'pi dhammaṃ saraṇaṃ gacchāmi. tatiyam'pi saṅghaṃ saraṇaṃ gacchāmi
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | tatiyam'pi | adv+ind | | for the third time |
 

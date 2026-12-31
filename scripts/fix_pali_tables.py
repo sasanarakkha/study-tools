@@ -86,7 +86,7 @@ def remove_blank_headings(line: str) -> str:
 
 
 def add_missing_headers(content: str) -> str:
-    """Insert | Pāli | POS | Grammar | English | before the first word-analysis
+    """Insert | Pāḷi | POS | Grammar | English | before the first word-analysis
     row of each table that lacks a header. A word-analysis row is detected by
     having non-empty content in cols 2 (POS) and 3 (Grammar), where those
     cells contain known POS tags (noun, verb, adj, ind, pron, pp, prp, etc.)."""
@@ -115,8 +115,7 @@ def add_missing_headers(content: str) -> str:
         if (
             line.startswith("|")
             and not re.match(r"^\|[\s:]*-", line)  # not separator
-            and "Pāli" not in line  # not already a header
-            and "POS" not in line
+            and line.split("|")[1].strip() != "Pāḷi"  # not already a header
         ):
             parts = line.split("|")
             # Check col 2 (POS) contains a known POS tag
@@ -132,7 +131,7 @@ def add_missing_headers(content: str) -> str:
                         break
                 if not prev.startswith("|"):
                     cols = len(parts) - 2
-                    headers = ["Pāli", "POS", "Grammar", "English", "Construction"][
+                    headers = ["Pāḷi", "POS", "Grammar", "English", "Construction"][
                         :cols
                     ]
                     result.append("| " + " | ".join(headers) + " |")

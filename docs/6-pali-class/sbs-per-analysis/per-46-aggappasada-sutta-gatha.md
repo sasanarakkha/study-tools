@@ -5,7 +5,7 @@
 [AN 5.32](https://s.dhamma.gift/an/an5/index.html#an5.32)
 aggato ve pasannānaṃ, aggaṃ dhammaṃ vijānataṃ. agge buddhe pasannānaṃ, dakkhiṇeyye anuttare.
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | aggato | adj | masc.abl.sg | from highest, topmost, foremost |
 | ve | ind | | indeed, truly, really |
@@ -23,13 +23,13 @@ aggato ve pasannānaṃ, aggaṃ dhammaṃ vijānataṃ. agge buddhe pasannāna�
 
 agge dhamme pasannānaṃ, virāg'ūpasame sukhe. agge saṅghe pasannānaṃ, puññakkhette anuttare.
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | agge | adj | masc.loc.sg | in highest, topmost, foremost |
 | dhamme | noun | masc.loc.sg | in Teaching |
 | pasannānaṃ | noun | masc.dat.pl | for those who have faith, who have confidence |
 | virāga- | noun | | dispassion, detachment, indifference |
-| upasame | noun | masc.loc.sg | in calmness, peace |
+| -upasame | noun | masc.loc.sg | in calmness, peace |
 | sukhe | adj | masc.loc.sg | in pleasant, happy, good |
 | agge | adj | masc.loc.sg | in highest, topmost, foremost |
 | saṅghe | noun | masc.loc.sg | in Community |
@@ -41,14 +41,14 @@ agge dhamme pasannānaṃ, virāg'ūpasame sukhe. agge saṅghe pasannānaṃ, p
 
 aggasmiṃ dānaṃ dadataṃ, aggaṃ puññaṃ pavaḍḍhati. aggaṃ āyu ca vaṇṇo ca, yaso kitti sukhaṃ balaṃ.
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | aggasmiṃ | adj | masc.loc.sg | in highest, topmost, foremost |
 | dānaṃ | noun | nt.acc.sg | alms, gift, giving, offering, charity |
 | dadataṃ | prp | masc.dat.pl | for those who give, offering, bestowing |
 | aggaṃ | adj | nt.nom.sg | highest, topmost, foremost |
 | puññaṃ | noun | nt.nom.sg | merit, good deed, lit. (mental) purity |
-| pavaḍḍhati | verb | pr.3.sg | increases, grows |
+| pavaḍḍhati | verb | pr.3rd.sg | increases, grows |
 | aggaṃ | adj | nt.nom.sg | highest, topmost, foremost |
 | āyu | noun | nt.nom.sg | long life, longevity |
 | ca | ind | | and |
@@ -63,21 +63,21 @@ aggasmiṃ dānaṃ dadataṃ, aggaṃ puññaṃ pavaḍḍhati. aggaṃ āyu c
 
 aggassa dātā medhāvī, agga-dhamma-samāhito. deva-bhūto manusso vā, aggappatto pamodatī'ti.
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | aggassa | adj | masc.dat.sg | to highest, topmost, foremost |
 | dātā | noun | masc.nom.sg | one who gives, a giver |
 | medhāvī | noun | masc.nom.sg | intelligent man, wise man, lit. who has wisdom |
 | agga- | adj | | highest, topmost, foremost |
-| dhamma- | noun | | Teaching |
-| samāhito | pp | masc.nom.sg | composed, centered, settled, collected, concentrated |
+| -dhamma- | noun | | Teaching |
+| -samāhito | pp | masc.nom.sg | composed, centered, settled, collected, concentrated |
 | deva- | noun | | deity |
-| bhūto | pp | masc.nom.sg | become, born |
+| -bhūto | pp | masc.nom.sg | become, born |
 | manusso | noun | masc.nom.sg | human being, man, person |
 | vā | ind | | or |
 | agga- | adj | | highest, topmost, foremost |
-| patto | pp | masc.nom.sg | attained, reached, gained, found |
-| pamodatī'ti | verb | pr.3.sg | is delighted (with), is very happy (with), is jubilant |
+| -patto | pp | masc.nom.sg | attained, reached, gained, found |
+| pamodatī'ti | verb | pr.3rd.sg | is delighted (with), is very happy (with), is jubilant |
 
 **The wise one who gives to the foremost, who is settled in the foremost Teaching, having become a deity or human being, rejoices, having attained the foremost.**
 

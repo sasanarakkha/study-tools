@@ -5,25 +5,25 @@
 [SN 11.3](https://s.dhamma.gift/sn/sn11/index.html#sn11.3)
 iti'pi so bhagavā arahaṃ sammāsambuddho vijjācaraṇasampanno sugato lokavidū anuttaro purisadammasārathi satthā devamanussānaṃ buddho bhagavā'ti.
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | iti'pi | ind | | it is so, thus |
 | so | pron | masc.nom.sg | he |
 | bhagavā | noun | masc.nom.sg | Sublime One, Blessed One, Fortunate One, the Buddha |
 | arahaṃ | noun | masc.nom.sg | enlightened being, 4th stage of the path, lit. worthy one |
 | sammā- | ind | | completely, thoroughly, fully, totally, perfectly, rightly, correctly |
-| sambuddho | noun | masc.nom.sg | one who has thoroughly understood, being enlightened, a Buddha, fully awakened one |
+| -sambuddho | noun | masc.nom.sg | one who has thoroughly understood, being enlightened, a Buddha, fully awakened one |
 | vijjā- | noun | | knowledge, wisdom, understanding |
-| caraṇa- | noun | | behaviour, conduct |
-| sampanno | pp | masc.nom.sg | accomplished, fulfilled, completed, become endowed with |
+| -caraṇa- | noun | | behaviour, conduct |
+| -sampanno | pp | masc.nom.sg | accomplished, fulfilled, completed, become endowed with |
 | sugato | adj | masc.nom.sg | epithet of the Buddha, lit. well gone |
 | lokavidū | noun | masc.nom.sg | knower of the world (epithet of the Buddha) |
 | anuttaro | adj | masc.nom.sg | highest, unsurpassed, unexcelled, superior |
 | purisadamma- | noun | | trainable people |
-| sārathi | noun | masc.nom.sg | charioteer, driver |
+| -sārathi | noun | masc.nom.sg | charioteer, driver |
 | satthā | noun | masc.nom.sg | master, teacher |
 | deva- | noun | | deity(s), god(s) |
-| manussānaṃ | noun | masc.gen.pl | of humans |
+| -manussānaṃ | noun | masc.gen.pl | of humans |
 | buddho | adj | masc.nom.sg | awakened, woke up, understood |
 | bhagavā'ti | adj | masc.nom.sg | fortunate, illustrious, sublime, blessed, happy, glorious, auspicious |
 
@@ -31,10 +31,10 @@ iti'pi so bhagavā arahaṃ sammāsambuddho vijjācaraṇasampanno sugato lokavi
 
 svākkhāto bhagavatā dhammo sandiṭṭhiko akāliko ehipassiko opanayiko paccattaṃ veditabbo viññūhī'ti.
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | svākkhāto | adj | masc.nom.sg | well taught, well explained |
-| bhagavatā | noun | masc.ins.sg | by Sublime One, Blessed One, fortunate one, the Buddha |
+| bhagavatā | noun | masc.instr.sg | by Sublime One, Blessed One, fortunate one, the Buddha |
 | dhammo | noun | masc.nom.sg | the Teaching, Doctrine |
 | sandiṭṭhiko | adj | masc.nom.sg | visible, evident, presently perceivable |
 | akāliko | adj | masc.nom.sg | immediate, timeless |
@@ -42,18 +42,18 @@ svākkhāto bhagavatā dhammo sandiṭṭhiko akāliko ehipassiko opanayiko pacc
 | opanayiko | adj | masc.nom.sg | applicable, relevant, practical, useful, lit. leading towards (to the goal) |
 | paccattaṃ | adv | ind | for oneself, individually, personally |
 | veditabbo | ptp | masc.nom.sg | can be known, should be understood, must be experienced |
-| viññūhi | noun | masc.ins.pl | by wise people, sages, intelligent people |
+| viññūhi | noun | masc.instr.pl | by wise people, sages, intelligent people |
 
 **the Teaching is well explained by the Blessed One, visible, timeless, open to inspection, relevant, can be known individually by wise people.**
 
 supaṭipanno bhagavato sāvakasaṅgho ujupaṭipanno bhagavato sāvakasaṅgho ñāyapaṭipanno bhagavato sāvakasaṅgho sāmīcipaṭipanno bhagavato sāvakasaṅgho, yadidaṃ cattāri purisayugāni aṭṭha purisapuggalā esa bhagavato sāvakasaṅgho, āhuneyyo pāhuneyyo dakkhiṇeyyo añjalikaraṇīyo anuttaraṃ puññakkhettaṃ lokassā'ti.
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | supaṭipanno | adj | masc.nom.sg | going the right way, practiced well |
 | bhagavato | noun | masc.gen.sg | of Sublime One, Blessed One, fortunate one, the Buddha |
 | sāvaka- | noun | | disciple, pupil, lit. hearer |
-| saṅgho | noun | masc.nom.sg | Community, assembly |
+| -saṅgho | noun | masc.nom.sg | Community, assembly |
 | ujupaṭipanno | adj | masc.nom.sg | practices straightly, living uprightly |
 | ñāyapaṭipanno | adj | masc.nom.sg | following the correct method, walking in the right path |
 | sāmīcipaṭipanno | adj | masc.nom.sg | following the right way, living correctly |

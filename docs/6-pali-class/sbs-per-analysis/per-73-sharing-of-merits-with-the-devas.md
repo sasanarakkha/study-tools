@@ -7,26 +7,26 @@ Devata-Patti-Dāna
 [sri lanka]
 ettāvatā ca amhehi sambhataṃ puñña-sampadaṃ sabbe devā anumodantu sabba-sampatti-siddhiyā.
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | ettāvatā | ind | | to this extent, to this degree, so far |
 | ca | ind | | and |
-| amhehi | pron | 1.ins.pl | by us, with us |
+| amhehi | pron | 1st.instr.pl | by us, with us |
 | sambhataṃ | adj | fem.acc.sg | brought together, stored up, acquired |
 | puñña- | noun | | meritorious, good, wholesome, lit. (mental) pure |
-| sampadaṃ | noun | fem.acc.sg | attainment, achievement |
+| -sampadaṃ | noun | fem.acc.sg | attainment, achievement |
 | sabbe | adj | masc.nom.pl | all |
 | devā | noun | masc.nom.pl | deities |
-| anumodantu | verb | imp.3.pl | may they rejoice in |
+| anumodantu | verb | imp.3rd.pl | may they rejoice in |
 | sabba- | adj | | all |
-| sampatti | noun | fem.nom.sg | success, attainment; happiness, bliss, fortune |
-| siddhiyā | noun | fem.dat.sg | for accomplishment, success, prosperity |
+| -sampatti- | noun | fem.nom.sg | success, attainment; happiness, bliss, fortune |
+| -siddhiyā | noun | fem.dat.sg | for accomplishment, success, prosperity |
 
 **May all deities rejoice in meritorious achievement so far acquired by us, for the prosperity of all fortune.**
 
 ettāvatā ca amhehi sambhataṃ puñña-sampadaṃ sabbe bhūtā anumodantu sabba-sampatti-siddhiyā
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | bhūtā | noun | masc.nom.pl | beings, living beings |
 
@@ -34,7 +34,7 @@ ettāvatā ca amhehi sambhataṃ puñña-sampadaṃ sabbe bhūtā anumodantu sab
 
 ettāvatā ca amhehi sambhataṃ puñña-sampadaṃ sabbe sattā anumodantu sabba-sampatti-siddhiyā
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | sattā | noun | masc.nom.pl | beings, living beings, creatures |
 

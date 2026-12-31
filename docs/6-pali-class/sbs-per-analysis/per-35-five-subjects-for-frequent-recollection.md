@@ -7,11 +7,11 @@ Pañca-abhiṇha-paccavekkhaṇā
 [AN 5.57](https://s.dhamma.gift/an/an5/index.html#an5.57)
 jarā-dhammo'mhi jaraṃ anatīto
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | jarā- | noun | fem | decay; old age |
-| dhammo- | noun | masc.nom.sg | nature |
-| amhi | verb | pr.1.sg | I am |
+| -dhammo- | noun | masc.nom.sg | nature |
+| -amhi | verb | pr.1st.sg | I am |
 | jaraṃ | noun | fem.acc.sg | decay; old age |
 | anatīto | pp | masc.nom.sg | not passed, not free from, unavoidable |
 
@@ -19,11 +19,11 @@ jarā-dhammo'mhi jaraṃ anatīto
 
 byādhi-dhammo'mhi byādhiṃ anatīto
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | byādhi- | noun | nt | sickness, disease |
-| dhammo- | noun | masc.nom.sg | nature |
-| amhi | verb | pr.1.sg | I am |
+| -dhammo- | noun | masc.nom.sg | nature |
+| -amhi | verb | pr.1st.sg | I am |
 | byādhiṃ | noun | masc.acc.sg | sickness, disease |
 | anatīto | pp | masc.nom.sg | not passed, not free from, unavoidable |
 
@@ -31,11 +31,11 @@ byādhi-dhammo'mhi byādhiṃ anatīto
 
 maraṇa-dhammo'mhi maraṇaṃ anatīto
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | maraṇa- | noun | nt | death |
-| dhammo- | noun | masc.nom.sg | nature |
-| amhi | verb | pr.1.sg | I am |
+| -dhammo- | noun | masc.nom.sg | nature |
+| -amhi | verb | pr.1st.sg | I am |
 | maraṇaṃ | noun | nt.acc.sg | death |
 | anatīto | pp | masc.nom.sg | not passed, not free from, unavoidable |
 
@@ -43,10 +43,10 @@ maraṇa-dhammo'mhi maraṇaṃ anatīto
 
 sabbehi me piyehi manāpehi nānābhāvo vinābhāvo
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | sabbehi | adj | masc.abl.pl | from all; every |
-| me | pron | 1.dat.sg | to me |
+| me | pron | 1st.dat.sg | to me |
 | piyehi | adj | masc.abl.pl | from dear; amiable |
 | manāpehi | adj | masc.abl.pl | from pleasing; charming |
 | nānābhāvo | noun | masc.nom.sg | separation, parting, differentiation lit. become different |
@@ -57,38 +57,38 @@ sabbehi me piyehi manāpehi nānābhāvo vinābhāvo
 kamma-s'sako'mhi kamma-dāyādo kamma-yoni kamma-bandhu kamma-paṭisaraṇo.
 yaṃ kammaṃ karissāmi - kalyāṇaṃ vā pāpakaṃ vā - tassa dāyādo bhavissāmi.
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | kamma- | noun | | action, deed, work |
-| sako- | adj | masc.nom.sg | one's own (property, possessions, etc) |
-| amhi | verb | pr.1.sg | I am |
+| -sako- | adj | masc.nom.sg | one's own (property, possessions, etc) |
+| -amhi | verb | pr.1st.sg | I am |
 | kamma- | noun | | action, deed, work |
-| dāyādo | noun | masc.nom.sg | heir, inheritor, lit. receiver of what is given |
+| -dāyādo | noun | masc.nom.sg | heir, inheritor, lit. receiver of what is given |
 | kamma- | noun | | action, deed, work |
-| yoni | noun | fem.nom.sg | conception, birth, womb, origin |
+| -yoni | noun | fem.nom.sg | conception, birth, womb, origin |
 | kamma- | noun | | action, deed, work |
-| bandhu | noun | masc.nom.sg | relative, relation, lit. tied to |
+| -bandhu | noun | masc.nom.sg | relative, relation, lit. tied to |
 | kamma- | noun | | action, deed, work |
-| paṭisaraṇo | noun | masc.nom.sg | protection, shelter, refuge |
+| -paṭisaraṇo | noun | masc.nom.sg | protection, shelter, refuge |
 | yaṃ | pron | nt.acc.sg | whatever |
 | kammaṃ | noun | nt.acc.sg | action, deed, work |
-| karissāmi | verb | fut.1.sg | I will do |
+| karissāmi | verb | fut.1st.sg | I will do |
 | kalyāṇaṃ | adj | nt.acc.sg | good, favourable, propitious, beneficial |
 | vā | ind | | or |
 | pāpakaṃ | adj | nt.acc.sg | evil, criminal, wrong, bad, vicious |
 | vā | ind | | or |
 | tassa | pron | nt.gen.sg | of that |
 | dāyādo | noun | masc.nom.sg | heir, inheritor, lit. receiver of what is given |
-| bhavissāmi | verb | fut.1.sg | I will be |
+| bhavissāmi | verb | fut.1st.sg | I will be |
 
 **I am possessing of actions, inheriting of actions, born from actions, bound by actions, protected by actions, whatever action I will do - good or bad - of that I will be the heir.**
 
 evaṃ amhehi abhiṇhaṃ paccavekkhitabbaṃ
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | evaṃ | ind | | thus |
-| amhehi | pron | 1.ins.pl | by us |
+| amhehi | pron | 1st.instr.pl | by us |
 | abhiṇhaṃ | ind | adv | often; repeatedly |
 | paccavekkhitabbaṃ | ptp | nt.nom.sg | should be considered; contemplated |
 

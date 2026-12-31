@@ -21,7 +21,7 @@ Files that may be useful with this analysis:
 
 **VERSES**
 
-- [The Buddha’s First Exclamation](sbs-per-analysis/per-07-the-buddhas-first-exclamation.md)
+- [The Buddha's First Exclamation](sbs-per-analysis/per-07-the-buddhas-first-exclamation.md)
 - [Respect for the Dhamma](sbs-per-analysis/per-08-respect-for-the-dhamma.md)
 - [Going to True and False Refuges](sbs-per-analysis/per-09-going-to-true-and-false-refuges.md)
 - [The Pāṭimokkha Exhortation](sbs-per-analysis/per-10-the-patimokkha-exhortation.md)
@@ -47,7 +47,7 @@ Files that may be useful with this analysis:
 - [Principles of Cordiality](sbs-per-analysis/per-27-principles-of-cordiality.md)
 - [Principles of Non-Decline](sbs-per-analysis/per-28-principles-of-non-decline.md)
 - [Striving According to the Dhamma](sbs-per-analysis/per-29-striving-according-to-the-dhamma.md)
-- [The Buddha’s Final Instruction](sbs-per-analysis/per-30-the-buddhas-final-instruction.md)
+- [The Buddha's Final Instruction](sbs-per-analysis/per-30-the-buddhas-final-instruction.md)
 
 **REFLECTIONS**
 
@@ -69,7 +69,7 @@ Files that may be useful with this analysis:
 **THANKSGIVING RECITATION**
 
 - [Yathā vāri-vahā](sbs-per-analysis/per-42-yatha-vari-vaha.md)
-- [Ratanattayānubhāv’ādi-gāthā](sbs-per-analysis/per-43-ratanattayanubhavadi-gatha.md)
+- [Ratanattayānubhāv'ādi-gāthā](sbs-per-analysis/per-43-ratanattayanubhavadi-gatha.md)
 - [Bhojana-dānānumodanā](sbs-per-analysis/per-44-bhojana-dananumodana.md)
 - [Culla-maṅgala-cakka-vāḷa](sbs-per-analysis/per-45-culla-mangala-cakka-vala.md)
 - [Aggappasāda-sutta-gāthā](sbs-per-analysis/per-46-aggappasada-sutta-gatha.md)
@@ -89,8 +89,8 @@ The [Word by Word Analysis of SBS Anumodana made by Ven. Ṭhanuttamo](sbs-per-a
 - [Karaṇīya-metta-sutta](sbs-per-analysis/per-55-karaniya-metta-sutta.md)
 - [Khandha-parittaṃ](sbs-per-analysis/per-56-khandha-parittam.md)
 - [Buddha-dhamma-saṅgha-guṇā](sbs-per-analysis/per-57-buddha-dhamma-sangha-guna.md)
-- [Yaṅ’kiñci ratanaṃ loke](sbs-per-analysis/per-58-yan-kinci-ratanam-loke.md)
-- [Bojjh’aṅga-parittaṃ](sbs-per-analysis/per-59-bojjhanga-parittam.md)
+- [Yaṅ'kiñci ratanaṃ loke](sbs-per-analysis/per-58-yan-kinci-ratanam-loke.md)
+- [Bojjh'aṅga-parittaṃ](sbs-per-analysis/per-59-bojjhanga-parittam.md)
 - [Abhaya-parittaṃ](sbs-per-analysis/per-60-abhaya-parittam.md)
 - [Devatā-uyyojana-gāthā](sbs-per-analysis/per-61-devata-uyyojana-gatha.md)
 - [Jaya-maṅgala-aṭṭha-gāthā](sbs-per-analysis/per-62-jaya-mangala-attha-gatha.md)

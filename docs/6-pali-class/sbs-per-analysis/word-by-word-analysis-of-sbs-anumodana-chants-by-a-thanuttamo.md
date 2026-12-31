@@ -138,137 +138,137 @@ Duration of life, beauty, happiness and strength.
 
 **(a)**
 
-*yathā*: (“just as” – *nipāta* introducing the main clause).
+*yathā*: ("just as" – *nipāta* introducing the main clause).
 
-*vārivahā*: (“rivers” – m. n. nom. pl. sentence subject).
+*vārivahā*: ("rivers" – m. n. nom. pl. sentence subject).
 
-*pūrā*: (“full” – m. adj. nom. pl. in agreement with *vārivahā*).
+*pūrā*: ("full" – m. adj. nom. pl. in agreement with *vārivahā*).
 
-*paripūrenti*:   (“cause to fill” – caus. [of *paripūrati*] vb. third pers. act. pl. predicate of
+*paripūrenti*:   ("cause to fill" – caus. [of *paripūrati*] vb. third pers. act. pl. predicate of
 
 *vārivahā*).
 
-*sāgaraṁ*:  (“ocean”, “sea” – m. n., acc. sg. object of main clause).
+*sāgaraṁ*:  ("ocean", "sea" – m. n., acc. sg. object of main clause).
 
-*evameva*:  (“in this way” [*evaṃ* + *eva*] – conjunctive *nipāta* introducing the subordinate
+*evameva*:  ("in this way" [*evaṃ* + *eva*] – conjunctive *nipāta* introducing the subordinate
 
 clause).
 
-*ito*:    (“from here”, “from this world” – adv. *nipāta*).
+*ito*:    ("from here", "from this world" – adv. *nipāta*).
 
-*dinnaṁ*:  (“that which is given” – pp. vb. [of *deti*] functioning as neutr. n. nom. sg.
+*dinnaṁ*:  ("that which is given" – pp. vb. [of *deti*] functioning as neutr. n. nom. sg.
 
 subject of subordinate clause).
 
-*petānaṁ*:   (“the departed spirits” – m. n. dat. pl. object of subordinate clause).
+*petānaṁ*:   ("the departed spirits" – m. n. dat. pl. object of subordinate clause).
 
-*upakappati*:  (“benefits”, “serves” – vb. pres. ind. third pers. act. sg. sentence predicate).
+*upakappati*:  ("benefits", "serves" – vb. pres. ind. third pers. act. sg. sentence predicate).
 
 **(b)**
 
-*icchitaṁ*:  (“that which is wished [for]” – pp. vb. [of *icchati*] functioning as neutr. n. nom.
+*icchitaṁ*:  ("that which is wished [for]" – pp. vb. [of *icchati*] functioning as neutr. n. nom.
 
 sg. subject of main clause).
 
-*patthitaṁ*:  (“that which is desired” – pp. vb. [of *pattheti*] functioning as neutr. n. nom.
+*patthitaṁ*:  ("that which is desired" – pp. vb. [of *pattheti*] functioning as neutr. n. nom.
 
 sg. subject of main clause).
 
-*tumhaṁ*:  (“of you”, “your” – second pers. pers. pron. gen. pl. functioning as poss.
+*tumhaṁ*:  ("of you", "your" – second pers. pers. pron. gen. pl. functioning as poss.
 
 adj. modifying *icchitaṁ* and *patthitaṁ*).
 
-*khippameva*:  (“just quickly” [*khippaṃ* + *eva*] – adv. compound).
+*khippameva*:  ("just quickly" [*khippaṃ* + *eva*] – adv. compound).
 
-*samijjhatu*: (“may take effect”, “prosper” – imp. vb. [of *samijjhati*] third pers. act. sg.
+*samijjhatu*: ("may take effect", "prosper" – imp. vb. [of *samijjhati*] third pers. act. sg.
 
 predicate of main clause).
 
-*sabbe*:   (“all” – m. adj. pron. nom. pl. in agreement with *saṅkappā*).
+*sabbe*:   ("all" – m. adj. pron. nom. pl. in agreement with *saṅkappā*).
 
-*pūrentu*:   (“be fulfilled” – imp. vb. [of *pūreti*] third pers. act. pl. predicate of main
+*pūrentu*:   ("be fulfilled" – imp. vb. [of *pūreti*] third pers. act. pl. predicate of main
 
 clause).
 
-*saṅkappā*:  (“intentions”, “aspirations” – m. n. nom. pl. subject of main clause).
+*saṅkappā*:  ("intentions", "aspirations" – m. n. nom. pl. subject of main clause).
 
-*cando*:    (“the moon” – m. n. nom. sg. subject of comparative subordinate clause).
+*cando*:    ("the moon" – m. n. nom. sg. subject of comparative subordinate clause).
 
-*paṇṇaraso*:  (“on the fifteenth [lit.: ‘fifteen’]” – m. adj. cardinal num. [used as ordinal]
+*paṇṇaraso*:  ("on the fifteenth [lit. 'fifteen']" – m. adj. cardinal num. [used as ordinal]
 
 nom. sg. [having a locative sense] in agreement with *cando*).
 
-*yathā*:   (“just as”, “as”, “like” – *nipāta* introducing a comparison with *cando*).
+*yathā*:   ("just as", "as", "like" – *nipāta* introducing a comparison with *cando*).
 
-*maṇijotiraso*:  (“wish-fulfilling gem”, “philosopher’s stone” [*maṇi* – “gem” + *joti* – “radiance” +
+*maṇijotiraso*:  ("wish-fulfilling gem", "philosopher's stone" [*maṇi* – "gem" + *joti* – "radiance" +
 
-*rasa* – “taste”, “flavor”] – m. nom. sg. nominal compound subject of
+*rasa* – "taste", "flavor"] – m. nom. sg. nominal compound subject of
 
 comparative subordinate clause).
 
-*yathā*:   (“just as”, “as”, “like” – *nipāta* introducing another comparison with
+*yathā*:   ("just as", "as", "like" – *nipāta* introducing another comparison with
 
 *maṇijotiraso*).
 
 **(c)**
 
-*sabbītiyo*:  (“all calamity”, “all distress” [*sabbā* + *ītiyo*] – f. nom. pl. nominal compound
+*sabbītiyo*:  ("all calamity", "all distress" [*sabbā* + *ītiyo*] – f. nom. pl. nominal compound
 
 subject of main clause).
 
-*vivajjantu*:  (“be avoided” – imp. vb. [of *vivajjati*] third pers. act. pl. predicate of main
+*vivajjantu*:  ("be avoided" – imp. vb. [of *vivajjati*] third pers. act. pl. predicate of main
 
 clause).
 
-*sabbarogo*:   (“all illness” [*sabbo* + *rogo*] – m. nom. sg. compound subject of main
+*sabbarogo*:   ("all illness" [*sabbo* + *rogo*] – m. nom. sg. compound subject of main
 
 clause).
 
-*vinassatu*:  (“be destroyed” – imp. vb. [of *vinassati*] third pers. act. sg. predicate of main
+*vinassatu*:  ("be destroyed" – imp. vb. [of *vinassati*] third pers. act. sg. predicate of main
 
 clause).
 
-*mā*:    (“not” – prohibitive *nipāta*).
+*mā*:    ("not" – prohibitive *nipāta*).
 
-*te*:    (“for you” – pers. pron. second pers. dat. sg. indirect object of main clause).
+*te*:    ("for you" – pers. pron. second pers. dat. sg. indirect object of main clause).
 
-*bhavatvantarāyo*: (“may be danger [or ‘impediment’]” [*bhavatu* – “may there be” + *antarāyo* –
+*bhavatvantarāyo*: ("may be danger [or 'impediment']" [*bhavatu* – "may there be" + *antarāyo* –
 
-“danger or impediment”] – sandhi; *antarāyo* m. n. nom. sg. subject of main
+"danger or impediment"] – sandhi; *antarāyo* m. n. nom. sg. subject of main
 
 clause).
 
-*sukhī*:   (“happy” – m. adj. nom. sg.)
+*sukhī*:   ("happy" – m. adj. nom. sg.)
 
-*dīghāyuko*:  (“long-lived” – m. adj. nom. sg.)
+*dīghāyuko*:  ("long-lived" – m. adj. nom. sg.)
 
-*bhava*:   (“may you be” – imp. vb. second pers. act. sg.)
+*bhava*:   ("may you be" – imp. vb. second pers. act. sg.)
 
 **(d)**
 
-*abhivādanasīlissa*:   (“for the one who is habitually respectful” – m. adj. dat. sg. nominal compound used
+*abhivādanasīlissa*:   ("for the one who is habitually respectful" – m. adj. dat. sg. nominal compound used
 
 substantively).
 
-*niccaṁ*:   (“constantly”– neutr. adj. used adverbially).
+*niccaṁ*:   ("constantly"– neutr. adj. used adverbially).
 
-*vuḍḍhāpacāyino*: (“for the one who honors elders” [*vuḍḍhā* + *apacāyino*] – m. adj. dat. sg.
+*vuḍḍhāpacāyino*: ("for the one who honors elders" [*vuḍḍhā* + *apacāyino*] – m. adj. dat. sg.
 
 compound used substantively).
 
-*cattāro*:   (“four” – m. adj. cardinal num. nom. pl. in agreement with *dhammā*).
+*cattāro*:   ("four" – m. adj. cardinal num. nom. pl. in agreement with *dhammā*).
 
-*dhammā*:   (“things”, “qualities” – m. n. nom. pl.)
+*dhammā*:   ("things", "qualities" – m. n. nom. pl.)
 
-*vaḍḍhanti*:  (“increase” – vb. pres. ind. third pers. act. pl. with fut. indication).
+*vaḍḍhanti*:  ("increase" – vb. pres. ind. third pers. act. pl. with fut. indication).
 
-*āyu*:    (“longevity”, “duration of life” – neutr. n. nom. sg.)
+*āyu*:    ("longevity", "duration of life" – neutr. n. nom. sg.)
 
-*vaṇṇo*:   (“looks”, “appearance”, “beauty” – m. n. nom. sg.)
+*vaṇṇo*:   ("looks", "appearance", "beauty" – m. n. nom. sg.)
 
-*sukhaṁ*:  (“pleasantness”, “pleasure” – neutr. n. nom. sg.)
+*sukhaṁ*:  ("pleasantness", "pleasure" – neutr. n. nom. sg.)
 
-*balaṁ*:   (“strength” – neutr. n. nom. sg.)
+*balaṁ*:   ("strength" – neutr. n. nom. sg.)
 
 ## **Recitation (2)**
 
@@ -320,77 +320,77 @@ May they be yours!
 
 ### **Grammatical Analysis (2)**
 
-*ratanattayānubhāvena*:  (“by the power of the triple gem” [*ratanaṃ* + *taya* + *ānubhāvena*] –
+*ratanattayānubhāvena*:  ("by the power of the triple gem" [*ratanaṃ* + *taya* + *ānubhāvena*] –
 
 neutr. instr. sg. nominal compound).
 
-*ratanattayatejasā*:  (“by the splendor of the triple gem” [*ratanaṃ* + *taya* + *tejasā*] –
+*ratanattayatejasā*:  ("by the splendor of the triple gem" [*ratanaṃ* + *taya* + *tejasā*] –
 
 neutr. instr. sg. nominal compound).
 
-*dukkharogabhayāverā*:  (“suffering, sickness, fear and animosity” – neutr. nom. pl.
+*dukkharogabhayāverā*:  ("suffering, sickness, fear and animosity" – neutr. nom. pl.
 
 nominal compound).
 
-*sokā*:     (“sorrows” – m. n. nom. pl.)
+*sokā*:     ("sorrows" – m. n. nom. pl.)
 
-*sattu*:     (“enemy”, “enmity [fits context]” – m. n. nom. sg.)
+*sattu*:     ("enemy", "enmity [fits context]" – m. n. nom. sg.)
 
-*cupaddavā*:   (“and misfortunes” [*ca* + *upaddavā*] – sandhi; *upaddavā* m. n. nom. pl.).
+*cupaddavā*:   ("and misfortunes" [*ca* + *upaddavā*] – sandhi; *upaddavā* m. n. nom. pl.).
 
-*anekā*:    (“varied”, “several”, “many” – m. adj. nom. pl. in agreement with
+*anekā*:    ("varied", "several", "many" – m. adj. nom. pl. in agreement with
 
 *antarāyā*).
 
-*antarāyā*:    (“dangers”, “impediments” – m. n. nom. pl.)
+*antarāyā*:    ("dangers", "impediments" – m. n. nom. pl.)
 
-*pi*:    (“also” [oftentimes untranslatable] – conjunctive *nipāta*).
+*pi*:    ("also" [oftentimes untranslatable] – conjunctive *nipāta*).
 
-*vinassantu*:   (“be destroyed” – imp. vb. [of *vinassati*] third pers. act. pl.)
+*vinassantu*:   ("be destroyed" – imp. vb. [of *vinassati*] third pers. act. pl.)
 
-*asesato*:   (“without omission”, “entirely” – m. adj. abl. sg. used adverbially).
+*asesato*:   ("without omission", "entirely" – m. adj. abl. sg. used adverbially).
 
-*jayasiddhi*:    (“victory and success” [*jayo* + *siddhi*] – f. nom. sg. nominal compound).
+*jayasiddhi*:    ("victory and success" [*jayo* + *siddhi*] – f. nom. sg. nominal compound).
 
-*dhanaṁ*:   (“wealth” – neutr. n. nom. sg.)
+*dhanaṁ*:   ("wealth" – neutr. n. nom. sg.)
 
-*lābhaṁ*:   (“gain” – m. n. nom. sg.)
+*lābhaṁ*:   ("gain" – m. n. nom. sg.)
 
-*sotthi*:     (“well-being” – f. n. nom. sg.)
+*sotthi*:     ("well-being" – f. n. nom. sg.)
 
-*bhāgyaṁ*:    (“fortune” – neutr. n. nom. sg.)
+*bhāgyaṁ*:    ("fortune" – neutr. n. nom. sg.)
 
-*sukhaṁ*:    (“pleasure” – neutr. n. nom. sg.)
+*sukhaṁ*:    ("pleasure" – neutr. n. nom. sg.)
 
-*balaṁ*:    (“strength” – neutr. n. nom. sg.)
+*balaṁ*:    ("strength" – neutr. n. nom. sg.)
 
-*siri*:     (“luck”, “glory”, “wealth” – f. n. nom. sg.)
+*siri*:     ("luck", "glory", "wealth" – f. n. nom. sg.)
 
-*āyu*:     (“longevity”, “duration of life” – neutr. n. nom. sg.)
+*āyu*:     ("longevity", "duration of life" – neutr. n. nom. sg.)
 
-*ca*:     (“and” – conjunctive *nipāta*).
+*ca*:     ("and" – conjunctive *nipāta*).
 
-*vaṇṇo*:     (“looks”, “appearance”, “beauty” – m. n. nom. sg.)
+*vaṇṇo*:     ("looks", "appearance", "beauty" – m. n. nom. sg.)
 
-*bhogaṁ*:    (“riches”, “possessions” – neutr. n. nom. sg.)
+*bhogaṁ*:    ("riches", "possessions" – neutr. n. nom. sg.)
 
-*vuḍḍhī*:     (“prosperity” – f. n. nom. sg.)
+*vuḍḍhī*:     ("prosperity" – f. n. nom. sg.)
 
-*yasavā*:    (“fame [lit.: ‘possessing fame’]” – m. adj. used substantively).
+*yasavā*:    ("fame [lit. 'possessing fame']" – m. adj. used substantively).
 
-*satavassā*:    (“hundred years” [*sataṃ* + *vassā*] – m. nom. pl. adjectival compound in
+*satavassā*:    ("hundred years" [*sataṃ* + *vassā*] – m. nom. pl. adjectival compound in
 
 agreement with *āyū*).
 
-*āyū*:     (“durations of life”, “life spans” – neutr. n. nom. pl.)
+*āyū*:     ("durations of life", "life spans" – neutr. n. nom. pl.)
 
-*jīvasiddhī*:    (“successes [or “accomplishments’, ‘prosperities’] in life” – f. nom. pl.
+*jīvasiddhī*:    ("successes [or "accomplishments', 'prosperities'] in life" – f. nom. pl.
 
 nominal compound).
 
-*bhavantu*:    (“may they be” – imp. vb. [of *bhavati*] third pers. act. pl.)
+*bhavantu*:    ("may they be" – imp. vb. [of *bhavati*] third pers. act. pl.)
 
-*te*:    (“for you” – second pers. pers. pron. dat. sg.)
+*te*:    ("for you" – second pers. pers. pron. dat. sg.)
 
 ## **Recitation (3)**
 
@@ -432,53 +432,53 @@ Wherever he is reborn.
 
 ### **Grammatical Analysis (3)**
 
-*āyudo*:    (“the one who gives life” [*āyu* + *do*, i.e. root *dā*] – m. n. nom. sg.)
+*āyudo*:    ("the one who gives life" [*āyu* + *do*, i.e. root *dā*] – m. n. nom. sg.)
 
-*balado*:   (“the one who gives strength” [*bala* + *do*, i.e. root *dā*] – m. n. nom. sg.)
+*balado*:   ("the one who gives strength" [*bala* + *do*, i.e. root *dā*] – m. n. nom. sg.)
 
-*dhīro*:   (“the wise one” – m. n. nom. sg.)
+*dhīro*:   ("the wise one" – m. n. nom. sg.)
 
-*vaṇṇado*:  (“the one who gives beauty” [*vaṇṇa* + *do*, i.e. root *dā*] – m. n. nom. sg.)
+*vaṇṇado*:  ("the one who gives beauty" [*vaṇṇa* + *do*, i.e. root *dā*] – m. n. nom. sg.)
 
-*paṭibhānado*:  (“the one who gives intelligence” [*paṭibhāna* + *do*, i.e. root *dā*] – m. n. nom. sg.)
+*paṭibhānado*:  ("the one who gives intelligence" [*paṭibhāna* + *do*, i.e. root *dā*] – m. n. nom. sg.)
 
-*sukhassa*:   (“of pleasure” – neutr. n. gen. sg.)
+*sukhassa*:   ("of pleasure" – neutr. n. gen. sg.)
 
-*dātā*:    (“the giver”, “the one who gives” – m. nom. ag. nom. sg.)
+*dātā*:    ("the giver", "the one who gives" – m. nom. ag. nom. sg.)
 
-*medhāvī*:  (“who is wise”, “wise” – m. poss. adj. nom. sg. in agreement with *dātā*).
+*medhāvī*:  ("who is wise", "wise" – m. poss. adj. nom. sg. in agreement with *dātā*).
 
-*sukhaṁ*:   (“pleasure” – neutr. n. acc. sg.)
+*sukhaṁ*:   ("pleasure" – neutr. n. acc. sg.)
 
-*so*:    (“he” –  third pers. pers. pron. nom. sg.)
+*so*:    ("he" –  third pers. pers. pron. nom. sg.)
 
-*adhigacchati*:  (“attains” – vb. pres. ind. third pers. act. sg.)
+*adhigacchati*:  ("attains" – vb. pres. ind. third pers. act. sg.)
 
-*āyuṁ*:    (“life” – neutr. n. acc. sg.)
+*āyuṁ*:    ("life" – neutr. n. acc. sg.)
 
-*datvā*:    (“having given” – vb. abs.)
+*datvā*:    ("having given" – vb. abs.)
 
-*balaṁ*:    (“strength” – neutr. n. acc. sg.)
+*balaṁ*:    ("strength" – neutr. n. acc. sg.)
 
-*vaṇṇaṁ*:  (“looks”, “appearance”, “beauty” – m. n. acc. sg.)
+*vaṇṇaṁ*:  ("looks", "appearance", "beauty" – m. n. acc. sg.)
 
-*sukhaṃ* (*sukhaṃ*): (“pleasure” – neutr. n. acc. sg.)
+*sukhaṃ* (*sukhaṃ*): ("pleasure" – neutr. n. acc. sg.)
 
-*ca*:    (“and” – conjunctive *nipāta*).
+*ca*:    ("and" – conjunctive *nipāta*).
 
-*paṭibhānakaṁ*:  (“intelligence” – neutr. n. acc. sg.)
+*paṭibhānakaṁ*:  ("intelligence" – neutr. n. acc. sg.)
 
-*dīghāyu*:   (“long-lived” – masc. nom. sg. adjectival compound modifying *so*).
+*dīghāyu*:   ("long-lived" – masc. nom. sg. adjectival compound modifying *so*).
 
-*yasavā*:   (“famous” – masc. nom. sg. poss. adjective modifying *so*).
+*yasavā*:   ("famous" – masc. nom. sg. poss. adjective modifying *so*).
 
-*hoti*:   (“is” – auxiliary vb. pres. ind. third pers. act. sg.)
+*hoti*:   ("is" – auxiliary vb. pres. ind. third pers. act. sg.)
 
-*yattha*:    (“where” – adv. *nipāta*).
+*yattha*:    ("where" – adv. *nipāta*).
 
-*yatthūpapajjati*:[^1] (“where he is reborn” [*yattha* + *upapajjati* + *iti*]; *upapajjati* – vb. pres. ind. third pers. act. sg.)
+*yatthūpapajjati*:[^1] ("where he is reborn" [*yattha* + *upapajjati* + *iti*]; *upapajjati* – vb. pres. ind. third pers. act. sg.)
 
-[^1]: The reduplication of *yattha* indicates an indefinite sense “wherever”.
+[^1]: The reduplication of *yattha* indicates an indefinite sense "wherever".
 
 ## **Recitation (4)**
 
@@ -548,7 +548,7 @@ Through the power of the Triple Gem,
 
 The power of the 84,000 Dhamma aggregates,
 
-The power of the tipiṭaka, the power of the Conqueror’s disciples:
+The power of the tipiṭaka, the power of the Conqueror's disciples:
 
 May all your illnesses, fears, dangers,
 
@@ -576,117 +576,117 @@ May they be yours!
 
 **(a)**
 
-*sabbabuddhānubhāvena*:  (“by the power of all Buddhas” [*sabbe* + *buddhā* + *ānubhāvena*] – m. instr. sg. nominal compound).
+*sabbabuddhānubhāvena*:  ("by the power of all Buddhas" [*sabbe* + *buddhā* + *ānubhāvena*] – m. instr. sg. nominal compound).
 
-*sabbadhammānubhāvena*:  (“by the power of all Dhammas” [*sabbe* + *dhammā* + *ānubhāvena*] – m. instr. sg. nominal compound).
+*sabbadhammānubhāvena*:  ("by the power of all Dhammas" [*sabbe* + *dhammā* + *ānubhāvena*] – m. instr. sg. nominal compound).
 
-*sabbasaṅghānubhāvena*: (“by the power of all Saṅghas” [*sabbe* + *saṅghā* + *ānubhāvena*] – m. instr. sg. nominal compound).
+*sabbasaṅghānubhāvena*: ("by the power of all Saṅghas" [*sabbe* + *saṅghā* + *ānubhāvena*] – m. instr. sg. nominal compound).
 
-*buddharatanaṁ*:   (“the gem of the Buddha” – [*buddho* + *ratanaṃ*] – neutr. nom. sg. nominal compound).
+*buddharatanaṁ*:   ("the gem of the Buddha" – [*buddho* + *ratanaṃ*] – neutr. nom. sg. nominal compound).
 
-*dhammaratanaṁ*:   (“the gem of the dhamma” – [*dhammo* + *ratanaṃ*] – neutr. nom. sg. nominal compound).
+*dhammaratanaṁ*:   ("the gem of the dhamma" – [*dhammo* + *ratanaṃ*] – neutr. nom. sg. nominal compound).
 
-*saṅgharatanaṁ*:  (“the gem of the saṅgha” – [*saṅgho* + *ratanaṃ*] – neutr. nom. sg. nominal compound).
+*saṅgharatanaṁ*:  ("the gem of the saṅgha" – [*saṅgho* + *ratanaṃ*] – neutr. nom. sg. nominal compound).
 
-*tiṇṇaṁ*:    (“three” – neutr. adj. cardinal num. gen. pl. in agreement with *ratanānaṃ*).
+*tiṇṇaṁ*:    ("three" – neutr. adj. cardinal num. gen. pl. in agreement with *ratanānaṃ*).
 
-*ratanānaṁ*:   (“of the gems” – neutr. n. gen. pl.)
+*ratanānaṁ*:   ("of the gems" – neutr. n. gen. pl.)
 
-*ānubhāvena*:   (“by the power” – m. n. instr. sg.)
+*ānubhāvena*:   ("by the power" – m. n. instr. sg.)
 
-*caturāsītisahassadhammakkhandhānubhāvena*: (“by the power of the 84,000 aggregates of the dhamma” [*catur* + *asīti* + *sahassa* + *dhamma* + *khandha* + *ānubhāvena*] – m. instr. sg. nominal compound).
+*caturāsītisahassadhammakkhandhānubhāvena*: ("by the power of the 84,000 aggregates of the dhamma" [*catur* + *asīti* + *sahassa* + *dhamma* + *khandha* + *ānubhāvena*] – m. instr. sg. nominal compound).
 
-*piṭakattayānubhāvena*:  (“by the power of the three piṭakas” [*piṭaka* + *taya* + *ānubhāvena*] – m. instr. sg. nominal compound).
+*piṭakattayānubhāvena*:  ("by the power of the three piṭakas" [*piṭaka* + *taya* + *ānubhāvena*] – m. instr. sg. nominal compound).
 
-*jinasāvakānubhāvena*:  (“by the power of the Conqueror’s disciples” – m. instr. sg. nominal compound).
+*jinasāvakānubhāvena*:  ("by the power of the Conqueror's disciples" – m. instr. sg. nominal compound).
 
-*sabbe*:     (“all” – adj. pron. nom. pl. in agreement with *rogā*)
+*sabbe*:     ("all" – adj. pron. nom. pl. in agreement with *rogā*)
 
-*te*:     (“for you”, “of you [i.e. ‘your’]” – second pers. pers. pron. gen. or dat. sg.)
+*te*:     ("for you", "of you [i.e. 'your']" – second pers. pers. pron. gen. or dat. sg.)
 
-*rogā*:    (“illnesses” – m. n. nom. pl.)
+*rogā*:    ("illnesses" – m. n. nom. pl.)
 
-*bhayā*:    (“fears” – neutr. n. nom. pl.)
+*bhayā*:    ("fears" – neutr. n. nom. pl.)
 
-*antarāyā*:   (“dangers”, “impediments” – m. n. nom. pl.)
+*antarāyā*:   ("dangers", "impediments" – m. n. nom. pl.)
 
-*upaddavā*:   (“misfortunes” – m. n. nom. pl.)
+*upaddavā*:   ("misfortunes" – m. n. nom. pl.)
 
-*dunnimittā*:   (“bad omens” – neutr. n. nom. pl.)
+*dunnimittā*:   ("bad omens" – neutr. n. nom. pl.)
 
-*avamaṅgalā*:    (“ill auspices” – neutr. n. nom. pl.)
+*avamaṅgalā*:    ("ill auspices" – neutr. n. nom. pl.)
 
-*vinassantu*:   (“be destroyed” – imp. vb. [of *vinassati*] third pers. act. pl.)
+*vinassantu*:   ("be destroyed" – imp. vb. [of *vinassati*] third pers. act. pl.)
 
-*āyuvaḍḍhako*:   (“increase in lifespan” [*āyu* + *vaḍḍhako*] – m. nom. sg. nominal compound).
+*āyuvaḍḍhako*:   ("increase in lifespan" [*āyu* + *vaḍḍhako*] – m. nom. sg. nominal compound).
 
-*dhanavaḍḍhako*:  (“increase of wealth” [*dhana* + *vaḍḍhako*] – m. nom. sg. nominal compound).
+*dhanavaḍḍhako*:  ("increase of wealth" [*dhana* + *vaḍḍhako*] – m. nom. sg. nominal compound).
 
-*vaṇṇavaḍḍhako*:  (“increase of beauty” [*vaṇṇa* + *vaḍḍhako*] – m. nom. sg. nominal compound).
+*vaṇṇavaḍḍhako*:  ("increase of beauty" [*vaṇṇa* + *vaḍḍhako*] – m. nom. sg. nominal compound).
 
-*sukhavaḍḍhako*:  (“increase of pleasure” [*sukha* + *vaḍḍhako*] – m. nom. sg. nominal compound).
+*sukhavaḍḍhako*:  ("increase of pleasure" [*sukha* + *vaḍḍhako*] – m. nom. sg. nominal compound).
 
-*hotu*:     (“may there be” – auxiliary vb. imp. third pers. act. sg.)
+*hotu*:     ("may there be" – auxiliary vb. imp. third pers. act. sg.)
 
-*sabbadā*:   (“always” – adv. *nipāta*).
+*sabbadā*:   ("always" – adv. *nipāta*).
 
 **(b)**
 
-*dukkharogabhayāverā*:  (“suffering, sickness, fear and animosity” – neutr. nom. pl. nominal compound).
+*dukkharogabhayāverā*:  ("suffering, sickness, fear and animosity" – neutr. nom. pl. nominal compound).
 
-*sokā*:     (“sorrows” – m. n. nom. pl.)
+*sokā*:     ("sorrows" – m. n. nom. pl.)
 
-*sattu*:     (“enemy”, “enmity [fits context]” – m. n. nom. sg.)
+*sattu*:     ("enemy", "enmity [fits context]" – m. n. nom. sg.)
 
-*cupaddavā*:   (“and misfortunes” [ *ca* + *upaddavā*] – sandhi of *ca* + m. n. nom. pl.).
+*cupaddavā*:   ("and misfortunes" [ *ca* + *upaddavā*] – sandhi of *ca* + m. n. nom. pl.).
 
-*anekā*:    (“varied”, “several”, “many” – m. adj. nom. pl. in agreement with *antarāyā*).
+*anekā*:    ("varied", "several", "many" – m. adj. nom. pl. in agreement with *antarāyā*).
 
-*antarāyā*:    (“dangers”, “impediments” – m. n. nom. pl.)
+*antarāyā*:    ("dangers", "impediments" – m. n. nom. pl.)
 
-*pi*:    (“also” [oftentimes untranslatable] – conjunctive *nipāta*).
+*pi*:    ("also" [oftentimes untranslatable] – conjunctive *nipāta*).
 
-*vinassantu*:   (“be destroyed” – imp. vb. [of *vinassati*] third pers. act. pl.)
+*vinassantu*:   ("be destroyed" – imp. vb. [of *vinassati*] third pers. act. pl.)
 
-*asesato*:   (“without omission”, “entirely” – m. adj. abl. sg. used adverbially).
+*asesato*:   ("without omission", "entirely" – m. adj. abl. sg. used adverbially).
 
-*jayasiddhi*:    (“victory and success” [*jayo* + *siddhi*] – f. nom. sg. nominal compound).
+*jayasiddhi*:    ("victory and success" [*jayo* + *siddhi*] – f. nom. sg. nominal compound).
 
-*dhanaṁ*:   (“wealth” – neutr. n. nom. sg.)
+*dhanaṁ*:   ("wealth" – neutr. n. nom. sg.)
 
-*lābhaṁ*:   (“gain” – m. n. nom. sg.)
+*lābhaṁ*:   ("gain" – m. n. nom. sg.)
 
-*sotthi*:     (“well-being” – f. n. nom. sg.)
+*sotthi*:     ("well-being" – f. n. nom. sg.)
 
-*bhāgyaṁ*:    (“fortune” – neutr. n. nom. sg.)
+*bhāgyaṁ*:    ("fortune" – neutr. n. nom. sg.)
 
-*sukhaṁ*:    (“pleasure” – neutr. n. nom. sg.)
+*sukhaṁ*:    ("pleasure" – neutr. n. nom. sg.)
 
-*balaṁ*:    (“strength” – neutr. n. nom. sg.)
+*balaṁ*:    ("strength" – neutr. n. nom. sg.)
 
-*siri*:     (“luck”, “glory”, “wealth” – f. n. nom. sg.)
+*siri*:     ("luck", "glory", "wealth" – f. n. nom. sg.)
 
-*āyu*:     (“longevity”, “duration of life” – neutr. n. nom. sg.)
+*āyu*:     ("longevity", "duration of life" – neutr. n. nom. sg.)
 
-*ca*:     (“and” – conjunctive *nipāta*).
+*ca*:     ("and" – conjunctive *nipāta*).
 
-*vaṇṇo*:     (“looks”, “appearance”, “beauty” – m. n. nom. sg.)
+*vaṇṇo*:     ("looks", "appearance", "beauty" – m. n. nom. sg.)
 
-*bhogaṁ*:    (“riches”, “possessions” – neutr. n. nom. sg.)
+*bhogaṁ*:    ("riches", "possessions" – neutr. n. nom. sg.)
 
-*vuḍḍhī*:     (“prosperity” – f. n. nom. sg.)
+*vuḍḍhī*:     ("prosperity" – f. n. nom. sg.)
 
-*yasavā*:    (“fame [lit.: ‘possessing fame’]” – m. adj. nom. sg. used substantively).
+*yasavā*:    ("fame [lit. 'possessing fame']" – m. adj. nom. sg. used substantively).
 
-*satavassā*:    (“hundred years” [*sataṃ* + *vassā*] – m. nom. pl. adjectival compound in agreement with *āyū*).
+*satavassā*:    ("hundred years" [*sataṃ* + *vassā*] – m. nom. pl. adjectival compound in agreement with *āyū*).
 
-*āyū*:     (“durations of life”, “life spans” – neutr. n. nom. pl.)
+*āyū*:     ("durations of life", "life spans" – neutr. n. nom. pl.)
 
-*jīvasiddhī*:    (“success [or “accomplishment’, ‘prosperity’] in life” – f. nom. sg. nominal compound).
+*jīvasiddhī*:    ("success [or "accomplishment', 'prosperity'] in life" – f. nom. sg. nominal compound).
 
-*bhavantu*:    (“may they be” – imp. vb. [of *bhavati*] third pers. act. pl.)
+*bhavantu*:    ("may they be" – imp. vb. [of *bhavati*] third pers. act. pl.)
 
-*te*:    (“for you” – second pers. pers. pron. dat. sg.)
+*te*:    ("for you" – second pers. pers. pron. dat. sg.)
 
 ## **Recitation (5)**
 
@@ -762,92 +762,92 @@ Rejoices, having attained the supreme.
 
 **(a)**
 
-*aggato*:  (“in the highest” – m. n. abl. sg.)
+*aggato*:  ("in the highest" – m. n. abl. sg.)
 
-*ve*:    (“indeed”, “truly” – adv. *nipāta* of emphasis).
+*ve*:    ("indeed", "truly" – adv. *nipāta* of emphasis).
 
-*pasannānaṁ*:  (“by those who have confidence” – pp. vb. [of *pasīdati*] functioning as m. n. gen. pl.)
+*pasannānaṁ*:  ("by those who have confidence" – pp. vb. [of *pasīdati*] functioning as m. n. gen. pl.)
 
-*aggaṁ*:   (“supreme” – m. adj. acc. sg. in agreement with *dhammaṃ*).
+*aggaṁ*:   ("supreme" – m. adj. acc. sg. in agreement with *dhammaṃ*).
 
-*dhammaṁ*:   (“the truth” – m. n. acc. sg.)
+*dhammaṁ*:   ("the truth" – m. n. acc. sg.)
 
-*vijānataṁ*:  (“is realized” – pres. part. vb. [of *vijānati*] in agreement with *dhammaṃ*).
+*vijānataṁ*:  ("is realized" – pres. part. vb. [of *vijānati*] in agreement with *dhammaṃ*).
 
-*agge*:    (“supreme” – m. adj. loc. sg. in agreement with *buddhe*).
+*agge*:    ("supreme" – m. adj. loc. sg. in agreement with *buddhe*).
 
-*buddhe*:   (“in the Enlightened One” – m. n. loc. sg.)
+*buddhe*:   ("in the Enlightened One" – m. n. loc. sg.)
 
-*pasannānaṁ*:  (“by those who have confidence” – pp. vb. [of *pasīdati*] functioning as m. n. gen. pl.)
+*pasannānaṁ*:  ("by those who have confidence" – pp. vb. [of *pasīdati*] functioning as m. n. gen. pl.)
 
-*dakkhiṇeyye*:  (“the one worthy of offerings” – fut. pass. part. vb. functioning as m. n. loc. sg.)
+*dakkhiṇeyye*:  ("the one worthy of offerings" – fut. pass. part. vb. functioning as m. n. loc. sg.)
 
-*anuttare*:  (“unsurpassed” – m. adj. loc. sg. in agreement with *dakkhiṇeyye*).
+*anuttare*:  ("unsurpassed" – m. adj. loc. sg. in agreement with *dakkhiṇeyye*).
 
 **(b)**
 
-*agge*:  (“supreme” – m. adj. loc. sg. in agreement with *dhamme*).
+*agge*:  ("supreme" – m. adj. loc. sg. in agreement with *dhamme*).
 
-*dhamme*:   (“in the truth” – m. n. loc. sg.).
+*dhamme*:   ("in the truth" – m. n. loc. sg.).
 
-*pasannānaṁ*:  (“by those who have confidence” – pp. vb. [of *pasīdati*] functioning as m. n. gen. pl.)
+*pasannānaṁ*:  ("by those who have confidence" – pp. vb. [of *pasīdati*] functioning as m. n. gen. pl.)
 
-*virāgūpasame*:  (“dispassionate and calm” – neutr. adj. loc. sg. adjectival compound in agreement with *sukhe*).
+*virāgūpasame*:  ("dispassionate and calm" – neutr. adj. loc. sg. adjectival compound in agreement with *sukhe*).
 
-*sukhe*: (“in the pleasantness” – neutr. n. loc. sg.)
+*sukhe*: ("in the pleasantness" – neutr. n. loc. sg.)
 
-*saṅghe*:   (“in the saṅgha” – m. n. loc. sg.)
+*saṅghe*:   ("in the saṅgha" – m. n. loc. sg.)
 
-*pasannānaṁ*:  (“by those who have confidence” – pp. vb. [of *pasīdati*] functioning as m. n. gen. pl.)
+*pasannānaṁ*:  ("by those who have confidence" – pp. vb. [of *pasīdati*] functioning as m. n. gen. pl.)
 
-*puññakkhette*:   (“in the field of merit” – m. loc. sg. nominal compound).
+*puññakkhette*:   ("in the field of merit" – m. loc. sg. nominal compound).
 
-*anuttare*:  (“unsurpassed” – m. adj. loc. sg. in agreement with *puññakkhette*)
+*anuttare*:  ("unsurpassed" – m. adj. loc. sg. in agreement with *puññakkhette*)
 
 **(c)**
 
-*aggasmiṁ*:   (“to the highest” – m. n. loc. sg. in acc. sense).
+*aggasmiṁ*:   ("to the highest" – m. n. loc. sg. in acc. sense).
 
-*dānaṁ*:   (“a gift” – neutr. n. acc. sg.)
+*dānaṁ*:   ("a gift" – neutr. n. acc. sg.)
 
-*dadataṁ*:  (“for those who give” – pres. part. vb. [of *dadāti*] functioning as m. or neutr. n. dat. pl.)
+*dadataṁ*:  ("for those who give" – pres. part. vb. [of *dadāti*] functioning as m. or neutr. n. dat. pl.)
 
-*aggaṁ*:   (“supreme” – neutr. adj. acc. sg. in agreement with *puññaṃ*).
+*aggaṁ*:   ("supreme" – neutr. adj. acc. sg. in agreement with *puññaṃ*).
 
-*puññaṁ*:   (“merit” – neutr. n. acc. sg.)
+*puññaṁ*:   ("merit" – neutr. n. acc. sg.)
 
-*pavaḍḍhati*:  (“grows”, “increases” – vb. third pers. act. sg.)
+*pavaḍḍhati*:  ("grows", "increases" – vb. third pers. act. sg.)
 
-*aggaṁ*:   (“supreme” – neutr. adj. nom. sg. in agreement with *āyu* and also modifying *vaṇṇo*).
+*aggaṁ*:   ("supreme" – neutr. adj. nom. sg. in agreement with *āyu* and also modifying *vaṇṇo*).
 
-*āyu*:    (“longevity”, “life span” – neutr. n. nom. sg.)
+*āyu*:    ("longevity", "life span" – neutr. n. nom. sg.)
 
-*vaṇṇo*:    (“looks”, “appearance”, “beauty” – m. n. nom. sg.)
+*vaṇṇo*:    ("looks", "appearance", "beauty" – m. n. nom. sg.)
 
-*yaso*:    (“fame” – m. n. nom. sg.)
+*yaso*:    ("fame" – m. n. nom. sg.)
 
-*kitti*:    (“renown”, “reputation”, “glory” – f. n. nom. sg.)
+*kitti*:    ("renown", "reputation", "glory" – f. n. nom. sg.)
 
-*sukhaṁ*:   (“pleasantness”, “pleasure” – neutr. n. nom. sg.)
+*sukhaṁ*:   ("pleasantness", "pleasure" – neutr. n. nom. sg.)
 
-*balaṁ*:   (“strength” – neutr. n. nom. sg.)
+*balaṁ*:   ("strength" – neutr. n. nom. sg.)
 
 **(d)**
 
-*aggassa*:   (“to the highest” – m. n. dat. sg.)
+*aggassa*:   ("to the highest" – m. n. dat. sg.)
 
-*dātā*:   (“the giver”, “the one who gives” – m. nom. ag. nom. sg.)
+*dātā*:   ("the giver", "the one who gives" – m. nom. ag. nom. sg.)
 
-*medhāvī*:  (“who is wise”, “wise” – m. poss. adj. nom. sg. in agreement with *dātā*).
+*medhāvī*:  ("who is wise", "wise" – m. poss. adj. nom. sg. in agreement with *dātā*).
 
-*aggadhammasamāhito*: (“who is settled in the highest dhamma” – m. nom. sg. adjectival compound in agreement with *dātā*).
+*aggadhammasamāhito*: ("who is settled in the highest dhamma" – m. nom. sg. adjectival compound in agreement with *dātā*).
 
-*devabhūto*:  (“having become a deity” – m. nom. sg. adjectival compound in agreement with *dātā*; *bhūta* in the sense of a gerund).
+*devabhūto*:  ("having become a deity" – m. nom. sg. adjectival compound in agreement with *dātā*; *bhūta* in the sense of a gerund).
 
-*manusso*:   (“a human” – m. n. nom. sg.)
+*manusso*:   ("a human" – m. n. nom. sg.)
 
-*vā*:   (“or” – conjunctive *nipāta*).
+*vā*:   ("or" – conjunctive *nipāta*).
 
-*aggappatto*:   (“having reached the highest” – m. nom. sg. adjectival compound in agreement with *dātā*; *patta* in the sense of a gerund).
+*aggappatto*:   ("having reached the highest" – m. nom. sg. adjectival compound in agreement with *dātā*; *patta* in the sense of a gerund).
 
-*pamodati*:  (“he rejoices” – vb. third pers. act. sg.)
+*pamodati*:  ("he rejoices" – vb. third pers. act. sg.)

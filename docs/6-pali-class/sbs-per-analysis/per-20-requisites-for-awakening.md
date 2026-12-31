@@ -7,16 +7,16 @@ Bodhipakkhiya-dhammā
 [DN 16.21](https://s.dhamma.gift/dn/dn16/index.html#16.21)
 bhikkhave, ye te mayā dhammā abhiññā desitā, te vo sādhukaṃ uggahetvā āsevitabbā bhāvetabbā bahulīkātabbā
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | ye | pron | masc.nom.pl | whatever, whichever |
 | te | pron | masc.nom.pl | those |
-| mayā | pron | 1.ins.sg | by me |
+| mayā | pron | 1st.instr.sg | by me |
 | dhammā | noun | masc.nom.pl | Teachings, things |
 | abhiññā | verb | ger | directly knowing, understanding experientially |
 | desitā | pp | masc.nom.pl | preached, taught, explained, instructed |
 | te | pron | masc.nom.pl | they |
-| vo | pron | 2.ins.pl | by you all, with you all |
+| vo | pron | 2nd.instr.pl | by you all, with you all |
 | sādhukaṃ | ind | | well, thoroughly, fully |
 | uggahetvā | verb | abs | having learned, having grasped |
 | āsevitabbā | ptp | masc.nom.pl | should be practiced, should be pursued |
@@ -27,17 +27,17 @@ bhikkhave, ye te mayā dhammā abhiññā desitā, te vo sādhukaṃ uggahetvā 
 
 yatha'y-idaṃ brahmacariyaṃ addhaniyaṃ assa ciraṭṭhitikaṃ, tadassa bahujanahitāya bahujanasukhāya lok'ānukampāya atthāya hitāya sukhāya devamanussānaṃ.
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | yathayidaṃ | sandhi | | such as this |
 | brahmacariyaṃ | noun | nt.nom.sg | spiritual path, holy life |
 | addhaniyaṃ | adj | nt.nom.sg | lasting a long period, lasting, enduring |
-| assa | verb | opt.3.sg | it may be, it could be, it should be |
+| assa | verb | opt.3rd.sg | it may be, it could be, it should be |
 | ciraṭṭhitikaṃ | adj | nt.nom.sg | long lasting, lit. long standing |
 | tad- | pron | nt.nom.sg | that |
-| assa | verb | opt.3.sg | it may be, it could be, it should be |
+| -assa | verb | opt.3rd.sg | it may be, it could be, it should be |
 | bahujana- | noun | | multitude, many people, mass of people |
-| hitāya | noun | nt.dat.sg | for welfare, good, benefit, blessing |
+| -hitāya | noun | nt.dat.sg | for welfare, good, benefit, blessing |
 | bahujanasukhāya | noun | nt.dat.sg | for the happiness of many people |
 | lokānukampāya | noun | fem.instr.sg | because of the compassion for the world |
 | atthāya | noun | masc.dat.sg | for benefit, profit, good, welfare |
@@ -53,7 +53,7 @@ katame ca te, bhikkhave, dhammā mayā abhiññā desitā,
 
 seyyath'īdaṃ — cattāro satipaṭṭhānā cattāro sammappadhānā cattāro iddhipādā pañc'indriyāni pañca balāni satta bojjh'aṅgā ariyo aṭṭh'aṅgiko maggo.
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | seyyathīdaṃ | ind | | i.e., as follows, lit. (like) that like this |
 | cattāro | adj | masc.nom.pl | four |

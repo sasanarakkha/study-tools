@@ -7,11 +7,11 @@ Paṭicca-samuppāda
 [SN 12.2](https://s.dhamma.gift/sn/sn12/index.html#sn12.2) / VIBH 6.1 / VIBH 4.1.1
 avijjā-paccayā saṅkhārā; saṅkhāra-paccayā viññāṇaṃ; viññāṇa-paccayā nāmarūpaṃ; nāmarūpa-paccayā saḷāyatanaṃ; saḷāyatana-paccayā phasso; phassa-paccayā vedanā;
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | avijjāpaccayā | noun | masc.abl.sg | from ignorance as condition |
-| \>avijjā- | noun | fem | ignorance |
-| \>paccayā | noun | masc | cause, supporting condition, prerequisite |
+| avijjā- | noun | fem | ignorance |
+| -paccayā | noun | masc | cause, supporting condition, prerequisite |
 | saṅkhārā | noun | masc.nom.pl | formations |
 | saṅkhārapaccayā | noun | masc.abl.sg | from volitional formations as condition |
 | viññāṇaṃ | noun | nt.nom.sg | consciousness |
@@ -28,7 +28,7 @@ avijjā-paccayā saṅkhārā; saṅkhāra-paccayā viññāṇaṃ; viññāṇ
 
 vedanā-paccayā taṇhā; taṇhā-paccayā upādānaṃ; upādāna-paccayā bhavo; bhava-paccayā jāti; jāti-paccayā jarāmaraṇaṃ soka-parideva-dukkhadomanass'upāyāsā sambhavanti
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | vedanāpaccayā | noun | masc.abl.sg | from felt experience as condition |
 | taṇhā | noun | fem.nom.sg | craving, desire, lit. thirst |
@@ -41,29 +41,29 @@ vedanā-paccayā taṇhā; taṇhā-paccayā upādānaṃ; upādāna-paccayā bh
 | jātipaccayā | noun | masc.abl.sg | from birth as condition |
 | jarāmaraṇaṃ | noun | nt.nom.sg | aging and death |
 | soka- | noun | | grief, sorrow, sadness |
-| parideva- | noun | | mourning, lament, wail, cry |
-| dukkhadomanass- | noun | | pain and stress, physical pain and mental suffering |
-| upāyāsā | noun | masc.nom.pl | afflictions, agitations, troubles |
-| sambhavanti | verb | pr.3.pl | are produced, come together, arise together |
+| -parideva- | noun | | mourning, lament, wail, cry |
+| -dukkhadomanass- | noun | | pain and stress, physical pain and mental suffering |
+| -upāyāsā | noun | masc.nom.pl | afflictions, agitations, troubles |
+| sambhavanti | verb | pr.3rd.pl | are produced, come together, arise together |
 
 **From felt experience as condition craving arises, from craving as condition clinging arises, from clinging as condition becoming arises, from becoming as condition birth arises, from birth as condition – aging and death, sorrows, laments, pains, stress and troubles arise.**
 
 evametassa kevalassa dukkhakkhandhassa samudayo hoti.
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | evaṃ- | ind | | thus, this, like this, just as, such |
-| etassa | pron | masc.gen.sg | of this |
+| -etassa | pron | masc.gen.sg | of this |
 | kevalassa | adj | masc.gen.sg | of whole, altogether, total, entire |
 | dukkhakkhandhassa | noun | masc.gen.sg | of heap of suffering, mountain of suffering |
 | samudayo | noun | masc.nom.sg | arising, appearance |
-| hoti | verb | pr.3.sg | there is |
+| hoti | verb | pr.3rd.sg | there is |
 
 **such is arising of this whole heap of suffering.**
 
 tattha katamā avijjā?
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | tattha | ind | | in that regard, in that case |
 | katamā | pron | fem.nom.sg | what? which (of the many)? |
@@ -73,7 +73,7 @@ tattha katamā avijjā?
 
 dukkhe aññāṇaṃ, dukkhasamudaye aññāṇaṃ, dukkhanirodhe aññāṇaṃ, dukkhanirodhagāminiyā paṭipadāya aññāṇaṃ.
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | dukkhe | noun | nt.loc.sg | in discomfort, suffering, pain, unease, something unsatisfactory, problem, trouble |
 | aññāṇaṃ | noun | nt.nom.sg | ignorance (of), lack of understanding (of), not knowing (about) |
@@ -82,7 +82,7 @@ dukkhe aññāṇaṃ, dukkhasamudaye aññāṇaṃ, dukkhanirodhe aññāṇa�
 | dukkhanirodhe | noun | masc.loc.sg | in cessation of suffering, disappearance of suffering |
 | aññāṇaṃ | noun | nt.nom.sg | ignorance (of), lack of understanding (of), not knowing (about) |
 | dukkhanirodha- | noun | | cessation of suffering, disappearance of suffering |
-| gāminiyā | adj | fem.loc.sg | leading to |
+| -gāminiyā | adj | fem.loc.sg | leading to |
 | paṭipadāya | noun | fem.loc.sg | way, path of progress, path of practice |
 | aññāṇaṃ | noun | nt.nom.sg | ignorance (of), lack of understanding (of), not knowing (about) |
 
@@ -90,10 +90,10 @@ dukkhe aññāṇaṃ, dukkhasamudaye aññāṇaṃ, dukkhanirodhe aññāṇa�
 
 ayaṃ vuccati avijjā.
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | ayaṃ | pron | fem.nom.sg | this |
-| vuccati | verb | pr.3.sg | is said to be, is called |
+| vuccati | verb | pr.3rd.sg | is said to be, is called |
 
 **this is called ignorance'.**
 
@@ -103,14 +103,14 @@ tattha katame avijjā-paccayā saṅkhārā?
 
 puññ'ābhisaṅkhāro, apuññ'ābhisaṅkhāro, āneñj'ābhisaṅkhāro; kāyasaṅkhāro, vacīsaṅkhāro, cittasaṅkhāro.
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | puñña- | adj | | meritorious, good, wholesome |
-| abhisaṅkhāro | noun | masc.nom.sg | construction, fabrication, formation |
+| -abhisaṅkhāro | noun | masc.nom.sg | construction, fabrication, formation |
 | apuñña- | adj | | demeritorious, bad, unwholesome |
-| abhisaṅkhāro, | noun | masc.nom.sg | construction, fabrication, formation |
+| -abhisaṅkhāro, | noun | masc.nom.sg | construction, fabrication, formation |
 | āneñja- | adj | | immovable, imperturbable |
-| abhisaṅkhāro; | noun | masc.nom.sg | construction, fabrication, formation |
+| -abhisaṅkhāro; | noun | masc.nom.sg | construction, fabrication, formation |
 | kāyasaṅkhāro | noun | masc.nom.sg | physical activity, bodily formations |
 | vacīsaṅkhāro | noun | masc.nom.sg | verbal formations (in the mind), thoughts in language, internal dialogue |
 | cittasaṅkhāro | noun | masc.nom.sg | mental activity, thought formation |
@@ -123,7 +123,7 @@ tattha katamo puññābhisaṅkhāro?
 
 kusalā cetanā kāmāvacarā, rūpāvacarā; dānamayā, sīlamayā, bhāvanāmayā.
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | kusalā | adj | fem.nom.pl | beneficial, skillful, good, wholesome |
 | cetanā | noun | fem.nom.pl | intentions, will |
@@ -157,7 +157,7 @@ tattha katamo āneñjābhisaṅkhāro?
 
 kusalā cetanā arūpāvacarā.
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | arūpāvacarā | adj | fem.nom.pl | belonging to the sphere of the formless |
 
@@ -173,7 +173,7 @@ tattha katamo kāyasaṅkhāro?
 
 kāya-sañcetanā kāyasaṅkhāro, vacī-sañcetanā vacīsaṅkhāro, mano-sañcetanā cittasaṅkhāro.
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | sañcetanā | noun | fem.nom.sg | volition, intention, will |
 
@@ -189,7 +189,7 @@ tattha katamaṃ saṅkhāra-paccayā viññāṇaṃ?
 
 cakkhuviññāṇaṃ, sotaviññāṇaṃ, ghānaviññāṇaṃ, jivhāviññāṇaṃ, kāyaviññāṇaṃ, manoviññāṇaṃ.
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | cakkhuviññāṇaṃ, | noun | nt.nom.sg | eye consciousness, visual awareness, seeing |
 | sotaviññāṇaṃ | noun | nt.nom.sg | ear consciousness, auditory awareness, hearing |
@@ -210,11 +210,11 @@ tattha katamaṃ viññāṇa-paccayā nāmarūpaṃ?
 
 atthi nāmaṃ, atthi rūpaṃ.
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
-| atthi | verb | pr.3.sg | there is, there exists |
+| atthi | verb | pr.3rd.sg | there is, there exists |
 | nāmaṃ | noun | nt.nom.sg | mind, lit. name |
-| atthi | verb | pr.3.sg | there is, there exists |
+| atthi | verb | pr.3rd.sg | there is, there exists |
 | rūpaṃ | noun | nt.nom.sg | body, physical body, bodily form |
 
 **there is the mind', there is the body'.**
@@ -225,7 +225,7 @@ tattha katamaṃ nāmaṃ?
 
 vedanā saññā cetanā phasso manasikāro
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | vedanā | noun | fem.nom.sg | sensation; feeling; felt experience |
 | saññā | noun | fem.nom.sg | perception; conception; recognition |
@@ -245,7 +245,7 @@ tattha katamaṃ rūpaṃ?
 
 cattāro mahābhūtā, catunnañ'ca mahābhūtānaṃ upādāya rūpaṃ.
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | cattāro | adj | masc.nom.pl | four (4) |
 | mahābhūtā | noun | masc.nom.pl | primary elements, earth water fire wind, lit. great element |
@@ -274,7 +274,7 @@ tattha katamaṃ nāmarūpa-paccayā saḷāyatanaṃ?
 
 cakkhāyatanaṃ, sotāyatanaṃ, ghānāyatanaṃ, jivhāyatanaṃ, kāyāyatanaṃ, manāyatanaṃ.
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | cakkhāyatanaṃ, | noun | nt.nom.sg | field of vision, seeing base, eye |
 | sotāyatanaṃ, | noun | nt.nom.sg | field of hearing, auditory base, ear |
@@ -295,7 +295,7 @@ tattha katamo saḷāyatana-paccayā phasso?
 
 cakkhusamphasso, sotasamphasso, ghānasamphasso, jivhāsamphasso, kāyasamphasso, manosamphasso.
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | cakkhusamphasso, | noun | masc.nom.sg | contact with the eye, visual impression |
 | sotasamphasso | noun | masc.nom.sg | contact with the ear, auditory impression |
@@ -316,7 +316,7 @@ tattha katamā phassa-paccayā vedanā?
 
 cakkhusamphassajā vedanā, sotasamphassajā vedanā, ghānasamphassajā vedanā, jivhāsamphassajā vedanā, kāyasamphassajā vedanā, manosamphassajā vedanā.
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | cakkhu-samphassa-jā | adj | fem.nom.sg | caused by eye contact, produced by visual impression |
 | sotasamphassajā | adj | fem.nom.sg | caused by contact with the ear, produced by auditory impression |
@@ -337,7 +337,7 @@ tattha katamā vedanā-paccayā taṇhā?
 
 rūpataṇhā, saddataṇhā, gandhataṇhā, rasataṇhā, phoṭṭhabbataṇhā, dhammataṇhā.
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | rūpataṇhā | noun | fem.nom.sg | craving for material form |
 | saddataṇhā | noun | fem.nom.sg | craving for sound |
@@ -358,7 +358,7 @@ tattha katamaṃ taṇhā-paccayā upādānaṃ?
 
 kāmupādānaṃ, diṭṭhupādānaṃ, sīlabbatupādānaṃ, attavādupādānaṃ.
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | kāmupādānaṃ | noun | nt.nom.sg | grasping sensual pleasures, clinging to objects of sensual delight |
 | diṭṭhupādānaṃ | noun | nt.nom.sg | grasping views, clinging to beliefs |
@@ -377,7 +377,7 @@ tattha katamo upādāna-paccayā bhavo?
 
 kāmabhavo, rūpabhavo, arūpabhavo.
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | kāmabhavo | noun | masc.nom.sg | becoming in the realm of sense desire, sensual sphere becoming |
 | rūpabhavo | noun | masc.nom.sg | becoming in the realm of (subtle material) form, (subtle material) form sphere becoming |
@@ -395,7 +395,7 @@ tattha katamā bhava-paccayā jāti?
 
 yā tesaṃ tesaṃ sattānaṃ tamhi tamhi sattanikāye jāti; sañjāti, okkanti, abhinibbatti, khandhānaṃ pātubhāvo, āyatanānaṃ paṭilābho.
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | yā | pron | fem.nom.sg | whatever, that which |
 | tesaṃ | pron | masc.dat.pl | for them |
@@ -433,7 +433,7 @@ tattha katamā jarā?
 
 yā tesaṃ tesaṃ sattānaṃ tamhi tamhi sattanikāye jarā jīraṇatā khaṇḍiccaṃ pāliccaṃ valittacatā āyuno saṃhāni indriyānaṃ paripāko; ayaṃ vuccati jarā
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | jarā | noun | fem.nom.sg | decay; old age, aging |
 | jīraṇatā | noun | fem.nom.sg | (state of) old age, decrepitude, deterioration |
@@ -453,7 +453,7 @@ tattha katamaṃ maraṇaṃ?
 
 yā tesaṃ tesaṃ sattānaṃ tamhā tamhā sattanikāyā cuti cavanatā bhedo antaradhānaṃ maccu maraṇaṃ kālakiriyā khandhānaṃ bhedo kaḷevarassa nikkhepo jīvitindriyass'upacchedo, idaṃ vuccati maraṇaṃ
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | tamhā | pron | masc.abl.sg | from it, from that |
 | cuti | noun | fem.nom.sg | falling away, passing away, vanishing |
@@ -468,7 +468,7 @@ yā tesaṃ tesaṃ sattānaṃ tamhā tamhā sattanikāyā cuti cavanatā bhedo
 | kaḷevarassa | noun | masc.gen.sg | of dead body, corpse |
 | nikkhepo | noun | masc.nom.sg | discarding (of), dropping (of), putting down, throwing away (of) |
 | jīvitindriyassa- | noun | nt.gen.sg | of life faculty, life force, power of life |
-| upacchedo | noun | masc.nom.sg | severing (of), cutting off, breaking off, complete stopping (of) |
+| -upacchedo | noun | masc.nom.sg | severing (of), cutting off, breaking off, complete stopping (of) |
 
 **Whatever falling away, passing away, breaking apart, disappearance, dying, death, completion of time, breaking of the aggregates, discarding of the body, complete stopping of the power of life for various beings from the various classes of beings. This is called death.**
 
@@ -486,25 +486,25 @@ tattha katamo soko?
 
 ñāti-byasanena vā phuṭṭhassa, bhoga-byasanena vā phuṭṭhassa, roga-byasanena vā phuṭṭhassa, sīla-byasanena vā phuṭṭhassa, diṭṭhi-byasanena vā phuṭṭhassa; aññataraññatarena byasanena samannāgatassa, aññataraññatarena dukkhadhammena phuṭṭhassa; soko, socanā, socitattaṃ; antosoko, antoparisoko, cetaso parijjhāyanā, domanassaṃ, sokasallaṃ.
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | ñāti- | noun | | family, relative, kinsman |
-| byasanena | noun | nt.ins.sg | by misfortune, disaster, calamity, loss |
+| -byasanena | noun | nt.instr.sg | by misfortune, disaster, calamity, loss |
 | vā | ind | | or |
 | phuṭṭhassa | pp | masc.gen.sg | of afflicted (with), suffering (from), lit. touched (by) |
 | bhoga- | noun | | wealth, possessions, property, riches |
-| byasanena | noun | nt.ins.sg | by misfortune, disaster, calamity, loss |
+| -byasanena | noun | nt.instr.sg | by misfortune, disaster, calamity, loss |
 | roga- | noun | | disease, illness |
-| byasanena | noun | nt.ins.sg | by misfortune, disaster, calamity, loss |
+| -byasanena | noun | nt.instr.sg | by misfortune, disaster, calamity, loss |
 | sīla- | noun | | behaviour, conduct, integrity |
-| byasanena | noun | nt.ins.sg | by misfortune, disaster, calamity, loss |
+| -byasanena | noun | nt.instr.sg | by misfortune, disaster, calamity, loss |
 | diṭṭhi- | noun | | view, belief, opinion, concept, theory, opinion, attitude |
-| byasanena | noun | nt.ins.sg | by misfortune, disaster, calamity, loss |
-| aññataraññatarena | adj | masc.ins.sg | by one or other; all kinds |
-| byasanena | noun | nt.ins.sg | by misfortune, disaster, calamity, loss |
+| -byasanena | noun | nt.instr.sg | by misfortune, disaster, calamity, loss |
+| aññataraññatarena | adj | masc.instr.sg | by one or other; all kinds |
+| byasanena | noun | nt.instr.sg | by misfortune, disaster, calamity, loss |
 | samannāgatassa, | adj | masc.gen.sg | of possessing, endowed (with), having lit. going together (with) |
-| aññataraññatarena | adj | masc.ins.sg | by one or other; all kinds |
-| dukkhadhammena | noun | nt.ins.sg | by misfortune, painful experience, state of suffering |
+| aññataraññatarena | adj | masc.instr.sg | by one or other; all kinds |
+| dukkhadhammena | noun | nt.instr.sg | by misfortune, painful experience, state of suffering |
 | phuṭṭhassa | pp | masc.gen.sg | of afflicted (with), suffering (from), lit. touched (by) |
 | soko | noun | masc.nom.sg | grief, sorrow, sadness |
 | socanā, | noun | fem.nom.sg | grief, sorrow, sadness |
@@ -528,7 +528,7 @@ tattha katamo paridevo?
 
 ñātibyasanena vā phuṭṭhassa, bhogabyasanena vā phuṭṭhassa, rogabyasanena vā phuṭṭhassa, sīlabyasanena vā phuṭṭhassa, diṭṭhibyasanena vā phuṭṭhassa; aññataraññatarena byasanena samannāgatassa, aññataraññatarena dukkhadhammena phuṭṭhassa; ādevo paridevo, ādevanā paridevanā, ādevitattaṃ paridevitattaṃ; vācā, palāpo, vippalāpo; lālappo, lālappanā, lālappitattaṃ.
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | ādevo | noun | masc.nom.sg | mourning, lamenting, wailing, crying |
 | paridevo | noun | masc.nom.sg | mourning, lament, wail, cry |
@@ -555,7 +555,7 @@ tattha katamaṃ dukkhaṃ?
 
 yaṃ kāyikaṃ asātaṃ, kāyikaṃ dukkhaṃ; kāyasamphassajaṃ asātaṃ dukkhaṃ vedayitaṃ; kāyasamphassajā asātā dukkhā vedanā.
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | yaṃ | pron | nt.nom.sg | whatever, that which |
 | kāyikaṃ | adj | nt.nom.sg | bodily, physical, in relation to the body |
@@ -583,7 +583,7 @@ tattha katamaṃ domanassaṃ?
 
 yaṃ cetasikaṃ asātaṃ, cetasikaṃ dukkhaṃ; cetosamphassajaṃ asātaṃ dukkhaṃ vedayitaṃ; cetosamphassajā asātā dukkhā vedanā.
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | yaṃ | pron | nt.nom.sg | whatever, that which |
 | cetasikaṃ | adj | nt.nom.sg | mental, related to mind |
@@ -611,7 +611,7 @@ tattha katamo upāyāso?
 
 ñātibyasanena vā phuṭṭhassa, bhogabyasanena vā phuṭṭhassa, rogabyasanena vā phuṭṭhassa, sīlabyasanena vā phuṭṭhassa, diṭṭhibyasanena vā phuṭṭhassa; aññataraññatarena byasanena samannāgatassa, aññataraññatarena dukkhadhammena phuṭṭhassa; āyāso upāyāso, āyāsitattaṃ upāyāsitattaṃ.
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | āyāso | noun | masc.nom.sg | trouble, trial, tribulation, affliction, adversity |
 | upāyāso | noun | masc.nom.sg | affliction, agitation, trouble |
@@ -626,11 +626,11 @@ ayaṃ vuccati upāyāso.
 
 evametassa kevalassa dukkhakkhandhassa samudayo hotī'ti:
 
-**such is the origin of this whole mass of suffering” means this:**
+**such is the origin of this whole mass of suffering" means this:**
 
 evametassa kevalassa dukkhakkhandhassa saṅgati hoti, samāgamo hoti, samodhānaṃ hoti, pātubhāvo hoti.
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | saṅgati | noun | fem.nom.sg | union, coming together, meeting |
 | samāgamo | noun | masc.nom.sg | assembly, meeting, gathering |
@@ -639,8 +639,8 @@ evametassa kevalassa dukkhakkhandhassa saṅgati hoti, samāgamo hoti, samodhān
 
 **such is the combination, composition, collocation, manifestation of this whole mass of suffering.**
 
-tena vuccati evametassa kevalassa dukkhakkhandhassa samudayo hotī''ti.
+tena vuccati evametassa kevalassa dukkhakkhandhassa samudayo hotī"ti.
 
-**therefore it is called such is the origin of this whole mass of suffering”.**
+**therefore it is called such is the origin of this whole mass of suffering".**
 
 [← previous chant](per-23-mindfulness-of-breathing.md) | [index](../sbs-per-analysis.md) | [Feedback](https://docs.google.com/forms/d/1Z8Jjt0-E0HNX7ygABIzAcrChG23M3IOyoZGQ-EDRzXY/viewform?entry.957833742=Analysis%20of%20SBS%20P%C4%81%E1%B8%B7i-English%20Recitations&entry.438735500=per-24-dependent-origination.md) | [next chant →](per-25-the-dhamma-in-brief.md)

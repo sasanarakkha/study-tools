@@ -751,7 +751,7 @@ andū, camū, jambū, bhū, sarabhū, vadhū, abhū
 
 ***
 
-The causative forms of this root are to be formed with suffix **āpe** and not with **e**. If it is formed with **e** it gives a different meaning: **vādeti** means “sounds a musical instrument”. But vadāpeti means "makes somebody speaks or says"
+The causative forms of this root are to be formed with suffix **āpe** and not with **e**. If it is formed with **e** it gives a different meaning: **vādeti** means "sounds a musical instrument". But vadāpeti means "makes somebody speaks or says"
 
 ***
 
@@ -949,7 +949,7 @@ kati (= how many) also have only plural forms and similarly declined in all gend
 
 ## Peculiarities of some adjectives and pronouns
 
-Pronoun ekacca and adjectives ekatiya and ekacciya, all having the meaning “some”, all are phonetic variants of the same Skr. ekatya.
+Pronoun ekacca and adjectives ekatiya and ekacciya, all having the meaning "some", all are phonetic variants of the same Skr. ekatya.
 
 ***
 
@@ -972,7 +972,7 @@ Pronoun ekacca and adjectives ekatiya and ekacciya, all having the meaning “so
 
 ***
 
-ekatiya and ekacciya decline like normal “a adj”
+ekatiya and ekacciya decline like normal "a adj"
 
 ***
 
@@ -2571,11 +2571,11 @@ A complex sentence consists of a principal sentence with one or more dependent (
 
 ***
 
-Sac’ahaṃ gehaṃ gamissāmi, mātāpitaro maṃ tajjessanti.
+Sac'ahaṃ gehaṃ gamissāmi, mātāpitaro maṃ tajjessanti.
 
 ***
 
-Here the subordinate sentence is: “Sac’ahaṃ gehaṃ gamissāmi”. The other is the principal one.
+Here the subordinate sentence is: "Sac'ahaṃ gehaṃ gamissāmi". The other is the principal one.
 
 ***
 
@@ -2593,7 +2593,7 @@ Here are two simple sentences connected by atha; neither of these is subordinate
 
 ***
 
--   Sac’assa gehadvāraṃ gamissāmi, imassa bhariyā maṃ daṭṭhuṃ na sakkhissati; yāv’assa bhattaṃ ādāya maggaṃ paṭipajjati tāva idh’eva bhavissāmi.
+-   Sac'assa gehadvāraṃ gamissāmi, imassa bhariyā maṃ daṭṭhuṃ na sakkhissati; yāv'assa bhattaṃ ādāya maggaṃ paṭipajjati tāva idh'eva bhavissāmi.
 
 ***
 
@@ -2601,7 +2601,7 @@ Here, two complex sentences are connected by tasmā (= therefore), which is unde
 
 ***
 
-atha and tasmā are not conjunctions like English “and”, but conjunctive adverbs.
+atha and tasmā are not conjunctions like English "and", but conjunctive adverbs.
 
 ***
 
@@ -2615,11 +2615,11 @@ partse—the subject and the predicate. The following simple sentence may be div
 
 ***
 
-“ Patubhiita-sattaratano raja Kalingo Cakkavatti
+" Patubhiita-sattaratano raja Kalingo Cakkavatti
 
 ***
 
-ekadivasayn sabbalankdra-patimandito mali-vilepana- dharo sabbasetan Kelisakiita-patibhagan gajaratanam druyha matapitunnan assama-padan payasi ”.
+ekadivasayn sabbalankdra-patimandito mali-vilepana- dharo sabbasetan Kelisakiita-patibhagan gajaratanam druyha matapitunnan assama-padan payasi ".
 
 ***
 
@@ -2667,15 +2667,15 @@ kinati.
 
 ***
 
-(6) Aphrase:(a) “Tint phalant pattena ariyasiva- kena olokita-olokitatthinam kampi ”’.
+(6) Aphrase:(a) "Tint phalant pattena ariyasiva- kena olokita-olokitatthinam kampi "'.
 
 ***
 
-(6) “ Sunakhakilepacceka-Buddhesine-
+(6) " Sunakhakilepacceka-Buddhesine-
 
 ***
 
-hena pavattitabhutikarana-matiam eva rakkhati”’.
+hena pavattitabhutikarana-matiam eva rakkhati"'.
 
 ***
 
@@ -2783,7 +2783,7 @@ Attributive to the subject:
 
 ***
 
-“ Sukhay supanti munayo Ye stthisu n a bajjhare”’.
+" Sukhay supanti munayo Ye stthisu n a bajjhare"'.
 
 ***
 
@@ -2791,11 +2791,11 @@ to the object :
 
 ***
 
-“Yo me Adnan pakittess pasanno sena cetasd,
+"Yo me Adnan pakittess pasanno sena cetasd,
 
 ***
 
-Tam ahay kittayissami ”’.
+Tam ahay kittayissami "'.
 
 ***
 
@@ -2823,7 +2823,7 @@ TheAdverbialAdjunctmaybe —.
 
 ***
 
-(t) Anadverb: ‘ Sukhars supanti munayo ”, o r
+(t) Anadverb: ' Sukhars supanti munayo ", o r
 
 ***
 
@@ -2859,15 +2859,15 @@ TheAdverbialAdjunctmaybe —.
 
 ***
 
-Adverbial Phrases also a re classified like the adverbs : (1) Taemim jivante yeva tassa parisa vipulad ahosi. (2) Maharafifa karite vihdre bahavo thera vasanti. (4) “ Danaveyyavatiko pi panne dropiia-niyamen
+Adverbial Phrases also a re classified like the adverbs : (1) Taemim jivante yeva tassa parisa vipulad ahosi. (2) Maharafifa karite vihdre bahavo thera vasanti. (4) " Danaveyyavatiko pi panne dropiia-niyamen
 
 ***
 
-‘eva tesay tesan gehani bhikkhii pahini”.
+'eva tesay tesan gehani bhikkhii pahini".
 
 ***
 
-“ medhanacchedo ”. (4) Yatha nahoti,tatha karissiami
+" medhanacchedo ". (4) Yatha nahoti,tatha karissiami
 
 ***
 
@@ -2911,13 +2911,13 @@ Examples.
 
 ***
 
-(a) “‘Saccan kira tvan, Nanda, sambahulanan bhik- khiinay evam drocesi?’” (= Is it true, Nanda, that you thus informed many monks 4).
+(a) "'Saccan kira tvan, Nanda, sambahulanan bhik- khiinay evam drocesi?'" (= Is it true, Nanda, that you thus informed many monks 4).
 
 ***
 
 ***
 
-Here the predicate is : saccam (hott). The subject is: “twam sambahulinam bhikkiinam evam drocesi”. It is a n o u n clause because it stands in the place of the
+Here the predicate is : saccam (hott). The subject is: "twam sambahulinam bhikkiinam evam drocesi". It is a n o u n clause because it stands in the place of the
 
 ***
 
@@ -2925,19 +2925,19 @@ subject.
 
 ***
 
-(6) “Sattha tato pi Jivakambavanan gantukimo:
+(6) "Sattha tato pi Jivakambavanan gantukimo:
 
 ***
 
-‘ Tattha mamnetha’ ti aha”.
+' Tattha mamnetha' ti aha".
 
 ***
 
-If we put the question ‘‘ What did He say ?” the
+If we put the question '' What did He say ?" the
 
 ***
 
-answer is: ‘Tattha mam netha’ (= carry me there). The whole clause stands a s the object to dha.
+answer is: 'Tattha mam netha' (= carry me there). The whole clause stands a s the object to dha.
 
 ***
 
@@ -2945,11 +2945,11 @@ answer is: ‘Tattha mam netha’ (= carry me there). The whole clause stands a 
 
 ***
 
-“ Yam nissita jagatiruham vihangama,
+" Yam nissita jagatiruham vihangama,
 
 ***
 
-Svayan aggin pamuificati”. Sakwnra-Jdtaka). (= This tree, which the birds frequent, (now) emits fire).
+Svayan aggin pamuificati". Sakwnra-Jdtaka). (= This tree, which the birds frequent, (now) emits fire).
 
 ***
 
@@ -2965,7 +2965,7 @@ The whole of the first line, (with its verb honts under- stood), stands as an at
 
 ***
 
-(a) “ Yadé te vivadissanti, tada ehinti me vasan”.
+(a) " Yadé te vivadissanti, tada ehinti me vasan".
 
 ***
 
@@ -2973,7 +2973,7 @@ The whole of the first line, (with its verb honts under- stood), stands as an at
 
 ***
 
-(6) ‘‘ Kidiso nirayo isi, yattha Dist apaccatha?”’ (= What-like was the hell where Dist suffered \*).
+(6) '' Kidiso nirayo isi, yattha Dist apaccatha?"' (= What-like was the hell where Dist suffered \*).
 
 ***
 
@@ -2993,11 +2993,11 @@ clauses too :—
 
 ***
 
-“\* Pura agacchate etam andgatam mahabbhayam
+"\* Pura agacchate etam andgatam mahabbhayam
 
 ***
 
-Subbaca hotha sakhilaé afifiamajifian sagdrava” Theg. v. 978.
+Subbaca hotha sakhilaé afifiamajifian sagdrava" Theg. v. 978.
 
 ***
 
@@ -3013,11 +3013,11 @@ mutual regard).
 
 ***
 
-“ Mafifie sovannayo rasi, sonnamala ca, Nandako
+" Mafifie sovannayo rasi, sonnamala ca, Nandako
 
 ***
 
-Yattha daso Gmajato thito thullani gajjati”’. J.i, 226.
+Yattha daso Gmajato thito thullani gajjati"'. J.i, 226.
 
 ***
 
@@ -3033,7 +3033,7 @@ Yatha sdradikam bijam khette vuttam virtthati,
 
 ***
 
-Evan rihatu tenasa”. J. ii, 322.
+Evan rihatu tenasa". J. ii, 322.
 
 ***
 
@@ -3049,11 +3049,11 @@ germinate (quickly), so may your nose (which was mutilated) grow.
 
 ***
 
-“ Vato ca so bahutaram bhojanam ajjhupahars,
+" Vato ca so bahutaram bhojanam ajjhupahars,
 
 ***
 
-Tato tatth’eva saysidi, amattaffii hi so ahu ”
+Tato tatth'eva saysidi, amattaffii hi so ahu "
 
 ***
 
@@ -3069,7 +3069,7 @@ Becausehehadtakenmuchfood (oras hewas overfed) he sank at the spot. He was intem
 
 ***
 
-“ Ydava so matiam afinass bhojanasmim vihangamo Tava addhanam 4apadi; matarafi ca aposayi”’.
+" Ydava so matiam afinass bhojanasmim vihangamo Tava addhanam 4apadi; matarafi ca aposayi"'.
 
 ***
 
@@ -3085,7 +3085,7 @@ Of Consequence (f) :
 
 ***
 
-“ Sace yujjhitukdmo’st, jayan samma dadami te”. J. ii, 11.
+" Sace yujjhitukdmo'st, jayan samma dadami te". J. ii, 11.
 
 ***
 

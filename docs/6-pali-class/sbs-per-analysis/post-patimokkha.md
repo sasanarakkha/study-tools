@@ -4,49 +4,49 @@
 
 handa mayaṃ buddhassa bhagavato pubbabhāganamakāraṃ karomase
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | handa | ind | | well then; now |
-| mayaṃ | pron | 1.nom.pl | we |
+| mayaṃ | pron | 1st.nom.pl | we |
 | buddhassa | noun | masc.dat.sg | to the Buddha, awakened one |
 | bhagavato | noun | masc.dat.sg | to Sublime One, Blessed One, Fortunate One |
 | pubbabhāga- | noun | | former part, preliminary |
-| \>pubba | adj | | previous, earlier, before, former |
-| \>bhāga | noun | | part, portion, share |
-| namakāraṃ | noun | masc.acc.sg | action of homage, act of veneration, homage-paying |
-| \>nama | noun | | homage, veneration |
-| \>kāraṃ | noun | masc.acc.sg | deed, action, service |
-| karomase | verb | imp.refl.1.pl | we should do, let us make, act, perform |
+| pubba-- | adj | | previous, earlier, before, former |
+| --bhāga | noun | | part, portion, share |
+| -namakāraṃ | noun | masc.acc.sg | action of homage, act of veneration, homage-paying |
+| nama-- | noun | | homage, veneration |
+| --kāraṃ | noun | masc.acc.sg | deed, action, service |
+| karomase | verb | imp.refl.1st.pl | we should do, let us make, act, perform |
 
 **Now let us make a preliminary act of veneration to the Buddha, the Blessed One.**
 
 namo tassa bhagavato arahato sammāsambuddhassa
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | namo | ind | | reverence to, veneration, homage |
 | tassa | pron | masc.dat.sg | to him |
 | bhagavato | noun | masc.dat.sg | to Sublime One, Blessed One, Fortunate One |
 | arahato | noun | masc.dat.sg | to enlightened being, 4th stage of the path, lit. worthy one |
 | sammā- | ind | adv | completely, thoroughly, fully, totally, perfectly, rightly, correctly |
-| sambuddhassa | noun | masc.dat.sg | to one who has thoroughly understood, being enlightened, a Buddha, fully awakened one |
+| -sambuddhassa | noun | masc.dat.sg | to one who has thoroughly understood, being enlightened, a Buddha, fully awakened one |
 
 **Homage to him, to the Blessed One, the worthy one, perfectly awakened one.**
 
 handa mayaṃ saccakiriyāgāthāyo bhaṇāmase
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | saccakiriyāgāthāyo | | | |
-| \>saccakiriyā | | | |
-| \>\>sacca | | | |
-| \>\>kiriyā | | | |
-| gāthāyo | | | |
+| saccakiriyā- | | | |
+| sacca-- | | | |
+| --kiriyā | | | |
+| -gāthāyo | | | |
 
 n'atthi me saraṇaṃ aññaṃ buddho me saraṇaṃ varaṃ
 etena saccavajjena sotthi me hotu sabbadā.
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | n'atthi | | | |
 | me | | | |
@@ -58,8 +58,8 @@ etena saccavajjena sotthi me hotu sabbadā.
 | varaṃ | | | |
 | etena | | | |
 | saccavajjena | | | |
-| \>sacca | | | |
-| \>vajjena | | | |
+| sacca- | | | |
+| -vajjena | | | |
 | sotthi | | | |
 | me | | | |
 | hotu | | | |
@@ -68,14 +68,14 @@ etena saccavajjena sotthi me hotu sabbadā.
 n'atthi me saraṇaṃ aññaṃ dhammo me saraṇaṃ varaṃ
 etena saccavajjena sotthi me hotu sabbadā.
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | dhammo | | | |
 
 n'atthi me saraṇaṃ aññaṃ saṅgho me saraṇaṃ varaṃ
 etena saccavajjena sotthi me hotu sabbadā.
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | saṅgho | | | |
 
@@ -88,17 +88,17 @@ sīluddesa-pāṭha
 
 handa mayaṃ sīluddesapāṭhaṃ bhaṇāmase
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | sīluddesapāṭhaṃ | | | |
-| \>sīluddesa | | | |
-| \>\>sīla | | | |
-| \>\>uddesa | | | |
-| \>pāṭhaṃ | | | |
+| sīluddesa- | | | |
+| sīla-- | | | |
+| --uddesa | | | |
+| -pāṭhaṃ | | | |
 
-bhāsitam’idaṃ tena bhagavatā jānatā passatā arahatā sammāsambuddhena
+bhāsitam'idaṃ tena bhagavatā jānatā passatā arahatā sammāsambuddhena
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | bhāsitaṃ | | | |
 | idaṃ | | | |
@@ -111,71 +111,71 @@ bhāsitam’idaṃ tena bhagavatā jānatā passatā arahatā sammāsambuddhena
 
 sampannasīlā bhikkhave viharatha sampannapāṭimokkhā.
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | sampannasīlā | | | |
-| \>sampanna | | | |
-| \>sīlā | | | |
+| sampanna- | | | |
+| -sīlā | | | |
 | bhikkhave | | | |
 | viharatha | | | |
 | sampannapāṭimokkhā | | | |
-| \>sampanna | | | |
-| \>pāṭimokkhā | | | |
+| sampanna- | | | |
+| -pāṭimokkhā | | | |
 
 pāṭimokkhasaṃvarasaṃvutā viharatha ācāragocarasampannā.
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | pāṭimokkhasaṃvarasaṃvutā | | | |
-| \>pāṭimokkhe | | | |
-| \>saṃvarasaṃvutā | | | |
-| \>\>saṃvara | | | |
-| \>\>saṃvutā | | | |
+| pāṭimokkhe- | | | |
+| -saṃvarasaṃvutā | | | |
+| saṃvara-- | | | |
+| --saṃvutā | | | |
 | viharatha | | | |
 | ācāragocarasampannā | | | |
-| \>ācāragocarena | | | |
-| \>\>ācāra | | | |
-| \>\>gocara | | | |
-| \>sampanna | | | |
+| ācāragocarena- | | | |
+| ācāra-- | | | |
+| --gocara | | | |
+| -sampanna | | | |
 
-aṇumattesu vajjesu bhayadassāvī samādāya sikkhatha sikkhāpadesū’ti.
+aṇumattesu vajjesu bhayadassāvī samādāya sikkhatha sikkhāpadesū'ti.
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | aṇumattesu | | | |
 | vajjesu | | | |
 | bhayadassāvī | | | |
-| \>bhaya | | | |
-| \>dassāvī | | | |
+| bhaya- | | | |
+| -dassāvī | | | |
 | samādāya | | | |
 | sikkhatha | | | |
-| sikkhāpadesū’ti | | | |
-| \>sikkhā | | | |
-| \>padesu | | | |
-| \>iti | | | |
+| sikkhāpadesū'ti | | | |
+| sikkhā- | | | |
+| -padesu- | | | |
+| -iti | | | |
 
 tasmātih'amhehi sikkhitabbaṃ.
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | tasmātiha | | | |
-| \>tasmā | | | |
-| \>iha | | | |
+| tasmā- | | | |
+| -iha | | | |
 | amhehi | | | |
 | sikkhitabbaṃ | | | |
 
-sampannasīlā viharissāma sampannapāṭimokkhā. pāṭimokkhasaṃvarasaṃvutā viharissāma ācāragocarasampannā. aṇumattesu vajjesu bhayadassāvī samādāya sikkhissāma sikkhāpadesū’ti.
+sampannasīlā viharissāma sampannapāṭimokkhā. pāṭimokkhasaṃvarasaṃvutā viharissāma ācāragocarasampannā. aṇumattesu vajjesu bhayadassāvī samādāya sikkhissāma sikkhāpadesū'ti.
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | viharissāma | | | |
 | … | | | |
 | sikkhissāma | | | |
 | … | | | |
 
-evañ’hi no sikkhitabbaṃ.
+evañ'hi no sikkhitabbaṃ.
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | evaṃ | | | |
 | hi | | | |
@@ -196,14 +196,14 @@ ovāda-pāṭimokkha gāthā
 
 uddiṭṭhaṃ kho tena bhagavatā jānatā passatā arahatā sammāsambuddhena: ovādapāṭimokkhaṃ tīhi gāthāhi.
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | uddiṭṭhaṃ | | | |
 | kho | | | |
 | … | | | |
 | ovādapāṭimokkhaṃ | | | |
-| \>ovāda | | | |
-| \>pāṭimokkhaṃ | | | |
+| ovāda- | | | |
+| -pāṭimokkhaṃ | | | |
 | tīhi | | | |
 | gāthāhi | | | |
 

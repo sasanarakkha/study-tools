@@ -4,44 +4,44 @@
 
 handa mayaṃ buddhābhitthutiṃ karomase
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | handa | ind | | well then; now |
-| mayaṃ | pron | 1.nom.pl | we |
+| mayaṃ | pron | 1st.nom.pl | we |
 | buddha- | noun | | the Buddha |
-| abhitthutiṃ | noun | fem.acc.sg | high praise |
-| karomase | verb | imp.refl.1.pl | let us make; let us act; we must perform |
+| -abhitthutiṃ | noun | fem.acc.sg | high praise |
+| karomase | verb | imp.refl.1st.pl | let us make; let us act; we must perform |
 
 **now let us make high praise to the Buddha**
 
 yo so tathāgato arahaṃ sammāsambuddho
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | yo | pron | masc.nom.sg | which, that which, who, one who |
 | so | pron | masc.nom.sg | he |
 | tathāgato | noun | masc.nom.sg | such become, realised, being in such a state such gone or such came |
 | arahaṃ | noun | masc.nom.sg | enlightened being, 4th stage of the path, lit. worthy one |
 | sammā- | ind | | completely, thoroughly, fully, totally perfectly, rightly, correctly |
-| sambuddho | noun | masc.nom.sg | one who has thoroughly understood, being enlightened, a Buddha, fully awakened one |
+| -sambuddho | noun | masc.nom.sg | one who has thoroughly understood, being enlightened, a Buddha, fully awakened one |
 
 **he, who is the realised, the worthy one, perfectly awakened one,**
 
 vijjācaraṇa-sampanno, sugato, lokavidū, anuttaro purisadamma-sārathi satthā deva-manussānaṃ buddho bhagavā
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | vijjā- | noun | | knowledge, wisdom, understanding |
-| caraṇa- | noun | | behaviour, conduct |
-| sampanno | pp | masc.nom.sg | accomplished, fulfilled, completed, become endowed with |
+| -caraṇa- | noun | | behaviour, conduct |
+| -sampanno | pp | masc.nom.sg | accomplished, fulfilled, completed, become endowed with |
 | sugato | noun | masc.nom.sg | Fortunate One, epithet of the Buddha, lit. well gone |
 | lokavidū | noun | masc.nom.sg | who understands the world; who knows the world; epithet of the Buddha |
 | anuttaro | adj | masc.nom.sg | highest, unsurpassed, unexcelled, superior |
 | purisadamma- | noun | | person in training; person to be tamed |
-| sārathi | noun | masc.nom.sg | charioteer, driver, leader |
+| -sārathi | noun | masc.nom.sg | charioteer, driver, leader |
 | satthā | noun | masc.nom.sg | master, teacher |
 | deva- | noun | | deity(s), god(s) |
-| manussānaṃ | noun | masc.gen.pl | of humans |
+| -manussānaṃ | noun | masc.gen.pl | of humans |
 | buddho | adj | masc.nom.sg | awakened, woke up, understood |
 | bhagavā | adj | masc.nom.sg | fortunate, illustrious, sublime, blessed, happy glorious, auspicious |
 
@@ -49,7 +49,7 @@ vijjācaraṇa-sampanno, sugato, lokavidū, anuttaro purisadamma-sārathi satth�
 
 yo imaṃ lokaṃ sadevakaṃ samārakaṃ sabrahmakaṃ
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | yo | pron | masc.nom.sg | who, one who |
 | imaṃ | pron | masc.acc.sg | this |
@@ -62,7 +62,7 @@ yo imaṃ lokaṃ sadevakaṃ samārakaṃ sabrahmakaṃ
 
 sassamaṇa-brāhmaṇiṃ pajaṃ sadeva-manussaṃ sayaṃ abhiññā sacchikatvā pavedesi
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | sassamaṇabrāhmaṇiṃ | adj | fem.acc.sg | with recluse(s) and priest(s) |
 | pajaṃ | noun | fem.acc.sg | people, population, generation, mankind |
@@ -70,17 +70,17 @@ sassamaṇa-brāhmaṇiṃ pajaṃ sadeva-manussaṃ sayaṃ abhiññā sacchika
 | sayaṃ | ind | adv | by oneself |
 | abhiññā | verb | ger | directly knowing, understanding experientially |
 | sacchikatvā | verb | abs | having personally experienced, having realized for oneself |
-| pavedesi | verb | aor.3.sg | taught, made known, proclaimed |
+| pavedesi | verb | aor.3rd.sg | taught, made known, proclaimed |
 
 **with it(s) population of recluses and priests, with kings and commoners, having realized it himself higher understanding, proclaimed**
 
 yo dhammaṃ desesi ādi-kalyāṇaṃ majjhe-kalyāṇaṃ pariyosāna-kalyāṇaṃ
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | yo | pron | masc.nom.sg | who, one who |
 | dhammaṃ | noun | masc.acc.sg | the Teaching, Doctrine |
-| desesi | verb | aor.3.sg | preached, taught, explained |
+| desesi | verb | aor.3rd.sg | preached, taught, explained |
 | ādi-kalyāṇaṃ | adj | masc.acc.sg | good in the beginning, beneficial in the beginning |
 | majjhe-kalyāṇaṃ | adj | masc.acc.sg | good in the middle, beneficial in the middle |
 | pariyosāna-kalyāṇaṃ | adj | masc.acc.sg | good at the end, beneficial at the conclusion |
@@ -89,32 +89,32 @@ yo dhammaṃ desesi ādi-kalyāṇaṃ majjhe-kalyāṇaṃ pariyosāna-kalyā�
 
 sātthaṃ sabyañjanaṃ kevala-paripuṇṇaṃ parisuddhaṃ brahmacariyaṃ pakāsesi
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | sātthaṃ | adj | nt.acc.sg | in meaning, in spirit; with meaning, meaningful |
 | sabyañjanaṃ | adj | nt.acc.sg | in letter; well phrased |
 | kevala- | adj | | whole, altogether, totally, completely |
-| paripuṇṇaṃ | pp | nt.acc.sg | completed, perfected, fulfilled, accomplished |
+| -paripuṇṇaṃ | pp | nt.acc.sg | completed, perfected, fulfilled, accomplished |
 | parisuddhaṃ | adj | nt.acc.sg | clean, pure, bright |
 | brahmacariyaṃ | noun | nt.acc.sg | spiritual path, holy life, celibacy |
-| pakāsesi | verb | aor.3.sg | made known, showed, illustrated, illuminated |
+| pakāsesi | verb | aor.3rd.sg | made known, showed, illustrated, illuminated |
 
 **he made known a completely perfect and pure holy life (both) in meaning and letters**
 
 tam-ahaṃ bhagavantaṃ abhipūjayāmi
 tam-ahaṃ bhagavantaṃ sirasā namāmi
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | tam- | pron | masc.acc.sg | that |
-| ahaṃ | pron | 1.nom.sg | I |
+| -ahaṃ | pron | 1st.nom.sg | I |
 | bhagavantaṃ | noun | masc.acc.sg | the Blessed One |
-| abhipūjayāmi | verb | pr.1.sg | I strongly worship, highly respect, honour |
+| abhipūjayāmi | verb | pr.1st.sg | I strongly worship, highly respect, honour |
 | tam- | pron | masc.acc.sg | to this |
-| ahaṃ | pron | 1.nom.sg | I |
+| -ahaṃ | pron | 1st.nom.sg | I |
 | bhagavantaṃ | noun | masc.acc.sg | to the Blessed One |
-| sirasā | noun | masc.ins.sg | with the head |
-| namāmi | verb | pr.1.sg | I bend, bow down |
+| sirasā | noun | masc.instr.sg | with the head |
+| namāmi | verb | pr.1st.sg | I bend, bow down |
 
 **I highly worship the Blessed One, I bow down with my head to the Blessed One.**
 

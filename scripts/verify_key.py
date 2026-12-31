@@ -22,9 +22,9 @@ Structural checks (gating, exit 1 on error):
     word    empty lemma cells, and English sentences left in the word column
     stray   3+ spaces and tabs on every cell; non-Pāḷi letters in the word column
 
-Tag conventions are the ones the content uses: cases `ins`/`instr`, persons as `3`
-or `3rd`, and modifiers `refl`/`reflex`/`reflx` are all accepted; everything else is
-a finding, because a hand edit that breaks a tag otherwise goes unnoticed.
+Tag conventions are the ones the content uses: case `instr`, persons as `3rd`;
+the modifiers `refl`/`reflex`/`reflx` are all accepted; everything else, also the old
+`ins` and `3`, is a finding, because a hand edit that breaks a tag otherwise goes unnoticed.
 
 --dpd [PATH] checks every row against the local DPD SQLite DB (default $DPD_DB,
 else dpd-db/dpd.db beside the courses repo; local-only). Its content findings are advisory and
@@ -98,6 +98,8 @@ ENGLISH_STOPWORDS = {
     "to", "was", "were", "which", "who", "with",
 }  # fmt: skip
 
+# The notation before 2026-12-31: `masc.ins.sg`, `pr.3.sg`.
+OLD_TAG = re.compile(r"(?<![^./])(?:ins|[123])(?![^./])")
 STEM = re.compile(r"^(?:masc|fem|nt|x)\.?\??$")
 ROOT_FORMAT = re.compile(r"^[^\s√]*√\S+ \([^()]+\)$")
 ROOT_CELL = re.compile(r"√([^\s(]+)")
@@ -334,7 +336,7 @@ PART_HYPHENS = re.compile(r"^-+(?=[^\s-])|(?<=[^\s-])-+$")
 
 def clean_word(cell: str) -> str:
     w = FOOTNOTE_RE.sub("", cell)
-    w = w.replace("**", "").replace("\\#", "").replace("\\>", "")
+    w = w.replace("**", "")
     w = w.replace("ṁ", "ṃ")
     w = w.strip().strip('.,;:!?"“”').strip()
     w = w.removesuffix("[ca]").rstrip()
@@ -448,6 +450,9 @@ def grammar_problems(cell: str) -> list[str]:
             part = part.strip()
             if part == "or" or part in SIMPLE_GRAMMAR:
                 continue
+            if OLD_TAG.search(part):
+                bad.append(part)
+                continue
             if INFLECTION.match(part) or VERB.match(part) or STEM.match(part):
                 continue
             bad.append(part)
@@ -477,6 +482,8 @@ def dpd_grammar_problems(cell: str) -> list[str]:
     tokens = [t for t in re.split(r"[\s,;+]+", s.lower()) if t]
     if tokens and not any(t in GRAMMAR_CORE for t in tokens):
         bad.append("no grammar tag")
+    if "ins" in tokens:
+        bad.append("old tag ins")
     return bad
 
 
@@ -504,6 +511,8 @@ def stray_problems(cell: str, kind: str) -> list[str]:
     if "\t" in cell:
         bad.append("tab")
     if kind == "pali":
+        if cell.strip().lstrip("*").startswith(("\\#", "\\>")):
+            bad.append("old part mark")
         s = strip_annotations(cell).replace("<br>", " ").replace(" / ", " ")
         letters = {c for c in s if c.isascii() and c.isalpha()} - PALI_ASCII
         if letters:

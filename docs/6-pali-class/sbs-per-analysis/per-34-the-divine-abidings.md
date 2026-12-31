@@ -7,21 +7,21 @@ Brahmavihārā
 [DN 13.8](https://s.dhamma.gift/dn/dn13/index.html)
 mettā-sahagatena cetasā ekaṃ disaṃ pharitvā viharati
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | mettā- | noun | | friendliness |
-| sahagatena | adj | masc.ins.sg | with full of |
-| cetasā | noun | masc.ins.sg | with a mind |
+| -sahagatena | adj | masc.instr.sg | with full of |
+| cetasā | noun | masc.instr.sg | with a mind |
 | ekaṃ | adj | fem.acc.sg | one |
 | disaṃ | noun | fem.acc.sg | direction |
 | pharitvā | verb | abs | having filled |
-| viharati | verb | pr.3.sg | he lives |
+| viharati | verb | pr.3rd.sg | he lives |
 
 **he lives having filled one direction with a mind full of friendliness**
 
 tathā dutiyaṃ tathā tatiyaṃ tathā catutthaṃ
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | tathā | ind | adv | like this, likewise |
 | dutiyaṃ | adj | fem.acc.sg | the second |
@@ -34,7 +34,7 @@ tathā dutiyaṃ tathā tatiyaṃ tathā catutthaṃ
 
 iti uddhamadho tiriyaṃ sabbadhi sabbattatāya
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | iti | ind | | thus |
 | uddhamadho | ind | adv | above and below |
@@ -46,43 +46,43 @@ iti uddhamadho tiriyaṃ sabbadhi sabbattatāya
 
 sabbāvantaṃ lokaṃ mettā-sahagatena cetasā vipulena mahaggatena appamāṇena averena abyāpajjhena pharitvā viharati
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | sabbāvantaṃ | adj | masc.acc.sg | entire, whole |
 | lokaṃ | noun | masc.acc.sg | world, universe |
-| mettā-sahagatena | pp | nt.ins.sg | full of friendliness; lit. going with benevolence |
-| cetasā | noun | nt.ins.sg | with a mind |
-| vipulena | adj | nt.ins.sg | extensive; great; large |
-| mahaggatena | adj | nt.ins.sg | become great; lofty |
-| appamāṇena | adj | nt.ins.sg | boundless; unlimited |
-| averena | adj | nt.ins.sg | kind, free from enmity |
-| abyāpajjhena | adj | masc.ins.sg | without ill will, with goodwill |
+| mettā-sahagatena | pp | nt.instr.sg | full of friendliness; lit. going with benevolence |
+| cetasā | noun | nt.instr.sg | with a mind |
+| vipulena | adj | nt.instr.sg | extensive; great; large |
+| mahaggatena | adj | nt.instr.sg | become great; lofty |
+| appamāṇena | adj | nt.instr.sg | boundless; unlimited |
+| averena | adj | nt.instr.sg | kind, free from enmity |
+| abyāpajjhena | adj | masc.instr.sg | without ill will, with goodwill |
 | pharitvā | verb | abs | having pervaded; having suffused; having filled. |
-| viharati | verb | pr.3.sg | he stays, lives, dwells |
+| viharati | verb | pr.3rd.sg | he stays, lives, dwells |
 
 **he dwells suffusing the entire universe with mind full of friendliness, great, lofty, boundless and free from enmity and ill will.**
 
 karuṇā-sahagatena cetasā ekaṃ disaṃ pharitvā viharati ...
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
-| karuṇā-sahagatena | pp | nt.ins.sg | full of compassion |
+| karuṇā-sahagatena | pp | nt.instr.sg | full of compassion |
 
 **he lives having filled one direction with a mind full of compassion ...**
 
 muditā-sahagatena cetasā ekaṃ disaṃ pharitvā viharati …
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
-| muditā-sahagatena | pp | nt.ins.sg | full of empathetic joy |
+| muditā-sahagatena | pp | nt.instr.sg | full of empathetic joy |
 
 **he lives having filled one direction with a mind full of empathetic joy ...**
 
 upekkhā-sahagatena cetasā ekaṃ disaṃ pharitvā viharati ...
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
-| upekkhā-sahagatena | pp | nt.ins.sg | full of equanimity |
+| upekkhā-sahagatena | pp | nt.instr.sg | full of equanimity |
 
 **he lives having filled one direction with a mind full of equanimity ...**
 
