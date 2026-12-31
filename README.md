@@ -60,15 +60,17 @@ These scripts are used for content generation, maintenance, and data integrity:
   - Usage: `uv run scripts/compare_pali_sources.py --commit <hash> --dir <path>`
 - `scripts/generate_patimokkha.py`: Generates word-by-word Pāṭimokkha analysis pages from `data/patimokkha_word_by_word.tsv`.
   - Usage: `uv run scripts/generate_patimokkha.py`
-- `scripts/extract_patimokkha_english.py`: Exports the English translation of the Bhikkhu Pātimokkha from the same TSV as Markdown and DOCX.
+- `scripts/extract_patimokkha_english.py`: Exports the English translation of the Bhikkhu Pātimokkha (section headings and numbered rule labels) from the same TSV as Markdown and DOCX.
   - Usage: `uv run python scripts/extract_patimokkha_english.py`
   - Output: `output/docs/patimokkha_english.md` and `output/docs/patimokkha_english.docx`
 - `scripts/pat_preprocessing.sh`: Regenerates the Pātimokkha pages from the TSV and fixes tables (no git operations). The `patimokkha-regen` pre-commit hook runs it and stages the pages whenever the TSV is committed.
   - Usage: `bash scripts/pat_preprocessing.sh`
 - `scripts/upload.sh`: Creates a new GitHub release and uploads assets from `temp-push/`. If a file listed in `tools/for_release.py` is missing, it names them all and creates nothing.
   - Usage: `bash scripts/upload.sh`
-- `scripts/upload_asset.sh`: Uploads a single specific asset to the latest draft release.
-  - Usage: `bash scripts/upload_asset.sh`
+- `scripts/upload_asset.sh`: Uploads one file to the newest release, draft or published, and replaces a file of the same name. A bare file name is looked up in `temp-push/`. Without a file name it lists the files in `temp-push/`.
+  - Usage: `bash scripts/upload_asset.sh <file>`
+- `scripts/cl/sbs-build-website`: Regenerates the Pātimokkha pages, runs `web_preprocessing.sh` and serves the site at `http://127.0.0.1:8001/study-tools/`.
+  - Usage: `scripts/cl/sbs-build-website`
 - `scripts/resume_upload.sh`: Resumes an interrupted GitHub release upload.
   - Usage: `bash scripts/resume_upload.sh`
 - `scripts/rewrite_english.py`: Interactive AI-assisted English rewriting for markdown files using OpenRouter, with Pāḷi awareness. Shared script: edit it in dpd-pali-courses.
@@ -97,7 +99,7 @@ These scripts are used for content generation, maintenance, and data integrity:
   - Usage: `uv run python scripts/sbs_check.py <page or folder> [--since <git rev>] [--only PALI POS META ORPHAN NO-SBS] [--index <sbs_index.csv>]`. Pairing is the shared `sbs_sync.compare` (edit it in dpd-pali-courses); the Pātimokkha data is refused.
 - `scripts/epub_check.py`: Read-only check that the per pages, the SBS rows in dpd-db and `sbs_index.csv` agree with the source epub `sources/SBS_Pali-English_Recitations.epub` (the epub is the source of truth; chants 75–77 also use `sources/Nanatusita_Bhikkhupatimokkha.epub`). Kinds: `PAGE-PALI`, `SBS-PALI`, `WRONG-CHANT` (text found only in another chant), `NAME`, `PAGE-CITE`, `SBS-CITE`. Citations are looked up in the bilara corpus only when the page citation differs from the epub. It never writes to `docs/`, the DB, the index or the epub. Needs dpd-pali-courses at `../../dpd-pali-courses`.
   - Usage: `uv run python scripts/epub_check.py [--epub PATH] [--index PATH] [--corpus PATH] [--only PAGE-PALI SBS-PALI WRONG-CHANT NAME PAGE-CITE SBS-CITE] [--proposals FILE]`. `--proposals` also writes the RULE/JUDGE proposals (JSON and `.md`); give it a file under `temp/` unless you mean to replace the working proposals. Remaining findings can be intended: SBS hyphen sandhi (`X-Y` for the epub's `X’Y`), `sankha-` and `paṭīgha` (epub typos), `Thai` chant leaders, and the chant 27 name (the epub has a space, we keep `Cha-sāraṇīya-dhammā`).
-- `scripts/check_sutta_links.py`: Checks that every `s.dhamma.gift` link in the two linked folders returns HTTP 200 and that its `#anchor` exists (network; ids cached in `temp/`).
+- `scripts/check_sutta_links.py`: Checks that every `s.dhamma.gift` link in the two linked folders returns HTTP 200 and that its `#anchor` exists (network; ids cached in `temp/sutta_link_ids/`).
   - Usage: `uv run python scripts/check_sutta_links.py [paths…] [--refresh]`
 - `scripts/generate_pdfs.py`: Generates PDF for bhikkhu-patimokkha, sbs-per-analysis, and suttas content folders. Output: `output/pdf/`.
   - Usage: `uv run python scripts/generate_pdfs.py` (all folders) or `uv run python scripts/generate_pdfs.py <folder>` (single folder). Use `--html-only` for debug HTML output without running WeasyPrint.
@@ -114,3 +116,33 @@ These scripts are used for content generation, maintenance, and data integrity:
 ## Editing the Pātimokkha data
 
 The word-by-word source is `data/patimokkha_word_by_word.tsv` (tab-separated, one row per word, 21 columns: `x pali pos grammar case native meaning meaning_lit root root_gp root_sign base construction compound_type compound_construction variant abbrev source sentence commentary comments`). Bold is written as `<b>…</b>` (the Anki deck needs it; the Markdown pages strip it). There is no `#` column: the Anki deck keeps the first row with a `pos` for each word. Edit the TSV and commit: the `patimokkha-regen` pre-commit hook regenerates `docs/6-pali-class/bhikkhu-patimokkha/` and adds the pages to the same commit (a generation error blocks the commit). The hook needs `uv run pre-commit install` once per clone. Use a plain `git add` + `git commit`; `--no-verify` skips the hook, and the `regen_patimokkha.yaml` workflow (manual dispatch) is the fallback. The dpd-db Anki deck reads the same file.
+
+## Monthly update
+
+The Anki decks and CSVs are built in [dpd-db](https://github.com/sasanarakkha/dpd-db-sbs) (folder `~/Documents/dpd-db`) and released from this repo. `update_decks.sh` asks a question before most steps; answer `y` to run the step.
+
+Before you start:
+
+- Apply the suggestions from the feedback forms.
+- Mount the file server (`~/filesrv1`). Without it the move steps fail, but the script still goes on to the upload questions, and `temp-push/` still holds the old files: answer `n`, mount the server and run the script again.
+- If `data/patimokkha_word_by_word.tsv` changed, commit and push it (see above).
+- If the static decks `patimokkha-learning.apkg` or `sbs-daily-chanting.apkg` changed, replace them in `temp-push/` by hand. No script copies them.
+
+Steps:
+
+1. Run the update script:
+   ```bash
+   bash ~/Documents/dpd-db/scripts/bash/update_decks.sh
+   ```
+   It makes the CSVs, updates the Anki collection, saves the decks and copies them with the CSVs to `temp-push/` and the file server. Close Anki Desktop when it asks. The step "push vocab for classes" also commits and pushes to `dpd-pali-courses`.
+2. At "need to push all on GitHub?" answer `y`. This runs `scripts/upload.sh`, which makes a draft release. If the upload stops, run `bash scripts/resume_upload.sh`. You do not need "push individually": it replaces single files in the newest release.
+3. Open the [releases page](https://github.com/sasanarakkha/study-tools/releases), check the draft and publish it.
+4. Publishing should start the workflow [Generate and Release Documents](https://github.com/sasanarakkha/study-tools/actions/workflows/generate_documents.yaml), which adds the PDFs to the release. If no new run appears, start it by hand with "Run workflow". Wait until it finishes.
+5. Test one [deck link](https://github.com/sasanarakkha/study-tools/releases/latest/download/vocab-pali-class.apkg) and one [PDF link](https://github.com/sasanarakkha/study-tools/releases/latest/download/suttas.pdf).
+6. Share the updated decks on AnkiWeb: sync Anki Desktop, then share each of these again on your [shared decks page](https://ankiweb.net/shared/mine), logged in with the `studytools` account. Not every deck is shared there.
+   - Grammar for Pali Class
+   - Most common Pali roots
+   - Pali DHP vocab
+   - Patimokkha Word By Word
+   - Roots Pali Class
+   - Vocab Pali Class

@@ -53,3 +53,5 @@
 - 2026-12-30 [BEHAVIOR] A rules section said two repos hold the same file names after only comparing the start of the lists; compare the whole lists before writing that they match.
 - 2026-12-30 [REPEATED] Told to "fix all leftovers", the agent left one small item and an untried worktree case logged, and the owner had to ask again; fix every item that can be fixed here, however small.
 - 2026-12-30 [POSITIVE] Comparing old and new word detection over all 809 real pages showed that a fix passing its own test would have unprotected root notation and sandhi.
+- 2026-12-31 [BEHAVIOR] Wrote a GitHub repo link from the folder name (`dpd-db`) without checking the remote (`dpd-db-sbs`); read `git remote -v` before writing a repo link.
+- 2026-12-31 [REPEATED] [KAMMA] quick: leftovers in files outside the change were suggested for saving and the owner said fix; suggest fixing small checkable items, whoever caused them

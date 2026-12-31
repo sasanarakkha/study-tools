@@ -66,7 +66,7 @@ The first audit of a unit under this guide takes over what is still open for it 
 4. A row that is still valid becomes a row of the unit file, with a new number, `(old: 52-08)` at the end of `Problem`, and the exact new text in `Suggested`. Several old rows for one cell become one row.
 5. A row that is not valid any more is dropped. Write it with its reason in `kamma/audit/units/dropped.md`, in the section of the unit.
 6. Delete all rows of the unit from the old file, and correct its counts (in the per audit also the numbers in the table "Policies"). A row that concerns several units stays until the last of them is audited; take only this unit out of it. If the whole old file is one unit, its rows are not deleted: they stay in the file, with a line "Closed on <date>" under the title, because the `(old: …)` marks point to them.
-7. Prove by count: rows taken over + rows dropped = rows deleted (or closed). Count the rows taken over by the `(old: …)` marks: a plain search for `52-08` also finds the new number `per-52-08`. Write the three numbers in the index line of the unit.
+7. Prove by count: rows taken over + rows dropped = rows deleted (or closed). Count the rows taken over by the `(old: …)` marks, each old number once, because one old row can be marked on several new rows: a plain search for `52-08` also finds the new number `per-52-08`. Write the three numbers in the index line of the unit.
 
 When an old file has no open row left, it goes to `kamma/archive/audit/`.
 
