@@ -55,3 +55,4 @@
 - 2026-12-30 [POSITIVE] Comparing old and new word detection over all 809 real pages showed that a fix passing its own test would have unprotected root notation and sandhi.
 - 2026-12-31 [BEHAVIOR] Wrote a GitHub repo link from the folder name (`dpd-db`) without checking the remote (`dpd-db-sbs`); read `git remote -v` before writing a repo link.
 - 2026-12-31 [REPEATED] [KAMMA] quick: leftovers in files outside the change were suggested for saving and the owner said fix; suggest fixing small checkable items, whoever caused them
+- 2026-12-31 [BEHAVIOR] The plan for a draft did not list the removal of the used draft until the owner asked about the draft rules.

@@ -5,7 +5,7 @@ on:
 
 permissions:
   contents: write
-  actions: write   # needed to dispatch deploy_site.yaml after the push
+  actions: write   # needed to dispatch the other workflows after the push
 
 concurrency:
   group: regen-patimokkha
@@ -15,11 +15,11 @@ jobs:
   regen:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
 
-      - uses: astral-sh/setup-uv@v5
+      - uses: astral-sh/setup-uv@v7
         with:
           enable-cache: true
           python-version: "3.12"
@@ -51,10 +51,11 @@ jobs:
           git push
           echo "changed=true" >> "$GITHUB_OUTPUT"
 
-      - name: Trigger site deploy and document build
+      - name: Trigger site deploy, document build and checks
         if: steps.commit.outputs.changed == 'true'
         run: |
           gh workflow run deploy_site.yaml --ref main
           gh workflow run generate_documents.yaml --ref main
+          gh workflow run checks.yaml --ref main
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}

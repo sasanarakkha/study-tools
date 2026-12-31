@@ -44,6 +44,13 @@ repos:
         pass_filenames: false
         require_serial: true
 
+      - id: verify-key
+        name: word tables have no errors
+        entry: uv run python scripts/verify_key.py
+        language: system
+        files: ^(docs/6-pali-class/|data/patimokkha_word_by_word\.tsv$)
+        pass_filenames: false
+
       - id: clean-markup-tests
         name: tests that use clean_markup.py
         entry: uv run pytest tests/test_markup_hook.py tests/test_generate_pdfs.py tests/test_generate_docx.py tests/test_stacked_cells_output.py -q

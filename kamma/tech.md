@@ -5,7 +5,7 @@
 - **Static site generator:** MkDocs with Material theme
 - **Python:** 3.12+ with uv, pandas, openpyxl, tabulate, beautifulsoup4, pillow, pdfminer-six, weasyprint, markdown, pypandoc
 - **Hosting:** GitHub Pages
-- **CI/CD:** GitHub Actions
+- **CI/CD:** GitHub Actions. `checks.yaml` runs on pull requests and pushes to `main`, and clones the latest `main` of dpd-pali-courses for the shared code. When a change touches both repos, push courses first. A red check does not stop the deploy.
 
 ## Build Workflow
 
@@ -41,7 +41,7 @@ Developers maintaining the study-tools website.
 
 What each check does and how to run it: README → Script Registry. Below are design and limits.
 
-- **Table Verification (`scripts/verify_key.py`):** the `--dpd` check writes a TSV report in `temp/`; its DPD layer is the shared `kamma/edits/scripts/dpd_check.py` (edit it in dpd-pali-courses). EXAMPLE-CONFLICT reads the row's sentence from the text above its table (per, sutta) or the TSV `sentence` column, plus the sutta `ID` cell (`Row.source_label` is the citation line above the table, and `block_above` stops at that line). It is not wired into pre-commit or CI yet; the current content has 0 findings.
+- **Table Verification (`scripts/verify_key.py`):** the `--dpd` check writes a TSV report in `temp/`; its DPD layer is the shared `kamma/edits/scripts/dpd_check.py` (edit it in dpd-pali-courses). EXAMPLE-CONFLICT reads the row's sentence from the text above its table (per, sutta) or the TSV `sentence` column, plus the sutta `ID` cell (`Row.source_label` is the citation line above the table, and `block_above` stops at that line). The `verify-key` pre-commit hook and `checks.yaml` run it without `--dpd`.
 - **SBS Table Check (`scripts/sbs_check.py`):** builds a `Sentence` per page table and hands pairing to the shared `sbs_sync.compare`; per scope comes from dpd-db's `sbs_index.csv`, sutta scope from the page citations.
 - **Epub Check (`scripts/epub_check.py`):** Pāli is compared by a letters-only key (`pkey`); the bilara corpus splits page ≠ epub citations into `epub-verified` / `same-sutta` / `judge`. `--proposals` builds RULE/JUDGE items with exact edits for the one-time `epub_apply.py` (archived in `scripts/archive/` after thread `20261127_epub_alignment`). Stdlib only (`zipfile`, `re`, `html`, `difflib`, `csv`, `sqlite3`); no new dependency.
 - **Data Preservation:** Before mass reformatting or structural changes, use `scripts/compare_pali_sources.py --commit <baseline_hash> --dir <path>` to ensure no data loss.
