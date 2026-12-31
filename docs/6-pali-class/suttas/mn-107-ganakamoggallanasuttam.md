@@ -48,7 +48,7 @@ evaṃ me sutaṃ, ekaṃ samayaṃ bhagavā sāvatthiyaṃ viharati pubb'ārām
 | upasaṅkamitvā | verb | abs | having approached | upa + saṃ +(ṃ \> ṅ)√kam･1 a (go)+itvā |
 | bhagavatā | noun | masc.instr.sg | with the Buddha | |
 | saddhiṃ | ind | adv | with; together | |
-| sammodi. | verb | aor.3rd.sg | rejoiced; delighted; exchanged friendly greetings | saṃ√mud･1 \*a (be soft, happy)+ \*a \>(u \>o)moda+i |
+| sammodi. | verb | aor.3rd.sg | rejoiced; delighted; exchanged friendly greetings | saṃ√mud･1 \*a (be soft, be happy)+ \*a \>(u \>o)moda+i |
 
 **having approached, he exchanged friendly greetings with the Buddha.**
 
@@ -56,7 +56,7 @@ evaṃ me sutaṃ, ekaṃ samayaṃ bhagavā sāvatthiyaṃ viharati pubb'ārām
 | --- | --- | --- | --- | --- |
 | sammodanīyaṃ | adj | fem.acc.sg | friendly; pleasant | |
 | kathaṃ | noun | fem.acc.sg | speech; story; talk | |
-| sāraṇīyaṃ | adj | fem.acc.sg | polite, pleasant, charming | saṃ + √raj･3 ya (desire, attach) + aṇīya+aṃ |
+| sāraṇīyaṃ | adj | fem.acc.sg | polite, pleasant, charming | saṃ + √raj･3 ya (desire) + aṇīya+aṃ |
 | vītisāretvā | verb | abs | having concluded the conversation | vi ati√sar･1 \*e (go, flow)+ \*e \> sāre (caus)+ tvā |
 | ekamantaṃ | ind | adv | on one side; aside | |
 | nisīdi. | verb | aor.3rd.sg | sat down | ni√sad･1 a (sink, sit, settle)+a \> sada \> sīda (irreg)+i |
@@ -563,7 +563,7 @@ neva davāya na madāya na maṇḍanāya na vibhūsanāya, yāvadeva imassa kā
 | na- | ind | neg | not | |
 | -eva | ind | emph | even; only | |
 | davāya | noun | masc.dat.sg | for (the sake of) fun, play | √dū･1 a (go, run)\> dav + \*a + āya |
-| na madāya | noun | masc.dat.sg | nor for (the sake of) intoxication | √mad･3 ya (be mad, intoxicated)+ a + āya |
+| na madāya | noun | masc.dat.sg | nor for (the sake of) intoxication | √mad･3 ya (be mad, be intoxicated)+ a + āya |
 | na maṇḍanāya | noun | nt.dat.sg | nor for (the sake of) adornment; decoration | √maṇḍ･1 a (adorn)+ ana + āya |
 | na vibhūsanāya | noun | nt.dat.sg | nor for ornament; decoration | vi√bhūs･1 a (adorn, decorate)+ ana + āya |
 | yāva'd'eva | sandhi | | just up to; as far as | |
@@ -633,7 +633,7 @@ neva davāya na madāya na maṇḍanāya na vibhūsanāya, yāvadeva imassa kā
 | --- | --- | --- | --- | --- |
 | 'ehi tvaṃ, | verb | imp.2nd.sg | come you! | |
 | bhikkhu, | noun | masc.voc.sg | monk! | |
-| jāgariyaṃ | noun | nt.acc.sg | keeping awake, watchfulness, vigilance | √jāgar･1 a (be awake, watchful)+ iya+aṃ |
+| jāgariyaṃ | noun | nt.acc.sg | keeping awake, watchfulness, vigilance | √jāgar･1 a (be awake, be watchful)+ iya+aṃ |
 | anuyutto | pp | masc.nom.sg | devoted to; practicing, given to, applying [oneself] | anu√yuj･2 ṃa (yoke, join)+(j \> t)\> ta |
 | viharāhi, | verb | imp.2nd.sg | dwell; remain | |
 
@@ -723,7 +723,7 @@ rattiyā pacchimaṃ yāmaṃ paccuṭṭhāya caṅkamena nisajjāya āvaraṇ�
 | kho | ind | emph | indeed; surely | |
 | brāhmaṇa | noun | masc.voc.sg | brahman | |
 | bhikkhu | noun | masc.nom.sg | a monk | |
-| jāgariyaṃ | noun | nt.acc.sg | wakefulness; vigilance | √jāgar･1 a (be awake, watchful)+iya+aṃ |
+| jāgariyaṃ | noun | nt.acc.sg | wakefulness; vigilance | √jāgar･1 a (be awake, be watchful)+iya+aṃ |
 | anuyutto | adj (pp) | masc.nom.sg | devoted to | anu√yuj･2 ṃa (yoke, join)(j\>t)+ ta+o |
 | hoti, | verb | pr.3rd.sg | is | |
 | tamenaṃ | pron (sandhi) | masc.acc.sg | him | |
@@ -794,7 +794,7 @@ asite pīte khāyite sāyite sampajānakārī, uccārapassāvakamme sampajānak�
 | ṭhite | noun (pp) | nt.loc.sg | in standing | √ṭhā･1 a (stand)+ita+e |
 | nisinne | noun (pp) | nt.loc.sg | in sitting | ni√sad･1 a (sink, sit, settle)+a \> sada \> sīda (irreg)(d \> n)+na+e |
 | sutte | noun (pp) | nt.loc.sg | in lying down; sleeping | √sup･1 a (lie down, sleep)(p \> t)+ta+e |
-| jāgarite | noun (pp) | nt.loc.sg | in being awake | √jāgar･1 a (be awake, watchful)+ita+e |
+| jāgarite | noun (pp) | nt.loc.sg | in being awake | √jāgar･1 a (be awake, be watchful)+ita+e |
 | bhāsite | noun (pp) | nt.loc.sg | in speaking | √bhās･1 a (speak)+ita+e |
 | tuṇhībhāve | noun | masc.loc.sg | in keeping quiet; being silent | |
 | tuṇhī- | ind | adv | silent; silence | |
@@ -936,7 +936,7 @@ byāpādapadosaṃ pahāya abyāpannacitto viharati sabbapāṇabhūtahitānukam
 | sabbapāṇabhūtānaṃ- | noun | nt.dat.pl | for all living beings | kammadhāraya |
 | sabba-- | pron | masc. | all | |
 | --pāṇabhūta | noun | nt. | living beings | kammadhāraya |
-| pāṇa--- | noun | masc. | | pa√an･1 a (breath, blow)+a |
+| pāṇa--- | noun | masc. | | pa√an･1 a (breathe, blow)+a |
 | ---bhūtānaṃ | noun | nt. | being; entity | √bhū･1 a (be, become) |
 | -hitānukampī | adj | masc.nom.sg | compassionate for the welfare of | catutthī tappurisa |
 | hitassa-- | noun | nt.dat.sg | for the welfare | √dhā･1 a (place, support)\> (da)h (dhā \> h)+ ita+assa |
@@ -952,7 +952,7 @@ thinamiddhaṃ pahāya vigatathinamiddho viharati ālokasaññī sato sampajāno
 | Pāḷi | POS | Grammar | English | Construction |
 | --- | --- | --- | --- | --- |
 | thīnamiddhaṃ | noun | nt.acc.sg | dullness and drowsiness | dvanda |
-| thīna- (ca) | noun | nt.acc.sg | dullness; sloth | √thī･1 a (be dense, compact)+ ana+ |
+| thīna- (ca) | noun | nt.acc.sg | dullness; sloth | √thī･1 a (stiffen, be compact)+ ana+ |
 | -middhaṃ (ca) | noun | nt.acc.sg | drowsiness; torpor | |
 | pahāya | verb | ger | giving up; abandoning | pa√hā･1 a (abandon)+ya |
 | vigatathīnamiddho | adj | masc.nom.sg | free from dullness and drowsiness | kammadhāraya as bahubbīhi |
@@ -980,7 +980,7 @@ uddhaccakukkuccaṃ pahāya anuddhato viharati ajjhattaṃ vūpasantacitto, uddh
 | viharati | verb | pr.3rd.sg | dwells; lives | |
 | ajjhattaṃ | ind | adv | inwardly | adhi \> adhy \> ajjh + atta + aṃ |
 | vūpasantacitto | adj | masc.nom.sg | with a calm mind; with a settled heart | kammadhāraya as bahubbīhi |
-| vūpasanta- | pp | masc. | subsided; calm; settled | vi upa√sam･3 ya (be calm, tired)+ta |
+| vūpasanta- | pp | masc. | subsided; calm; settled | vi upa√sam･3 ya (be calm, be tired)+ta |
 | -cittaṃ | noun (as adj in comp) | nt.nom.sg | mind; heart | |
 | uddhaccakukkuccā | noun | nt.abl.sg | from/of restlessness and remorse | |
 | cittaṃ | noun | nt.acc.sg | mind | |
@@ -1102,7 +1102,7 @@ puna caparaṃ, bhikkhave, bhikkhu vitakkavicārānaṃ vūpasamā ajjhattaṃ s
 | vitakkavicārānaṃ | noun | masc.gen.pl | thought and investigation | dvanda |
 | vitakkā- (ca) | | | | |
 | -vicārā (ca) | | | | |
-| vūpasamā | noun | masc.abl.sg | with the calming (of); subsiding (of) | vi+upa√sam･3 ya (be calm, tired)+a+ā |
+| vūpasamā | noun | masc.abl.sg | with the calming (of); subsiding (of) | vi+upa√sam･3 ya (be calm, be tired)+a+ā |
 | ajjhattaṃ | ind | adv | inwardly | |
 | sampasādanaṃ | noun | nt.acc.sg | tranquillizing; calming | saṃ + pa +√sad･1 a (sink, sit, settle) \> sād + \*ana+aṃ |
 | cetaso | noun | masc.gen.sg | of the mind | |

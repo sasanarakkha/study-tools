@@ -9,7 +9,7 @@
 | āyasmanto | noun | masc voc pl of āyasmant | | venerables | having long life | | | āyas + mant | | |
 | terasa | card | x nom pl, comp | | thirteen | | | | ti > te + dasa > rasa + *a | dvanda | ti ca dasa ca |
 | saṅghādisesā | adj | masc nom pl of saṅghādisesa, comp | | related to an offence requiring communal rehabilitation; related to an offence entailing demotion | related to an offence requiring involvement of the community from start to finish | | | saṅgha + ādi + sesa | locative tappurisa | saṅgha + ādisese |
-| dhammā | noun | masc nom pl of dhamma | | cases, laws, rules | holdings, supports | √dhar (hold) | | √dhar + ma | | |
+| dhammā | noun | masc nom pl of dhamma | | cases, laws, rules | holdings, supports | √dhar (hold, carry, endure) | | √dhar + ma | | |
 | nava | card | x nom pl | | nine | | | | | | |
 | paṭhamāpattikā | adj | masc nom pl of paṭhamāpattika, comp | | established on the first offence; which is an immediate offence | related to the first offence | | | paṭhama + āpatti + ka | kammadhāraya > bahubbīhi | paṭhama + āpattika |
 | paṭhama- | ordin | | | first | most forward | | | pa + tama | | |
@@ -71,14 +71,14 @@
 | pāḷi | pos | grammar | case | meaning | meaning_lit | root | base | construction | compound_type | compound_construction |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | ciṇṇamānatto | adj | masc nom sg of ciṇṇamānatta, comp | | who has completed deference | | | | ciṇṇa + mānatta | kammadhāraya > bahubbīhi | ciṇṇa + mānatta |
-| ciṇṇa- | pp | pp of carati | | completed, fulfilled | walked, acted | √car (walk, behave) | | √car + na | | |
+| ciṇṇa- | pp | pp of carati | | completed, fulfilled | walked, acted | √car (move, walk) | | √car + na | | |
 | -mānatto | noun | masc nom sg of mānatta, from māna | | penance | paying respect | √man (think) | | √man + *a + tta | | |
 | bhikkhu | noun | masc nom sg, from bhikkhati | | monk, monastic | beggar, mendicant | √bhikkh (beg) | | √bhikkh + u | | |
 | yattha | ind | adv, from ya | | where, wherever | | | | ya + ttha | | |
 | siyā | verb | opt 3rd sg of atthi | +nom | there could be | | √as (be) | √as + a > siya | siya + a | | |
 | vīsatigaṇo | adj | masc nom sg of vīsatigaṇa, comp | | which is a group of twenty | | | | vīsati + gaṇa | digu > bahubbīhi | vīsati + gaṇa |
 | vīsati- | card | fem sg | | twenty | | | | dvi + dasa + ti | | |
-| -gaṇo | noun | masc nom sg of gaṇa | | group | | √gaṇ (calculate) | | √gaṇ + a | | |
+| -gaṇo | noun | masc nom sg of gaṇa | | group | | √gaṇ (calculate, group) | | √gaṇ + a | | |
 | bhikkhusaṅgho | noun | masc nom sg of bhikkhusaṅgha, comp | | community of monks, assembly of monastics | | | | bhikkhu + saṅgha | genitive tappurisa | bhikkhūnaṃ + saṅgha |
 | bhikkhu- | noun | masc, from bhikkhati | | monk, monastic | beggar, mendicant | √bhikkh (beg) | | √bhikkh + u | | |
 | -saṅgho | noun | masc nom sg of saṅgha | | community, assembly, group | joined together | √ghaṭ (join together) | | saṃ + √ghaṭ + a | | |
@@ -122,15 +122,15 @@
 | pāḷi | pos | grammar | case | meaning | meaning_lit | root | base | construction | compound_type | compound_construction |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | tatthāyasmante | comp | sandhi, adv + masc | | in that case the venerables | | | | tattha + āyasmante | | |
-| pucchāmi | verb | pr 1st sg of pucchati | | I ask, I am asking | | √pucch (ask) | √pucch + a > puccha | puccha + ti | | |
+| pucchāmi | verb | pr 1st sg of pucchati | | I ask, I am asking | | √pucch (ask, question) | √pucch + a > puccha | puccha + ti | | |
 | kaccittha | comp | sandhi, ind + adv (or) ind + pr | | I trust in this case, (or) I trust you all are | | | | kacci + ettha or kacci + attha | | |
 | parisuddhā | pp | masc nom pl of parisuddha, pp of parisujjhati | | pure, innocent | purified | √sudh (be pure) | | pari + √sudh + ta | | |
 | dutiyampi | comp | sandhi, adv + ind | | and for the second time | | | | dutiyaṃ + api | | |
-| pucchāmi | verb | pr 1st sg of pucchati | | I ask, I am asking | | √pucch (ask) | √pucch + a > puccha | puccha + ti | | |
+| pucchāmi | verb | pr 1st sg of pucchati | | I ask, I am asking | | √pucch (ask, question) | √pucch + a > puccha | puccha + ti | | |
 | kaccittha | comp | sandhi, ind + adv (or) ind + pr | | I trust in this case, (or) I trust you all are | | | | kacci + ettha or kacci + attha | | |
 | parisuddhā | pp | masc nom pl of parisuddha, pp of parisujjhati | | pure, innocent | purified | √sudh (be pure) | | pari + √sudh + ta | | |
 | tatiyampi | comp | sandhi, adv + ind | | and for the third time | | | | tatiyaṃ + api | | |
-| pucchāmi | verb | pr 1st sg of pucchati | | I ask, I am asking | | √pucch (ask) | √pucch + a > puccha | puccha + ti | | |
+| pucchāmi | verb | pr 1st sg of pucchati | | I ask, I am asking | | √pucch (ask, question) | √pucch + a > puccha | puccha + ti | | |
 | kaccittha | comp | sandhi, ind + adv (or) ind + pr | | I trust in this case, (or) I trust you all are | | | | kacci + ettha or kacci + attha | | |
 | parisuddhā | pp | masc nom pl of parisuddha, pp of parisujjhati | | pure, innocent | purified | √sudh (be pure) | | pari + √sudh + ta | | |
 

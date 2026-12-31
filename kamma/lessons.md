@@ -62,3 +62,6 @@
 - 2026-12-31 [BEHAVIOR] The guard was called ready while it still used a list of dangerous programs where the plan promised a safe list; the independent review found the missed runs.
 - 2026-12-31 [POSITIVE] Random commands run in real shells with a fake program found parser mistakes that hand-written cases missed.
 - 2026-12-31 [BEHAVIOR] A scan for broken table rows and quotation marks used the patterns I expected (known tags, known English words), so it reported zero left while the review still found some; scan by position or balance, not by expected content.
+- 2026-12-31 [CONFUSION] "fix all" after a numbered list with one suggestion per item meant "I agree with your suggestions", not "fix every item"; the wider reading was stopped by the user.
+- 2026-12-31 [WORKFLOW] The root checker skipped meanings starting with "see", so a clean report hid 5 cells; a direct comparison of all cells with the database found them.
+- 2026-12-31 [POSITIVE] A Sonnet subagent made the bulk edit from an exact plan, and the main session compared the table with a copy saved before; no rework was needed.

@@ -26,6 +26,7 @@ The sheet has been frozen since 2026-11-11. The source of truth is `data/patimok
 - **Columns:** sheet column A is `#`, which the TSV doesn't have. Sheet column B is TSV column 1 (`x`), C is `pali`, and so on.
 - **Direct edits:** compared with the frozen TSV, ignoring `<b>` tags and whitespace, the sheet differs in one cell, C6099 ("over-large morsel [of food]" → "over-large lump of food").
 - **The current TSV differs from the sheet in about 700 places** because of later fixes.
+- **Root meanings (2026-12-31):** the `root` column now follows DPD `root_meaning` (thread `20261231_root_meanings`), which changed 656 `root` cells and one `construction` (SA 2 `aṅgassa`). With earlier fixes, 676 `root` cells now differ from the frozen TSV.
 - **Parsing:** the sheet's TSV export doesn't escape quotes, so read it with `csv.QUOTE_NONE`; the local TSV uses normal CSV quoting.
 - **Sheet links in `docs/`:** `docs/5-anki/2-patimokkha/1-patimokkha-word-by-word.md` and `docs/6-pali-class/2-patimokkha-class.md`. Both already link to the website pages as well.
 

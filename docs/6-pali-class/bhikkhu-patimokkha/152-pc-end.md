@@ -9,7 +9,7 @@
 | āyasmanto | noun | masc voc pl of āyasmant | | venerables | having long life | | | āyas + mant | | |
 | dvenavuti | card | fem nom sg of dvenavuti, comp | | ninety two | | | | dve + navuti | dvanda | dve ca navuti ca |
 | pācittiyā | adj | masc nom pl of pācittiya | | requiring confession, involving expiation | | | | | | |
-| dhammā | noun | masc nom pl of dhamma | | cases, laws, rules | holdings, supports | √dhar (hold) | | √dhar + ma | | |
+| dhammā | noun | masc nom pl of dhamma | | cases, laws, rules | holdings, supports | √dhar (hold, carry, endure) | | √dhar + ma | | |
 
 **Venerables, the ninety-two cases requiring confession have been recited.**
 
@@ -18,7 +18,7 @@
 | pāḷi | pos | grammar | case | meaning | meaning_lit | root | base | construction | compound_type | compound_construction |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | tatthāyasmante | comp | sandhi, adv + masc | | in that case the venerables | | | | tattha + āyasmante | | |
-| pucchāmi | verb | pr 1st sg of pucchati | | I ask, I am asking | | √pucch (ask) | √pucch + a > puccha | puccha + ti | | |
+| pucchāmi | verb | pr 1st sg of pucchati | | I ask, I am asking | | √pucch (ask, question) | √pucch + a > puccha | puccha + ti | | |
 | kaccittha | comp | sandhi, ind + adv (or) ind + pr | | I trust in this case, (or) I trust you all are | | | | kacci + ettha or kacci + attha | | |
 | parisuddhā | pp | masc nom pl of parisuddha, pp of parisujjhati | | pure, innocent | purified | √sudh (be pure) | | pari + √sudh + ta | | |
 
@@ -29,7 +29,7 @@
 | pāḷi | pos | grammar | case | meaning | meaning_lit | root | base | construction | compound_type | compound_construction |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | dutiyampi | comp | sandhi, adv + ind | | and for the second time | | | | dutiyaṃ + api | | |
-| pucchāmi | verb | pr 1st sg of pucchati | | I ask, I am asking | | √pucch (ask) | √pucch + a > puccha | puccha + ti | | |
+| pucchāmi | verb | pr 1st sg of pucchati | | I ask, I am asking | | √pucch (ask, question) | √pucch + a > puccha | puccha + ti | | |
 | kaccittha | comp | sandhi, ind + adv (or) ind + pr | | I trust in this case, (or) I trust you all are | | | | kacci + ettha or kacci + attha | | |
 | parisuddhā | pp | masc nom pl of parisuddha, pp of parisujjhati | | pure, innocent | purified | √sudh (be pure) | | pari + √sudh + ta | | |
 
@@ -40,7 +40,7 @@
 | pāḷi | pos | grammar | case | meaning | meaning_lit | root | base | construction | compound_type | compound_construction |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | tatiyampi | comp | sandhi, adv + ind | | and for the third time | | | | tatiyaṃ + api | | |
-| pucchāmi | verb | pr 1st sg of pucchati | | I ask, I am asking | | √pucch (ask) | √pucch + a > puccha | puccha + ti | | |
+| pucchāmi | verb | pr 1st sg of pucchati | | I ask, I am asking | | √pucch (ask, question) | √pucch + a > puccha | puccha + ti | | |
 | kaccittha | comp | sandhi, ind + adv (or) ind + pr | | I trust in this case, (or) I trust you all are | | | | kacci + ettha or kacci + attha | | |
 | parisuddhā | pp | masc nom pl of parisuddha, pp of parisujjhati | | pure, innocent | purified | √sudh (be pure) | | pari + √sudh + ta | | |
 
@@ -64,7 +64,7 @@
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | dvenavuti | card | fem nom sg of dvenavuti, comp | | ninety two | | | | dve + navuti | dvanda | dve ca navuti ca |
 | pācittiyā | adj | masc nom pl of pācittiya | | requiring confession, involving expiation | | | | | | |
-| dhammā | noun | masc nom pl of dhamma | | cases, laws, rules | holdings, supports | √dhar (hold) | | √dhar + ma | | |
+| dhammā | noun | masc nom pl of dhamma | | cases, laws, rules | holdings, supports | √dhar (hold, carry, endure) | | √dhar + ma | | |
 | niṭṭhitā | pp | masc nom pl of niṭṭhita, pp of niṭṭhāti | | finished, complete | | √ṭhā (stand) | | ni + √ṭhā + ita | | |
 
 **The recitation of the ninety-two cases requiring confession is finished**

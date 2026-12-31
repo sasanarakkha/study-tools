@@ -8,7 +8,7 @@
 | kho | ind | emph | | truly, indeed, then | | | | | | |
 | āyasmanto | noun | masc voc pl of āyasmant | | venerables | having long life | | | āyas + mant | | |
 | sekhiyā | ptp | masc nom pl of sekhiya | | related to training; to be practised | to be trained | √sikkh (learn, train) | | √sikkh + *iya | | |
-| dhammā | noun | masc nom pl of dhamma | | cases, laws, rules | holdings, supports | √dhar (hold) | | √dhar + ma | | |
+| dhammā | noun | masc nom pl of dhamma | | cases, laws, rules | holdings, supports | √dhar (hold, carry, endure) | | √dhar + ma | | |
 
 **Venerables, the cases related to training have been recited.**
 
@@ -17,7 +17,7 @@
 | pāḷi | pos | grammar | case | meaning | meaning_lit | root | base | construction | compound_type | compound_construction |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | tatthāyasmante | comp | sandhi, adv + masc | | in that case the venerables | | | | tattha + āyasmante | | |
-| pucchāmi | verb | pr 1st sg of pucchati | | I ask, I am asking | | √pucch (ask) | √pucch + a > puccha | puccha + ti | | |
+| pucchāmi | verb | pr 1st sg of pucchati | | I ask, I am asking | | √pucch (ask, question) | √pucch + a > puccha | puccha + ti | | |
 | kaccittha | comp | sandhi, ind + adv (or) ind + pr | | I trust in this case, (or) I trust you all are | | | | kacci + ettha or kacci + attha | | |
 | parisuddhā | pp | masc nom pl of parisuddha, pp of parisujjhati | | pure, innocent | purified | √sudh (be pure) | | pari + √sudh + ta | | |
 
@@ -28,7 +28,7 @@
 | pāḷi | pos | grammar | case | meaning | meaning_lit | root | base | construction | compound_type | compound_construction |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | dutiyampi | comp | sandhi, adv + ind | | and for the second time | | | | dutiyaṃ + api | | |
-| pucchāmi | verb | pr 1st sg of pucchati | | I ask, I am asking | | √pucch (ask) | √pucch + a > puccha | puccha + ti | | |
+| pucchāmi | verb | pr 1st sg of pucchati | | I ask, I am asking | | √pucch (ask, question) | √pucch + a > puccha | puccha + ti | | |
 | kaccittha | comp | sandhi, ind + adv (or) ind + pr | | I trust in this case, (or) I trust you all are | | | | kacci + ettha or kacci + attha | | |
 | parisuddhā | pp | masc nom pl of parisuddha, pp of parisujjhati | | pure, innocent | purified | √sudh (be pure) | | pari + √sudh + ta | | |
 
@@ -39,7 +39,7 @@
 | pāḷi | pos | grammar | case | meaning | meaning_lit | root | base | construction | compound_type | compound_construction |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | tatiyampi | comp | sandhi, adv + ind | | and for the third time | | | | tatiyaṃ + api | | |
-| pucchāmi | verb | pr 1st sg of pucchati | | I ask, I am asking | | √pucch (ask) | √pucch + a > puccha | puccha + ti | | |
+| pucchāmi | verb | pr 1st sg of pucchati | | I ask, I am asking | | √pucch (ask, question) | √pucch + a > puccha | puccha + ti | | |
 | kaccittha | comp | sandhi, ind + adv (or) ind + pr | | I trust in this case, (or) I trust you all are | | | | kacci + ettha or kacci + attha | | |
 | parisuddhā | pp | masc nom pl of parisuddha, pp of parisujjhati | | pure, innocent | purified | √sudh (be pure) | | pari + √sudh + ta | | |
 
@@ -62,7 +62,7 @@
 | pāḷi | pos | grammar | case | meaning | meaning_lit | root | base | construction | compound_type | compound_construction |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | sekhiyā | ptp | masc nom pl of sekhiya | | related to training; to be practised | to be trained | √sikkh (learn, train) | | √sikkh + *iya | | |
-| dhammā | noun | masc nom pl of dhamma | | cases, laws, rules | holdings, supports | √dhar (hold) | | √dhar + ma | | |
+| dhammā | noun | masc nom pl of dhamma | | cases, laws, rules | holdings, supports | √dhar (hold, carry, endure) | | √dhar + ma | | |
 | niṭṭhitā | pp | masc nom pl of niṭṭhita, pp of niṭṭhāti | | finished, complete | | √ṭhā (stand) | | ni + √ṭhā + ita | | |
 
 **The recitation of the cases related to training is finished**
