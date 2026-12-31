@@ -67,7 +67,7 @@ atthi imasmiṃ kāye kesā lomā nakhā dantā taco, maṃsaṃ nhāru aṭṭh
 | muttaṃ | noun | nt.nom.sg | the urine |
 | matthaluṅgaṃ | noun | nt.nom.sg | brain |
 
-**'in this body there are head hairs, body hairs, nails, teeth, skin, flesh, tendons, bones, bone marrow, kidneys, heart, liver, pleura, spleen, lungs, large intestines, small intestines, undigested food, feces, bile, brain, phlegm, pus, blood, sweat, fat, tears, skin-oil, saliva, mucus, fluid in the joints, urine, brain'**
+**"in this body there are head hairs, body hairs, nails, teeth, skin, flesh, tendons, bones, bone marrow, kidneys, heart, liver, pleura, spleen, lungs, large intestines, small intestines, undigested food, feces, bile, brain, phlegm, pus, blood, sweat, fat, tears, skin-oil, saliva, mucus, fluid in the joints, urine, brain"**
 
 evam-ayaṃ me kāyo uddhaṃ pādatalā adho kesamatthakā
 tacapariyanto pūro nānappakārassa asucino

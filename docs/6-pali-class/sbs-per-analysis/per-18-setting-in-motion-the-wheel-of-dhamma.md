@@ -252,7 +252,7 @@ idaṃ dukkhaṃ ariya-saccan-ti me bhikkhave pubbe ananussutesu dhammesu cakkhu
 | āloko | noun | masc.nom.sg | light, brightness, clarity |
 | udapādi | verb | aor.3rd.sg | arose, sprung up |
 
-**This is the noble truth of suffering." Monks, in regard to things unheard of before vision arose, insight arose, wisdom arose, knowledge arose, light arose to me:**
+**"This is the noble truth of suffering." Monks, in regard to things unheard of before vision arose, insight arose, wisdom arose, knowledge arose, light arose to me:**
 
 taṃ kho pan'idaṃ dukkhaṃ ariya-saccaṃ pariññeyyan-ti
 
@@ -284,7 +284,7 @@ taṃ kho pan'idaṃ dukkhaṃ ariya-saccaṃ pariññātan-ti
 
 idaṃ dukkha-samudayo ariya-saccan-ti me bhikkhave pubbe ananussutesu dhammesu cakkhuṃ udapādi ñāṇaṃ udapādi paññā udapādi vijjā udapādi āloko udapādi
 
-**This is the noble truth of the origin of suffering." Monks, in regard to things unheard of before vision arose, insight arose, wisdom arose, knowledge arose, light arose to me.**
+**"This is the noble truth of the origin of suffering." Monks, in regard to things unheard of before vision arose, insight arose, wisdom arose, knowledge arose, light arose to me.**
 
 taṃ kho pan'idaṃ dukkha-samudayo ariya-saccaṃ pahātabban-ti
 
@@ -304,7 +304,7 @@ taṃ kho pan'idaṃ dukkha-samudayo ariya-saccaṃ pahīnan-ti
 
 idaṃ dukkha-nirodho ariya-saccan-ti me bhikkhave pubbe ananussutesu dhammesu cakkhuṃ udapādi ñāṇaṃ udapādi paññā udapādi vijjā udapādi āloko udapādi
 
-**This is the noble truth of the cessation of suffering." Monks, in regard to things unheard of before vision arose insight arose wisdom arose knowledge arose light arose to me.**
+**"This is the noble truth of the cessation of suffering." Monks, in regard to things unheard of before vision arose insight arose wisdom arose knowledge arose light arose to me.**
 
 taṃ kho pan'idaṃ dukkha-nirodho ariya-saccaṃ sacchi-kātabban-ti
 
@@ -325,7 +325,7 @@ taṃ kho pan'idaṃ dukkha-nirodho ariya-saccaṃ sacchikatan-ti
 
 idaṃ dukkha-nirodha-gāminī-paṭipadā ariya-saccan-ti me bhikkhave pubbe ananussutesu dhammesu cakkhuṃ udapādi ñāṇaṃ udapādi paññā udapādi vijjā udapādi āloko udapādi.
 
-**This is the noble truth of the way leading to the cessation of suffering." Monks, in regard to things unheard of before vision arose, insight arose, wisdom arose, knowledge arose, light arose to me.**
+**"This is the noble truth of the way leading to the cessation of suffering." Monks, in regard to things unheard of before vision arose, insight arose, wisdom arose, knowledge arose, light arose to me.**
 
 taṃ kho pan'idaṃ dukkha-nirodha-gāminī-paṭipadā ariya-saccaṃ bhāvetabban-ti
 

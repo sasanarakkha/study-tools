@@ -384,7 +384,7 @@ agreement with *āyū*).
 
 *āyū*:     ("durations of life", "life spans" – neutr. n. nom. pl.)
 
-*jīvasiddhī*:    ("successes [or "accomplishments', 'prosperities'] in life" – f. nom. pl.
+*jīvasiddhī*:    ("successes [or 'accomplishments', 'prosperities'] in life" – f. nom. pl.
 
 nominal compound).
 
@@ -682,7 +682,7 @@ May they be yours!
 
 *āyū*:     ("durations of life", "life spans" – neutr. n. nom. pl.)
 
-*jīvasiddhī*:    ("success [or "accomplishment', 'prosperity'] in life" – f. nom. sg. nominal compound).
+*jīvasiddhī*:    ("success [or 'accomplishment', 'prosperity'] in life" – f. nom. sg. nominal compound).
 
 *bhavantu*:    ("may they be" – imp. vb. [of *bhavati*] third pers. act. pl.)
 

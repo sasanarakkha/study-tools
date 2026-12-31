@@ -66,7 +66,7 @@ bhikkhu ye te lābhā dhammikā dhammaladdhā antamaso pattapariyāpannamattampi
 | dhammaladdhā | adj | masc.nom.pl | justly acquired, honestly gained, legally obtained, legitimately acquired |
 | antamaso | ind | | even so much as, even with, even down to, with as little as |
 | patta- | noun | | bowl, alms bowl |
-| -pariyāpanna- | adj | | gone completely into," included in, belonging to, got into |
+| -pariyāpanna- | adj | | gone completely into, included in, belonging to, got into |
 | -mattam'pi | adj | | just merely, the fact of, by virtue of |
 | tathārūpehi | adj | masc.instr.pl | with such, so formed, of such quality |
 | lābhehi | noun | masc.instr.pl | with gains, profits, acquisitions |
@@ -175,7 +175,7 @@ no h'etaṃ bhante
 | hi- | ind | | indeed, certainly, truly, definitely |
 | -etaṃ | pron | nt.nom.sg | this |
 
-**'This is definitely not, Venerable Sir.'**
+**"This is definitely not, Venerable Sir."**
 
 tasmāt'iha ime cha sāraṇīye dhamme samādāya vattatha
 

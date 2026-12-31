@@ -1242,8 +1242,8 @@ vimuttasmiṃ vimuttamiti ñāṇaṃ hoti: khīṇā jāti vusitaṃ brahmacari
 | itthattāyā'ti | noun | nt.dat.sg | present state of existence; earthly existence; such an existence; lit. here state |
 | pajānātī'ti | verb | pr.3rd.sg | knows clearly |
 
-**When liberated, there is understanding This is liberated". He knows clearly: 'Birth is exhausted. The holy life was fulfilled. What has to be done – is done. There is nothing further than this existence.' 
-(or) 'There is nothing (to do more) for such a (liberated) state'**
+**When liberated, there is understanding "This is liberated". He knows clearly: "Birth is exhausted. The holy life was fulfilled. What has to be done – is done. There is nothing further than this existence." 
+(or) "There is nothing (to do more) for such a (liberated) state"**
 
 
 **[MN 107](https://s.dhamma.gift/mn/mn107/index.html)**

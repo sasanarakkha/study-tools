@@ -81,7 +81,7 @@ bāvīsat'indriyāni — cakkhu'ndriyaṃ, sot'indriyaṃ, ghān'indriyaṃ, jiv
 | aññā- | noun | | gnosis, spiritual insight, enlightenment |
 | aññātāvī- | noun | | one who knows or has insight |
 
-**twenty-two faculties: the eye faculty, ear faculty, nose faculty, tongue faculty, body faculty, mind faculty, faculty of femininity, faculty of masculinity, life faculty, pleasure faculty, pain faculty, happiness faculty, displeasure faculty, equanimity faculty, conviction faculty, energy faculty, mindfulness faculty, concentration faculty, wisdom faculty, the 'I am knowing the unknown' faculty, knowledge faculty, the faculty of one with complete knowledge.**
+**twenty-two faculties: the eye faculty, ear faculty, nose faculty, tongue faculty, body faculty, mind faculty, faculty of femininity, faculty of masculinity, life faculty, pleasure faculty, pain faculty, happiness faculty, displeasure faculty, equanimity faculty, conviction faculty, energy faculty, mindfulness faculty, concentration faculty, wisdom faculty, the "I am knowing the unknown" faculty, knowledge faculty, the faculty of one with complete knowledge.**
 
 [SN 56.24](https://s.dhamma.gift/sn/sn56/index.html#sn56.24)
 cattāri ariya-saccāni: dukkhaṃ ariya-saccaṃ, dukkha-samudayo ariya-saccaṃ, dukkha-nirodho ariya-saccaṃ, dukkha-nirodha-gāminī paṭipadā ariya-saccaṃ.

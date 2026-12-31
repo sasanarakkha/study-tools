@@ -147,18 +147,10 @@ ahañ'c'eva kho pana sabbaso ajaddhukaṃ paṭijāneyyaṃ, imā ca me devatā 
 | lomakūpehi | noun | masc.instr.pl | with hair follicle, lit. hair hole |
 | ajjhohāreyyuṃ | verb | opt.3rd.pl | they would instil, suffuse, lit. cause to feed |
 | tāya | pron | fem.instr.sg | with that |
-
-c'āhaṃ pron 1st.nom.sg and I
-
-| Pāḷi | POS | Grammar | English |
-| --- | --- | --- | --- |
+| c'āhaṃ | pron | 1st.nom.sg | and I |
 | yāpeyyaṃ, | verb | opt.1st.sg | I would sustain oneself, nourishe oneself, continue to live, lit. cause to go |
 | taṃ | pron | masc.acc.sg | that |
-
-mama- pron 1st.dat.sg for me
-
-| Pāḷi | POS | Grammar | English |
-| --- | --- | --- | --- |
+| mama- | pron | 1st.dat.sg | for me |
 | -assa | verb | opt.3rd.sg | it could be |
 | musā'ti. | ind | | lie, falsely, untruthfully |
 
@@ -198,11 +190,7 @@ mā kho tumhe, āyasmanto, eso ajesi.
 | --- | --- | --- | --- |
 | mā | ind | | don't, let not |
 | kho | ind | | indeed |
-
-tumhe, pron 2nd.acc.pl you all
-
-| Pāḷi | POS | Grammar | English |
-| --- | --- | --- | --- |
+| tumhe, | pron | 2nd.acc.pl | you all |
 | āyasmanto, | noun | masc.voc.pl | venerables |
 | eso | pron | masc.nom.sg | he, this |
 | ajesi. | verb | aor.3rd.sg | conquered, defeated |
@@ -248,11 +236,7 @@ kissa tvaṃ, udāyi, nisīdanaṃ samantato samañchasi, seyyathā'pi purāṇ�
 | Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | kissa | ind | | why? |
-
-tvaṃ, pron 2nd.nom.sg you
-
-| Pāḷi | POS | Grammar | English |
-| --- | --- | --- | --- |
+| tvaṃ, | pron | 2nd.nom.sg | you |
 | udāyi, | noun | masc.voc.sg | Udāyi |
 | nisīdanaṃ | noun | nt.acc.sg | sitting cloth, sitting mat |
 | samantato | ind | | all around, on all sides, everywhere |
@@ -275,12 +259,8 @@ so bhikkhu bhikkhūhi āpattiyā codiyamāno aññen'āññaṃ paṭicarati, ba
 | codiyamāno | prp | masc.nom.sg | being accused (by), being charged (by), being blamed (by) |
 | aññen'āññaṃ | pron | | one (thing) with another |
 | paṭicarati | verb | pr.3rd.sg | evades, dodges, avoids, lit. walks back |
-
-**bahiddhā \#indexternally, outwardly 
-kathaṃ nf.ac.\#stalk, speech, conversation**
-
-| Pāḷi | POS | Grammar | English |
-| --- | --- | --- | --- |
+| bahiddhā | ind | | externally, outwardly |
+| kathaṃ | noun | fem.acc.sg | talk, speech, conversation |
 | apanāmeti | verb | pr.3rd.sg | diverts, sidetracks, lit. causes to bend away |
 
 **Monk, being accused with offence by monks, evades one (thing) with another and divert conversation externally.**
@@ -405,7 +385,7 @@ atha kho sālavatī gaṇikā nacirass'eva padakkhiṇā ahosi nacce ca gīte ca
 | gaṇikā | noun | fem.nom.sg | courtesan, high class prostitute, lit. belonging to the crowd |
 | nacirassa- | ind | | not after a long time, after a short time, soon |
 | -eva | ind | | only |
-| padakkhiṇā | noun | fem.nom.sg | (prominent) with the right," i.e. skilful, clever quick in learning |
+| padakkhiṇā | noun | fem.nom.sg | (prominent) with the right, i.e. skilful, clever quick in learning |
 | ahosi | verb | aor.3rd.sg | was, existed, became |
 | nacce | noun | nt.loc.sg | in dancing, acting |
 | ca | ind | | and |
@@ -533,10 +513,9 @@ bhagavā … ādissa ādissa āyasmato upālissa vaṇṇaṃ bhāsati.
 
 tumhe'pi tena ādissā bhaveyyātha — 'āmisadāyādā satthusāvakā viharanti, no dhammadāyādā'ti
 
-tumhe- pron 2nd.nom.pl you all
-
 | Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
+| tumhe- | pron | 2nd.nom.pl | you all |
 | api | ind | | even, just, also |
 | tena | ind | | because of that, on that account, lit. by that, with that |
 | ādissā | ptp | masc.nom.pl | blameable, fit to be pointed, can be criticized |
@@ -552,7 +531,7 @@ tumhe- pron 2nd.nom.pl you all
 
 6. VIN 5.11.3 brahmadaṇḍakathā
 
-dussavāṇijjaṃ vā samaṇo ānando karissati, paggāhikasālaṃ vā pasāressatī""ti!
+dussavāṇijjaṃ vā samaṇo ānando karissati, paggāhikasālaṃ vā pasāressatī"ti!
 
 | Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
@@ -770,11 +749,7 @@ pabbajitena ca pana te mātāpitaro uddassetabbā'ti.
 | pabbajitena | pp | masc.instr.sg | by ordained (from), renounced (from) |
 | ca | ind | | and |
 | pana | ind | | moreover, and so, but |
-
-te pron 2nd.instr.sg by you
-
-| Pāḷi | POS | Grammar | English |
-| --- | --- | --- | --- |
+| te | pron | 2nd.instr.sg | by you |
 | mātāpitaro | noun | masc.nom.pl | parents |
 | uddassetabbā'ti. | ptp | masc.nom.pl | should be visited, should be shown (oneself), lit. should be caused to see |
 
@@ -858,10 +833,9 @@ chabbaggiyā bhikkhū mahānāme sakke upanandhiṃsu.
 
 amhākaṃ pana sakiṃ katāni santhatāni pañca'pi cha'pi vassāni honti, yesaṃ no dārakā uhadanti'pi ummihanti'pi undūrehi'pi khajjanti.
 
-amhākaṃ pron 1st.gen.pl our, of us
-
 | Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
+| amhākaṃ | pron | 1st.gen.pl | our, of us |
 | pana | ind | | moreover, and so, but |
 | sakiṃ | ind | | once |
 | katāni | pp | nt.nom.pl | made, done |
@@ -871,11 +845,7 @@ amhākaṃ pron 1st.gen.pl our, of us
 | vassāni | noun | nt.acc.pl | years |
 | honti, | verb | pr.3rd.pl | there are, exist |
 | yesaṃ | pron | masc.dat.pl | for whatever, for which |
-
-no pron 1st.gen.pl our
-
-| Pāḷi | POS | Grammar | English |
-| --- | --- | --- | --- |
+| no | pron | 1st.gen.pl | our |
 | dārakā | noun | masc.nom.pl | children, sons, young ones |
 | uhadanti'pi | verb | pr.3rd.pl | and defecate |
 | ummihanti'pi | verb | pr.3rd.pl | and urinate |
@@ -970,11 +940,7 @@ atha kho rājā māgadho seniyo bimbisāro sovaṇṇamayaṃ bhiṅkāraṃ gah
 | bhagavato | noun | masc.dat.sg | to the Blessed One |
 | oṇojesi | verb | aor.3rd.sg | gave as a present, dedicated (with the rite of washing one's hands, i. e. a clean gift) |
 | "eta- | pron | nt.acc.sg | this |
-
--ahaṃ, pron 1st.nom.sg I
-
-| Pāḷi | POS | Grammar | English |
-| --- | --- | --- | --- |
+| -ahaṃ, | pron | 1st.nom.sg | I |
 | bhante, | noun | masc.voc.sg | sir, lord, reverend |
 | veḷuvanaṃ | noun | nt.acc.sg | bamboo forest, bamboo grove, monastery name |
 | uyyānaṃ | noun | nt.acc.sg | park, pleasure grove, lit. walk out |
@@ -1004,11 +970,7 @@ tena hi tvaṃ, gahapati, mahante mahante sāṇipasibbake kārāpetvā hiraññ
 | Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | tena hi | idiom | therefore, in that case, well then, if that's so, | because of that, in that case |
-
-tvaṃ, verb 2nd.nom.sg you
-
-| Pāḷi | POS | Grammar | English |
-| --- | --- | --- | --- |
+| tvaṃ, | pron | 2nd.nom.sg | you |
 | gahapati, | noun | masc.voc.sg | householder |
 | mahante | adj | masc.acc.pl | large, big |
 | mahante | adj | masc.acc.pl | large, big |
@@ -1033,11 +995,7 @@ taṃ kissa hetu? yañ'hi te, gahapati, bhavissati tatonidānaṃ bhayaṃ vā c
 | --- | --- | --- | --- |
 | taṃ kissa hetu? | idiom | | what's the reason for that? why is that? |
 | yañ'hi | pron | | that which certainly |
-
-te pron 2nd.dat.sg for you
-
-| Pāḷi | POS | Grammar | English |
-| --- | --- | --- | --- |
+| te | pron | 2nd.dat.sg | for you |
 | bhavissati | verb | fut.3rd.sg | will be |
 | tatonidānaṃ | ind | | because of that, on that account, lit. from that reason |
 | bhayaṃ | noun | nt.nom.sg | fear (of), terror (of), fright, dismay |
@@ -1049,11 +1007,7 @@ te pron 2nd.dat.sg for you
 | ārakkho | noun | masc.nom.sg | protection, preservation, safe-keeping, care |
 | vā | ind | | or |
 | so | pron | masc.nom.sg | that |
-
-te pron 2nd.dat.sg for you
-
-| Pāḷi | POS | Grammar | English |
-| --- | --- | --- | --- |
+| te | pron | 2nd.dat.sg | for you |
 | na | ind | | not |
 | bhavissatī"ti. | verb | fut.3rd.sg | will be |
 
@@ -1073,20 +1027,12 @@ te pron 2nd.dat.sg for you
 | kacche | noun | masc.loc.sg | in girdle, belt, esp. the girth of an elephant |
 | sajjeyya | verb | opt.3rd.sg | could be attached, be hesitant |
 | evam'eva kho | idiom | | similarly, in the same way, so too |
-
-tvaṃ pron 2nd.nom.sg you
-
-| Pāḷi | POS | Grammar | English |
-| --- | --- | --- | --- |
+| tvaṃ | pron | 2nd.nom.sg | you |
 | bhagini | noun | fem.voc.sg | sister |
 | bhagavato | noun | masc.dat.sg | to the Buddha, for the Blessed One |
 | maṃsaṃ | noun | nt.acc.sg | meat |
 | datvā | verb | abs | having given, having offered, having donated |
-
-mayi pron 1st.loc.sg in me, towards me
-
-| Pāḷi | POS | Grammar | English |
-| --- | --- | --- | --- |
+| mayi | pron | 1st.loc.sg | in me, towards me |
 | antaravāsake | noun | masc.loc.sg | in inner garment, lower robe |
 | sajjasī"ti | verb | pr.2nd.sg | you are attached, hesitate |
 
@@ -1122,11 +1068,7 @@ evaṃ dīgharattaṃ vo, bhikkhave, dukkhaṃ paccanubhūtaṃ tibbaṃ paccanu
 | --- | --- | --- | --- |
 | evaṃ | ind | thus, this, like this, similarly, in the same manner, | just as, such |
 | dīgharattaṃ | ind | | for a long time |
-
-vo pron 2nd.instr.pl by you all
-
-| Pāḷi | POS | Grammar | English |
-| --- | --- | --- | --- |
+| vo | pron | 2nd.instr.pl | by you all |
 | dukkhaṃ | noun | nt.nom.sg | discomfort, suffering, pain, unease, something unsatisfactory, problem, trouble |
 | paccanubhūtaṃ | pp | nt.nom.sg | personally experienced, suffered, undergone, met with |
 | tibbaṃ | noun | nt.nom.sg | agony, torture, suffering |
@@ -1145,8 +1087,7 @@ evaṃ imassa bhoto purisapuggalassa ubhayattha kaliggaho
 | Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | evaṃ | ind | | thus, this, like this, similarly |
-
-imassa pron 2nd.dat.sg for this
+| imassa | pron | masc.dat.sg | for this |
 
 yañ'ca diṭṭh'eva dhamme viññūnaṃ gārayho, yañ'ca kāyassa bhedā paraṃ maraṇā apāyaṃ duggatiṃ vinipātaṃ nirayaṃ upapajjissati.
 Right here right now he is blameworthy of the wise and when (his) body breaking, after death, he could be re-arise in bad destination, in the state of suffering, in the hell.
@@ -1411,11 +1352,7 @@ nissaṭo sabbakāmehi, patto me āsavakkhayo"ti.
 | nissaṭo | pp | masc.nom.sg | escaped (from), free (from), released (from) |
 | sabbakāmehi, | noun | masc.abl.pl | from all sensuality, sensual pleasures |
 | patto | pp | masc.nom.sg | attained, reached, gained, accomplished, found |
-
-me pron 1st.instr.sg by me
-
-| Pāḷi | POS | Grammar | English |
-| --- | --- | --- | --- |
+| me | pron | 1st.instr.sg | by me |
 | āsavakkhayo"ti. | noun | masc.nom.sg | wearing away of the effluents |
 
 **Having seen the danger in sensual pleasure, one who sees renunciation as peace. Released from all sensuality, wearing away of the effluents reached by me.**
@@ -1424,10 +1361,9 @@ me pron 1st.instr.sg by me
 
 "aham'etaṃ dassukhīlaṃ vadhena vā bandhena vā jāniyā vā garahāya vā pabbājanāya vā samūhanissāmī"ti
 
-"ahaṃ- pron 1st.nom.sg I
-
 | Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
+| "ahaṃ- | pron | 1st.nom.sg | I |
 | etaṃ | pron | masc.acc.sg | this |
 | dassu-khīlaṃ | noun | masc.acc.sg | brigandage, robber plague |
 | vadhena | noun | masc.instr.sg | by beating, punishment |
@@ -1476,7 +1412,7 @@ Venerable, these Licchavi youths are savage, rough and greedy … they strike on
 
 10. MN 55 jīvakasuttaṃ
 
-taṃ samaṇo gotamo jānaṃ uddissakataṃ maṃsaṃ paribhuñjati paṭiccakamman""ti.
+taṃ samaṇo gotamo jānaṃ uddissakataṃ maṃsaṃ paribhuñjati paṭiccakamman"ti.
 The ascetic Gotama knowingly uses meat obtained from an animal killed especially for his sake, a deed done on his account.'"
 
 11. MN 65 bhaddāli sutta
@@ -1540,7 +1476,7 @@ saddhassa, bhikkhave, sāvakassa satthusāsane pariyogāya vattato rumhaniyaṃ 
 20. MN 65 bhaddāli sutta
 
 so bhikkhūhi vuccamāno aññenaññaṃ paṭicarati, bahiddhā kathaṃ apanāmeti, kopañ'ca dosañ'ca appaccayañ'ca pātukaroti, na sammā vattati, na lomaṃ pāteti, na netthāraṃ vattati, 'yena saṅgho attamano hoti taṃ karomī'ti n'āha.
-When monk being corrected by the another monks he evades, diverts conversation outwardly, shows anger, hatred, and discontent, he does not proceed rightly, he does not comply (lit. let one's hair drop), he does not clear himself from blame, he does not say: 'With whatever Community will be satisfied, let me do so.'
+When monk being corrected by the another monks he evades, diverts conversation outwardly, shows anger, hatred, and discontent, he does not proceed rightly, he does not comply (lit. let one's hair drop), he does not clear himself from blame, he does not say: "With whatever Community will be satisfied, let me do so."
 
 21. MN 112 chabbisodhanasuttaṃ
 

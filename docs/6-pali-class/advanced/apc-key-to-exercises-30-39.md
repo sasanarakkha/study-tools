@@ -64,11 +64,7 @@ vadaññū sīlasampannā, kāhāmi kusalaṃ bahuṃ.
 | Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | so | pron | masc.nom.sg | that, he |
-
-ahaṃ pron 1st.nom.sg I
-
-| Pāḷi | POS | Grammar | English |
-| --- | --- | --- | --- |
+| ahaṃ | pron | 1st.nom.sg | I |
 | nūna | ind | | indeed; surely; certainly. |
 | ito | ind | | from here; from now; hence |
 | gantvā | verb | abs | having gone |
@@ -116,11 +112,7 @@ kāhinti khu taṃ kāmā, chātā sunakhaṃva caṇḍālā.
 | --- | --- | --- | --- |
 | kāhinti | verb | fut.3rd.pl | (they) will do, make, act |
 | khu = kho | ind | | indeed; really; surely |
-
-taṃ pron 2nd.acc.sg you
-
-| Pāḷi | POS | Grammar | English |
-| --- | --- | --- | --- |
+| taṃ | pron | 2nd.acc.sg | you |
 | kāmā | noun | masc.nom.pl | sensual desires |
 | chātā | adj | masc.nom.pl | hungry |
 | sunakhaṃva | noun | masc.acc.sg | as dog |
@@ -194,8 +186,7 @@ imamhi buddhathūpamhi, kassāma kañcukaṃ mayaṃ.
 | -thūpamhi | noun | masc.loc.sg | in stupas, pagodas |
 | kassāma | verb | fut.1st.pl | we will do |
 | kañcukaṃ | noun | masc.acc.sg | covering; shell |
-
-mayaṃ. pron 1st.nom.pl we
+| mayaṃ. | pron | 1st.nom.pl | we |
 
 there are no separate elements, body compounded in a single lump, in this Buddhas stupas, we will make a covering.
 
@@ -274,13 +265,8 @@ sataṃ sahassānaṃ nirabbudānaṃ
 | āyuṃ | noun | nt.acc.sg | age |
 | pajānāmi | verb | pr.1st.sg | I know clearly. |
 | tavāhaṃ | | | |
-
-tava- pron 2nd.gen.sg your
-
--ahaṃ pron 1st.nom.sg I
-
-| Pāḷi | POS | Grammar | English |
-| --- | --- | --- | --- |
+| tava- | pron | 2nd.gen.sg | your |
+| -ahaṃ | pron | 1st.nom.sg | I |
 | brahme | noun | masc.voc.sg | o Brahma |
 | ti. | ind | | " |
 
@@ -336,11 +322,7 @@ etthevassa sattadhā muddhā phalatīti
 | Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | etthaeva | ind | | right here |
-
-assa pron 3rd.gen.sg his
-
-| Pāḷi | POS | Grammar | English |
-| --- | --- | --- | --- |
+| assa | pron | 3rd.gen.sg | his |
 | sattadhā | ind | adv | in seven pieces |
 | muddhā | noun | fem.nom.sg | head |
 | phalati | verb | pr.3rd.sg | splits |
@@ -407,11 +389,7 @@ so pi maṃ anusāseyya, sampaṭicchāmi muddhanā
 | pabbajito | pp | masc.nom.sg | ordained, gone forth, monk |
 | santo, | adj | masc.nom.sg | virtuous |
 | jātiyā | noun | fem.abl.sg | from birth |
-
-sattavassiko. adj masc.nom.sg 7 years old
-
-| Pāḷi | POS | Grammar | English |
-| --- | --- | --- | --- |
+| sattavassiko. | adj | masc.nom.sg | 7 years old |
 | so | pron | masc.nom.sg | he |
 | pi | ind | | just |
 | maṃ | pron | masc.acc.sg | me |
@@ -492,11 +470,7 @@ tena kho pana samayena rājā udeno uyyāne paricāresi saddhiṃ orodhena. asso
 | rañño | noun | masc.gen.sg | of king |
 | udenassa | noun | masc.gen.sg | of Udena |
 | orodho — | noun | masc.nom.sg | harem |
-
-amhākaṃ pron 1st.gen.pl our
-
-| Pāḷi | POS | Grammar | English |
-| --- | --- | --- | --- |
+| amhākaṃ | pron | 1st.gen.pl | our |
 | kira | ind | | really; truly |
 | ācariyo | noun | masc.nom.sg | teacher |
 | ayyo | adj | masc.nom.sg | gentleman, sire, lord master |
@@ -538,11 +512,7 @@ na kho mayaṃ passāma bhoto gotamassa yugaṃ vā naṅgalaṃ vā phālaṃ v
 | --- | --- | --- | --- |
 | na | ind | neg | no, not |
 | kho | ind | | indeed |
-
-mayaṃ pron 1st.nom.pl we
-
-| Pāḷi | POS | Grammar | English |
-| --- | --- | --- | --- |
+| mayaṃ | pron | 1st.nom.pl | we |
 | passāma | verb | pr.1st.pl | see; find; understand |
 | bhoto | adj | masc.gen.sg | of Sir, Lord, venerable |
 | gotamassa | noun | masc.gen.sg | of Gotama |
@@ -653,11 +623,7 @@ taṃ me mudū hehiti tūlasannibhaṃ.
 | viṭapisamo | adj | masc.nom.sg | like a tree |
 | sayissaṃ | verb reflx | fut.1st.sg | I will lie down |
 | taṃ | pron | nt.nom.sg | that |
-
-me pron 1st.dat.sg for me
-
-| Pāḷi | POS | Grammar | English |
-| --- | --- | --- | --- |
+| me | pron | 1st.dat.sg | for me |
 | mudū | adj | fem.nom.sg | soft |
 | hehiti | verb | fut.3rd.sg | it will be |
 | tūlasannibhaṃ. | adj | nt.nom.sg | resembling to cotton |
@@ -714,11 +680,7 @@ pucchatha, bhikkhave, mā pacchā vippaṭisārino ahuvattha … na mayaṃ sakk
 | vippaṭisārino | adj | masc.gen.sg | when remorseful; repentant |
 | ahuvattha | verb | aor.2nd.pl | you were |
 | na | ind | | not |
-
-mayaṃ pron 1st.nom.sg we
-
-| Pāḷi | POS | Grammar | English |
-| --- | --- | --- | --- |
+| mayaṃ | pron | 1st.nom.pl | we |
 | sakkhimhā | verb | aor.1st.pl | we were able |
 | bhagavantaṃ | noun | masc.acc.sg | the Blessed One |
 | sammukhā | ind | | in front; face to face. |
@@ -734,18 +696,10 @@ ahuvā te pure sakhā
 | Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | ahuvā | verb reflx | aor.3rd.sg | he was |
-
-te pron 1st.instr.sg with you
-
-| Pāḷi | POS | Grammar | English |
-| --- | --- | --- | --- |
+| te | pron | 2nd.instr.sg | with you |
 | sagāmeyyo | adj | masc.nom.sg | of the same village |
 | ahuvā | verb reflx | aor.3rd.sg | he was |
-
-te pron 1st.instr.sg with you
-
-| Pāḷi | POS | Grammar | English |
-| --- | --- | --- | --- |
+| te | pron | 2nd.instr.sg | with you |
 | pure | ind | | before; formerly; earlier. |
 | sakhā | noun | masc.nom.sg | friend |
 
@@ -781,11 +735,7 @@ pabbajjā vā hohiti, maraṇaṃ vā me na ceva vāreyyaṃ.
 | hohiti | verb | fut.3rd.sg | is will be |
 | maraṇaṃ | noun | nt.nom.sg | death |
 | vā | ind | | or |
-
-me pron 1st.gen.sg my
-
-| Pāḷi | POS | Grammar | English |
-| --- | --- | --- | --- |
+| me | pron | 1st.gen.sg | my |
 | na | ind | | not |
 | ca eva | ind | | and only |
 | vāreyyaṃ. | noun | nt.nom.sg | betrothal, marriage, wedding |
@@ -799,11 +749,7 @@ katapuññosi tvaṃ, ānanda, padhānamanuyuñja, khippaṃ hohisi anāsavoti.
 | Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | katapuññosi | adj | | one who has performed meritorious actions |
-
-tvaṃ pron 2nd.nom.sg you
-
-| Pāḷi | POS | Grammar | English |
-| --- | --- | --- | --- |
+| tvaṃ | pron | 2nd.nom.sg | you |
 | ānanda | noun | masc.voc.sg | Ananda |
 | padhānamanuyuñja | | | |
 | padhānaṃ- | noun | | exertion, energetic effort, striving |
@@ -943,19 +889,11 @@ ekomhi sammāsambuddho, sītibhūtosmi nibbuto.
 | Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | ahañhi | | | |
-
-ahaṃ- pron 1st.nom.sg I
-
-| Pāḷi | POS | Grammar | English |
-| --- | --- | --- | --- |
+| ahaṃ- | pron | 1st.nom.sg | I |
 | -hi | ind | | indeed |
 | arahā | adj | masc.nom.pl | worthy of; deserving |
 | loke | noun | masc.loc.sg | in world |
-
-ahaṃ pron 1st.nom.sg I
-
-| Pāḷi | POS | Grammar | English |
-| --- | --- | --- | --- |
+| ahaṃ | pron | 1st.nom.sg | I |
 | satthā | noun | masc.nom.sg | teacher |
 | anuttaro. | adj | masc.nom.sg | incomparable; unsurpassed, "nothing higher" |
 | ekomhi | | | |
@@ -1062,21 +1000,13 @@ tatra ce tumhe assatha kupitā vā anattamanā vā, tumhaṃ yevassa tena antar�
 | --- | --- | --- | --- |
 | tatra | ind | | there; in that place |
 | ce | ind | | if |
-
-tumhe pron 2nd.nom.pl you
-
-| Pāḷi | POS | Grammar | English |
-| --- | --- | --- | --- |
+| tumhe | pron | 2nd.nom.pl | you |
 | assatha | verb | opt.2nd.pl | may be |
 | kupitā | pp | masc.nom.pl | was angry; annoyed; offended |
 | vā | ind | | or |
 | anattamanā | pp | masc.nom.pl | displeased; irritated |
 | vā | ind | | or |
-
-tumhaṃ pron 2nd.dat.pl your
-
-| Pāḷi | POS | Grammar | English |
-| --- | --- | --- | --- |
+| tumhaṃ | pron | 2nd.dat.pl | your |
 | yevassa | | | |
 | yeva- | ind | | even; just; also |
 | -assa | verb | opt.3rd.sg | it would be |
@@ -1115,11 +1045,7 @@ mahābandhanamuttomhi, nihato tvamasi antakāti.
 | -amhi | verb | pr.3rd.sg | I am |
 | nihato | adj | masc.nom.sg | "slain"; put down, settled; destroyed; dejected, humiliated; humble |
 | tvamasi | | | |
-
-tvaṃ- pron 2nd.nom.sg you
-
-| Pāḷi | POS | Grammar | English |
-| --- | --- | --- | --- |
+| tvaṃ- | pron | 2nd.nom.sg | you |
 | -asi | verb | pr.2nd.sg | you are |
 | antaka | noun | masc.voc.sg | being at the end, or making an end, Ep. of Death or Māra |
 
@@ -1144,12 +1070,10 @@ brahmajacco pure āsiṃ, udicco ubhato ahu.
 
 ahaṃ tava vasānugo siyaṃ, yadi viharāmase kānanantare.
 
-ahaṃ pron 1st.nom.sg I
-
-tava pron 2nd.dat.sg to you
-
 | Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
+| ahaṃ | pron | 1st.nom.sg | I |
+| tava | pron | 2nd.dat.sg | to you |
 | vasānugo | adj | masc.nom.sg | obedient; dependent; subjected |
 | siyaṃ | verb | opt.1st.sg | I may be |
 | yadi | ind | | if; however |
@@ -1302,7 +1226,7 @@ somhi etarahi tamhā ābādhā mutto.
 | kāye | noun | masc.loc.sg | in body |
 | balamattā | noun | fem.nom.sg | right measure of strength |
 
-**thus could be for him - "I indeed formerly was sick … and there was not right measure of strength in my body**
+**thus could be for him - "I indeed formerly was sick … and there was not right measure of strength in my body"**
 
 | Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
@@ -1340,11 +1264,7 @@ namo te buddha vīratthu, vippamuttosi sabbadhi.
 | Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | namo | ind | | homage, veneration |
-
-te pron 2nd.dat.sg to you
-
-| Pāḷi | POS | Grammar | English |
-| --- | --- | --- | --- |
+| te | pron | 2nd.dat.sg | to you |
 | buddha | noun | masc.voc.sg | the Buddha |
 | vīratthu | | | |
 | vīra- | adj | | brave; heroic |
@@ -1374,17 +1294,13 @@ yathā bhadanto bhaṇati, mayhampetaṃva ruccati.
 | bhadanto | adj | masc.nom.sg | venerable; reverend |
 | bhaṇati | verb | pr.3rd.sg | speaks; tells; preaches |
 | mayhampetaṃva | | | |
-
-mayhaṃ- pron 1st.dat.sg for me
-
-| Pāḷi | POS | Grammar | English |
-| --- | --- | --- | --- |
+| mayhaṃ- | pron | 1st.dat.sg | for me |
 | -api- | ind | | only |
 | -etaṃ- | noun | nt.nom.sg | this |
 | -eva | ind | | just |
 | ruccati. | verb | pr.3rd.sg | finds delight in; likes |
 
-**Alāta having heard speech of the Kassapa Buddha spoke this: "as venerable speaks, just only this finds delight for me**
+**Alāta having heard speech of the Kassapa Buddha spoke this: "as venerable speaks, just only this finds delight for me"**
 
 19. (SN 15.10)
 
@@ -1433,11 +1349,7 @@ sā … tumhehi diṭṭhadhammassa bhāginī assan"ti patthanaṃ akāsi.
 | Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | sā | pron | fem.nom.sg | she |
-
-tumhehi pron 2nd.instr.pl with you, by you
-
-| Pāḷi | POS | Grammar | English |
-| --- | --- | --- | --- |
+| tumhehi | pron | 2nd.instr.pl | with you, by you |
 | diṭṭhadhammassa | noun | masc.gen.sg | this world. (adj.) one who has realised the final truth. |
 | bhāginī | adj | masc.nom.sg | sharing in, partaking of (with gen.), endowed with; getting, receiving |
 | assan"ti | verb | opt.1st.sg | I would be |
@@ -1458,24 +1370,16 @@ sohaṃ ajja kathaṃ vajjaṃ, ahaṃ niccomhi sassato.
 | Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | so | ind | | and, so, therefore |
-
-ahaṃ pron 1st.nom.sg I
-
-| Pāḷi | POS | Grammar | English |
-| --- | --- | --- | --- |
+| ahaṃ | pron | 1st.nom.sg | I |
 | ajja | ind | | today, now |
 | kathaṃ | ind | | how? why for what reason? |
 | vajjaṃ | verb | opt.1st.sg | I would say, may say |
-
-ahaṃ pron 1st.nom.sg I
-
-| Pāḷi | POS | Grammar | English |
-| --- | --- | --- | --- |
+| ahaṃ | pron | 1st.nom.sg | I |
 | nicco | adj | masc.nom.sg | constant; continuous; permanent. |
 | amhi | verb | pr.1st.sg | I am |
 | sassato. | adj | masc.nom.sg | eternal, perpetual |
 
-**therefore how I woiuld say now : "I am permanent, eternal. ?**
+**therefore how I woiuld say now : "I am permanent, eternal. ?"**
 
 2. (THI 69)
 
@@ -1529,11 +1433,7 @@ na tāhaṃ sakkomi vitthārena dhammaṃ desetuṃ, api ca te saṃkhittena att
 | --- | --- | --- | --- |
 | na | ind | | not |
 | te | pron | masc.dat.sg | to you |
-
-ahaṃ pron 1st.nom.sg I
-
-| Pāḷi | POS | Grammar | English |
-| --- | --- | --- | --- |
+| ahaṃ | pron | 1st.nom.sg | I |
 | sakkomi | verb | pr.1st.sg | I am able |
 | vitthārena | noun | masc.instr.sg | with explanation; by detail |
 | dhammaṃ | noun | masc.acc.sg | Teaching |
@@ -1678,11 +1578,7 @@ indo brahmā ca āgantvā, maṃ namassiṃsu pañjalī.
 | brahmā | noun | masc.nom.sg | Brahma |
 | ca | ind | | and |
 | āgantvā | verb | abs | having came. |
-
-maṃ pron 1st.acc.sg me
-
-| Pāḷi | POS | Grammar | English |
-| --- | --- | --- | --- |
+| maṃ | pron | 1st.acc.sg | me |
 | namassiṃsu | verb | aor.3rd.pl | payed honour; venerated. |
 | pañjalī. | adj | | making token of reverence |
 
@@ -1711,17 +1607,13 @@ upajjhāyo maṃ avacāsi, ito gacchāma sīvaka.
 | Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | upajjhāyo | noun | masc.nom.sg | spiritual teacher or preceptor |
-
-maṃ pron 1st.acc.sg me
-
-| Pāḷi | POS | Grammar | English |
-| --- | --- | --- | --- |
+| maṃ | pron | 1st.acc.sg | me |
 | avacāsi | verb | aor.3rd.sg | he said |
 | ito | ind | | from here; from now; hence |
 | gacchāma | verb | pr.1st.pl | we go; move; walk |
 | sīvaka. | noun | masc.voc.sg | o Sīvaka |
 
-**preceptor said to me : "Sīvaka, we go from here.**
+**preceptor said to me : "Sīvaka, we go from here."**
 
 13. (SN 1.47)
 
@@ -1798,7 +1690,7 @@ evañca vadehi — sādhu kira bhavaṃ ānando yena subhassa māṇavassa todey
 | tena | ind | | there |
 | upasaṅkamatu | verb | imp.3rd.sg | should aproach, may come to |
 
-**in this way you shall speak: "It is really good that Venerable Ānanda may aproache to the house of young brahman Subha sun of Todeyya.**
+**in this way you shall speak: "It is really good that Venerable Ānanda may aproache to the house of young brahman Subha sun of Todeyya."**
 
 16. (DN 10.1)
 
@@ -1816,11 +1708,7 @@ atha kho so māṇavako … upasaṅkamitvā subhaṃ māṇavaṃ todeyyaputta�
 | etadavoca | verb | aor.3rd.sg | said this |
 | avocumhā | verb | aor.1st.pl | we said |
 | kho | ind | | indeed |
-
-mayaṃ pron 1st.nom.pl we
-
-| Pāḷi | POS | Grammar | English |
-| --- | --- | --- | --- |
+| mayaṃ | pron | 1st.nom.pl | we |
 | bhoto | noun | masc.dat.sg | to Sir, Lord, venerable |
 | vacanena | noun | nt.instr.sg | with utterance; word; saying |
 | taṃ | pron | masc.acc.sg | that, he |
@@ -1857,11 +1745,7 @@ mā maṃ āyasmanto kiñci avacuttha kalyāṇaṃ vā pāpakaṃ vā, ahaṃp�
 | Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | mā | ind | | do not |
-
-maṃ pron 1st.acc.sg me
-
-| Pāḷi | POS | Grammar | English |
-| --- | --- | --- | --- |
+| maṃ | pron | 1st.acc.sg | me |
 | āyasmanto | noun | masc.nom.sg | venerable |
 | kiñci | ind | | something |
 | avacuttha | verb reflx | imperf.3rd.sg | was saying |
@@ -1869,11 +1753,7 @@ maṃ pron 1st.acc.sg me
 | vā | ind | | or |
 | pāpakaṃ | adj | masc.acc.sg | bad, harmful |
 | vā | ind | | or |
-
-ahaṃ pron 1st.nom.sg I
-
-| Pāḷi | POS | Grammar | English |
-| --- | --- | --- | --- |
+| ahaṃ | pron | 1st.nom.sg | I |
 | āyasmante | noun | masc.acc.pl | venerables |
 | na | ind | | not |
 | kiñci | ind | | something |
@@ -1944,11 +1824,7 @@ etāhaṃ, bhante, veḷuvanaṃ uyyānaṃ buddhappamukhassa bhikkhusaṅghassa
 | Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | eta | pron | | this |
-
-ahaṃ pron 1st.nom.sg I
-
-| Pāḷi | POS | Grammar | English |
-| --- | --- | --- | --- |
+| ahaṃ | pron | 1st.nom.sg | I |
 | bhante | noun | masc.voc.sg | Venerable, Reverend Sir; O lord |
 | veḷuvanaṃ | noun | masc.acc.sg | Veluvana |
 | uyyānaṃ | noun | nt.acc.sg | park; pleasure grove |
@@ -1969,31 +1845,19 @@ dehi, je ambapāli, amhākaṃ etaṃ bhattaṃ satasahassenāti. "sacepi me, ay
 | dehi | verb | imp.2nd.sg | give |
 | je | ind | excl | oh! ah! now then! |
 | ambapāli | noun | fem.voc.sg | Ambapālī |
-
-amhākaṃ pron 1st.dat.pl to us
-
-| Pāḷi | POS | Grammar | English |
-| --- | --- | --- | --- |
+| amhākaṃ | pron | 1st.dat.pl | to us |
 | etaṃ | pron | nt.acc.sg | this |
 | bhattaṃ | noun | nt.acc.sg | meal |
 | satasahassena | noun | nt.instr.sg | with hundred thousand. |
 | sacepi | ind | | even if |
-
-me pron 1st.dat.sg to me
-
-| Pāḷi | POS | Grammar | English |
-| --- | --- | --- | --- |
+| me | pron | 1st.dat.sg | to me |
 | ayyaputtā | noun | masc.voc.pl | masters sons |
 | vesāliṃ | noun | masc.acc.sg | Vesāli |
 | sāhāraṃ | adj | masc.acc.sg | with the revenues |
 | dajjeyyātha | verb | opt.2nd.pl | you could give |
 | na eva | ind | | not even |
 | dajjāmi | verb | opt.1st.sg | I could give |
-
-ahaṃ pron 1st.nom.sg I
-
-| Pāḷi | POS | Grammar | English |
-| --- | --- | --- | --- |
+| ahaṃ | pron | 1st.nom.sg | I |
 | taṃ | pron | nt.acc.sg | that |
 | bhattaṃ | noun | nt.acc.sg | meal |
 
@@ -2011,8 +1875,7 @@ disvāna taṃ devadevaṃ, tiṇamuṭṭhimadāsahaṃ.
 | tiṇamuṭṭhimadāsahaṃ | | | |
 | tiṇamuṭṭhiṃ- | noun | | handful |
 | -adāsiṃ- | verb | aor.3rd.sg | I gave |
-
--ahaṃ. pron 1st.nom.sg I
+| -ahaṃ. | pron | 1st.nom.sg | I |
 
 having seen him, the god of gods, I gave handful.
 
@@ -2049,11 +1912,7 @@ tato aṭṭhaguṇaṃ dassaṃ, hiraññaṃ ratanāni ca.
 | yattakaṃ | adj | masc.acc.sg | however much |
 | tulitā | pp | fem.nom.sg | weighed; examined; compared |
 | esā | pron | fem.nom.sg | this, she |
-
-tuyhaṃ pron 2nd.gen.sg your
-
-| Pāḷi | POS | Grammar | English |
-| --- | --- | --- | --- |
+| tuyhaṃ | pron | 2nd.gen.sg | your |
 | dhītā | noun | fem.nom.sg | daughter |
 | anopamā. | noun | fem.nom.sg | Peerless |
 | tato | ind | | from there; from that; thence; therefore; thereupon. |
@@ -2076,11 +1935,7 @@ dibbagandhaṃ pavāyantaṃ, yo me pupphagghiyaṃ adā.
 | -gandhaṃ | noun | masc.acc.sg | odour; smell; scent |
 | pavāyantaṃ | prp | masc.acc.sg | blowing forth; diffusing |
 | yo | pron | masc.nom.sg | whatever, that |
-
-me pron 1st.dat.sg to me
-
-| Pāḷi | POS | Grammar | English |
-| --- | --- | --- | --- |
+| me | pron | 1st.dat.sg | to me |
 | pupphagghiyaṃ | | | |
 | puppha- | noun | | flower |
 | -agghiyaṃ | adj | | valuable, precious, worth |
@@ -2141,7 +1996,7 @@ vejjo evamāha — mā kira, ayye, pure kiñci adāsi. yadā arogā ahosi tadā 
 | taṃ | pron | masc.acc.sg | that |
 | dajjeyyāsi | verb | opt.2nd.sg | you could give |
 
-**doctor said this: "o master, really do not give something earlier. when he was healthy, then whatever you could wish, that you could give**
+**doctor said this: "o master, really do not give something earlier. when he was healthy, then whatever you could wish, that you could give"**
 
 10. (JA 293)
 
@@ -2169,21 +2024,13 @@ buddho ce me varaṃ dajjā, so ca labbhetha me varo.
 | --- | --- | --- | --- |
 | buddho | noun | masc.nom.sg | the Buddha |
 | ce | ind | | and, but |
-
-me pron 1st.dat.sg to me
-
-| Pāḷi | POS | Grammar | English |
-| --- | --- | --- | --- |
+| me | pron | 1st.dat.sg | to me |
 | varaṃ | noun | masc.acc.sg | boon; favour |
 | dajjā | verb | opt.3rd.sg | could give |
 | so | pron | masc.nom.sg | he, that |
 | ca | ind | | and |
 | labbhetha | verb reflx | opt.3rd.sg | it could be obtained |
-
-me pron 1st.dat.sg to me
-
-| Pāḷi | POS | Grammar | English |
-| --- | --- | --- | --- |
+| me | pron | 1st.dat.sg | to me |
 | varo. | noun | masc.nom.sg | boon; favour |
 
 **and the Buddha could give boon to me, if that boon could be obtained by me.**
@@ -2198,11 +2045,7 @@ suttappabuddhova anussarāmi.
 | Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | yaṃ | pron | masc.acc.sg | whatever |
-
-tvaṃ pron 2nd.nom.sg you
-
-| Pāḷi | POS | Grammar | English |
-| --- | --- | --- | --- |
+| tvaṃ | pron | 2nd.nom.sg | you |
 | apāyesi | verb | aor.2nd.sg | you made drunk |
 | bahū | adj | masc.acc.pl | many |
 | manusse | noun | masc.acc.pl | people |
@@ -2210,11 +2053,7 @@ tvaṃ pron 2nd.nom.sg you
 | ghammani | noun | masc.loc.sg | in the hot season |
 | samparete. | pp | masc.acc.pl | surrounded, beset with, tormented by |
 | taṃ | pron | nt.nom.sg | that |
-
-te pron 1st.gen.sg your
-
-| Pāḷi | POS | Grammar | English |
-| --- | --- | --- | --- |
+| te | pron | 2nd.gen.sg | your |
 | purāṇaṃ | adj | nt.nom.sg | ancient; old; worn out; used; former. |
 | vatasīlavattaṃ | | | |
 | vata- | noun | | religious duty or observance |
@@ -2260,8 +2099,7 @@ kodho dhumo bhasmani mosavajjaṃ.
 | --- | --- | --- | --- |
 | māno | noun | masc.nom.sg | pride; conceit |
 | hi | ind | | indeed |
-
-te pron 2nd.gen.sg your
+| te | pron | 2nd.gen.sg | your |
 
 Conceit, O brahmin, is your shoulder-load
 Anger the smoke, false speech the ashes; BB
@@ -2320,11 +2158,7 @@ atha brāhmaṇo "yaṃnūnāhaṃ yaṃ me tīhi māsehi dātabbaṃ siyā, ta�
 | dadeyyaṃ | verb | opt.refl.1st.sg | I could give |
 | cintetvā | verb | abs | having thought |
 | adhivāsetu | verb | imp.3rd.sg | he should endure; wait for, agree |
-
-me pron 1st.dat.sg to me
-
-| Pāḷi | POS | Grammar | English |
-| --- | --- | --- | --- |
+| me | pron | 1st.dat.sg | to me |
 | bhavaṃ | adj | | Venerable, Sir |
 | gotamo- | noun | | Gotama |
 | -ti- | ind | | "" |
@@ -2462,11 +2296,7 @@ ye te dakkhanti vadanaṃ, dhaññā te narapuṅgava.
 | --- | --- | --- | --- |
 | nadato | prp | masc.gen.sg | when roaring, crying, making a noise |
 | parisāyaṃ | noun | fem.loc.sg | among the company; assembly |
-
-te pron 2nd.gen.sg when you
-
-| Pāḷi | POS | Grammar | English |
-| --- | --- | --- | --- |
+| te | pron | 2nd.gen.sg | when you |
 | vāditabbapahārino | | | |
 | vādī- | noun | | one who disputes or preaches some doctrine; speaking of |
 | -dappa- | noun | masc. | arrogance; wantonness |
@@ -2510,7 +2340,7 @@ kaṭṭhaṃ uplāvitaṃ seyyo, na tvevekacciyo naroti.
 | saccaṃ | noun | masc.acc.sg | truth |
 | kira | ind | | really; truly |
 | evaṃ | ind | | thus; in this way |
-| āhaṃsu | verb | perf.3rd.pl | they has said |
+| āhaṃsu | verb | perf.3rd.pl | they have said |
 | narā | noun | masc.nom.pl | men; a human beings |
 | ekacciyā | adj | masc.nom.pl | some; certain; a few |
 | idha. | ind | | here; in this world or existence |
@@ -2552,7 +2382,7 @@ tena kho pana samayena bhagavā parito parito janapadesu paricārake abbhatīte 
 | amutra | ind | | in such and such a place, there |
 | upapanno | pp | masc.nom.sg | possessed of; come to existence in; reborn. |
 
-**at that time, the Blessed one explained about followers, who passed away everywhere in provinces, and rebirths in such and such a places, … "such and such was reborn in such and such a place, and such and such was reborn in such and such a place**
+**at that time, the Blessed one explained about followers, who passed away everywhere in provinces, and rebirths in such and such a places, … "such and such was reborn in such and such a place, and such and such was reborn in such and such a place"**
 
 8. (AN 3.36)
 
@@ -2563,11 +2393,7 @@ ambho purisa, na tvaṃ addasa manussesu tatiyaṃ devadūtaṃ pātubhūtanti? 
 | ambho | ind | excl | hollo! hey! |
 | purisa | noun | masc.voc.sg | male; man |
 | na | ind | | not |
-
-tvaṃ pron 2nd.nom.sg you
-
-| Pāḷi | POS | Grammar | English |
-| --- | --- | --- | --- |
+| tvaṃ | pron | 2nd.nom.sg | you |
 | addasa | verb | aor.2nd.sg | you saw |
 | manussesu | noun | masc.loc.pl | in people |
 | tatiyaṃ | adj | masc.acc.sg | the third. |
@@ -2578,7 +2404,7 @@ tvaṃ pron 2nd.nom.sg you
 | na addasaṃ | verb | aor.1st.sg | I not saw |
 | bhante | noun | masc.voc.sg | Venerable Sir |
 
-**hey man! Did you not see the third gods messenger appeared among people? he has said: "I did not see, Venerable Sir.**
+**hey man! Did you not see the third gods messenger appeared among people? he has said: "I did not see, Venerable Sir."**
 
 9. (DN 20.2)
 
@@ -2616,8 +2442,7 @@ adaṃsu te mamokāsaṃ, sodhetuṃ añjasaṃ tadā.
 | --- | --- | --- | --- |
 | adaṃsu | verb | aor.3rd.pl | they gave |
 | te | pron | masc.nom.pl | they |
-
-maṃ pron 1st.acc.sg me
+| maṃ | pron | 1st.acc.sg | me |
 
 vicinanto tadā dakkhiṃ, dutiyaṃ sīlapāramiṃ.
 
@@ -2826,11 +2651,7 @@ tassa mayhaṃ, bhikkhave, etadahosi — kimhi nu kho sati jarāmaraṇaṃ hoti
 | Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | tassa | pron | masc.dat.sg | to that, with reference to that |
-
-mayhaṃ pron 1st.dat.sg to me
-
-| Pāḷi | POS | Grammar | English |
-| --- | --- | --- | --- |
+| mayhaṃ | pron | 1st.dat.sg | to me |
 | bhikkhave | noun | masc.voc.pl | o monks |
 | etadahosi | verb | aor.3rd.sg | this was |
 | kimhi | pron | masc.loc.sg | when what? who? which? |
@@ -2898,10 +2719,9 @@ buddhassa pāde nipatitvā, idaṃ vacanamabravuṃ
 
 tava ratanavarassa dhammaṃ sutvā, karissāmīti ca bravittha chatto.
 
-tava pron 2nd.dat/gen.sg your
-
 | Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
+| tava | pron | 2nd.dat/gen.sg | your |
 | ratanavarassa | noun | nt.dat/gen | of the best of gems. |
 | dhammaṃ | noun | masc.acc.sg | the Teaching |
 | sutvā | verb | abs | having heard |
@@ -2927,11 +2747,7 @@ evañce taṃ jano jaññā, yathā jānāmi taṃ ahaṃ.
 | yathā | ind | | as; like; just as. |
 | jānāmi | verb | pr.1st.sg | I know |
 | taṃ | pron | masc.acc.sg | him |
-
-ahaṃ. pron 1st.nom.sg I
-
-| Pāḷi | POS | Grammar | English |
-| --- | --- | --- | --- |
+| ahaṃ. | pron | 1st.nom.sg | I |
 | ārakā | ind | | far off, far from, away from |
 | parivajjeyya | verb | opt.3rd.sg | could shun; avoid; keep away from |
 | gūthaṭṭhānaṃva | | | |
@@ -2949,18 +2765,13 @@ yaṃ tvaṃ kāmaratiṃ brūsi, aratī dāni sā mama.
 | Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | yaṃ | pron | fem.acc.sg | whatever |
-
-tvaṃ pron 2nd.nom.sg you
-
-| Pāḷi | POS | Grammar | English |
-| --- | --- | --- | --- |
+| tvaṃ | pron | 2nd.nom.sg | you |
 | kāmaratiṃ | noun | fem.acc.sg | enjoyment of sensual pleasures |
 | brūsi | verb | pr.2nd.sg | you say; speak |
 | aratī | noun | fem.nom.sg | non-attachment; aversion |
 | dāni | ind | | now |
 | sā | pron | fem.nom.sg | that |
-
-mama. pron 1st.dat.sg to me
+| mama. | pron | 1st.dat.sg | to me |
 
 whatever you speak as enjoyment of sensual pleasures, now that is non-attachment for me
 
@@ -2976,11 +2787,7 @@ mama kammaṃ pakittento, idaṃ vacanamabravi.
 | satthā | noun | masc.nom.sg | teacher |
 | loke | noun | masc.loc.sg | in world |
 | anuttaro. | adj | masc.nom.sg | "nothing higher", without a superior, incomparable |
-
-mama pron 1st.gen.sg my
-
-| Pāḷi | POS | Grammar | English |
-| --- | --- | --- | --- |
+| mama | pron | 1st.gen.sg | my |
 | kammaṃ | noun | nt.acc.sg | deed; action; job; work |
 | pakittento | prp | masc.nom.sg | speaking highly; praising; explaining. |
 | idaṃ | pron | | this |
@@ -3049,11 +2856,7 @@ ye ca kho keci kāyena duccaritaṃ caranti, … tesaṃ appiyo attā. kiñcāpi
 | evaṃ | ind | | thus |
 | vadeyyuṃ | verb | opt.3rd.pl | they may say |
 | piyo | adj | masc.nom.sg | pleasant; agreeable, dear |
-
-me pron 1st.dat.sg to me
-
-| Pāḷi | POS | Grammar | English |
-| --- | --- | --- | --- |
+| me | pron | 1st.dat.sg | to me |
 | attā | noun | masc.nom.sg | soul; oneself |
 | atha kho | ind | | and then |
 | tesaṃ | pron | masc.dat.pl | to them |
@@ -3063,7 +2866,7 @@ me pron 1st.dat.sg to me
 | kissa | pron | masc.gen.sg | of what? which? |
 | hetu? | noun | masc.nom.sg | cause; reason; condition |
 
-**indeed some performs bad conduct by body, for them the self is disagreeable, even if they may say thus : "or me the self is dear , and then for them the self is disagreeable. what is the reason for that?**
+**indeed some performs bad conduct by body, for them the self is disagreeable, even if they may say thus : "or me the self is dear", and then for them the self is disagreeable. what is the reason for that?**
 
 13. Vin 4, 1.6
 
@@ -3085,7 +2888,7 @@ atha kho bhagavā imaṃ udānaṃ udānesi — "aññāsi vata, bho koṇḍañ
 | bho | ind | | my dear; friend |
 | koṇḍañño | noun | masc.nom.sg | Kondañña |
 
-**and than the Buddha has utter an emotional utterance with intense emotion: "Indeed, my dear Kondañña, he knew. indeed my dear Kondañña, he knew**
+**and than the Buddha has utter an emotional utterance with intense emotion: "Indeed, my dear Kondañña, he knew. indeed my dear Kondañña, he knew"**
 
 14. (SN 22.35)
 
@@ -3096,17 +2899,9 @@ yathā kathaṃ pana tvaṃ, bhikkhu, mayā saṃkhittena bhāsitassa vitthāren
 | yathā | ind | | as; like; just as |
 | kathaṃ | ind | | how? |
 | pana | ind | | and; yet; but; and now; moreover |
-
-tvaṃ pron 2nd.nom.sg you
-
-| Pāḷi | POS | Grammar | English |
-| --- | --- | --- | --- |
+| tvaṃ | pron | 2nd.nom.sg | you |
 | bhikkhu | noun | masc.voc.sg | o monk! |
-
-mayā pron 1st.instr.sg by me
-
-| Pāḷi | POS | Grammar | English |
-| --- | --- | --- | --- |
+| mayā | pron | 1st.instr.sg | by me |
 | saṃkhittena | pp | masc.instr.sg | with contracted; abridged; shortened; folded |
 | bhāsitassa | pp | masc.gen.sg | of said; spoken; shone |
 | vitthārena | noun | masc.instr.sg | with explanation; detail; the breadth |
@@ -3207,7 +3002,7 @@ paṇḍitā hāvuso, manussā vīmaṃsakā — kismiṃ panāyasmantānaṃ ch
 | -akkhāyī | adj | masc.nom.sg | telling, relating, announcing |
 | satthā | noun | masc.nom.sg | teacher |
 
-**hey friend, wise men are examining . "In what way the teacher of the Venerables announcing removal of desire and craving?**
+**hey friend, wise men are examining . "In what way the teacher of the Venerables announcing removal of desire and craving?"**
 
 19. (MN 107)
 
@@ -3310,10 +3105,9 @@ duggatiṃ nābhijānāmi, bhisadānassidaṃ phalaṃ.
 tuvañca bhante anukampakaṃ viduṃ
 upecca vandiṃ kusalañca pucchisaṃ.
 
-tuvaṃ pron 2nd.nom.sg you
-
 | Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
+| tuvaṃ | pron | 2nd.nom.sg | you |
 | ca | ind | | and |
 | bhante | noun | masc.voc.sg | Reverend Sir; O lord |
 | anukampakaṃ | adj | masc.acc.sg | compassionate; one who has pity |
@@ -3608,11 +3402,7 @@ rājā … cattāro hatthī cattāro asse cattāri kahāpaṇasahassāni catasso
 | deva, | noun | masc.voc.sg | o Deva, o king |
 | ito | ind | | from here; from now; hence |
 | vīsati- | noun | | twenty |
-
--yojana- noun 7 miles, 11 km
-
-| Pāḷi | POS | Grammar | English |
-| --- | --- | --- | --- |
+| -yojana- | noun | | 7 miles, 11 km |
 | -sata- | adj | | hundred |
 | -matthake | ind | | at the distance of. |
 | sāvatthi | noun | fem.nom.sg | Sāvatthi |
@@ -3780,11 +3570,7 @@ taṃ kutettha labbhā, yaṃ me paro anabhiratiṃ vinodetvā abhiratiṃ uppā
 | ettha | ind | | here, in this place, in this regard |
 | labbhā | ind | | possible; allowable; may be obtained |
 | yaṃ | pron | masc.acc.sg | whatever, that which |
-
-me pron 1st.dat.sg to me
-
-| Pāḷi | POS | Grammar | English |
-| --- | --- | --- | --- |
+| me | pron | 1st.dat.sg | to me |
 | paro | adj | masc.nom.sg | another |
 | anabhiratiṃ | noun | fem.acc.sg | not delighting in, dissatisfaction, discontent |
 | vinodetvā | verb | abs | having dispelled; having removed; having driven out. |
@@ -3845,7 +3631,7 @@ taṃ kutettha, ānanda, labbhā, yaṃ taṃ jātaṃ bhūtaṃ saṅkhataṃ p
 | mā | ind | | not, do not, let us hope not, may not |
 | palujji | verb | aor.3rd.sg | fell down; crumbled; dissolved. |
 
-**how here this is possible, Ānanda, that whatever that was born, was become, was constructed, have nature of dissolution, that indeed :"may not be dissolved?**
+**how here this is possible, Ānanda, that whatever that was born, was become, was constructed, have nature of dissolution, that indeed :"may not be dissolved?"**
 
 7. AN 3.164
 
@@ -3886,7 +3672,7 @@ so ākaṅkhamāno attanāva attānaṃ byākareyya — khīṇanirayomhi khī�
 | sambodhi- | noun | | full awakening, enlightenment |
 | -parāyaṇo | adj | masc.nom.sg | aiming at; ending in; destined to; finding ones support in. |
 
-**wishing, just by onself he could explain to onself: "I am the one who is beyond the hell … unavoidable destined to enlightenment.**
+**wishing, just by onself he could explain to onself: "I am the one who is beyond the hell … unavoidable destined to enlightenment."**
 
 9. SN 3.11
 
@@ -3925,11 +3711,7 @@ so ākaṅkhamāno attanāva attānaṃ byākareyya — khīṇanirayomhi khī�
 | "na | ind | neg | not |
 | sakkā | ind | | it is possible |
 | seṭṭhinā | noun | masc.instr.sg | by banker |
-
-amhākaṃ pron 1st.dat.pl to us
-
-| Pāḷi | POS | Grammar | English |
-| --- | --- | --- | --- |
+| amhākaṃ | pron | 1st.dat.pl | to us |
 | ciraṃ | ind | | (for) a long time. |
 | posanaṃ | noun | nt.acc.sg | support; nourishing; feeding |
 | nāma | ind | | indeed |
@@ -3949,11 +3731,7 @@ kataññunā me bhavituṃ vaṭṭatī"ti ekaṃ satasahassaṃ gāhāpetvā c�
 | Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | kataññunā | adj | masc.instr.sg | with grateful; obliging |
-
-me pron 1st.dat.sg to me
-
-| Pāḷi | POS | Grammar | English |
-| --- | --- | --- | --- |
+| me | pron | 1st.dat.sg | to me |
 | bhavituṃ | verb | inf | to become; to exist, to be |
 | vaṭṭatī"ti | verb | pr.3rd.sg | behoves; to be right, fit, or proper |
 | ekaṃ | adj | nt.acc.sg | one |
@@ -3996,7 +3774,7 @@ rājā satthu vacanaṃ sutvā "aho, bhante, bhāriyaṃ kammaṃ, ettake nāma 
 
 13. SN-a 1,6,1,10
 
-"kathaṃ hi nāma attanā agaṇhantā mayhampi adāpetvā pakkamissantī""ti
+"kathaṃ hi nāma attanā agaṇhantā mayhampi adāpetvā pakkamissantī"ti
 
 | Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
@@ -4005,14 +3783,10 @@ rājā satthu vacanaṃ sutvā "aho, bhante, bhāriyaṃ kammaṃ, ettake nāma 
 | nāma | ind | | certainly, truly, for sure |
 | attanā | noun | masc.instr.sg | with oneself, by oneself |
 | agaṇhantā | pr.p | masc.nom.pl | not taking |
-
-mayhaṃ- pron 1st.dat.sg to me
-
-| Pāḷi | POS | Grammar | English |
-| --- | --- | --- | --- |
+| mayhaṃ- | pron | 1st.dat.sg | to me |
 | -api | ind | | just, only |
 | adāpetvā | verb | abs | having not caused to give (to) |
-| pakkamissantī""ti | verb | fut.3rd.pl | will step forward; go away |
+| pakkamissantī"ti | verb | fut.3rd.pl | will step forward; go away |
 
 **how indeed not taking by themselves, having not caused to give to me, they will goe away?**
 
@@ -4020,10 +3794,9 @@ mayhaṃ- pron 1st.dat.sg to me
 
 "amhākaṃ gehaṃ paviṭṭhānaṃ ayyānaṃ vattaṃ ñatvā nisīdituṃ vaṭṭatī"ti.
 
-"amhākaṃ pron 1st.gen.pl our
-
 | Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
+| "amhākaṃ | pron | 1st.gen.pl | our |
 | gehaṃ | noun | masc.acc.sg | house, dwelling |
 | paviṭṭhānaṃ | pp | masc.gen.pl | entered, gone into (acc.), visited |
 | ayyānaṃ | noun | masc.gen.pl | when masters, nobles, gentlemans |
@@ -4041,11 +3814,7 @@ mayhaṃ- pron 1st.dat.sg to me
 | Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | "āvuso, | noun | masc.voc.sg | friend, brother |
-
-amhehi pron 1st.instr.pl by us, with us
-
-| Pāḷi | POS | Grammar | English |
-| --- | --- | --- | --- |
+| amhehi | pron | 1st.instr.pl | by us, with us |
 | pamāda- | adj | carelessness, negligence, | indolence, remissness |
 | -cāraṃ | noun | masc.acc.sg | behaviour, manner |
 | carituṃ | verb | inf | to act, to behave |
@@ -4105,11 +3874,7 @@ yāvāhaṃ buddhaseṭṭhassa, dhammaṃ sossāmi satthuno.
 | hohi | verb | imp.2nd.sg | you should be |
 | punabbasu. | noun | masc.voc.sg | Punabbasu |
 | yāva | ind | | as long as, as far as, up to, until |
-
-ahaṃ pron 1st.nom.sg I
-
-| Pāḷi | POS | Grammar | English |
-| --- | --- | --- | --- |
+| ahaṃ | pron | 1st.nom.sg | I |
 | buddhaseṭṭhassa | | | |
 | buddha- | noun | | Buddha, Awakened One |
 | -seṭṭhassa | adj | masc.gen.sg | of foremost, best, primary, most important |
@@ -4154,7 +3919,7 @@ assosuṃ kho pāveyyakā mallā — "bhagavā kira kusinārāyaṃ parinibbutot
 | kusinārāyaṃ | noun | fem.loc.sg | in Kusinara, a city of the Mallas |
 | parinibbuto | pp | masc.nom.sg | who is extinguished, whos fire is out, pass away without being reborn |
 
-**certainly Pāveyyakas Mallas heard: "people say, the Blessed One was extinguished in Kusinara.**
+**certainly Pāveyyakas Mallas heard: "people say, the Blessed One was extinguished in Kusinara."**
 
 4. SN 20.11
 
@@ -4164,11 +3929,7 @@ assuttha no tumhe, bhikkhave, rattiyā paccūsasamayaṃ jarasiṅgālassa vassa
 | --- | --- | --- | --- |
 | assuttha | verb | aor.2nd.pl | you all heard |
 | no | ind | | surely? didnt you? definitely |
-
-tumhe pron 1st.nom.pl you all, you
-
-| Pāḷi | POS | Grammar | English |
-| --- | --- | --- | --- |
+| tumhe | pron | 2nd.nom.pl | you all, you |
 | bhikkhave | noun | masc.voc.pl | o monks |
 | rattiyā | noun | fem.loc.sg | at night |
 | paccūsasamayaṃ | ind | | before dawn, early in the morning |
@@ -4214,11 +3975,7 @@ alaṃ, āvuso, mā socittha, mā paridevittha, sumuttā mayaṃ tena mahāsama�
 | mā | ind | | do not |
 | paridevittha | verb | aor.2nd.pl | mourned, lamented, wailed |
 | sumuttā | adj | masc.nom.pl | well free (of), well released |
-
-mayaṃ noun 1st.nom.pl (royal) we
-
-| Pāḷi | POS | Grammar | English |
-| --- | --- | --- | --- |
+| mayaṃ | pron | 1st.nom.pl | (royal) we |
 | tena | ind | | thereby, because of that, on that account |
 | mahāsamaṇena. | noun | masc.instr.sg | by great ascetic |
 
@@ -4233,11 +3990,7 @@ suṇasi, itthannāma, ayaṃ te saccakālo bhūtakālo. yaṃ jātaṃ taṃ sa
 | suṇasi | verb | pr.2nd.sg | you listen |
 | itthannāma | noun | masc.voc.sg | of such and such a name |
 | ayaṃ | pron | masc.nom.sg | this |
-
-te pron 2nd.dat.sg for you
-
-| Pāḷi | POS | Grammar | English |
-| --- | --- | --- | --- |
+| te | pron | 2nd.dat.sg | for you |
 | saccakālo | noun | masc.nom.sg | time to tell the truth, lit. truth time |
 | bhūtakālo | noun | masc.nom.sg | time to be real, time to be matter of fact, time to reveal ones true nature |
 | yaṃ | pron | masc.nom.sg | whatever |
@@ -4270,31 +4023,18 @@ bhuñja mānusake kāme, ahaṃ vittaṃ dadāmi te.
 | --- | --- | --- | --- |
 | yuva | adj | masc.nom.sg | young |
 | āsi | verb | aor.2nd.sg | you were |
-
-tvaṃ pron 2nd.nom.sg you
-
-| Pāḷi | POS | Grammar | English |
-| --- | --- | --- | --- |
+| tvaṃ | pron | 2nd.nom.sg | you |
 | pabbajito | pp | masc.nom.sg | ordained, renounced |
 | tiṭṭhāhi | verb | imp.2nd.sg | you stay (in), live (in) |
-
-mama pron 1st.gen.sg my
-
-| Pāḷi | POS | Grammar | English |
-| --- | --- | --- | --- |
+| mama | pron | 1st.gen.sg | my |
 | sāsane. | noun | masc.loc.sg | religion; monastic order |
 | bhuñja | verb | imp.2nd.sg | you use, enjoy |
 | mānusake | adj | masc.acc.pl | human |
 | kāme | noun | masc.acc.pl | pleasures, sensual pleasures |
-
-ahaṃ pron 1st.nom.sg I
-
-| Pāḷi | POS | Grammar | English |
-| --- | --- | --- | --- |
+| ahaṃ | pron | 1st.nom.sg | I |
 | vittaṃ | noun | nt.acc.sg | property, wealth, possession |
 | dadāmi | verb | pr.1st.sg | I give |
-
-te. pron 2nd.dat.sg to you
+| te. | pron | 2nd.dat.sg | to you |
 
 you were ordained young, stay in my monastic order, enjoy human sensual pleasures, I give you wealth.
 
@@ -4313,11 +4053,7 @@ alaṃ, ānanda, mā soci mā paridevi, nanu etaṃ, ānanda, mayā paṭikaccev
 | nanu | ind | | surely? would? wouldnt? |
 | etaṃ | pron | masc.acc.sg | this |
 | ānanda | noun | masc.voc.sg | Ānanda |
-
-mayā pron 1st.instr.sg by me
-
-| Pāḷi | POS | Grammar | English |
-| --- | --- | --- | --- |
+| mayā | pron | 1st.instr.sg | by me |
 | paṭikacca | ind | | early, previously |
 | eva | ind | | just, even |
 | akkhātaṃ | verb reflx | aor.1st.sg | I myself spoke, addressed, declared |
@@ -4329,7 +4065,7 @@ mayā pron 1st.instr.sg by me
 | vinābhāvo | pp | masc.nom.sg | become without |
 | aññathābhāvo; | pp | masc.nom.sg | becoming different; change, alteration |
 
-**enough Ānanda! do not grieve! do not lament! wouldns this even early declared by me: " just from all dear and likeable (one will) become distinct, become without, becoming different?**
+**enough Ānanda! do not grieve! do not lament! wouldns this even early declared by me: " just from all dear and likeable (one will) become distinct, become without, becoming different?"**
 
 10. DN 4.5
 
@@ -4340,28 +4076,15 @@ tiṭṭhatu soṇadaṇḍo brāhmaṇo, tumhe mayā saddhiṃ mantavho … ti�
 | tiṭṭhatu | verb | imp.3rd.sg | let him stop, let him stand |
 | soṇadaṇḍo | noun | masc.nom.sg | Soṇadaṇḍo |
 | brāhmaṇo | noun | masc.nom.sg | brahman |
-
-tumhe pron 2nd.nom.sg you all
-
-mayā pron 1st.instr.sg with me
-
-| Pāḷi | POS | Grammar | English |
-| --- | --- | --- | --- |
+| tumhe | pron | 2nd.nom.pl | you all |
+| mayā | pron | 1st.instr.sg | with me |
 | saddhiṃ | ind | | together (with), with |
 | mantavho | verb reflx | imp.2nd.pl | you yourself should consult, discusse, take counsel |
 | tiṭṭhatha | verb | pr.2nd.sg | you stand, stop |
-
-tumhe pron 2nd.nom.sg you all
-
-| Pāḷi | POS | Grammar | English |
-| --- | --- | --- | --- |
+| tumhe | pron | 2nd.nom.pl | you all |
 | soṇadaṇḍo | noun | masc.nom.sg | Soṇadaṇḍo |
 | brāhmaṇo | noun | masc.nom.sg | brahman |
-
-mayā pron 1st.instr.sg with me
-
-| Pāḷi | POS | Grammar | English |
-| --- | --- | --- | --- |
+| mayā | pron | 1st.instr.sg | with me |
 | saddhiṃ | ind | | together (with), with |
 | paṭimantetu | verb | imp.3rd.sg | he discuss in argument, reply to, answer |
 
@@ -4404,17 +4127,9 @@ yāvassa kāyo ṭhassati, tāva naṃ dakkhanti devamanussā. kāyassa bhedā u
 | mā | ind | | do not |
 | evaṃ | ind | so in this way; in such a way; like | this. |
 | vadetha, | verb | imp.2nd.pl | you speak |
-
-ahaṃ pron 1st.nom.sg I
-
-| Pāḷi | POS | Grammar | English |
-| --- | --- | --- | --- |
+| ahaṃ | pron | 1st.nom.sg | I |
 | yāvajīvaṃ | ind | | for whole life, lit. as long as life |
-
-tumhe pron 2nd.acc.pl you
-
-| Pāḷi | POS | Grammar | English |
-| --- | --- | --- | --- |
+| tumhe | pron | 2nd.acc.pl | you |
 | paṭijaggissāmī"ti. | verb | fut.1st.sg | I will look after, take care |
 
 **dear, do not say like this, for whole life I will look after you**
@@ -4443,30 +4158,18 @@ susaññatānañhi vaco nisamma, gajuttamo sabbaguṇesu aṭṭhā"ti.
 | Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | "kiṃ | pron | nt.nom.sg | who? what? which? |
-
-te pron 2nd.gen.sg your
-
-| Pāḷi | POS | Grammar | English |
-| --- | --- | --- | --- |
+| te | pron | 2nd.gen.sg | your |
 | aphāsukan"ti? | noun | nt.nom.sg | illness, trouble, discomfort, difficulty |
 | "akkhīhi | noun | nt.instr.pl | by eyes |
 | na | ind | | not |
 | passāmī"ti. | verb | pr.1st.sg | I sees |
 | "bhesajjaṃ | noun | nt.acc.sg | medicine, remedy |
-
-te pron 2nd.dat.sg to you
-
-| Pāḷi | POS | Grammar | English |
-| --- | --- | --- | --- |
+| te | pron | 2nd.dat.sg | to you |
 | karissāmī"ti? | verb | fut.1st.sg | I will do, make |
 | "karohi, | verb | imp.2nd.sg | you do, make |
 | sāmī"ti. | noun | masc.voc.sg | master, sir |
 | "kiṃ | pron | nt.nom.sg | who? what? which? |
-
-me pron 1st.dat.sg to me
-
-| Pāḷi | POS | Grammar | English |
-| --- | --- | --- | --- |
+| me | pron | 1st.dat.sg | to me |
 | dassasī"ti? | verb | fut.2nd.sg | you will give |
 
 **"what is your difficulty?" "I do not see by eyes" "Shall I make medicine for you?" "May you make, sir" "What will you give to me?"**

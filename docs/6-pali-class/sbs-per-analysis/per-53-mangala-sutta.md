@@ -81,7 +81,7 @@ brūhi maṅgalam-uttamaṃ.
 | maṅgalaṃ- | noun | nt.acc.sg | what is auspicious, blessing, prosperity |
 | -uttamaṃ | adj | nt.acc.sg | highest; best; noble; excellent. |
 
-**Many deities and human beings have reflected on blessings, longing for well-being. tell about the highest blessing."**
+**"Many deities and human beings have reflected on blessings, longing for well-being. tell about the highest blessing."**
 
 asevanā ca bālānaṃ,
 paṇḍitānañ'ca sevanā;

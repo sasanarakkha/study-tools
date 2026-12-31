@@ -1,6 +1,6 @@
 # **Exercises of sentences from SBS Pāḷi-English Recitations**
 
-Made for a better grammatical understanding of suttas and passages from 'SBS Pāḷi-English Recitations'. It is available for testing and [feedback](https://docs.google.com/forms/d/1Z8Jjt0-E0HNX7ygABIzAcrChG23M3IOyoZGQ-EDRzXY/viewform?).
+Made for a better grammatical understanding of suttas and passages from "SBS Pāḷi-English Recitations". It is available for testing and [feedback](https://docs.google.com/forms/d/1Z8Jjt0-E0HNX7ygABIzAcrChG23M3IOyoZGQ-EDRzXY/viewform?).
 
 Files that may be useful with this analysis:
 

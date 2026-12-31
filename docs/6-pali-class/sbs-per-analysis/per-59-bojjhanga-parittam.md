@@ -53,7 +53,7 @@ etena sacca-vajjena sotthi te hotu sabbadā
 | --- | --- | --- | --- |
 | etena | pron | masc.instr.sg | by this |
 | sacca- | noun | | truth |
-| -vajjena | ptp | nt.instr.sg | by speaking, to be said" |
+| -vajjena | ptp | nt.instr.sg | by speaking, to be said |
 | sotthi | noun | fem.nom.sg | safety, well-being |
 | te | pron | 2nd.dat.sg | for you |
 | hotu | verb | imp.3rd.sg | may it be |

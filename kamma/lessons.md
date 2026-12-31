@@ -61,3 +61,4 @@
 - 2026-12-31 [WORKFLOW] A new rule for the test guard passed its own case list but still blocked 144 of the 149 commands really blocked before; replay real logged commands before presenting a plan.
 - 2026-12-31 [BEHAVIOR] The guard was called ready while it still used a list of dangerous programs where the plan promised a safe list; the independent review found the missed runs.
 - 2026-12-31 [POSITIVE] Random commands run in real shells with a fake program found parser mistakes that hand-written cases missed.
+- 2026-12-31 [BEHAVIOR] A scan for broken table rows and quotation marks used the patterns I expected (known tags, known English words), so it reported zero left while the review still found some; scan by position or balance, not by expected content.

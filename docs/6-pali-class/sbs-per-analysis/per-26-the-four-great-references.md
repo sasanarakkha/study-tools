@@ -129,7 +129,7 @@ na ceva sutte otaranti na vinaye sandissanti, niṭṭham'ettha gantabbaṃ:
 | otaranti | verb | pr.3rd.pl | descend (into), go down (into), flow down, fit |
 | na | ind | | not |
 | vinaye | noun | masc.loc.sg | in discipline, training |
-| sandissanti | verb | pr.3rd.pl | agree with, live conformably with lit. 'is seen together with' |
+| sandissanti | verb | pr.3rd.pl | agree with, live conformably with lit. "is seen together with" |
 | niṭṭham- | noun | fem.acc.sg | end, conclusion, perfection, height, summit |
 | -ettha | ind | | here, in this place, in this regard |
 | gantabbaṃ | ptp | nt.nom.sg | should be made, lit. should be gone |
@@ -168,7 +168,7 @@ sutte ceva otaranti vinaye ca sandissanti, niṭṭham'ettha gantabbaṃ – add
 | otaranti | verb | pr.3rd.pl | descend (into), go down (into), flow down, fit |
 | vinaye | noun | masc.loc.sg | in discipline, training |
 | ca | ind | | and |
-| sandissanti | verb | pr.3rd.pl | agree with, live conformably with lit. 'is seen together with' |
+| sandissanti | verb | pr.3rd.pl | agree with, live conformably with lit. "is seen together with" |
 | niṭṭham- | noun | fem.acc.sg | end, conclusion, perfection, height, summit |
 | -ettha | ind | | here, in this place, in this regard |
 | gantabbaṃ | ptp | nt.nom.sg | should be made, lit. should be gone |
@@ -180,7 +180,7 @@ sutte ceva otaranti vinaye ca sandissanti, niṭṭham'ettha gantabbaṃ – add
 | arahato | noun | masc.gen.sg | of the arahant, of the worthy one |
 | sammāsambuddhassa; | noun | masc.gen.sg | of perfectly awakened one, fully enlightened |
 
-**Only if (those statements) fit the discourses, and agree with discipline, in this regard conclusion should be made: Surely this is the word of the Blessed One, the worthy one, the perfectly enlightened one"**
+**Only if (those statements) fit the discourses, and agree with discipline, in this regard conclusion should be made: "Surely this is the word of the Blessed One, the worthy one, the perfectly enlightened one"**
 
 imassa ca bhikkhuno suggahitaṃ
 

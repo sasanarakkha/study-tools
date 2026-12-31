@@ -72,10 +72,11 @@ taṇ'ṭhānasammajjanañ'ca; tattha padīp'ujjalanañ'ca; āsanapaññapanañ'
 | chand'ārahānaṃ | adj | masc.gen.pl | [of those] entitled to give consent by proxy | |
 | bhikkhūnaṃ | noun | masc.gen.pl | of the monks | |
 | chand'āharaṇañ'ca | sandhi | | and the bringing of consent | |
-| chand'ārahānaṃ- | adj | masc.gen.pl | and [bringing] the consent of the monks entitled to vote by proxy | |
+| chanda- | noun | masc. | consent | |
+| -āharaṇaṃ- | noun | nt.nom.sg | bringing | |
 | -ca | ind | conj | and | |
 
-**The sweeping of that place; lighting the lamps there; preparing the seats (i.e. mats); preparing drinking water and water for rinsing; and [bringing] the consent of the monks who are entitled to [give their] consent by proxy;**
+**"The sweeping of that place; lighting the lamps there; preparing the seats (i.e. mats); preparing drinking water and water for rinsing; and [bringing] the consent of the monks who are entitled to [give their] consent by proxy;**
 
 *the sweeping of that place; the lighting of the lamp there; the spreading of the sitting mats; the setting out of water for drinking and washing*
 
@@ -548,7 +549,7 @@ niṭṭhite ca pubbakicce: sace so divaso cātuddasī-paṇṇarasī-sāmaggīn
 
 **Having known the fact of the performance of the observance day ceremony being at the right time, it is to be permitted by the community [that] the observance day ceremony is being done now.**
 
-*having known the state of reached suitability of the [legal] act of uposatha, it is to be approved of by the community [that] the uposatha is being done now".*
+*having known the state of reached suitability of the [legal] act of uposatha, it is to be approved of by the community [that] "the uposatha is being done now".*
 
 [thera: pubbakaraṇa-pubbakiccāni samāpetvā, imassa nisinnassa bhikkhusaṅghassa anumatiyā pāṭimokkhaṃ uddesituṃ ajjhesanaṃ karomi.]
 

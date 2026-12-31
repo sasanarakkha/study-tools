@@ -344,7 +344,7 @@ pītiyā ca virāgā upekkhako ca viharati, sato ca sampajāno, sukhañ'ca kāye
 | upasampajja | verb | ger | reaching, attaining, arriving at |
 | viharati | verb | pr.3rd.sg | lives; abides; dwells |
 
-**Because of fading away of delight, he stays mentally balanced, mindful and clearly aware, experiencing ease by body, he attains and remains in the third state of meditation, about him noble people say: mentally balanced and mindful he is one who lives at ease"**
+**Because of fading away of delight, he stays mentally balanced, mindful and clearly aware, experiencing ease by body, he attains and remains in the third state of meditation, about him noble people say: "mentally balanced and mindful he is one who lives at ease"**
 
 sukhassa ca pahānā dukkhassa ca pahānā, pubbeva somanassa-domanassānaṃ atthaṅgamā, adukkhamasukhaṃ upekkhā-sati-pārisuddhiṃ catutthaṃ jhānaṃ upasampajja viharati
 

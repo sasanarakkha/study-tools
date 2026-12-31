@@ -22,7 +22,7 @@ adāsi me akāsi me, ñātimittā sakhā ca me. petānaṃ dakkhiṇaṃ dajjā,
 | katam- | pp | nt.acc.sg | done |
 | -anussaraṃ | prp | masc.nom.sg | remembering, recollecting, keeping in mind |
 
-**He gave to me, he made for me, (he was) my relative, my friend, my companion". 
+**"He gave to me, he made for me, (he was) my relative, my friend, my companion". 
 One should give gifts for the departed, remembering what was done before.**
 
 

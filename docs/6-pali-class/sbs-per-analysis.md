@@ -1,6 +1,6 @@
 # **Analysis of SBS Pāḷi-English Recitations**
 
-Made for a better grammatical understanding of suttas and passages from 'SBS Pāḷi-English Recitations'. It is available for testing and [feedback](https://docs.google.com/forms/d/1Z8Jjt0-E0HNX7ygABIzAcrChG23M3IOyoZGQ-EDRzXY/viewform?entry.957833742=Analysis%20of%20SBS%20P%C4%81%E1%B8%B7i-English%20Recitations&entry.438735500=docs/6-pali-class/sbs-per-analysis.md).
+Made for a better grammatical understanding of suttas and passages from "SBS Pāḷi-English Recitations". It is available for testing and [feedback](https://docs.google.com/forms/d/1Z8Jjt0-E0HNX7ygABIzAcrChG23M3IOyoZGQ-EDRzXY/viewform?entry.957833742=Analysis%20of%20SBS%20P%C4%81%E1%B8%B7i-English%20Recitations&entry.438735500=docs/6-pali-class/sbs-per-analysis.md).
 
 [Download sbs-per-analysis.pdf](https://github.com/sasanarakkha/study-tools/releases/latest/download/sbs-per-analysis.pdf)
 

@@ -69,7 +69,7 @@ tattha katamā avijjā?
 | katamā | pron | fem.nom.sg | what? which (of the many)? |
 | avijjā | noun | fem.nom.sg | ignorance |
 
-**What is ignorance' in that regard?**
+**What is "ignorance" in that regard?**
 
 dukkhe aññāṇaṃ, dukkhasamudaye aññāṇaṃ, dukkhanirodhe aññāṇaṃ, dukkhanirodhagāminiyā paṭipadāya aññāṇaṃ.
 
@@ -95,11 +95,11 @@ ayaṃ vuccati avijjā.
 | ayaṃ | pron | fem.nom.sg | this |
 | vuccati | verb | pr.3rd.sg | is said to be, is called |
 
-**this is called ignorance'.**
+**this is called "ignorance".**
 
 tattha katame avijjā-paccayā saṅkhārā?
 
-**what are formations', with ignorance as a condition, in that regard?**
+**what are "formations", with ignorance as a condition, in that regard?**
 
 puññ'ābhisaṅkhāro, apuññ'ābhisaṅkhāro, āneñj'ābhisaṅkhāro; kāyasaṅkhāro, vacīsaṅkhāro, cittasaṅkhāro.
 
@@ -119,7 +119,7 @@ puññ'ābhisaṅkhāro, apuññ'ābhisaṅkhāro, āneñj'ābhisaṅkhāro; kā
 
 tattha katamo puññābhisaṅkhāro?
 
-**what is wholesome formation' in that regard?**
+**what is "wholesome formation" in that regard?**
 
 kusalā cetanā kāmāvacarā, rūpāvacarā; dānamayā, sīlamayā, bhāvanāmayā.
 
@@ -137,11 +137,11 @@ kusalā cetanā kāmāvacarā, rūpāvacarā; dānamayā, sīlamayā, bhāvanām
 
 ayaṃ vuccati puññābhisaṅkhāro.
 
-**this is called wholesome formation'.**
+**this is called "wholesome formation".**
 
 tattha katamo apuññābhisaṅkhāro?
 
-**what is unwholesome formation' in that regard?**
+**what is "unwholesome formation" in that regard?**
 
 akusalā cetanā kāmāvacarā.
 
@@ -149,11 +149,11 @@ akusalā cetanā kāmāvacarā.
 
 ayaṃ vuccati apuññābhisaṅkhāro.
 
-**this is called unwholesome formation'.**
+**this is called "unwholesome formation".**
 
 tattha katamo āneñjābhisaṅkhāro?
 
-**what is imperturbable formation' in that regard?**
+**what is "imperturbable formation" in that regard?**
 
 kusalā cetanā arūpāvacarā.
 
@@ -165,11 +165,11 @@ kusalā cetanā arūpāvacarā.
 
 ayaṃ vuccati āneñjābhisaṅkhāro.
 
-**this is called imperturbable formation'.**
+**this is called "imperturbable formation".**
 
 tattha katamo kāyasaṅkhāro?
 
-**what is bodily formation' in that regard?**
+**what is "bodily formation" in that regard?**
 
 kāya-sañcetanā kāyasaṅkhāro, vacī-sañcetanā vacīsaṅkhāro, mano-sañcetanā cittasaṅkhāro.
 
@@ -181,11 +181,11 @@ kāya-sañcetanā kāyasaṅkhāro, vacī-sañcetanā vacīsaṅkhāro, mano-sa�
 
 ime vuccanti avijjā-paccayā saṅkhārā.
 
-**these are called formations', with ignorance as a condition.**
+**these are called "formations", with ignorance as a condition.**
 
 tattha katamaṃ saṅkhāra-paccayā viññāṇaṃ?
 
-**what is consciousness', with formations as a condition, in that regard?**
+**what is "consciousness", with formations as a condition, in that regard?**
 
 cakkhuviññāṇaṃ, sotaviññāṇaṃ, ghānaviññāṇaṃ, jivhāviññāṇaṃ, kāyaviññāṇaṃ, manoviññāṇaṃ.
 
@@ -202,11 +202,11 @@ cakkhuviññāṇaṃ, sotaviññāṇaṃ, ghānaviññāṇaṃ, jivhāviññ�
 
 idaṃ vuccati saṅkhāra-paccayā viññāṇaṃ.
 
-**this is called consciousness', with formations as a condition.**
+**this is called "consciousness", with formations as a condition.**
 
 tattha katamaṃ viññāṇa-paccayā nāmarūpaṃ?
 
-**what is 'mind-and-body', with consciousness as a condition, in that regard?**
+**what is "mind-and-body", with consciousness as a condition, in that regard?**
 
 atthi nāmaṃ, atthi rūpaṃ.
 
@@ -217,11 +217,11 @@ atthi nāmaṃ, atthi rūpaṃ.
 | atthi | verb | pr.3rd.sg | there is, there exists |
 | rūpaṃ | noun | nt.nom.sg | body, physical body, bodily form |
 
-**there is the mind', there is the body'.**
+**there is "the mind", there is "the body".**
 
 tattha katamaṃ nāmaṃ?
 
-**what is the mind' in that regard?**
+**what is "the mind" in that regard?**
 
 vedanā saññā cetanā phasso manasikāro
 
@@ -237,11 +237,11 @@ vedanā saññā cetanā phasso manasikāro
 
 idaṃ vuccati nāmaṃ.
 
-**this is called 'the mind'.**
+**this is called "the mind".**
 
 tattha katamaṃ rūpaṃ?
 
-**what is the body' in that regard?**
+**what is "the body" in that regard?**
 
 cattāro mahābhūtā, catunnañ'ca mahābhūtānaṃ upādāya rūpaṃ.
 
@@ -258,7 +258,7 @@ cattāro mahābhūtā, catunnañ'ca mahābhūtānaṃ upādāya rūpaṃ.
 
 idaṃ vuccati rūpaṃ.
 
-**this is called 'the body'.**
+**this is called "the body".**
 
 iti idañ'ca nāmaṃ, idañ'ca rūpaṃ.
 
@@ -266,11 +266,11 @@ iti idañ'ca nāmaṃ, idañ'ca rūpaṃ.
 
 idaṃ vuccati viññāṇa-paccayā nāmarūpaṃ.
 
-**this is called 'mind-and-body', with consciousness as a condition.**
+**this is called "mind-and-body", with consciousness as a condition.**
 
 tattha katamaṃ nāmarūpa-paccayā saḷāyatanaṃ?
 
-**what is 'six internal sense fields', with mind-and-body as a condition, in that regard?**
+**what is "six internal sense fields", with mind-and-body as a condition, in that regard?**
 
 cakkhāyatanaṃ, sotāyatanaṃ, ghānāyatanaṃ, jivhāyatanaṃ, kāyāyatanaṃ, manāyatanaṃ.
 
@@ -287,11 +287,11 @@ cakkhāyatanaṃ, sotāyatanaṃ, ghānāyatanaṃ, jivhāyatanaṃ, kāyāyatan
 
 idaṃ vuccati nāmarūpa-paccayā saḷāyatanaṃ.
 
-**this is called 'six internal sense fields', with mind-and-body as a condition.**
+**this is called "six internal sense fields", with mind-and-body as a condition.**
 
 tattha katamo saḷāyatana-paccayā phasso?
 
-**what is 'contact', with the six internal sense fields as a condition, in that regard?**
+**what is "contact", with the six internal sense fields as a condition, in that regard?**
 
 cakkhusamphasso, sotasamphasso, ghānasamphasso, jivhāsamphasso, kāyasamphasso, manosamphasso.
 
@@ -308,11 +308,11 @@ cakkhusamphasso, sotasamphasso, ghānasamphasso, jivhāsamphasso, kāyasamphasso
 
 ayaṃ vuccati saḷāyatana-paccayā phasso.
 
-**this is called 'contact', with the six sense fields as a condition.**
+**this is called "contact", with the six sense fields as a condition.**
 
 tattha katamā phassa-paccayā vedanā?
 
-**what is 'feeling', with contact as a condition, in that regard?**
+**what is "feeling", with contact as a condition, in that regard?**
 
 cakkhusamphassajā vedanā, sotasamphassajā vedanā, ghānasamphassajā vedanā, jivhāsamphassajā vedanā, kāyasamphassajā vedanā, manosamphassajā vedanā.
 
@@ -329,11 +329,11 @@ cakkhusamphassajā vedanā, sotasamphassajā vedanā, ghānasamphassajā vedanā
 
 ayaṃ vuccati phassa-paccayā vedanā.
 
-**this is called 'feeling', with contact as a condition.**
+**this is called "feeling", with contact as a condition.**
 
 tattha katamā vedanā-paccayā taṇhā?
 
-**what is 'craving', with feeling as a condition, in that regard?**
+**what is "craving", with feeling as a condition, in that regard?**
 
 rūpataṇhā, saddataṇhā, gandhataṇhā, rasataṇhā, phoṭṭhabbataṇhā, dhammataṇhā.
 
@@ -350,11 +350,11 @@ rūpataṇhā, saddataṇhā, gandhataṇhā, rasataṇhā, phoṭṭhabbataṇh
 
 ayaṃ vuccati vedanā-paccayā taṇhā.
 
-**this is called 'craving', with feeling as a condition.**
+**this is called "craving", with feeling as a condition.**
 
 tattha katamaṃ taṇhā-paccayā upādānaṃ?
 
-**what is 'clinging', with craving as a condition, in that regard?**
+**what is "clinging", with craving as a condition, in that regard?**
 
 kāmupādānaṃ, diṭṭhupādānaṃ, sīlabbatupādānaṃ, attavādupādānaṃ.
 
@@ -369,11 +369,11 @@ kāmupādānaṃ, diṭṭhupādānaṃ, sīlabbatupādānaṃ, attavādupādān
 
 idaṃ vuccati taṇhā-paccayā upādānaṃ.
 
-**this is called 'clinging', with craving as a condition.**
+**this is called "clinging", with craving as a condition.**
 
 tattha katamo upādāna-paccayā bhavo?
 
-**what is 'becoming', with clinging as a condition, in that regard?**
+**what is "becoming", with clinging as a condition, in that regard?**
 
 kāmabhavo, rūpabhavo, arūpabhavo.
 
@@ -387,11 +387,11 @@ kāmabhavo, rūpabhavo, arūpabhavo.
 
 ayaṃ vuccati upādāna-paccayā bhavo.
 
-**this is called 'becoming', with clinging as a condition.**
+**this is called "becoming", with clinging as a condition.**
 
 tattha katamā bhava-paccayā jāti?
 
-**therein what is 'birth', with becoming as a condition?**
+**therein what is "birth", with becoming as a condition?**
 
 yā tesaṃ tesaṃ sattānaṃ tamhi tamhi sattanikāye jāti; sañjāti, okkanti, abhinibbatti, khandhānaṃ pātubhāvo, āyatanānaṃ paṭilābho.
 
@@ -417,11 +417,11 @@ yā tesaṃ tesaṃ sattānaṃ tamhi tamhi sattanikāye jāti; sañjāti, okkan
 
 ayaṃ vuccati bhava-paccayā jāti.
 
-**this is called 'birth', with becoming as a condition.**
+**this is called "birth", with becoming as a condition.**
 
 tattha katamaṃ jāti-paccayā jarāmaraṇaṃ?
 
-**therein what is 'aging-and-death', with birth as a condition?**
+**therein what is "aging-and-death", with birth as a condition?**
 
 atthi jarā, atthi maraṇaṃ.
 
@@ -478,7 +478,7 @@ iti ayañ'ca jarā, idañ'ca maraṇaṃ.
 
 idaṃ vuccati jāti-paccayā jarāmaraṇaṃ.
 
-**this is called 'aging-and-death', with birth as a condition.**
+**this is called "aging-and-death", with birth as a condition.**
 
 tattha katamo soko?
 
@@ -520,7 +520,7 @@ tattha katamo soko?
 
 ayaṃ vuccati soko.
 
-**this is called 'sorrow'.**
+**this is called "sorrow".**
 
 tattha katamo paridevo?
 
@@ -547,7 +547,7 @@ tattha katamo paridevo?
 
 ayaṃ vuccati paridevo.
 
-**this is called 'lamentation'.**
+**this is called "lamentation".**
 
 tattha katamaṃ dukkhaṃ?
 
@@ -575,7 +575,7 @@ yaṃ kāyikaṃ asātaṃ, kāyikaṃ dukkhaṃ; kāyasamphassajaṃ asātaṃ 
 
 idaṃ vuccati dukkhaṃ.
 
-**this is called 'pain'.**
+**this is called "pain".**
 
 tattha katamaṃ domanassaṃ?
 
@@ -603,7 +603,7 @@ yaṃ cetasikaṃ asātaṃ, cetasikaṃ dukkhaṃ; cetosamphassajaṃ asātaṃ
 
 idaṃ vuccati domanassaṃ.
 
-**this is called 'displeasure'.**
+**this is called "displeasure".**
 
 tattha katamo upāyāso?
 
@@ -622,11 +622,11 @@ tattha katamo upāyāso?
 
 ayaṃ vuccati upāyāso.
 
-**this is called 'despair'.**
+**this is called "despair".**
 
 evametassa kevalassa dukkhakkhandhassa samudayo hotī'ti:
 
-**such is the origin of this whole mass of suffering" means this:**
+**"such is the origin of this whole mass of suffering" means this:**
 
 evametassa kevalassa dukkhakkhandhassa saṅgati hoti, samāgamo hoti, samodhānaṃ hoti, pātubhāvo hoti.
 
@@ -641,6 +641,6 @@ evametassa kevalassa dukkhakkhandhassa saṅgati hoti, samāgamo hoti, samodhān
 
 tena vuccati evametassa kevalassa dukkhakkhandhassa samudayo hotī"ti.
 
-**therefore it is called such is the origin of this whole mass of suffering".**
+**therefore it is called "such is the origin of this whole mass of suffering".**
 
 [← previous chant](per-23-mindfulness-of-breathing.md) | [index](../sbs-per-analysis.md) | [Feedback](https://docs.google.com/forms/d/1Z8Jjt0-E0HNX7ygABIzAcrChG23M3IOyoZGQ-EDRzXY/viewform?entry.957833742=Analysis%20of%20SBS%20P%C4%81%E1%B8%B7i-English%20Recitations&entry.438735500=per-24-dependent-origination.md) | [next chant →](per-25-the-dhamma-in-brief.md)

@@ -2140,7 +2140,7 @@ aṭṭīyati
 
 ***
 
-Onomatopoetic verbs formed from the stems that are in imitation of natural sounds, such as 'hum'.
+Onomatopoetic verbs formed from the stems that are in imitation of natural sounds, such as "hum".
 
 ***
 
@@ -5439,7 +5439,7 @@ gantvã ... kalankato' (S. i, 62). And I, leaving aside
 
 ***
 
-the time for needs of nature and 'sleeping for the rest,
+the time for needs of nature and sleeping for the rest,
 
 ***
 

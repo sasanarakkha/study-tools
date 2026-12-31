@@ -107,7 +107,7 @@ so sato'va assasati, sato'va passasati. dīghaṃ vā assasanto dīghaṃ assas�
 | assasāmī'ti | verb | pr.1st.sg | I breathe in; inhale |
 | pajānāti | verb | pr.3rd.sg | knows clearly |
 
-**Breathing in deeply he knows clearly: I breathe in deeply.'**
+**Breathing in deeply he knows clearly: "I breathe in deeply."**
 
 | Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
@@ -118,7 +118,7 @@ so sato'va assasati, sato'va passasati. dīghaṃ vā assasanto dīghaṃ assas�
 | passasāmī'ti | verb | pr.1st.sg | I breathe out |
 | pajānāti | verb | pr.3rd.sg | knows clearly |
 
-**Or breathing out deeply he knows clearly: I breathe out deeply.'**
+**Or breathing out deeply he knows clearly: "I breathe out deeply."**
 
 rassaṃ vā assasanto rassaṃ assasāmī'ti pajānāti, rassaṃ vā passasanto rassaṃ passasāmī'ti pajānāti
 
@@ -131,7 +131,7 @@ rassaṃ vā assasanto rassaṃ assasāmī'ti pajānāti, rassaṃ vā passasant
 | assasāmī'ti | verb | pr.1st.sg | I breathe in; inhale |
 | pajānāti | verb | pr.3rd.sg | knows clearly |
 
-**Or breathing in shortly he knows clearly: I breathe in shortly.'**
+**Or breathing in shortly he knows clearly: "I breathe in shortly."**
 
 | Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
@@ -142,7 +142,7 @@ rassaṃ vā assasanto rassaṃ assasāmī'ti pajānāti, rassaṃ vā passasant
 | passasāmī'ti | verb | pr.1st.sg | I breathe out |
 | pajānāti | verb | pr.3rd.sg | knows clearly |
 
-**Or breathing out shortly he knows clearly: I breathe out shortly.'**
+**Or breathing out shortly he knows clearly: "I breathe out shortly."**
 
 sabbakāyapaṭisaṃvedī assasissāmī'ti sikkhati, sabbakāyapaṭisaṃvedī passasissāmī'ti sikkhati
 
@@ -154,7 +154,7 @@ sabbakāyapaṭisaṃvedī assasissāmī'ti sikkhati, sabbakāyapaṭisaṃvedī
 | assasissāmī'ti | verb | fut.1st.sg | I will breathe in; inhale |
 | sikkhati | verb | pr.3rd.sg | learns; trains himself; practises |
 
-**He trains: I will breathe in experiencing the whole body."**
+**He trains: "I will breathe in experiencing the whole body."**
 
 | Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
@@ -164,7 +164,7 @@ sabbakāyapaṭisaṃvedī assasissāmī'ti sikkhati, sabbakāyapaṭisaṃvedī
 | passasissāmī'ti | verb | fut.1st.sg | I will breathe out |
 | sikkhati | verb | pr.3rd.sg | learns; trains himself; practises |
 
-**He trains: I will breathe out experiencing the whole body."**
+**He trains: "I will breathe out experiencing the whole body."**
 
 passambhayaṃ kāyasaṅkhāraṃ assasissāmī'ti sikkhati, passambhayaṃ kāyasaṅkhāraṃ passasissāmī'ti sikkhati
 
@@ -176,7 +176,7 @@ passambhayaṃ kāyasaṅkhāraṃ assasissāmī'ti sikkhati, passambhayaṃ kā
 | assasissāmī'ti | verb | fut.1st.sg | I will breathe in; inhale |
 | sikkhati | verb | pr.3rd.sg | learns; trains himself; practises |
 
-**He trains: I will breathe in calming the bodily formation."**
+**He trains: "I will breathe in calming the bodily formation."**
 
 | Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
@@ -186,7 +186,7 @@ passambhayaṃ kāyasaṅkhāraṃ assasissāmī'ti sikkhati, passambhayaṃ kā
 | passasissāmī'ti | verb | fut.1st.sg | I will breathe out |
 | sikkhati | verb | pr.3rd.sg | learns; trains himself; practises |
 
-**He trains himself: I will breathe out calming the bodily formation."**
+**He trains himself: "I will breathe out calming the bodily formation."**
 
 pīti-paṭisaṃvedī assasissāmī'ti sikkhati, pīti-paṭisaṃvedī passasissāmī'ti sikkhati;
 
@@ -195,7 +195,7 @@ pīti-paṭisaṃvedī assasissāmī'ti sikkhati, pīti-paṭisaṃvedī passasi
 | pīti- | noun | fem | joy; delight; emotion |
 | -paṭisaṃvedī | adj | masc.nom.sg | who experiences, feels |
 
-**He trains: 'I will breathe in experiencing rapture.' He trains: 'I will breathe out experiencing rapture.**
+**He trains: "I will breathe in experiencing rapture." He trains: "I will breathe out experiencing rapture."**
 
 sukha-paṭisaṃvedī assasissāmī'ti sikkhati, sukha-paṭisaṃvedī passasissāmī'ti sikkhati;
 
@@ -210,7 +210,7 @@ cittasaṅkhāra-paṭisaṃvedī assasissāmī'ti sikkhati, cittasaṅkhāra-pa
 | --- | --- | --- | --- |
 | citta-saṅkhāra- | noun | | mental activity, thought formation |
 
-**He trains: 'I will breathe in experiencing mental activity.' He trains: 'I will breathe out experiencing mental activity.'**
+**He trains: "I will breathe in experiencing mental activity." He trains: "I will breathe out experiencing mental activity."**
 
 
 passambhayaṃ cittasaṅkhāraṃ assasissāmī'ti sikkhati, passambhayaṃ cittasaṅkhāraṃ passasissāmī'ti sikkhati
@@ -220,7 +220,7 @@ passambhayaṃ cittasaṅkhāraṃ assasissāmī'ti sikkhati, passambhayaṃ cit
 | passambhayaṃ | prp | masc.nom.sg | calming, lit. causing to be calm |
 | citta-saṅkhāra- | noun | | mental activity, thought formation |
 
-**He trains: 'I will breathe in calming mental activity.' He trains: 'I will breathe out calming mental activity.'**
+**He trains: "I will breathe in calming mental activity." He trains: "I will breathe out calming mental activity."**
 
 cittapaṭisaṃvedī assasissāmī'ti sikkhati, cittapaṭisaṃvedī passasissāmī'ti sikkhati;
 
@@ -228,7 +228,7 @@ cittapaṭisaṃvedī assasissāmī'ti sikkhati, cittapaṭisaṃvedī passasiss
 | --- | --- | --- | --- |
 | citta- | noun | masc | mind |
 
-**He trains: 'I will breathe in experiencing the mind.' He trains: 'I will breathe out experiencing the mind.'**
+**He trains: "I will breathe in experiencing the mind." He trains: "I will breathe out experiencing the mind."**
 
 abhippamodayaṃ cittaṃ assasissāmī'ti sikkhati, abhippamodayaṃ cittaṃ passasissāmī'ti sikkhati;
 
@@ -236,7 +236,7 @@ abhippamodayaṃ cittaṃ assasissāmī'ti sikkhati, abhippamodayaṃ cittaṃ p
 | --- | --- | --- | --- |
 | abhippamodayaṃ | prp | masc.nom.sg | gladdening, satisfying, making pleased |
 
-**He trains: 'I will breathe in gladdening the mind.' He trains: 'I will breathe out gladdening the mind.'**
+**He trains: "I will breathe in gladdening the mind." He trains: "I will breathe out gladdening the mind."**
 
 samādahaṃ cittaṃ assasissāmī'ti sikkhati, samādahaṃ cittaṃ passasissāmī'ti sikkhati;
 
@@ -244,7 +244,7 @@ samādahaṃ cittaṃ assasissāmī'ti sikkhati, samādahaṃ cittaṃ passasiss
 | --- | --- | --- | --- |
 | samādahaṃ | prp | masc.nom.sg | composing, stabilizing, collecting |
 
-**He trains: 'I will breathe in stabilizing the mind.' He trains: 'I will breathe out stabilizing the mind.'**
+**He trains: "I will breathe in stabilizing the mind." He trains: "I will breathe out stabilizing the mind."**
 
 vimocayaṃ cittaṃ assasissāmī'ti sikkhati, vimocayaṃ cittaṃ passasissāmī'ti sikkhati
 
@@ -252,7 +252,7 @@ vimocayaṃ cittaṃ assasissāmī'ti sikkhati, vimocayaṃ cittaṃ passasissā
 | --- | --- | --- | --- |
 | vimocayaṃ | prp | masc.nom.sg | releasing; freeing |
 
-**He trains: 'I will breathe in releasing the mind.' He trains: 'I will breathe out releasing the mind.**
+**He trains: "I will breathe in releasing the mind." He trains: "I will breathe out releasing the mind."**
 
 anicc-ānupassī assasissāmī'ti sikkhati, anicc-ānupassī passasissāmī'ti sikkhati;
 
@@ -261,7 +261,7 @@ anicc-ānupassī assasissāmī'ti sikkhati, anicc-ānupassī passasissāmī'ti s
 | anicca- | noun | | impermanence, unsuitability |
 | -anupassī | adj | masc.nom.sg | observer; one who contemplates |
 
-**He trains: 'I will breathe in observing impermanence.' He trains: 'I will breathe out observing impermanence.'**
+**He trains: "I will breathe in observing impermanence." He trains: "I will breathe out observing impermanence."**
 
 virāgānupassī assasissāmī'ti sikkhati, virāgānupassī passasissāmī'ti sikkhati;
 
@@ -269,7 +269,7 @@ virāgānupassī assasissāmī'ti sikkhati, virāgānupassī passasissāmī'ti s
 | --- | --- | --- | --- |
 | virāga- | noun | | fading away of desire, waning of passion |
 
-**He trains: 'I will breathe in observing fading away of desire.' He trains: 'I will breathe out observing fading away of desire.'**
+**He trains: "I will breathe in observing fading away of desire." He trains: "I will breathe out observing fading away of desire."**
 
 nirodhānupassī assasissāmī'ti sikkhati, nirodhānupassī passasissāmī'ti sikkhati;
 
@@ -277,7 +277,7 @@ nirodhānupassī assasissāmī'ti sikkhati, nirodhānupassī passasissāmī'ti s
 | --- | --- | --- | --- |
 | nirodha- | noun | | ending, cessation, finishing |
 
-**He trains: 'I will breathe in observing cessation.' He trains: 'I will breathe out observing cessation.**
+**He trains: "I will breathe in observing cessation." He trains: "I will breathe out observing cessation."**
 
 paṭinissaggānupassī assasissāmī'ti sikkhati, paṭinissaggānupassī passasissāmī'ti sikkhati
 
@@ -285,7 +285,7 @@ paṭinissaggānupassī assasissāmī'ti sikkhati, paṭinissaggānupassī passa
 | --- | --- | --- | --- |
 | paṭinissagga- | noun | | giving up; rejection; relinquishment |
 
-**He trains himself, 'I will breathe in observing relinquishment.' He trains himself, 'I will breathe out observing relinquishment.'**
+**He trains himself, "I will breathe in observing relinquishment." He trains himself, "I will breathe out observing relinquishment."**
 
 evaṃ bhāvitā kho, bhikkhave, ānāpānassati evaṃ bahulīkatā mahapphalā hoti mahānisaṃsā.
 

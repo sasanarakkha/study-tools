@@ -224,7 +224,7 @@ nibbindaṃ virajjati, virāgā vimuccati, vimuttasmiṃ vimuttam'iti ñāṇa�
 | ñāṇaṃ | noun | nt.nom.sg | knowledge, understanding, insight |
 | hoti | verb | pr.3rd.sg | there is |
 
-**Disenchanted, he becomes dispassionate. Through dispassion, he is released. When freed, there is the knowledge: 'liberated.'**
+**Disenchanted, he becomes dispassionate. Through dispassion, he is released. When freed, there is the knowledge: "liberated."**
 
 'khīṇā jāti vusitaṃ brahmacariyaṃ kataṃ karaṇīyaṃ n'āparaṃ itthattāyā'ti pajānātī'ti.
 
@@ -240,8 +240,8 @@ nibbindaṃ virajjati, virāgā vimuccati, vimuttasmiṃ vimuttam'iti ñāṇa�
 | itthattāyā'ti | noun | nt.dat.sg | present state of existence; earthly existence; such an existence; lit. here state |
 | pajānātī'ti | verb | pr.3rd.sg | knows clearly |
 
-**He knows clearly: 'Birth is exhausted. The holy life fulfilled. What has to be done – is done. There is nothing further than this existence.'
-(or) 'There is nothing (to do more) for such a (liberated) state'**
+**He knows clearly: "Birth is exhausted. The holy life fulfilled. What has to be done – is done. There is nothing further than this existence."
+(or) "There is nothing (to do more) for such a (liberated) state"**
 
 
 idam'avoca bhagavā. attamanā te bhikkhū bhagavato bhāsitaṃ abhinanduṃ

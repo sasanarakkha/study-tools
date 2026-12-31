@@ -207,7 +207,7 @@ mayañhi, bho gotama, antevāsiṃ labhitvā paṭhamaṃ evaṃ gaṇāpema —
 | dasa | card | x.nom.pl | ten | |
 | dasakā'ti | noun | nt.nom.pl | "...decades; groups of ten" | |
 
-**'One group of one, two groups of two, three groups of three, four groups of four, five groups of five, six groups of six, seven groups of seven, eight groups of eight, nine groups of nine, ten groups of ten,'**
+**"One group of one, two groups of two, three groups of three, four groups of four, five groups of five, six groups of six, seven groups of seven, eight groups of eight, nine groups of nine, ten groups of ten,"**
 
 satampi mayaṃ, bho gotama, gaṇāpema, bhiyyopi gaṇāpema.
 
@@ -763,7 +763,7 @@ rattiyā pacchimaṃ yāmaṃ paccuṭṭhāya caṅkamena nisajjāya āvaraṇ�
 | -dhāraṇe | noun | nt.loc.sg | in wearing | √dhar･8 \*e (wear, hold, carry)+ \*e \> dhāre+ana+e |
 | sampajānakārī | adj | masc.nom.sg | [one who is] attentive; mindful | |
 
-**'Come, monk, be possessed of mindfulness and clear awareness, in going forward [and] in going back, [be one who is] fully aware, in looking ahead [and] looking round, [be one who is] fully aware, in bending back [and] stretching out [the arms], [be one who is] fully aware, in wearing the outer cloak, the bowl and robe, [be one who is] fully aware.**
+**"Come, monk, be possessed of mindfulness and clear awareness, in going forward [and] in going back, [be one who is] fully aware, in looking ahead [and] looking round, [be one who is] fully aware, in bending back [and] stretching out [the arms], [be one who is] fully aware, in wearing the outer cloak, the bowl and robe, [be one who is] fully aware."**
 
 asite pīte khāyite sāyite sampajānakārī, uccārapassāvakamme sampajānakārī, gate ṭhite nisinne sutte jāgarite bhāsite tuṇhībhāve sampajānakārī'"ti.
 
@@ -852,7 +852,7 @@ yato kho, brāhmaṇa, bhikkhu satisampajaññena samannāgato hoti, tamenaṃ t
 | --puñjaṃ | noun | masc.acc.sg | a heap | |
 | -iti | ind | quotation mark | "" | |
 
-**'Come, monk, resort to a secluded lodging: a forest, the root of a tree, a mountain slope, a grotto, a mountain cave, a cemetery, an isolated grove, a wide open space, a heap of straw.'**
+**"Come, monk, resort to a secluded lodging: a forest, the root of a tree, a mountain slope, a grotto, a mountain cave, a cemetery, an isolated grove, a wide open space, a heap of straw."**
 
 so vivittaṃ senāsanaṃ bhajati araññaṃ rukkhamūlaṃ pabbataṃ kandaraṃ giriguhaṃ susānaṃ vanappatthaṃ abbhokāsaṃ palālapuñjaṃ.
 
@@ -1159,7 +1159,7 @@ puna caparaṃ, bhikkhave, bhikkhu pītiyā ca virāgā upekkhako ca viharati, s
 | upasampajja | verb | abs | having attained; having entered | |
 | viharati | verb | pr.3rd.sg | lives; abides; dwells | |
 
-**And furthermore, monks, from the fading of rapture, a monk remains equanimous, mindful, & fully knowing, and experiencing comfort with the body [and] he enters & abides in the third jhāna, [of] which the Noble Ones declare: 'Equanimous & mindful, he [is one] who lives at ease.'**
+**And furthermore, monks, from the fading of rapture, a monk remains equanimous, mindful, & fully knowing, and experiencing comfort with the body [and] he enters & abides in the third jhāna, [of] which the Noble Ones declare: "Equanimous & mindful, he [is one] who lives at ease."**
 
 puna caparaṃ, bhikkhave, bhikkhu sukhassa ca pahānā dukkhassa ca pahānā, pubbeva somanassadomanassānaṃ atthaṅgamā, adukkhamasukhaṃ upekkhāsatipārisuddhiṃ catutthaṃ jhānaṃ upasampajja viharati.
 
@@ -1498,7 +1498,7 @@ so taṃ upasaṅkamitvā evaṃ vadeyya — 'icchāmahaṃ, bhante, rājagaha�
 | upadisa- | verb | imp.2nd.sg | show; point out | upa√dis･1 a (point out, explain)+ a \> disa |
 | -iti | ind | quotation mark | "" | |
 
-**Having approached you he would say, 'I wish to go to Rājagaha, sir; show me the road to Rājagaha.'**
+**Having approached you he would say, "I wish to go to Rājagaha, sir; show me the road to Rājagaha."**
 
 tamenaṃ tvaṃ evaṃ vadeyyāsi — 'ehambho purisa, ayaṃ maggo rājagahaṃ gacchati.
 
@@ -1519,7 +1519,7 @@ tamenaṃ tvaṃ evaṃ vadeyyāsi — 'ehambho purisa, ayaṃ maggo rājagaha�
 | rājagahaṃ | noun | nt.acc.sg | to Rājagaha | |
 | gacchati | verb | pr.3rd.sg | goes | |
 
-**You would say to that person, look here, [good] man, this road goes to Rājagaha.**
+**You would say to that person, "look here, [good] man, this road goes to Rājagaha.**
 
 tena muhuttaṃ gaccha, tena muhuttaṃ gantvā dakkhissasi amukaṃ nāma gāmaṃ, tena muhuttaṃ gaccha, tena muhuttaṃ gantvā dakkhissasi amukaṃ nāma nigamaṃ;
 
@@ -1611,7 +1611,7 @@ atha dutiyo puriso āgaccheyya rājagahaṃ gantukāmo.
 
 so taṃ upasaṅkamitvā evaṃ vadeyya — 'icchāmahaṃ, bhante, rājagahaṃ gantuṃ; tassa me rājagahassa maggaṃ upadisā'ti. tamenaṃ tvaṃ evaṃ vadeyyāsi — 'ehambho purisa, ayaṃ maggo rājagahaṃ gacchati. tena muhuttaṃ gaccha, tena muhuttaṃ gantvā dakkhissasi amukaṃ nāma gāmaṃ; tena muhuttaṃ gaccha, tena muhuttaṃ gantvā dakkhissasi amukaṃ nāma nigamaṃ; tena muhuttaṃ gaccha, tena muhuttaṃ gantvā dakkhissasi rājagahassa ārāmarāmaṇeyyakaṃ vanarāmaṇeyyakaṃ bhūmirāmaṇeyyakaṃ pokkharaṇīrāmaṇeyyakan'ti.
 
-**Having approached you he would say, 'show me the road to Rājagaha.' You would say to that person, look here, [good] man, this road goes to Rājagaha. Go by that [road] for a moment (i.e. a little while); having gone by that [road] for a moment, you will see such and such a village; go by that [road] for a while; having gone by that [road] for a while, you will see such and such a town. Go by that [road] for a while [and] you will see Rājagaha, pleasant as a park, delightful as a wood, a pleasant region, delightful as a lotus pond."**
+**Having approached you he would say, "show me the road to Rājagaha." You would say to that person, "look here, [good] man, this road goes to Rājagaha. Go by that [road] for a moment (i.e. a little while); having gone by that [road] for a moment, you will see such and such a village; go by that [road] for a while; having gone by that [road] for a while, you will see such and such a town. Go by that [road] for a while [and] you will see Rājagaha, pleasant as a park, delightful as a wood, a pleasant region, delightful as a lotus pond."**
 
 so tayā evaṃ ovadīyamāno evaṃ anusāsīyamāno sotthinā rājagahaṃ gaccheyya.
 

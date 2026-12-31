@@ -184,7 +184,7 @@ yāvakīvañca bhikkhave bhikkhū paccattaññeva satiṃ upaṭṭhāpessanti: 
 | phāsuṃ | ind | | comfortably, at ease |
 | vihareyyun'ti | verb | opt.3rd.pl | they would stay, live |
 
-**o monks, and as long as monks just individually will set up mindfulness: how then not yet come well-behaved fellow monks would come? And (how then) arrived well-behaved fellow monks would stay at ease?"**
+**o monks, and as long as monks just individually will set up mindfulness: "how then not yet come well-behaved fellow monks would come? And (how then) arrived well-behaved fellow monks would stay at ease?"**
 
 vuddhiyeva pāṭikaṅkhā no parihāni
 
