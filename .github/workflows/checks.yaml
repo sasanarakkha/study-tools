@@ -1,0 +1,55 @@
+name: Checks
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      # The links in kamma/ point two folders up, where actions/checkout cannot write.
+      - name: Clone dpd-pali-courses for the shared code
+        run: git clone --depth 1 https://github.com/digitalpalidictionary/dpd-pali-courses.git ../../dpd-pali-courses
+
+      - name: Install system dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y libpango-1.0-0 libpangoft2-1.0-0 pandoc
+
+      - uses: astral-sh/setup-uv@v5
+        with:
+          enable-cache: true
+          python-version: "3.12"
+
+      - run: uv sync --frozen
+
+      - name: Ruff lint
+        run: git ls-files -z '*.py' ':!scripts/archive/' | xargs -0 uv run ruff check
+
+      - name: Ruff format
+        run: git ls-files -z '*.py' ':!scripts/archive/' | xargs -0 uv run ruff format --check
+
+      - name: Pyright
+        run: git ls-files -z '*.py' ':!scripts/archive/' | xargs -0 uv run pyright
+
+      - name: Tests
+        run: git ls-files -z 'tests/test_*.py' | xargs -0 uv run pytest -q
+
+      - name: Check the word tables
+        run: uv run python scripts/verify_key.py
+
+      - name: Run web pre-processing
+        run: bash scripts/web_preprocessing.sh
+
+      - name: Check that pre-processing changed nothing
+        run: git diff --exit-code
+
+      - name: Build the site
+        run: uv run mkdocs build --strict
