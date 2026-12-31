@@ -15,22 +15,22 @@ dependencies = [
     "beautifulsoup4>=4.14.3",
     "python-dotenv>=1.2.2",
     "language-tool-python>=3.3.0",
-    "pyright>=1.1.410",
-    "ruff>=0.15.16",
-    "pre-commit>=3.7.1",
-    "pyrefly>=1.1.1",
     "weasyprint>=68.1",
     "markdown>=3.10.2",
     "pypandoc>=1.17",
     "python-docx>=1.2.0",
-    "pytest>=9.2.0",
     "pillow>=12.2.0",
     "pdfminer-six>=20260107",
 ]
 
-
-
-
+[dependency-groups]
+dev = [
+    "pyright>=1.1.410",
+    "ruff>=0.15.16",
+    "pre-commit>=3.7.1",
+    "pyrefly>=1.1.1",
+    "pytest>=9.2.0",
+]
 
 [tool.hatch.build.targets.wheel]
 packages = ["tools", "scripts"]

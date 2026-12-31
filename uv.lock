@@ -1468,19 +1468,23 @@ dependencies = [
     { name = "pandas" },
     { name = "pdfminer-six" },
     { name = "pillow" },
-    { name = "pre-commit" },
     { name = "pypandoc" },
-    { name = "pyrefly" },
-    { name = "pyright" },
-    { name = "pytest" },
     { name = "python-docx" },
     { name = "python-dotenv" },
     { name = "pyyaml" },
     { name = "requests" },
     { name = "rich" },
-    { name = "ruff" },
     { name = "tabulate" },
     { name = "weasyprint" },
+]
+
+[package.dev-dependencies]
+dev = [
+    { name = "pre-commit" },
+    { name = "pyrefly" },
+    { name = "pyright" },
+    { name = "pytest" },
+    { name = "ruff" },
 ]
 
 [package.metadata]
@@ -1494,19 +1498,23 @@ requires-dist = [
     { name = "pandas", specifier = ">=2.0" },
     { name = "pdfminer-six", specifier = ">=20260107" },
     { name = "pillow", specifier = ">=12.2.0" },
-    { name = "pre-commit", specifier = ">=3.7.1" },
     { name = "pypandoc", specifier = ">=1.17" },
-    { name = "pyrefly", specifier = ">=1.1.1" },
-    { name = "pyright", specifier = ">=1.1.410" },
-    { name = "pytest", specifier = ">=9.2.0" },
     { name = "python-docx", specifier = ">=1.2.0" },
     { name = "python-dotenv", specifier = ">=1.2.2" },
     { name = "pyyaml", specifier = ">=6.0.3" },
     { name = "requests", specifier = ">=2.31" },
     { name = "rich", specifier = ">=15.0.0" },
-    { name = "ruff", specifier = ">=0.15.16" },
     { name = "tabulate", specifier = ">=0.9" },
     { name = "weasyprint", specifier = ">=68.1" },
+]
+
+[package.metadata.requires-dev]
+dev = [
+    { name = "pre-commit", specifier = ">=3.7.1" },
+    { name = "pyrefly", specifier = ">=1.1.1" },
+    { name = "pyright", specifier = ">=1.1.410" },
+    { name = "pytest", specifier = ">=9.2.0" },
+    { name = "ruff", specifier = ">=0.15.16" },
 ]
 
 [[package]]
