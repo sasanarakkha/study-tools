@@ -48,7 +48,7 @@ The pages of SN 12, 43, 45, 46 and 47 hold mostly the `ID` and the words, with a
 ## Pātimokkha
 
 - The whole TSV is one unit, read by section of the rules (columns `abbrev` and `source`), one slice per section or part of a section. Every finding is about the TSV, never about the generated pages.
-- **Applying waits for #31** (thread `kamma/threads/20261222_sheet_comments`), which changes the same TSV, and for the notation scripts (`units/index.md` → Order of the work). The audit itself was done on 2026-12-30.
+- **Applying waits for #31** (thread `kamma/threads/20261222_sheet_comments`), which changes the same TSV. The audit itself was done on 2026-12-30.
 
 ## Old audits
 

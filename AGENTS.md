@@ -50,7 +50,6 @@ Scripts that run once (like data migrations or one-time transformations) MUST be
 ## Pali-class Edits
 - Any owner-requested change to pali-class material (`docs/6-pali-class/sbs-per-analysis`, `suttas`, the Pātimokkha TSV `data/patimokkha_word_by_word.tsv`): a table row, Pāli line, translation, SBS sync of a change, or applying approved audit fixes: use the `edit-all` skill, i.e. follow `kamma/edits/guide.md`.
 - The owner's decisions go to `kamma/audit/decisions.md`. What is linked and what is local: → Material Audits.
-- Work from a thread or a draft follows those decisions too: before planning or doing anything that touches pali-class material or the rules of the `edit-all` and `audit` skills, read the general section (`## Many classes`) and the units concerned (commands at the top of the file). If the work conflicts with a decision, ask the owner.
 - When you improve this skill, check whether the sibling skill in dpd-pali-courses needs the same change (see `kamma/edits/common.md`).
 - The guide links to rules in this file by name and section (guide → Rules in AGENTS.md): data preservation, clean Markdown, reserved ` / ` (stacked table cell), no line numbers, chant names without spaces. When you rename, move, add or remove one of these rules, update those links.
 

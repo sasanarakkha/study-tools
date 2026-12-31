@@ -22,16 +22,12 @@ Start no new audit before the last one is finished. The website audit (#19) is t
 
 ## Decisions for the owner
 
-A new question that concerns many units gets the next free number, 11. An answered question goes to `kamma/audit/decisions.md` → Many classes and leaves this table.
+No question is open. A new question that concerns many units gets the next free number, 11. An answered question goes to `kamma/audit/decisions.md` (Many classes, or the section of its unit) and leaves this table.
 
 | No. | Question | Recommendation |
 | --- | --- | --- |
-| 9 | Do the newer rules on part rows and sandhis also hold for the Pātimokkha TSV? There the `pali` cell is the key of the Anki note: a changed cell makes a new note and loses its review history. It concerns apostrophes in the word cells (none of the 404 sandhi rows has one), parts in their own form (`etad-` → `etaṃ-`), no part row for `na`, part rows for a sandhi that comes again (230 rows have none), and pos `comp` + `sandhi, …` (404 rows) where the other pages have pos `sandhi` and an empty grammar cell. | Leave the `pali` cells and the part rows as they are, and do not split a repeated sandhi again. Change only pos and grammar (`comp` → `sandhi`, grammar empty): they are not part of the key. Rows: the H rows of `patimokkha.md` that name question 9. |
-| 10 | Does the TSV keep its own notation: `masc nom sg of x` (other pages `masc.nom.sg`), English type names such as `genitive tappurisa` (265 rows; the other pages mostly `chaṭṭhī tappurisa`), and the verb after a participle (`, ptp of <verb>`: 83 rows have it, 133 not)? | Keep the format and the English names: the Anki deck is built from these cells, and they are the same through the whole file. Add `, ptp of <verb>` in all rows, as the other participles have it. |
 
-Both can wait until the audit of the Pātimokkha is applied, but answer them before the first fix, 10 first: most suggested grammar texts there are written in the present format of the TSV.
-
-Questions 1 to 8 were answered on 2026-12-28; the answers are the rows of that date in `kamma/audit/decisions.md` → Many classes.
+Questions 1 to 8 were answered on 2026-12-28; the answers are rows in `kamma/audit/decisions.md` (Many classes; question 7: `## patimokkha`) or, where they became a rule, in `kamma/edits/common.md` (question 2: Straight apostrophes and quotation marks; question 6: Parts of sandhi and compounds). Questions 9 and 10 were answered on 2026-12-31; the answers are rows of that date in `kamma/audit/decisions.md` → `## patimokkha`.
 
 ## Policies of the old per audit
 
@@ -66,7 +62,7 @@ The 27 policies of `kamma/audit/sbs-per-audit/sbs-per-analysis-review-by-chant.m
 | BP6 | decision 2026-12-26, label `interr` (indeclinable question words) | `ind`, `interr`: `kacci`, `nu kho`, `kiṃ` "why" |
 | BP8 | decision 2026-12-27, numerals | `card`; `eka` "a certain", "alone", "same" is `adj` |
 | D5 | decision 2026-12-28, bold Pāḷi lines | Pāḷi chant lines plain; titles stay bold |
-| D8 | decision 2026-12-28, quotation marks and apostrophes | straight, `"…"`, `'…'` only inside another quotation; a missing or unbalanced mark is an English fix |
+| D8 | Straight apostrophes and quotation marks | straight, `"…"`, `'…'` only inside another quotation; a missing or unbalanced mark is an English fix |
 | BP4 | decision 2026-12-28, exclamations | `handa`, `namo`: `ind`, `excl`; `vata`, `addhā`: `emph` or `excl` by the gloss |
 | BP5 | decision 2026-12-28, prepositions | `ind`, `prep`; `yāva` without a case `adv` |
 | BP7 | decision 2026-12-28, fused words | `sandhi` with an apostrophe and part rows, also `y'eva` |
