@@ -7,7 +7,7 @@ handa mayaṃ saṅghābhitthutiṃ karomase
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
 | handa | ind | | well then; now |
-| mayaṃ | pron | 1.nom.pl |
+| mayaṃ | pron | 1.nom.pl | we |
 | saṅgha- | noun | | the assembly |
 | abhitthutiṃ | noun | fem.acc.sg | high praise |
 | karomase | verb | imp.refl.1.pl | let us make; let us act; we must perform |
