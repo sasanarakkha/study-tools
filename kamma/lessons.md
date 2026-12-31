@@ -65,3 +65,4 @@
 - 2026-12-31 [CONFUSION] "fix all" after a numbered list with one suggestion per item meant "I agree with your suggestions", not "fix every item"; the wider reading was stopped by the user.
 - 2026-12-31 [WORKFLOW] The root checker skipped meanings starting with "see", so a clean report hid 5 cells; a direct comparison of all cells with the database found them.
 - 2026-12-31 [POSITIVE] A Sonnet subagent made the bulk edit from an exact plan, and the main session compared the table with a copy saved before; no rework was needed.
+- 2026-12-31 [BEHAVIOR] The agent said a decision for "all courses" did not cover the pali-class pages; the header of `kamma/audit/decisions.md` says it does, and the user had to point to it. Read the header before judging the scope of a row.

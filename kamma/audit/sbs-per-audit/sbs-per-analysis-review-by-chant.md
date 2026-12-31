@@ -1175,7 +1175,7 @@ Note: P-tagged rows of the **BP** policies are written in the tables with source
 
 | Category | per-01–05 | 06–09 | 10–15 | 16–18 | 19 | 20–22 | 23 | 24 | 25–27 | 28–31 | 32–39 | 40–42 | 43–52 | 53–54 | 55–59 | 60–65 | 66–73 | 74, post | pubbakicca | Anum. | Total | Conf. ≥ 8 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| A. Pāli and grammar content errors | 1 | 5 | 1 | 4 | 3 | 6 | 1 | 1 | 8 | 8 | 0 | 1 | 8 | 2 | 12 | 12 | 8 | 1 | 8 | 5 | 95 | 17 |
+| A. Pāli and grammar content errors | 1 | 5 | 1 | 4 | 3 | 6 | 1 | 1 | 8 | 8 | 0 | 1 | 7 | 2 | 12 | 12 | 8 | 1 | 6 | 5 | 92 | 14 |
 | B. Tables, paradigms and lists that disagree with each other or themselves | 0 | 3 | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 2 | 0 | 6 | 0 | 1 | 1 | 3 | 0 | 2 | 1 | 21 | 1 |
 | C. Translation and gloss problems | 1 | 0 | 1 | 3 | 7 | 1 | 2 | 4 | 3 | 4 | 5 | 4 | 1 | 4 | 2 | 8 | 3 | 1 | 1 | 2 | 57 | 7 |
 | D. English typos and grammar | 4 | 5 | 6 | 2 | 3 | 15 | 0 | 2 | 4 | 3 | 1 | 1 | 2 | 14 | 0 | 1 | 10 | 0 | 0 | 1 | 74 | 2 |
@@ -1184,7 +1184,7 @@ Note: P-tagged rows of the **BP** policies are written in the tables with source
 | G. Links | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | H. Data to re-verify (forms, references, counts) | 1 | 1 | 5 | 4 | 9 | 0 | 0 | 11 | 0 | 2 | 5 | 4 | 1 | 0 | 0 | 2 | 3 | 3 | 3 | 2 | 56 | 5 |
 | I. Further details on the material under review | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| **Total** | **12** | **19** | **19** | **15** | **30** | **26** | **4** | **32** | **36** | **17** | **22** | **30** | **23** | **20** | **17** | **30** | **32** | **5** | **18** | **11** | **418** | **33** |
+| **Total** | **12** | **19** | **19** | **15** | **30** | **26** | **4** | **32** | **36** | **17** | **22** | **30** | **22** | **20** | **17** | **30** | **32** | **5** | **16** | **11** | **415** | **30** |
 
 Counts recomputed 2026-11-26 after the apply pass (applied rows removed); the 19 a/b and Anum. a/b halves are merged.
 
@@ -1277,8 +1277,6 @@ Conf. below 8 means "check before changing". Rows with no concrete Suggested are
 | per-71-sharing-of-all-merits.md:84 | `\| c'imaṃ \| pron \| masc.acc.sg \|` | Refers to the `pattidānaṃ` (neuter); DPD imaṃ allows masc, fem & nt acc sg, gender from context only | `\| c'imaṃ \| pron \| nt.acc.sg \|` | 6 |
 | per-71-sharing-of-all-merits.md:114 | `\| subhā \| adj \| nt.nom.pl \|` | Qualifies `āsā` (DPD āsā: fem); with `sijjhataṃ` (3 sg, known row 71-10, which touches L113 only) it is fem nom sg | `\| subhā \| adj \| fem.nom.sg \|` | 7 |
 | per-74-the-highest-honour-and-aspirations.md:97 | `apaciyati = apacayati,` | Chant line 87 reads apacayati (DPD apacayati, pr, "honours; pays respect to"); `apaciyati` is a wrong form, and the cell carries a trailing comma | `apacayati` — DPD 2026-11-26: `apaciyati` is a DPD headword, so it is not a wrong form; the fix would also delete cell text | 8 |
-| pubbakicca-analysis.md:15 | `ud+ √dis･1 a (point out, explain)` | uddisati / uddesituṃ is √dis 2 a in DPD; √dis 1 is a different root. | `ud+ √dis･2 a (point out, explain)` — DPD 2026-11-26: √dis 2 (point out, explain) is root group 1, sign a in dpd_roots; the file notation is √root･group, so `･1` is correct | 8 |
-| pubbakicca-analysis.md:555 | `ud√dis･1 a (point out, explain)` | Same root number error (DPD uddesituṃ: √dis 2 a). | `ud√dis･2 a (point out, explain)` — DPD 2026-11-26: same as pubbakicca-analysis.md:15 — √dis 2 is group 1; `･1` is correct | 8 |
 | pubbakicca-analysis.md:74 | `\| chand'ārahānaṃ \| adj \| masc.gen.pl \| and [bringing] the consent of the monks entitled to vote by proxy \|` | Repeats the word of :71 instead of giving the member of chand'āharaṇañ'ca (DPD chandāharaṇa nt 'conveying consent', gloss as at :149). | `\| \#chand'āharaṇaṃ \| noun \| nt.nom.sg \| conveying consent \| \|` | 8 |
 | pubbakicca-analysis.md:161 | `sīda (irreg)+na+ṃ` | Ending of nisinnānaṃ (masc.gen.pl) given as `+ṃ`; the gen.pl ending is -ānaṃ. (The sīda stem itself agrees with DPD nisinna: ni + sīda + na.) | `sīda (irreg)+na+ānaṃ` | 6 |
 | pubbakicca-analysis.md:339 | `\| sakaraṇ'okāsānaṃ \| adj \| masc.gen.pl \|` | Bahubbīhi qualifying pubbakiccānaṃ (nt.gen.pl, :343), so neuter. DPD has no sakaraṇa headword. | `\| sakaraṇ'okāsānaṃ \| adj \| nt.gen.pl \|` | 6 |

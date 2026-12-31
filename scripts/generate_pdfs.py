@@ -425,15 +425,13 @@ def get_markdown_files() -> dict[str, list[str]]:
 def read_source(file_path: str) -> str:
     """Read one page as the PDF needs it.
 
-    Stacked table cells become <br> on in-scope pages, and the halfwidth dot
-    (U+FF65), which the PDF font lacks, becomes a middle dot (U+00B7).
+    Stacked table cells become <br> on in-scope pages.
     """
     with open(file_path, "r", encoding="utf-8") as f:
         content = f.read()
     if in_scope(os.path.relpath(file_path)):
         content = stack_table_cells(content, "<br>")
-    content = mark_underlines(content, "<u>", "</u>")
-    return content.replace("\uff65", "\u00b7")
+    return mark_underlines(content, "<u>", "</u>")
 
 
 def check_font_files(css_path: str) -> None:

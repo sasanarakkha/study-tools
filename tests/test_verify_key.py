@@ -148,7 +148,7 @@ def test_root_bad(cell: str) -> None:
 
 
 def test_root_not_applicable_to_tag_tables() -> None:
-    assert root_problems("√kar･7 a (do, make)", "tag") == []
+    assert root_problems("√kar 7 a (do, make)", "tag") == []
 
 
 def test_compound_spelling() -> None:
@@ -174,7 +174,7 @@ PAGE = """# Sutta
 | ID | Pāli | POS | Grammar | English | Construction |
 | --- | --- | --- | --- | --- | --- |
 | 1 | so | pron | masc.nom.sg | he | |
-| 2 | gacchati | verb | pr.3rd.sg | goes | √gam･1 a |
+| 2 | gacchati | verb | pr.3rd.sg | goes | √gam 1 a |
 
 | 3 | kho | ind | | indeed | |
 | --- | --- | --- | --- | --- | --- |

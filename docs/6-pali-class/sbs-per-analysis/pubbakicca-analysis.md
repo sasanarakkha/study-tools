@@ -8,9 +8,9 @@ okāsaṃ me bhante thero detu pāṭimokkhaṃ uddesituṃ.
 | me | pron | 1st.acc.sg | me | |
 | bhante | noun | masc.voc.sg | venerable sir | |
 | thero | noun | masc.nom.sg | elder | |
-| detu | verb | imp.3rd.sg | may…give | √dā･1 a (give)+ a \> dāya \> de (irreg)+tu |
+| detu | verb | imp.3rd.sg | may…give | √dā 1 a (give)+ a \> dāya \> de (irreg)+tu |
 | pāṭimokkhaṃ | noun | masc.acc.sg | disciplinary code | |
-| uddesituṃ | verb | inf | to recite | ud+ √dis･1 a (point out, explain)\>(i \> e)\> des + \*ituṃ |
+| uddesituṃ | verb | inf | to recite | ud+ √dis 1 a (point out, explain)\>(i \> e)\> des + \*ituṃ |
 
 **May the venerable elder give me permission to recite the disciplinary code.**
 
@@ -138,11 +138,11 @@ tattha purimesu catūsu kiccesu padīpakiccaṃ idāni suriy'ālokassa atthitāy
 | tīṇi | card | nt.nom.pl | three | |
 | bhikkhūnaṃ | noun | masc.gen.pl | of monks | |
 | vattaṃ | noun | nt.acc.sg | duty; customary practice | |
-| jānantehi | prp | masc.instr.pl | by knowing | √ñā･5 nā (know)+ nā \> jānā+ nta+ehi |
+| jānantehi | prp | masc.instr.pl | by knowing | √ñā 5 nā (know)+ nā \> jānā+ nta+ehi |
 | bhikkhūhi | noun | masc.instr.pl | by monks | |
-| katāni | pp | nt.nom.pl | were done | √kar･7 o (do, make)\> (rt \> t)\>+ta+āni |
-| pariniṭṭhitāni | pp | nt.nom.pl | fully accomplished; perfectly completed | pari ni √ṭhā･1 a (stand)+ ita+āni |
-| honti | verb | pr.3rd.pl | are | √hū･1 a (be)+ a \> ho+nti |
+| katāni | pp | nt.nom.pl | were done | √kar 7 o (do, make)\> (rt \> t)\>+ta+āni |
+| pariniṭṭhitāni | pp | nt.nom.pl | fully accomplished; perfectly completed | pari ni √ṭhā 1 a (stand)+ ita+āni |
+| honti | verb | pr.3rd.pl | are | √hū 1 a (be)+ a \> ho+nti |
 
 **Regarding the earlier four duties, because of the presence now of sunlight, there is not the duty of [the lighting of] the lamps; the three other [duties] were done, were fully accomplished, by monks knowing the customary practice of monks.**
 
@@ -163,7 +163,7 @@ chand'āharaṇa pārisuddhiāharaṇāni pana imissaṃ sīmāyaṃ hatthapāsa
 | sīmāyaṃ | noun | fem.loc.sg | boundary | |
 | hatthapāsaṃ | noun | masc.acc.sg (+gen) | hand's reach (of) | |
 | vijahitvā | verb | abs | having left | |
-| nisinnānaṃ | pp | masc.gen.pl | of seated | ni√sad･1 a (sink, sit, settle)+ a \> sada \> sīda (irreg)+na+ṃ |
+| nisinnānaṃ | pp | masc.gen.pl | of seated | ni√sad 1 a (sink, sit, settle)+ a \> sada \> sīda (irreg)+na+ṃ |
 | bhikkhūnaṃ | noun | masc.gen.pl | of monks | |
 | abhāvato | noun | masc.abl.sg | because of the absence (of) | |
 | n'atthi | verb | pr.3rd.sg | there is not | |
@@ -181,10 +181,10 @@ utu'kkhānaṃ nāma ettakaṃ atikkantaṃ ettakaṃ avasiṭṭhan'ti;
 | -akkhānaṃ | noun | nt.nom.sg | announcing | |
 | nāma | ind | adv | namely | |
 | ettakaṃ | adj | nt.nom.sg | this many | |
-| atikkantaṃ | pp | nt.nom.sg | have gone past | ati√kam･1 a (go)+ta+ṃ |
+| atikkantaṃ | pp | nt.nom.sg | have gone past | ati√kam 1 a (go)+ta+ṃ |
 | ettakaṃ | adj | nt.nom.sg | this many | |
 | avasiṭṭhan'ti | sandhi | | "... remaining" | |
-| avasiṭṭhaṃ- | pp | nt.nom.sg | left over; remaining | ava√sis･8 \*e (remain, distinguish)+ta+ṃ |
+| avasiṭṭhaṃ- | pp | nt.nom.sg | left over; remaining | ava√sis 8 \*e (remain, distinguish)+ta+ṃ |
 | -iti | ind | quotation mark | "" | |
 
 **Announcing the season [is], namely, [announcing] "this many [observance days] have passed, this many are remaining".**
@@ -240,15 +240,15 @@ ayaṃ [hemanto'tu / gimho'tu /vassāno'tu], asmiñ'ca utumhi aṭṭha uposath�
 | pakkhena | noun | masc.instr.sg | fortnight | |
 | eko | card | masc.nom.sg | one | |
 | uposatho | noun | masc.nom.sg | observance day | |
-| sampatto | pp | masc.nom.sg | has arrived | saṃ pa √ap･4 uṇā (reach, attain)\>(ṃ \> m)sampa (p \> t)+ \> sampat+to |
+| sampatto | pp | masc.nom.sg | has arrived | saṃ pa √ap 4 uṇā (reach, attain)\>(ṃ \> m)sampa (p \> t)+ \> sampat+to |
 | satta | card | x.nom.pl | seven | |
 | uposathā | noun | masc.nom.pl | observance days | |
-| atikkantā | pp | masc.nom.pl | have passed by | ati√kam･1 a (go)\>(m \> n)+tā |
+| atikkantā | pp | masc.nom.pl | have passed by | ati√kam 1 a (go)\>(m \> n)+tā |
 | uposathā | noun | masc.nom.pl | observance days | |
 | avasiṭṭhā | pp | masc.nom.pl | left over; remaining | |
 | aṭṭha | card | x.nom.pl | eight | |
 | uposathā | noun | masc.nom.pl | observance days | |
-| paripuṇṇā | pp | masc.nom.pl | have been completed | pari√pūr･1 a (fill, fulfil)+ na \>(rn \> ṇṇ) +ā |
+| paripuṇṇā | pp | masc.nom.pl | have been completed | pari√pūr 1 a (fill, fulfil)+ na \>(rn \> ṇṇ) +ā |
 
 **This [is] the winter season (hot season/rainy season) and in this season [there are] eight observance days; with this fortnight, one observance day has arrived, seven observance days have passed by, [\#] observance days are remaining (eight observance days have been completed).**
 
@@ -265,7 +265,7 @@ iti evaṃ sabbehi āyasmantehi utu'kkhānaṃ dhāretabbaṃ.
 | utu'kkhānaṃ | noun | nt.nom.sg | announcing the season | |
 | utuṃ- | noun | masc.acc.sg | the season | |
 | -akkhānaṃ | noun | nt.nom.sg | announcing | |
-| dhāretabbaṃ | ptp | nt.nom.sg | should be remembered (lit. should be held) | √dhar･8 \*e (wear, hold, carry)+ \*e \> (a \> ā)\> dhāre+ tabba+ṃ |
+| dhāretabbaṃ | ptp | nt.nom.sg | should be remembered (lit. should be held) | √dhar 8 \*e (wear, hold, carry)+ \*e \> (a \> ā)\> dhāre+ tabba+ṃ |
 
 **Thus, like this, the announcing of the season is to be remembered by all the venerables.**
 
@@ -286,7 +286,7 @@ bhikkhugaṇanā nāma imasmiṃ uposath'agge uposath'atthāya sannipatitā bhik
 | uposath'atthāya | ind | | for the sake of observance day | |
 | uposatha- | noun | masc | observance day | |
 | -atthāya | noun | masc.dat.sg | for the sake of | |
-| sannipatitā | pp | masc.nom.pl | gathered together | saṃ ni √pat･1 a (fall) \>(ṃ \> n)+ ita+ā |
+| sannipatitā | pp | masc.nom.pl | gathered together | saṃ ni √pat 1 a (fall) \>(ṃ \> n)+ ita+ā |
 | bhikkhū | noun | masc.nom.pl | the monks | |
 | ettakā'ti | sandhi | | "...this many" | |
 | ettakā- | adj | masc.nom.pl | this many | |
@@ -338,8 +338,8 @@ bhikkhunīnam'ovādo pana samīpe tāsaṃ n'atthitāya n'atthi.
 | pana | ind | | but | |
 | samīpe | ind | prep | nearby | |
 | tāsaṃ | pron | fem.gen.pl | of them | |
-| n'atthitāya | noun | fem.abl.sg | non-existence | na√as･1 a (be)+ ti\>(st \> tth) + tā+āya |
-| n'atthi | verb | pr.3rd.sg | there is not | na√as･1 a (be)+\>(st \> tth)+ ti |
+| n'atthitāya | noun | fem.abl.sg | non-existence | na√as 1 a (be)+ ti\>(st \> tth) + tā+āya |
+| n'atthi | verb | pr.3rd.sg | there is not | na√as 1 a (be)+\>(st \> tth)+ ti |
 
 **There is not instruction of the nuns because of the non-existence of them nearby.**
 
@@ -416,7 +416,7 @@ niṭṭhite ca pubbakicce: sace so divaso cātuddasī-paṇṇarasī-sāmaggīn
 | bhikkhū | noun | masc.nom.pl | monks | |
 | kammappattā | adj | masc.nom.pl | entitled to participate in the formal act | |
 | kammaṃ- | noun | nt.acc.sg | legal act; procedure | |
-| -pattā | pp | masc.nom.pl | reached; attained; accomplished | pa√ap･4 uṇā (reach, attain)+(p \> t)+ta |
+| -pattā | pp | masc.nom.pl | reached; attained; accomplished | pa√ap 4 uṇā (reach, attain)+(p \> t)+ta |
 | saṅgh'uposath'ārahā | adj | masc.nom.pl | worthy of participating in the observance day ceremony with the community | |
 | saṅgha- | noun | masc. | the community [of monks] | |
 | -uposatha- | noun | masc. | observance day ceremony | |
@@ -445,9 +445,9 @@ niṭṭhite ca pubbakicce: sace so divaso cātuddasī-paṇṇarasī-sāmaggīn
 | ca | ind | conj | and | |
 | kho | ind | emph | indeed | |
 | hatthapāsaṃ | noun | masc.acc.sg | hand's reach | |
-| avijahitvā | verb | abs | having not left | na \> a +vi√hā･1 a (abandon)+ hā + a \>(h \> j)\> jaha+ itvā |
+| avijahitvā | verb | abs | having not left | na \> a +vi√hā 1 a (abandon)+ hā + a \>(h \> j)\> jaha+ itvā |
 | ekasīmāyaṃ | noun | fem.loc.sg | in one legal boundary | |
-| ṭhitā | pp | masc.nom.pl | have remained | √ṭhā･1 a (stand)+ itā |
+| ṭhitā | pp | masc.nom.pl | have remained | √ṭhā 1 a (stand)+ itā |
 
 **and, indeed, they, not having left hand's reach, have remained in one legal boundary**
 
@@ -517,11 +517,11 @@ niṭṭhite ca pubbakicce: sace so divaso cātuddasī-paṇṇarasī-sāmaggīn
 | lakkhaṇehi | noun | nt.instr.pl | qualities; characteristics | |
 | saṅgahitaṃ | pp | nt.nom.sg | endowed with | |
 | pattakallaṃ | noun | nt.nom.sg | has reached the suitable [time] | |
-| patta- | pp | masc. | has reached | pa√ap･4 uṇā (reach, attain)\>(p \> t)\>+ta |
+| patta- | pp | masc. | has reached | pa√ap 4 uṇā (reach, attain)\>(p \> t)\>+ta |
 | -kallaṃ | adj | nt.acc.sg | proper | |
 | nāma | ind | adv | called | |
 | hoti | verb | pr.3rd.sg | is | |
-| kātuṃ | verb | inf | to do | √kar･7 o (do, make)\>(art \> āt)+ tuṃ |
+| kātuṃ | verb | inf | to do | √kar 7 o (do, make)\>(art \> āt)+ tuṃ |
 | yuttarūpaṃ | adj | nt.nom.sg (+inf) | proper; suitable | |
 | yutta- | adj | nt. | proper | |
 | -rūpaṃ | noun | nt.nom.sg | form | |
@@ -540,12 +540,12 @@ niṭṭhite ca pubbakicce: sace so divaso cātuddasī-paṇṇarasī-sāmaggīn
 | pattakallattaṃ | noun | nt.nom.sg | the fact of being the right time (lit. reached time state) | |
 | patta- | pp | nt. | having reached | |
 | -kallattaṃ | noun | nt.nom.sg | proper | kalla + tta |
-| viditvā | verb | abs | having known | √vid･1 a (know)+ itvā |
+| viditvā | verb | abs | having known | √vid 1 a (know)+ itvā |
 | idāni | ind | adv | now | |
-| kariyamāno | prp | masc.nom.sg | is being done | √kar･7 iya (do, make)\> kariya (pass)+ māno |
+| kariyamāno | prp | masc.nom.sg | is being done | √kar 7 iya (do, make)\> kariya (pass)+ māno |
 | uposatho | noun | masc.nom.sg | the observance day ceremony | |
 | saṅghena | noun | masc.instr.sg | by the community | |
-| anumānetabbo | ptp | masc.nom.sg | is to be permitted; should be allowed (lit. to be caused to be approved) | anu√man･3 \*e (think)\>(a \> ā)\> māne (caus)+ tabbo |
+| anumānetabbo | ptp | masc.nom.sg | is to be permitted; should be allowed (lit. to be caused to be approved) | anu√man 3 \*e (think)\>(a \> ā)\> māne (caus)+ tabbo |
 
 **Having known the fact of the performance of the observance day ceremony being at the right time, it is to be permitted by the community [that] the observance day ceremony is being done now.**
 
@@ -570,7 +570,7 @@ niṭṭhite ca pubbakicce: sace so divaso cātuddasī-paṇṇarasī-sāmaggīn
 | -saṅghassa | noun | masc.gen.sg | of the community | |
 | anumatiyā | noun | fem.instr.sg | with the permission; with the approval | |
 | pāṭimokkhaṃ | noun | masc.acc.sg | the disciplinary code | |
-| uddesituṃ | verb | inf | to recite | ud√dis･1 a (point out, explain) \>(i \> e)\> des + \*ituṃ |
+| uddesituṃ | verb | inf | to recite | ud√dis 1 a (point out, explain) \>(i \> e)\> des + \*ituṃ |
 | ajjhesanaṃ | noun | fem.acc.sg | the invitation | |
 | karomi | verb | pr.1st.sg | I make | |
 

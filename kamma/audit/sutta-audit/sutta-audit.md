@@ -73,7 +73,7 @@ The second pass re-checked every location and count in the first version against
   - Misspellings: `chaṭṭa`, `chaṭṭha`, `chatti`, `dutiya`, `sattāni tappurisa (?)`, `kammādhāraya`, `avyayībhāva`. — **re-check: adjust: `chaṭṭa`/`chaṭṭha`/`chatti` → `chaṭṭhī`; `dutiya` → `dutiyā`; `sattāni tappurisa (?)` → `sattamī tappurisa`; `kammādhāraya` → `kammadhāraya` (DPD labels). Drop `avyayībhāva`: DPD headword spelling. (7)**
   - The bahubbīhi notation has seven spellings (`kammadhāraya\> bahubbīhi`, `kammadhāraya \> bahubbīhi`, `kammadhāraya\>bahubbīhi`, `kammadhāraya \>bahubbīhi`, `kammadhāraya\><br>bahubbīhi`, `kammadhāraya as bahubbīhi`, plain `bahubbīhi`). — **re-check: undecided**
 - **The Construction column holds three kinds of content:** root derivation, compound type, and free commentary ("*probably truncated ablative (Bodhi)", "(the entire chain is a dvanda)"). — **re-check: undecided**
-- **Two derivation notations:** MN 107 uses the full DPD style (`ni√sad･1 a (sink, sit, settle)+…`); the SN files use `ni + √sad + a + na`. — **re-check: undecided**
+- **Two derivation notations:** MN 107 uses the full DPD style (`ni√sad 1 a (sink, sit, settle)+…`); the SN files use `ni + √sad + a + na`. — **re-check: undecided**
 - **35 rows have a truncated construction** (11 distinct: `√vad`, `[√vad`, `vi + ā + √pad`, `nī + √sar`, `saṃ + √chid`, `√caj`, `nī + √yat`, `vi + √likh`, `ud + √i`, `upa + ni + √khip`, `vi + √takk`). — **re-check: undecided — only `22-94:54` `√vad` → `vada + āmi` is settled (DPD vadāmi). DPD silent on the other ten (√pad, √sar, √chid, √caj, √yat, √likh, √i, √khip, √takk); rows not located; count not re-checked.**
 
 ## Grammatical findings
@@ -198,11 +198,11 @@ Optional follow-up: turn the checks used for this audit into a permanent verifie
 | C. Translation and gloss problems | 0 | 1 | 1 | 0 | 0 | 0 | 1 | 0 | 2 | 1 | 1 | 0 | 0 | 0 | 1 | 1 | 0 | 4 | 0 | 13 | 1 |
 | D. English typos and grammar | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 1 | 1 | 8 | 0 | 3 | 0 | 15 | 0 |
 | E. Markdown defects that affect rendering | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 1 | 1 |
-| F. Convention drift | 4 | 0 | 6 | 2 | 2 | 0 | 0 | 2 | 0 | 7 | 0 | 0 | 5 | 1 | 4 | 3 | 4 | 13 | 2 | 55 | 10 |
+| F. Convention drift | 4 | 0 | 6 | 2 | 2 | 0 | 0 | 2 | 0 | 7 | 0 | 0 | 5 | 1 | 4 | 3 | 4 | 11 | 2 | 53 | 10 |
 | G. Links | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | H. Data to re-verify (forms, references, counts) | 1 | 6 | 1 | 2 | 1 | 0 | 0 | 5 | 0 | 2 | 1 | 2 | 9 | 9 | 12 | 1 | 4 | 0 | 2 | 58 | 8 |
 | I. Further details on the material under review | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 4 | 0 | 5 | 0 |
-| **Total** | **6** | **8** | **12** | **6** | **15** | **9** | **9** | **8** | **11** | **22** | **2** | **6** | **19** | **13** | **21** | **18** | **11** | **35** | **13** | **244** | **42** |
+| **Total** | **6** | **8** | **12** | **6** | **15** | **9** | **9** | **8** | **11** | **22** | **2** | **6** | **19** | **13** | **21** | **18** | **11** | **33** | **13** | **242** | **42** |
 
 Method: each of the 19 slices of `docs/6-pali-class/suttas/` was read line by line (Opus; MN 107 read by Fable and finalised by Opus), every Pāḷi item was checked against DPD, and every excerpt was checked with `verify_rows.py`. Rows the old audit already has are left out.
 Date: 2026-11-16. Location is `<file>.md:<line>` under `docs/6-pali-class/suttas/`; a row that cites several lines lists every line that carries the excerpt.
@@ -411,9 +411,7 @@ Conf. below 8 means "check before changing". Rows with no concrete Suggested are
 | mn-107-ganakamoggallanasuttam.md:754 | `\| sampajānakārī \| noun \| masc.nom.sg \|` | POS `noun` against DPD adj and `adj` at :739, :744 | `adj` | 8 |
 | mn-107-ganakamoggallanasuttam.md:777 | `\| sampajānakārī \| noun \| masc.nom.sg \|` | POS `noun` against DPD adj and `adj` at :739, :744 | `adj` | 8 |
 | mn-107-ganakamoggallanasuttam.md:792 | `\| sampajānakārī \| noun \| masc.nom.sg \|` | POS `noun` against DPD adj and `adj` at :739, :744 | `adj` | 8 |
-| mn-107-ganakamoggallanasuttam.md:738 | `pati√kam･1 a (go)+ta+e` | The assimilation `(m \> n)` given for the same verb at :737 and :879 is missing. (The prefix `pati` agrees with DPD `paṭikkanta` construction pati + √kam + ta; `paṭi` at :879 is the variant) | `pati√kam･1 a (go)(m \> n)+ta+e` | 6 |
-| mn-107-ganakamoggallanasuttam.md:883 | `√uj×1 a (be straight)` | `×` instead of the `･` used in every other root reference | `√uj･1 a (be straight)` | 6 |
-| mn-107-ganakamoggallanasuttam.md:1204 | `√khi×1 a (live, abide peacefully)` | `×` instead of `･` | `√khi･1 a (live, abide peacefully)` | 6 |
+| mn-107-ganakamoggallanasuttam.md:738 | `pati√kam 1 a (go)+ta+e` | The assimilation `(m \> n)` given for the same verb at :737 and :879 is missing. (The prefix `pati` agrees with DPD `paṭikkanta` construction pati + √kam + ta; `paṭi` at :879 is the variant) | `pati√kam 1 a (go)(m \> n)+ta+e` | 6 |
 | mn-107-ganakamoggallanasuttam.md:1083 | `\| puna caparaṃ \| sandhi/ idiom \|` | The same phrase is `idiom` at :1121 (DPD `puna caparaṃ` idiom), with a trailing comma in the Pāḷi cell and no member rows | `idiom` (and one form of the row in both tables) | 5 |
 | mn-107-ganakamoggallanasuttam.md:823 | `\| \#āsana (ca) \| noun \| nt.acc.sg \| seat \|` | Compound member written as a stem but tagged with a case; the stem beside it (:822) has gender only. Same at :919 `\#padosa (ca)` masc.acc.sg, :944 `\#thīna (ca)` nt.acc.sg, :1040 `\#sukha (ca)` nt.acc.sg, :1263 `\#sampajañña (ca)` nt.dat.sg | `nt.` (gender only for stem-form members; likewise on the four other lines) | 5 |
 | mn-107-ganakamoggallanasuttam.md:1407 | `In that case, Brahman, I will ask` | "Brahman" has a capital here; the translations at lines 1467, 1665 and 1706 write "brahman". | `In that case, brahman, I will ask` | 6 |
@@ -491,7 +489,7 @@ None.
 | Location | Current | Problem | Suggested | Conf. |
 | --- | --- | --- | --- | --- |
 | mn-107-ganakamoggallanasuttam.md:489 | `yato + adhikaraṇa + enaṃ` | From line 489 to line 538 the Construction column switches to the short SN-style notation (`na + saṃ + √var + ta`, `vi + √nī + a + ti`, `√i + a + hi`), then returns to the full style at line 543. The same words have full-style constructions at lines 419–442, so this block looks pasted from another hand | Rewrite lines 489–538 in the full style, copying from the parallel rows at lines 419–442 and 309 | 7 |
-| mn-107-ganakamoggallanasuttam.md:776 | `√kar (r \> m) + ma + e` | Short SN-style construction without root class or meaning (refines the global finding "Two derivation notations": MN 107 mixes both notations) | `√kar･7 o (do, make)(r \> m)+ma+e` | 6 |
-| mn-107-ganakamoggallanasuttam.md:704 | `pari + √sudh + \*e + ti` | Short SN-style construction (refines the global finding "Two derivation notations"; the `+ ti` ending on an imperative is covered by the known global finding) | `pari√sudh･3 \*e (be pure)+ \*e \> sodhe (caus)+hi` | 6 |
+| mn-107-ganakamoggallanasuttam.md:776 | `√kar (r \> m) + ma + e` | Short SN-style construction without root class or meaning (refines the global finding "Two derivation notations": MN 107 mixes both notations) | `√kar 7 o (do, make)(r \> m)+ma+e` | 6 |
+| mn-107-ganakamoggallanasuttam.md:704 | `pari + √sudh + \*e + ti` | Short SN-style construction (refines the global finding "Two derivation notations"; the `+ ti` ending on an imperative is covered by the known global finding) | `pari√sudh 3 \*e (be pure)+ \*e \> sodhe (caus)+hi` | 6 |
 | mn-107-ganakamoggallanasuttam.md:1333 | `\| nārādhentī”ti. \| verb+ind \| pr.3rd.pl \|` | SN-style `verb+ind` row inside MN 107 (refines the convention finding "Sandhi": MN 107 also mixes sandhi conventions); the same word at :1307–1309 is a `sandhi` row with `\#nārādhenti` (pr.caus.3rd.pl) and `\#iti` member rows | `\| nārādhentī”ti. \| sandhi \| \| “...do not obtain/accomplish…” \| \|` plus the member rows of :1308–1309 | 6 |
 | mn-107-ganakamoggallanasuttam.md:1388 | `\| nārādhentī”ti? \| verb+ind \| pr.3rd.pl \|` | Same: `verb+ind` and `pr.3rd.pl` against `sandhi` and `pr.caus.3rd.pl` at :1307–1308 | `\| nārādhentī”ti? \| sandhi \| \| “...do not obtain/accomplish…” \| \|` plus the member rows of :1308–1309 | 6 |
