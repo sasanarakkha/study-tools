@@ -63,6 +63,9 @@ BASENAME="$(basename "$FULL_PATH")"
 
 # 5. Upload
 echo "Uploading $BASENAME to release $TAG..."
-gh release upload "$TAG" "$FULL_PATH" --clobber
+if ! gh release upload "$TAG" "$FULL_PATH" --clobber; then
+    echo "Error: Upload of $BASENAME failed."
+    exit 1
+fi
 
 echo "Upload complete."

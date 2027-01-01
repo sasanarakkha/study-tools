@@ -49,6 +49,7 @@ uploaded_assets=$(gh release view "$TAG" --json assets --jq '.assets[].name' 2>/
 
 echo "Checking ${#assets[@]} assets in $ASSET_DIR/..."
 
+failed=()
 for asset in "${assets[@]}"; do
     full_path="$ASSET_DIR/$asset"
     if [ ! -f "$full_path" ]; then
@@ -64,7 +65,16 @@ for asset in "${assets[@]}"; do
     
     echo "Uploading $asset..."
     # --clobber: overwrite if exists (fixes partial/stuck uploads)
-    gh release upload "$TAG" "$full_path" --clobber
+    if ! gh release upload "$TAG" "$full_path" --clobber; then
+        echo "Error: Upload of $asset failed."
+        failed+=("$asset")
+    fi
 done
+
+if [ ${#failed[@]} -gt 0 ]; then
+    echo "Error: ${#failed[@]} uploads failed: ${failed[*]}"
+    echo "Run ./scripts/resume_upload.sh again."
+    exit 1
+fi
 
 echo "Verification and upload complete for $TAG."
