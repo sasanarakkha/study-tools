@@ -78,6 +78,7 @@ For a script-only change, run the verification commands yourself and report the 
 5. `uv run pytest tests/test_<feature>.py -v` (for affected tests)
 
 **Do NOT report completion until all checks pass.** This is non-negotiable. Do not skip or defer these. Pyrefly warnings count as failures unless explicitly approved by the user. Type safety is mandatory, not optional.
+- **Never skip the pre-commit hooks** (e.g. with `--no-verify`). Fix what they report, then commit again.
 - **Verification:** Write tests for accurate data output (not UI components). Update the README when a regularly run script is added or changed (see Script Registry).
 - **Research:** Search the web for framework/OS quirks.
 - **Pāli chant names never contain spaces:** write them hyphenated, e.g. `Cha-sāraṇīya-dhammā`, in the per pages, `sbs_index.csv` and the SBS table (`sbs_chant_pali_1/2`). Do not follow an epub spelling that has a space (`epub_check.py` still reports chant 27 as a `NAME` finding; it is intended).
