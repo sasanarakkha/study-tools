@@ -8,7 +8,6 @@ cd "$PROJECT_ROOT" || exit 1
 
 # Configuration
 ASSET_DIR="temp-push"
-SOURCE_SCRIPT="$ASSET_DIR/github-assets-uploader.sh"
 
 # 2. Handle Authentication
 if [ -f "$ASSET_DIR/.env" ]; then
