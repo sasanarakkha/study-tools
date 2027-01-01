@@ -3,6 +3,7 @@
 Version: 2e54b4fdc1
 Kind: archive
 Summary: The old sample of the release uploader is deleted; `scripts/upload.sh` has done this work since April 2026.
+Approved: 2027-01-01
 
 ## What it does
 
