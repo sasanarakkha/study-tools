@@ -124,7 +124,8 @@ The Anki decks and CSVs are built in [dpd-db](https://github.com/sasanarakkha/dp
 Before you start:
 
 - Apply the suggestions from the feedback forms.
-- Mount the file server (`~/filesrv1`). Without it the move steps fail, but the script still goes on to the upload questions, and `temp-push/` still holds the old files: answer `n`, mount the server and run the script again.
+- Mount the file server (`~/filesrv1`). Without it the move steps fail.
+- Remember that the script stops at the first error, before the upload questions. Correct the error and run it again; answer `n` for the steps that are done. Only a failed single upload does not stop it.
 - If `data/patimokkha_word_by_word.tsv` changed, commit and push it (see above).
 - If the static decks `patimokkha-learning.apkg` or `sbs-daily-chanting.apkg` changed, replace them in `temp-push/` by hand. No script copies them.
 

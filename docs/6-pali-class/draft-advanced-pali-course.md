@@ -2635,7 +2635,7 @@ Predicate.
 
 ***
 
-Péyasi, sabbasetan Kelasakiita-patibhagan gajarata- nam aruyha,matapitunnayassamapaday.
+Péyasi, sabbasetan Kelasakiita-patibhagan gajarata- nam aruyha,matapitunnayassamapaday.
 
 ***
 
@@ -2767,7 +2767,7 @@ desentarn Bhagavantay paasi.
 
 ***
 
-Kelésoktja-patibhagam gajaratanam druyha agamiai.
+Kelésoktja-patibhagam gajaratanam druyha agamiai.
 
 ***
 
@@ -2835,7 +2835,7 @@ TheAdverbialAdjunctmaybe —.
 
 ***
 
-(1) Of time: yadda, tadé, idani, ajja, pato, diva, eto,
+(1) Of time: yadda, tadé, idani, ajja, pato, diva, eto,
 
 ***
 
@@ -2855,7 +2855,7 @@ TheAdverbialAdjunctmaybe —.
 
 ***
 
-(6) Of reason and consequenc:e tasmé, tena, yato, yam, tato, kasmé, etc.
+(6) Of reason and consequenc:e tasmé, tena, yato, yam, tato, kasmé, etc.
 
 ***
 
@@ -2965,7 +2965,7 @@ The whole of the first line, (with its verb honts under- stood), stands as an at
 
 ***
 
-(a) " Yadé te vivadissanti, tada ehinti me vasan".
+(a) " Yadé te vivadissanti, tada ehinti me vasan".
 
 ***
 
@@ -2997,7 +2997,7 @@ clauses too :—
 
 ***
 
-Subbaca hotha sakhilaé afifiamajifian sagdrava" Theg. v. 978.
+Subbaca hotha sakhilaé afifiamajifian sagdrava" Theg. v. 978.
 
 ***
 

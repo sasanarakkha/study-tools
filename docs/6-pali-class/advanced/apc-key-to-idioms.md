@@ -1393,7 +1393,7 @@ And then the Blessed One having dismissed the community of the monks in some mat
 6. MN 91 brahmāyu sutta
 
 evaṃ vutte, brahmāyu brāhmaṇo uṭṭh'āyāsanā ekaṃsaṃ uttarāsaṅgaṃ karitvā, yena bhagavā ten'añjaliṃ paṇāmetvā tikkhattuṃ udānaṃ udāneti
-When this was said, the brahmin Brahmāyu rose from his seat, and after arranging his upper robe on one shoulder, he extended his hands in reverential salutation towards the Blessed One and uttered this exclamation three times:
+When this was said, the brahmin Brahmāyu rose from his seat, and after arranging his upper robe on one shoulder, he extended his hands in reverential salutation towards the Blessed One and uttered this exclamation three times:
 
 7. Vin 4.1.49 tiracchānagatavatthu
 
