@@ -153,10 +153,10 @@
 | pāḷi | pos | grammar | case | meaning | meaning_lit | root | base | construction | compound_type | compound_construction |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | terasa | card | x nom pl, comp | | thirteen | | | | ti > te + dasa > rasa + *a | dvanda | ti ca dasa ca |
-| saṅghādisesā | noun | masc nom pl of saṅghādisesa, comp | | offences requiring the involvement of the community in the beginning and the rest | with the community in the beginning and the rest | | | saṅgha + ādi + sesa | locative tappurisa | saṅgha + ādisese |
-| niṭṭhitā | pp | masc nom pl of niṭṭhita, pp of niṭṭhāti | | finished, complete | | √ṭhā (stand) | | ni + √ṭhā + ita | | |
+| saṅghādisesā | noun | masc nom pl of saṅghādisesa, comp | | offences requiring the involvement of the community in the beginning and the rest | with the community in the beginning and the rest | | | saṅgha + ādi + sesa | locative tappurisa | saṅgha + ādisese |
+| niṭṭhitā | pp | masc nom pl of niṭṭhita, pp of niṭṭhāti | | finished, complete | | √ṭhā (stand) | | ni + √ṭhā + ita | | |
 
-**The thirteen saṅghādisesā offences are finished**
+**The thirteen saṅghādisesā offences are finished**
 
 
 [← previous](021-sa-13.md) | [index](index.md) | [Feedback](https://docs.google.com/forms/d/e/1FAIpQLSdG6zKDtlwibtrX-cbKVn4WmIs8miH4VnuJvb7f94plCDKJyA/viewform?usp=pp_url&entry.1433863141=sa%E1%B9%85gh%C4%81disesuddeso) | [next →](023-an.md)

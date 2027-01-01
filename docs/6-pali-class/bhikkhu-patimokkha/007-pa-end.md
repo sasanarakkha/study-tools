@@ -91,14 +91,14 @@
 
 **In this case the venerables are pure, therefore (there is) silence, so I keep this (in mind).**
 
-## cattāro pārājikā dhammā niṭṭhitā
+## cattāro pārājikā dhammā niṭṭhitā
 
 | pāḷi | pos | grammar | case | meaning | meaning_lit | root | base | construction | compound_type | compound_construction |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| cattāro | card | masc nom pl of catu | | four | | | | | | |
-| pārājikā | adj | masc nom pl of pārājika | | related to defeat | | √ji (conquer) | | parā > pārā + √ji + *ika | | |
+| cattāro | card | masc nom pl of catu | | four | | | | | | |
+| pārājikā | adj | masc nom pl of pārājika | | related to defeat | | √ji (conquer) | | parā > pārā + √ji + *ika | | |
 | dhammā | noun | masc nom pl of dhamma | | cases, laws, rules | holdings, supports | √dhar (hold, carry, endure) | | √dhar + ma | | |
-| niṭṭhitā | pp | masc nom pl of niṭṭhita, pp of niṭṭhāti | | finished, complete | | √ṭhā (stand) | | ni + √ṭhā + ita | | |
+| niṭṭhitā | pp | masc nom pl of niṭṭhita, pp of niṭṭhāti | | finished, complete | | √ṭhā (stand) | | ni + √ṭhā + ita | | |
 
 **Four cases involving disqualification are finished**
 
